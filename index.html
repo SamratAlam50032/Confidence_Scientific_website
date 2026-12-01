@@ -279,6 +279,14 @@ section.contact .k{color:#C9A878}section.contact .sel,section.contact #caddr{col
 section.contact a:not(.btn){color:#D9A85E}
 section.contact .btn.ghost{background:transparent;color:#fff;border-color:#D9A85E}section.contact .btn.ghost:hover{background:#D9A85E;color:#1B1C1E}
 @media(max-width:560px){section.contact{padding:28px 0 36px}}
+.ccard.has{position:relative;overflow:hidden;min-height:150px;justify-content:flex-end;padding:14px;border:0;background:#2b2b2b;color:#fff}
+.ccard.has>.ic{position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;background:none}
+.ccard.has>.ic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.ccard.has:hover>.ic img{transform:scale(1.05)}
+.ccard.has::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(0,0,0,.72));pointer-events:none}
+.ccard.has .t{position:relative;z-index:1;color:#fff}.ccard.has h3{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}.ccard.has small{color:rgba(255,255,255,.85)}
+.ccard.has:hover{box-shadow:0 0 0 2px var(--accent)}
+@media(max-width:560px){.ccard.has{min-height:130px}}
 </style>
 
 </head>
@@ -459,7 +467,7 @@ function go(c,s){showHome(false);q="";$("#q").value="";cat=c;sub=s;draw();$("#al
 function drawCats(){const g=$("#cgrid");g.textContent="";
   C.forEach((c,i)=>{const d=document.createElement("button");d.type="button";d.className="ccard";
     d.innerHTML='<span class="t"><span><h3></h3><small></small></span></span>';
-    if(c[2]){const ic=document.createElement("span");ic.className="ic";const im=document.createElement("img");im.src=c[2];im.alt="";im.loading="lazy";ic.appendChild(im);d.querySelector(".t").prepend(ic)}
+    if(c[2]){const ic=document.createElement("span");ic.className="ic";const im=document.createElement("img");im.src=c[2];im.alt="";im.loading="lazy";ic.appendChild(im);d.classList.add("has");d.prepend(ic)}
     d.querySelector("h3").textContent=c[0]; const n=P.filter(p=>inC(p,i)).length; d.querySelector("small").textContent=n+(n===1?" product":" products")+(c[1].length?" · "+c[1].length+(c[1].length===1?" type":" types"):"");
     d.onclick=()=>go(i,-1);
     g.appendChild(d)})}
