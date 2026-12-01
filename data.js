@@ -34,7 +34,7 @@ window.SHOP={
    "id": "c4",
    "name": "Chemicals",
    "prefix": "C",
-   "image": "",
+   "image": "images/cat-chemicals-sr5r1h8a.jpg",
    "subs": [
     "c4s1",
     "c4s2",
@@ -97,7 +97,7 @@ window.SHOP={
    "id": "c7",
    "name": "Textile Items",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-textileitems-0kf21iwn.jpg",
    "subs": [
     "s2n9u18",
     "c16s2",
@@ -139,7 +139,7 @@ window.SHOP={
    "id": "c2",
    "name": "Water Testing Products",
    "prefix": "WT",
-   "image": "",
+   "image": "images/cat-watertestingproducts-kmff5l3b.jpg",
    "subs": [
     "c2s1",
     "c2s2",
