@@ -77,7 +77,7 @@ window.SHOP={
    "id": "c3",
    "name": "GlassWare",
    "prefix": "GW",
-   "image": "images/cat-glassware-c9o8rn8p.jpg",
+   "image": "images/cat-glassware-0bd9sdd6.jpg",
    "subs": [
     "c3s1",
     "suxv0es",
