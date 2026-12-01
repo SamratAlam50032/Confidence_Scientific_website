@@ -47,7 +47,7 @@ window.SHOP={
    "id": "c5",
    "name": "School-College Lab Items",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-school-collegelabitems-oei0aot7.jpg",
    "subs": [
     "c16s2",
     "seja7me",
@@ -77,7 +77,7 @@ window.SHOP={
    "id": "c3",
    "name": "GlassWare",
    "prefix": "GW",
-   "image": "",
+   "image": "images/cat-glassware-c9o8rn8p.jpg",
    "subs": [
     "c3s1",
     "suxv0es",
@@ -128,7 +128,7 @@ window.SHOP={
    "id": "ciniu03",
    "name": "Weight scale/Digital Balance",
    "prefix": "BL",
-   "image": "",
+   "image": "images/cat-weightscaledigitalbalance-mu4o0rh3.jpg",
    "subs": [
     "susfg99",
     "s8fyg6m",
