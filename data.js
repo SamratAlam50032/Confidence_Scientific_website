@@ -128,7 +128,7 @@ window.SHOP={
    "id": "ciniu03",
    "name": "Weight scale/Digital Balance",
    "prefix": "BL",
-   "image": "images/cat-weightscaledigitalbalance-mu4o0rh3.jpg",
+   "image": "images/cat-weightscaledigitalbalance-z1ubiuzy.jpg",
    "subs": [
     "susfg99",
     "s8fyg6m",
