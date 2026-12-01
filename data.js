@@ -154,7 +154,7 @@ window.SHOP={
    "id": "c16",
    "name": "Research Item",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-researchitem-k5hjoih0.jpg",
    "subs": [
     "sx0h7dd",
     "sarg0tn",
@@ -188,7 +188,7 @@ window.SHOP={
    "id": "c8eplkt",
    "name": "Industrial Lab Item",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-industriallabitem-0zdx4kb3.jpg",
    "subs": [
     "sarg0tn",
     "swurakr",
