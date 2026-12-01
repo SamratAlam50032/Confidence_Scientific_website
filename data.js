@@ -205,7 +205,8 @@ window.SHOP={
     "c2s1",
     "c2s2",
     "c16s2",
-    "sryqr8c"
+    "sryqr8c",
+    "s1csp0j"
    ]
   }
  ],
@@ -4470,7 +4471,6 @@ window.SHOP={
   {
    "code": "CS-12672",
    "name": "James Heal Impregnated Test Paper 100mm x 75mm Test Fabrics",
-   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -4484,7 +4484,8 @@ window.SHOP={
    "images": [
     "images/cs-12672-d74o6ae7.jpg",
     "images/cs-12672-p7xx0cfo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-62873",
@@ -4499,7 +4500,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/cs-62873-rq1pjkp6.jpg"
+   ],
    "variants": []
   },
   {
@@ -4515,7 +4518,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/cs-54818-fzqbdmov.jpg"
+   ],
    "variants": []
   },
   {
@@ -4535,6 +4540,24 @@ window.SHOP={
     "images/cs-36049-8xa4kogl.jpg",
     "images/cs-36049-c5d2upqo.jpg",
     "images/cs-36049-gcjeon6y.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "CS-99735",
+   "name": "Cowbell 8 Hole Centrifuge Machine",
+   "sub": "s1csp0j",
+   "subs": [
+    "s1csp0j"
+   ],
+   "short": "Cowbell 8 Hole Centrifuge Machine",
+   "long": "Name:\nCowbell 8 Hole Centrifuge Machine\n\nShort description:\nCowbell electric Gerber centrifuge machine, 8 tests, for milk fat test.\n\nLong description:\nElectric Gerber centrifuge machine from Cowbell, used to measure the fat content of milk by the Gerber method. Milk, sulphuric acid and amyl alcohol are filled in milk butyrometers, which are placed in the machine and spun, and the fat percentage is read from the butyrometer scale. It holds 8 butyrometers at a time. The angle head and brake help it stop quickly after use, and the acrylic cover protects the user during operation. Suitable for dairies, milk collection centres, food laboratories and quality control.\n\nSpecifications\n\nType: electric Gerber centrifuge machine\nCapacity: 8 tests (8 holes) at a time\nUse: milk fat test (Gerber method)\nSpeed: fixed for Gerber test\nFeatures: angle head, brake, acrylic safety cover\nBody material: mild steel\nBrand: Cowbell (India)",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/cs-99735-xogepo2n.jpg"
    ],
    "variants": []
   }
@@ -4771,6 +4794,10 @@ window.SHOP={
   {
    "id": "slsps97",
    "name": "Plastic Jug & Beaker"
+  },
+  {
+   "id": "s1csp0j",
+   "name": "Milk Testing Item"
   }
  ]
 };
