@@ -114,7 +114,7 @@ window.SHOP={
    "id": "c6",
    "name": "Hatchery item",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-hatcheryitem-x5lkh3ne.jpg",
    "subs": [
     "c2s1",
     "c1s4",
