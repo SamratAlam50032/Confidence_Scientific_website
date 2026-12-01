@@ -34,7 +34,7 @@ window.SHOP={
    "id": "c4",
    "name": "Chemicals",
    "prefix": "C",
-   "image": "images/cat-chemicals-8aa3t5qr.jpg",
+   "image": "images/cat-chemicals-uad77ro3.jpg",
    "subs": [
     "c4s1",
     "c4s2",
