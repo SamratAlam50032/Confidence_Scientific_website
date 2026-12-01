@@ -4,13 +4,13 @@ window.SHOP={
   "tagline": "Laboratory instruments",
   "headline": "All lab and testing instruments in just one click",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments",
-  "whatsapp": "8801819277821",
+  "whatsapp": "8801931587679",
   "phones": [
-   "01819277821",
+   "01931587679",
    "01960643299"
   ],
   "email": "confidencesci@gmail.com",
-  "address": "34,Hatkhola Road ,Tikatuli , Dhaka-1203",
+  "address": "34, Hatkhola Road, Ittefaq Mor,(Science Complex) Tikatuli, Dhaka-1203",
   "map": "https://www.google.com/maps/place/Confidence+Scientific+Co./@23.7213133,90.4176149,17z/data=!3m1!4b1!4m6!3m5!1s0x3755b8522f4d809f:0xba0395468636876f!8m2!3d23.7213084!4d90.4201898!16s%2Fg%2F11b61rh3zh?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D",
   "tgToken": "",
   "tgChat": "",
