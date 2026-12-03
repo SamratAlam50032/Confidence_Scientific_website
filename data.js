@@ -4395,6 +4395,29 @@ window.SHOP={
   {
    "code": "CS-36894",
    "name": "COD High/Medium/Low Range Reagent Vials with Barcode, Dichromate Method (25 tests)",
+   "variants": [
+    {
+     "name": "Low Range 0-150",
+     "price": 8500,
+     "images": [
+      "images/cs-36894-7463zjov.jpg"
+     ]
+    },
+    {
+     "name": "Mid Range 0-1500",
+     "price": 8500,
+     "images": [
+      "images/cs-36894-yozrqg06.jpg"
+     ]
+    },
+    {
+     "name": "High Range 0-15000",
+     "price": 8500,
+     "images": [
+      "images/cs-36894-pu8xce5c.jpg"
+     ]
+    }
+   ],
    "sub": "c1s2",
    "subs": [
     "c1s2",
@@ -4407,26 +4430,7 @@ window.SHOP={
    "featured": 0,
    "origin": "Romania",
    "images": [
-    "images/cs-36894-pqh740z3.jpg",
-    "images/cs-36894-64iuv2rz.jpg",
-    "images/cs-36894-b7uce415.jpg"
-   ],
-   "variants": [
-    {
-     "name": "Low Range 0-150",
-     "price": 8500,
-     "images": []
-    },
-    {
-     "name": "Mid Range 0-1500",
-     "price": 8500,
-     "images": []
-    },
-    {
-     "name": "High Range 0-15000",
-     "price": 8500,
-     "images": []
-    }
+    "images/cs-36894-vroe1i4k.jpg"
    ]
   },
   {
