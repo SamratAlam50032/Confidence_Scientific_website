@@ -898,7 +898,6 @@ window.SHOP={
   {
    "code": "HN-015",
    "name": "Buffer Solution pH 4.01 Hanna 1000 ml Bottle HI7004",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -912,7 +911,8 @@ window.SHOP={
    "images": [
     "images/hn-025-e0qocnu3.jpg",
     "images/hn-025-xzte2p8w.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-042",
@@ -991,7 +991,6 @@ window.SHOP={
   {
    "code": "HN-017",
    "name": "Hanna HI7031L 1413 µS/cm Conductivity Standard (1413), 500mL",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1004,12 +1003,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-017-w7nzue45.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-022",
    "name": "Hanna HI7061L General Purpose Cleaning Solution (500 mL)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1022,7 +1021,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-022-3nq19v5v.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71559",
@@ -1400,7 +1400,6 @@ window.SHOP={
   {
    "code": "HN-018",
    "name": "HI7032L 1382 mg/L (ppm) TDS Calibration Solution (500mL Bottle)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1413,7 +1412,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-018-rjsvwheu.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-17391",
@@ -1688,7 +1688,6 @@ window.SHOP={
   {
    "code": "CS-41521",
    "name": "Free Chlorine Checker Reagents (25 Tests)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1701,7 +1700,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/cs-41521-fzyryblk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-74987",
@@ -1841,7 +1841,6 @@ window.SHOP={
   {
    "code": "HN-023",
    "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1854,7 +1853,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-023-7idl6wpf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-90128",
@@ -2245,7 +2245,7 @@ window.SHOP={
   },
   {
    "code": "HN-032",
-   "name": "Hanna Glass pH Electrode HI-1131B with BNC Connector",
+   "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -3139,7 +3139,6 @@ window.SHOP={
   {
    "code": "HN-016",
    "name": "Buffer Solution pH 10.01 Hanna 1000 ml Bottle HI710",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3153,7 +3152,8 @@ window.SHOP={
    "images": [
     "images/hn-026-lmf1jqhw.jpg",
     "images/hn-026-0l93ds2x.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-16801",
@@ -3453,7 +3453,6 @@ window.SHOP={
   {
    "code": "HN-021",
    "name": "Hanna HI70300 pH Electrode Storage Solution, 500mL",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3466,7 +3465,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-021-1xg6xtmp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-010",
@@ -3510,7 +3510,6 @@ window.SHOP={
   {
    "code": "HN-014",
    "name": "Buffer Solution pH 7.01 Hanna 1000 ml Bottle HI707",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3524,7 +3523,8 @@ window.SHOP={
    "images": [
     "images/hn-024-hu0k3l26.jpg",
     "images/hn-024-4yeolmk8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-9385",
@@ -3779,7 +3779,6 @@ window.SHOP={
   {
    "code": "HN-019",
    "name": "84 µS/cm Conductivity Standard (500mL Bottle)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3792,7 +3791,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-019-hm5bfj39.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-91727",
