@@ -4857,7 +4857,9 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "Japan",
-   "images": [],
+   "images": [
+    "images/cs-99736-w1ujxt6z.jpg"
+   ],
    "variants": []
   },
   {
