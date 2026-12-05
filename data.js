@@ -30,7 +30,8 @@ window.SHOP={
     "s1ev2ev",
     "sn3e4hq",
     "s2shlbq",
-    "ssskcnd"
+    "ssskcnd",
+    "s3nmkz5"
    ]
   },
   {
@@ -4580,10 +4581,13 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "s3nmkz5",
+    "swxfygo",
+    "c2s2",
+    "c2s1"
    ],
    "short": "pH -2.00 to 16.00, ORP ±2000 mV, EC 0 to 400 mS/cm, DO 0 to 50 mg/L (500%), temp -5 to 55°C. IP67, 45,000 sample memory.",
    "long": "Professional waterproof multiparameter meter that measures pH, ORP, conductivity, TDS, resistivity, salinity, dissolved oxygen, barometric pressure and temperature with one multi-sensor probe. Up to 12 parameters can be shown at once. Built for field sampling of rivers, ponds, wastewater, aquaculture and drinking water, with GLP data and USB transfer to a PC.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, accuracy ±0.02 pH, 1 to 3 point automatic calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: 0 to 400 mS/cm (auto-ranging), accuracy ±1% of reading or ±1 µS/cm\n• TDS: 0 to 400 ppt (g/L), auto-ranging\n• Dissolved oxygen: 0.0 to 500.0 % saturation, 0.00 to 50.00 mg/L, accuracy ±1.5% of reading\n• Salinity: practical salinity/seawater scale, accuracy ±2% of reading\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• Memory: up to 45,000 samples, logging interval 1 second to 3 hours\n• Protection: meter IP67, probe IP68\n• Power: 4 x 1.5V AA batteries, about 360 hours without backlight\n• Size: 185 x 93 x 35.2 mm\n• Warranty: 2 years\n\nIn the box\n• HI98194 meter\n• Multi-sensor probe with pH/ORP, EC and DO sensors\n• Probe maintenance kit (DO electrolyte, DO membrane caps, O-rings)\n• Micro USB cable\n• Rugged carrying case\n• Instruction manual and quality certificate",
@@ -4595,15 +4599,18 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
-    "sn3e4hq"
+    "sn3e4hq",
+    "c1s1",
+    "c2s2",
+    "swxfygo"
    ],
    "short": "EC 0 to 400 mS/cm, TDS 0 to 400 g/L, salinity 0.00 to 80.00 ppt, temp -20 to 120°C. IP67 waterproof.",
    "long": "Professional waterproof meter for conductivity, TDS, resistivity and salinity with a four-ring stainless steel probe. Five-point calibration, adjustable cell constant and a choice of temperature compensation modes make it suitable for lab work and for field checks of water, brine and process liquids.\n\nSpecifications\n• EC: 0 to 400 mS/cm (temperature compensated), up to 1000 mS/cm actual; accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, conversion factor 0.40 to 1.00\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0°C, accuracy ±0.2°C\n• Calibration: automatic, up to 5 points, 7 memorized standards\n• Logging: 400 samples on demand, up to 1000 samples at intervals\n• Protection: IP67\n• Power: 4 x 1.5V AA batteries, about 100 hours without backlight\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n• Warranty: 2 years\n\nIn the box\n• HI98192 meter with HI763133 four-ring probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm calibration solutions (230 mL each)\n• Two 100 mL beakers\n• Micro USB cable and PC software\n• 4 x AA batteries\n• Rugged carrying case\n• Instruction manual, quick start guide, quality certificate",
@@ -4617,14 +4624,18 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "c2s2",
+    "c2s1",
+    "seja7me"
    ],
    "short": "pH 0.00 to 14.00, EC 0 to 3999 µS/cm, TDS 0 to 2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. Low range model for drinking water, hydroponics, aquariums and RO systems. Automatic temperature compensation and automatic one or two-point pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4644,10 +4655,12 @@ window.SHOP={
   {
    "code": "HN-052",
    "name": "Hanna HI98130 Combo pH/EC/TDS Tester (High Range)",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
-    "sn3e4hq"
+    "sn3e4hq",
+    "c2s1",
+    "c2s2",
+    "seja7me"
    ],
    "short": "pH 0.00 to 14.00, EC 0.00 to 20.00 mS/cm, TDS 0.00 to 10.00 g/L, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester for pH, conductivity, TDS and temperature, with the high EC range needed for fertiliser solutions, nutrient tanks, brackish water and saline samples. Automatic temperature compensation and automatic pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L (ppt), resolution 0.01 g/L, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 12.88 mS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98130 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 12,880 µS/cm and 6.44 ppt standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4661,16 +4674,17 @@ window.SHOP={
     "images/hn-052-s48vghmq.jpg",
     "images/hn-052-y1424gdb.jpg",
     "images/hn-052-x4ijsiyl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
-   "sub": "sn3e4hq",
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq",
     "c1s1",
-    "c2s1"
+    "c2s1",
+    "s3nmkz5"
    ],
    "short": "pH -2.000 to 16.000, ±0.01 pH, mV ±2000, temp -20 to 120°C. 5.5-inch touch display.",
    "long": "Hanna edge dedicated pH/ORP meter with a 5.5-inch display and a slim, modern body. Supports up to 5-point calibration in extended mode and shows GLP information. Comes with the HI11310 refillable glass-body pH electrode with built-in temperature sensor, for bench use in teaching and quality labs.\n\nSpecifications\n• pH: -2.000 to 16.000 pH, resolution 0.001 / 0.01 pH, accuracy ±0.01 pH\n• mV (ORP): ±2000 mV, resolution 0.1 mV, accuracy ±0.2 mV (within ±999.9 mV)\n• Temperature: -20.0 to 120.0°C, accuracy ±0.5°C\n• Calibration: automatic, up to 3 points (5 points in extended mode)\n• Display: 5.5-inch, 150° viewing angle\n• Power: 5 VDC adapter, rechargeable battery about 8 hours\n\nIn the box\n• HI2002 meter with docking station and electrode holder\n• HI11310 pH electrode with temperature sensor\n• pH 4, 7 and 10 buffer sachets\n• Cleaning solution\n• 5 VDC adapter and USB cable\n• Instruction manual",
@@ -4690,7 +4704,6 @@ window.SHOP={
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4705,12 +4718,12 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4726,12 +4739,12 @@ window.SHOP={
     "images/hn-055-8eptkicl.jpg",
     "images/hn-055-evr6vjrs.jpg",
     "images/hn-055-kh77ql83.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4748,12 +4761,12 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4769,12 +4782,12 @@ window.SHOP={
     "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4789,12 +4802,12 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4808,12 +4821,12 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4828,12 +4841,12 @@ window.SHOP={
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
     "images/wt-004-jlqa6sb1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4847,12 +4860,12 @@ window.SHOP={
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99736",
    "name": "Kett HX-400 Jute Moisture Meter",
-   "variants": [],
    "sub": "sxdx86b",
    "subs": [
     "sxdx86b"
@@ -4865,12 +4878,12 @@ window.SHOP={
    "origin": "Japan",
    "images": [
     "images/cs-99736-w1ujxt6z.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99737",
    "name": "Kett FG529 Grain Moisture Meter",
-   "variants": [],
    "sub": "sxdx86b",
    "subs": [
     "sxdx86b"
@@ -4883,12 +4896,12 @@ window.SHOP={
    "origin": "Japan",
    "images": [
     "images/cs-99737-qxk8nddp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99738",
    "name": "Magnet U Type (Horseshoe Magnet)",
-   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -4901,12 +4914,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/cs-99738-lbgaj69a.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99739",
    "name": "Magnet North South (Bar Magnet)",
-   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -4921,11 +4934,27 @@ window.SHOP={
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
     "images/cs-99739-lkx6h7d8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99740",
    "name": "Magnetic Stirrer Bar (PTFE Coated)",
+   "sub": "swzogqr",
+   "subs": [
+    "swzogqr",
+    "sdvmx8q"
+   ],
+   "short": "PTFE-coated magnetic stirring bar, sizes 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
+   "long": "PTFE-coated magnetic stirring bar for use with magnetic stirrers and hot plate stirrers in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample. Select the size from the options: 0.5 inch for small test tubes and vials, 1 inch for 100 to 250 mL beakers, 1.5 and 2 inch for larger flasks and beakers.\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Sizes: 0.5, 1, 1.5, 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "images": [
+    "images/cs-99740-ce1jxqhs.jpg",
+    "images/cs-99740-4bko5s5n.jpg"
+   ],
    "variants": [
     {
      "name": "0.5 inch",
@@ -4947,21 +4976,6 @@ window.SHOP={
      "price": null,
      "images": []
     }
-   ],
-   "sub": "swzogqr",
-   "subs": [
-    "swzogqr",
-    "sdvmx8q"
-   ],
-   "short": "PTFE-coated magnetic stirring bar, sizes 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
-   "long": "PTFE-coated magnetic stirring bar for use with magnetic stirrers and hot plate stirrers in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample. Select the size from the options: 0.5 inch for small test tubes and vials, 1 inch for 100 to 250 mL beakers, 1.5 and 2 inch for larger flasks and beakers.\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Sizes: 0.5, 1, 1.5, 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "images": [
-    "images/cs-99740-ce1jxqhs.jpg",
-    "images/cs-99740-4bko5s5n.jpg"
    ]
   },
   {
@@ -4987,7 +5001,6 @@ window.SHOP={
   {
    "code": "HN-058",
    "name": "Hanna HI3838 Formaldehyde Test Kit",
-   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq",
@@ -5003,12 +5016,12 @@ window.SHOP={
     "images/hn-058-xxs2v9w4.jpg",
     "images/hn-058-v8h84bps.jpg",
     "images/hn-058-u21upcym.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
-   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq",
@@ -5023,12 +5036,12 @@ window.SHOP={
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
-   "variants": [],
    "sub": "ssskcnd",
    "subs": [
     "ssskcnd"
@@ -5041,12 +5054,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-060-m17u52in.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-061",
    "name": "Hanna HI96800 Digital Refractometer (Refractive Index and Brix)",
-   "variants": [],
    "sub": "ssskcnd",
    "subs": [
     "ssskcnd"
@@ -5059,12 +5072,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-061-lzmntzol.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-062",
    "name": "Hanna HI9829 Multiparameter Meter with GPS Option",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -5082,7 +5095,8 @@ window.SHOP={
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
     "images/hn-062-9gwtx626.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-001",
@@ -5134,7 +5148,6 @@ window.SHOP={
   {
    "code": "C-003",
    "name": "Silicon Dioxide 99% 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -5148,12 +5161,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-003-ukk0i0jf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-004",
    "name": "Sodium Thiosulphate Pentahydrate 99% 500g LOBA",
-   "variants": [],
    "sub": "s1vde7z",
    "subs": [
     "s1vde7z"
@@ -5166,12 +5179,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-004-w27821zq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-005",
    "name": "Potassium Bromide 500g Loba",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5184,12 +5197,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-005-vt4gy3gx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-006",
    "name": "Aluminium Ammonium Sulfate 500g Dodecahydrate Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5202,12 +5215,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-006-mis4k503.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-007",
    "name": "Isopropyl Alcohol (IPA) 2.5L (2 Propanol) LabScan",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5220,12 +5233,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-007-ycv1c6gj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-008",
    "name": "Sodium Iodide 100g Loba",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5238,12 +5251,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-008-zg7ca7uq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-009",
    "name": "Ethylene Glycol 500mL Qualikems",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5256,12 +5269,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-009-m1kxj968.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-010",
    "name": "Starch Soluble AR 500g Potato Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5274,12 +5287,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-010-yyt72agg.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-011",
    "name": "Sodium Azide 99% 100g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5292,12 +5305,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-011-lx5bfbyf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-012",
    "name": "Polyvinyl Alcohol for Synthesis 500g LOBA",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5310,12 +5323,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-012-l6w3te00.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-013",
    "name": "Calcium Metal Granular 100g SRL",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5328,12 +5341,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-013-h00f6ffy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-014",
    "name": "Sodium Sulfite Anhydrous 500g SRL",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5346,12 +5359,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-014-7gpoogr8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5364,12 +5377,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-016",
    "name": "Barium Chloride Dihydrate 500g 99% AR Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5382,12 +5395,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-016-xwzgjjm3.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-017",
    "name": "Copper Acetate 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5400,7 +5413,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-017-0ugrtkvj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-018",
@@ -5603,7 +5617,6 @@ window.SHOP={
   {
    "code": "C-029",
    "name": "Potassium Phosphate Dibasic 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5616,12 +5629,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-029-puj2qcls.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5634,12 +5647,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-031",
    "name": "Potassium Sulphate 99% 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5652,12 +5665,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-031-dfhgu9qd.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-032",
    "name": "Magnesium Carbonate 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5670,12 +5683,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-032-u3gcp7rp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-033",
    "name": "Ammonium Ferric Sulphate Dodecahydrate 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5688,12 +5701,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-033-64lml60g.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-034",
    "name": "Sodium Arsenate Heptahydrate 100g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5706,12 +5719,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-034-y9lyh4et.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-035",
    "name": "Safranine 85% 25g Powder Research Lab",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5724,12 +5737,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-035-0kx9o2ij.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-036",
    "name": "Calcium Sulfate Dihydrate 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5742,12 +5755,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-036-m4yn20m4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-037",
    "name": "Methylene Blue AR 25g (Microscopy Stain) Research Lab",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5760,12 +5773,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-037-2cd0oxxo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-038",
    "name": "Sodium Chloride Extra Pure 500g Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5778,12 +5791,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-038-is0pzz5b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-039",
    "name": "Potassium Iodide 100g For Chromatography Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5796,12 +5809,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-039-oel16wgz.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-040",
    "name": "Ethylene Glycol Mono 500mL Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5814,12 +5827,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-040-8usb5v67.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-041",
    "name": "Phenolphthalein Indicator 25g Powder Research Lab",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5832,12 +5845,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-041-hk9z4trb.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-042",
    "name": "L-Histidine Monohydrochloride 25g for Biochemistry Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5850,12 +5863,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-042-ejgcps2z.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-043",
    "name": "Methyl Orange pH Indicator 25g Research Lab",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5868,12 +5881,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-043-yjc58qtu.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-044",
    "name": "Sodium Bromide (NaBr) 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5886,12 +5899,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-044-2fi3epeq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-045",
    "name": "2,4-Dinitrophenylhydrazine 25gm Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5904,12 +5917,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-045-onay1nhi.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-046",
    "name": "Aluminium Oxide 500g Neutral (Alumina) SRL",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5922,12 +5935,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-046-0lcz2jol.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-047",
    "name": "Sodium Metabisulphite 500g Research Lab Sodium Metabisulfite",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5940,12 +5953,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-047-c8nyd35n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-048",
    "name": "Hydroxy Propyl Methyl Cellulose 500gm Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5958,12 +5971,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-048-3d4u51k1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-049",
    "name": "L-Proline Extra Pure 25gm SRL",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5976,12 +5989,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-049-w3d7l072.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-050",
    "name": "Pepsin 100g 1:3000 (From Hog Stomach) Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5994,12 +6007,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-050-6071eyt2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-051",
    "name": "Trichloroacetic Acid 500gm Research Lab, India",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6012,12 +6025,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-051-dautpx83.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-052",
    "name": "Ethyl Acetate 2.5L LabScan, Thailand",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -6031,12 +6044,12 @@ window.SHOP={
    "origin": "Thailand",
    "images": [
     "images/c-052-90wpyvf0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-053",
    "name": "Thymolphthalein Indicator 25g Research Lab, India",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6047,12 +6060,12 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6065,12 +6078,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-055",
    "name": "Phenolphthalein Indicator 100g Pallav India",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6083,12 +6096,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-055-obmq5rao.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-056",
    "name": "Ammonium Acetate 1Kg Scharlau Spain",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6101,12 +6114,12 @@ window.SHOP={
    "origin": "Spain",
    "images": [
     "images/c-056-2ienspga.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-057",
    "name": "Ammonium Acetate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6119,12 +6132,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-057-tjl9hntn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-058",
    "name": "Potassium Antimony Tartrate 250g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6137,12 +6150,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-058-r3ezfvyv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-059",
    "name": "Nickel Nitrate 250g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6155,12 +6168,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-059-jluq7m3m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-061",
    "name": "Cadmium Nitrate 100g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6173,12 +6186,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-061-y8m8wki0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-062",
    "name": "Lead Nitrate 500g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6191,12 +6204,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-062-03w67irr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-063",
    "name": "Aluminium Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6209,12 +6222,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-063-a84q9ifk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-064",
    "name": "Aluminium Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6227,12 +6240,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-064-7au6lguc.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-065",
    "name": "Aluminium Hydroxide 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6245,12 +6258,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-065-nr2jqmf2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-066",
    "name": "Aluminium oxide 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6263,12 +6276,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-066-n22e6kvy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-067",
    "name": "Ammonia Solution 25% 2.5L Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6279,12 +6292,12 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "C-068",
    "name": "Ammonium Bicarbonate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6297,12 +6310,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-068-xn68nnto.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-069",
    "name": "Ammonium Carbonate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6315,12 +6328,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-069-xyartfcc.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-070",
    "name": "Ammonium Ceric nitrate 100gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6333,12 +6346,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-070-rn0f8p2f.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-071",
    "name": "Ammonium Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6351,12 +6364,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-071-hkg9tco0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-072",
    "name": "Ammonium dihydrogen Phosphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6369,12 +6382,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-072-ohwz6qmv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-073",
    "name": "Ammonium Ferric Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6387,12 +6400,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-073-8711odvm.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-074",
    "name": "Ammonium Ferrous Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6405,12 +6418,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-074-tho2ls1d.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-075",
    "name": "Ammonium Molybdate 99%AR 250gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6423,12 +6436,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-075-aay5wb85.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-076",
    "name": "Ammonium Monovanadate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6441,12 +6454,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-076-9erd1t98.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-077",
    "name": "Ammonium Oxalate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6459,12 +6472,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-077-r69x59t1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-078",
    "name": "Ammonium Persulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6477,12 +6490,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-078-oeq98uhl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-079",
    "name": "Ammonium Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6495,12 +6508,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-079-n2nt88ir.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-080",
    "name": "Aniline 500gm Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6513,12 +6526,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-080-rdrt4x9e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-081",
    "name": "Antimony potassium tartrate 250gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6531,12 +6544,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-081-yllsr758.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-082",
    "name": "Barium Carbonate 500gm",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6549,12 +6562,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-082-abh2ayjd.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-083",
    "name": "Barium Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6567,12 +6580,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-083-h8sjv5x4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-084",
    "name": "Barium Hydroxide 500gm 98% Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6585,12 +6598,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-084-eqwsczub.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-085",
    "name": "Barium Nitrate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6603,12 +6616,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-085-se3mk45m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-086",
    "name": "Barium Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6621,12 +6634,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-086-dsnwd189.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-087",
    "name": "Benzoic Acid 500gm Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6639,7 +6652,8 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-087-64s0q2pa.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-088",
@@ -7156,7 +7170,6 @@ window.SHOP={
   {
    "code": "C-120",
    "name": "Magnesium Acetate 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7169,7 +7182,8 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-120-rr69xi0v.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-121",
@@ -7446,7 +7460,6 @@ window.SHOP={
   {
    "code": "C-138",
    "name": "Silica Gel Blue 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7459,7 +7472,8 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-138-ebgzfgph.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-139",
@@ -7950,6 +7964,10 @@ window.SHOP={
   {
    "id": "s7fmpz6",
    "name": "LabScan"
+  },
+  {
+   "id": "s3nmkz5",
+   "name": "ORP meters"
   }
  ]
 };
