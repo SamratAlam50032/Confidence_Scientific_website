@@ -4893,7 +4893,9 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/cs-99738-lbgaj69a.jpg"
+   ],
    "variants": []
   },
   {
