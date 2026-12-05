@@ -5030,7 +5030,9 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-060-m17u52in.jpg"
+   ],
    "variants": []
   },
   {
