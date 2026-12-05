@@ -4991,7 +4991,11 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-058-xxs2v9w4.jpg",
+    "images/hn-058-v8h84bps.jpg",
+    "images/hn-058-u21upcym.jpg"
+   ],
    "variants": []
   },
   {
