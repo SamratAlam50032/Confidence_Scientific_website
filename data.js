@@ -4736,7 +4736,13 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-056-j3xrqfy6.jpg",
+    "images/hn-056-y1g849l6.jpg",
+    "images/hn-056-cpzgdbc7.jpg",
+    "images/hn-056-x8qnyd0d.jpg",
+    "images/hn-056-wrwezeb6.jpg"
+   ],
    "variants": []
   },
   {
