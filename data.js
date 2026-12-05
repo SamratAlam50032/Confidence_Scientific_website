@@ -700,7 +700,8 @@ window.SHOP={
   },
   {
    "code": "HN-025",
-   "name": "Hanna HI-721 Iron Checker Handheld Colorimeter 0.00 to 5.00 ppm Range",
+   "name": "Hanna HI721 Iron Checker Handheld Colorimeter 0.00 to 5.00 ppm Range",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -714,8 +715,7 @@ window.SHOP={
    "images": [
     "images/hn-025-a8il6xzq.jpg",
     "images/hn-025-hlmitzez.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-4444",
@@ -1378,7 +1378,8 @@ window.SHOP={
   },
   {
    "code": "HN-004",
-   "name": "Hanna HI-98303 Pocket Conductivity Tester (0 to 2000 µS/cm)",
+   "name": "Hanna HI98303 Pocket Conductivity Tester (0 to 2000 µS/cm)",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -1394,8 +1395,7 @@ window.SHOP={
     "images/hn-004-et7qb3y1.jpg",
     "images/hn-004-nyk8d5cu.jpg",
     "images/hn-004-sc41l6ri.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-018",
@@ -1569,7 +1569,8 @@ window.SHOP={
   },
   {
    "code": "CS-6234",
-   "name": "HI-98302 Pocket TDS Tester DiST-2 (0.00 to 10.00ppt)",
+   "name": "HI98302 Pocket TDS Tester DiST-2 (0.00 to 10.00ppt)",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -1584,8 +1585,7 @@ window.SHOP={
    "images": [
     "images/cs-6234-z7j8cacj.jpg",
     "images/cs-6234-w6i7fbp2.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71903",
@@ -2324,7 +2324,8 @@ window.SHOP={
   },
   {
    "code": "HN-005",
-   "name": "Hanna HI-98304 Pocket Conductivity Tester (0 to 20.00 mS/cm)",
+   "name": "Hanna HI98304 Pocket Conductivity Tester (0 to 20.00 mS/cm)",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -2341,8 +2342,7 @@ window.SHOP={
     "images/hn-005-h7zam21k.jpg",
     "images/hn-005-20yvm3q1.jpg",
     "images/hn-005-gz4bj52n.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-28132",
@@ -3529,7 +3529,6 @@ window.SHOP={
   {
    "code": "CS-9385",
    "name": "Hanna HI98108 pHep+ pH Meter with Auto Calibration",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -3545,7 +3544,8 @@ window.SHOP={
     "images/cs-9385-6jtoqinn.jpg",
     "images/cs-9385-atlq7k1z.jpg",
     "images/cs-9385-v7ej1lil.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-95549",
