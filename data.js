@@ -5647,6 +5647,10 @@ window.SHOP={
    "name": "Research Lab (India)"
   },
   {
+   "id": "s1vde7z",
+   "name": "LOBA (India)"
+  },
+  {
    "id": "s0amlle",
    "name": "SRL(India)"
   },
@@ -5779,6 +5783,10 @@ window.SHOP={
    "name": "General"
   },
   {
+   "id": "s2d9p1q",
+   "name": "Conical Flask"
+  },
+  {
    "id": "c3s1",
    "name": "Glass items"
   },
@@ -5789,10 +5797,6 @@ window.SHOP={
   {
    "id": "smv50c9",
    "name": "Beaker"
-  },
-  {
-   "id": "s2d9p1q",
-   "name": "Conical Flask"
   },
   {
    "id": "s4qm7uc",
@@ -5869,10 +5873,6 @@ window.SHOP={
   {
    "id": "s6dmdpe",
    "name": "Indicators & Dyes"
-  },
-  {
-   "id": "s1vde7z",
-   "name": "LOBA"
   }
  ]
 };
