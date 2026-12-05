@@ -4605,9 +4605,8 @@ window.SHOP={
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "sub": "sn3e4hq",
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq",
     "c1s1",
     "c2s2",
     "swxfygo"
@@ -4634,8 +4633,7 @@ window.SHOP={
    "subs": [
     "c1s1",
     "c2s2",
-    "c2s1",
-    "seja7me"
+    "c2s1"
    ],
    "short": "pH 0.00 to 14.00, EC 0 to 3999 µS/cm, TDS 0 to 2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. Low range model for drinking water, hydroponics, aquariums and RO systems. Automatic temperature compensation and automatic one or two-point pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4659,8 +4657,7 @@ window.SHOP={
    "subs": [
     "sn3e4hq",
     "c2s1",
-    "c2s2",
-    "seja7me"
+    "c2s2"
    ],
    "short": "pH 0.00 to 14.00, EC 0.00 to 20.00 mS/cm, TDS 0.00 to 10.00 g/L, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester for pH, conductivity, TDS and temperature, with the high EC range needed for fertiliser solutions, nutrient tanks, brackish water and saline samples. Automatic temperature compensation and automatic pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L (ppt), resolution 0.01 g/L, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 12.88 mS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98130 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 12,880 µS/cm and 6.44 ppt standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4704,9 +4701,10 @@ window.SHOP={
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "sub": "sn3e4hq",
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq"
+    "c1s1",
+    "sycngbl"
    ],
    "short": "Dissolved oxygen 0.0 to 50.0 mg/L (0 to 600%), ±1%, temp -5 to 50°C. Galvanic probe, no polarization wait.",
    "long": "Rugged portable dissolved oxygen meter with a galvanic probe, so there is no warm-up period. Automatic temperature compensation and manual salinity compensation make it suitable for ponds, aquaculture, fish and hatchery water, wastewater and river sampling.\n\nSpecifications\n• Dissolved oxygen: 0.0 to 50.0 mg/L O2 and 0 to 600% O2\n• Resolution: 0.1 mg/L or 1%\n• Accuracy: ±1% of reading\n• Temperature: -5.0 to 50.0°C, accuracy ±0.2°C, automatic compensation\n• Salinity compensation: 0 to 51 g/L\n• Calibration: manual, in saturated air\n• Power: 3 x 1.5V AAA batteries, about 1000 hours (backlight off)\n\nIn the box\n• HI76409 galvanic DO probe\n• Spare HDPE membranes (2)\n• HI7042S electrolyte solution, 30 mL\n• Batteries\n• Rugged carrying case\n• Instruction manual",
@@ -4724,9 +4722,10 @@ window.SHOP={
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "sub": "sn3e4hq",
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq"
+    "c1s1",
+    "c2s2"
    ],
    "short": "TDS 0.0 to 199.9 ppm, 0 to 1999 ppm, 0.00 to 19.99 g/L. ±1% F.S., 0 to 50°C.",
    "long": "Portable analog-dial TDS meter with three ranges for water of very different purity, from RO and distilled water up to brackish samples. Four-ring conductivity probe with manual temperature compensation and one-point calibration with the TDS knob.\n\nSpecifications\n• TDS ranges: 0.0 to 199.9 mg/L, 0 to 1999 mg/L, 0.00 to 19.99 g/L\n• Resolution: 0.1 mg/L, 1 mg/L, 0.01 g/L\n• Accuracy: ±1% of full scale\n• Conversion factor: 0.5 (1 µS/cm = 0.5 mg/L)\n• Temperature compensation: manual, 0 to 50°C, 2%/°C\n• Power: 9V alkaline battery, about 100 hours\n• Size and weight: 145 x 80 x 36 mm, 230 g\n• Warranty: 2 years\n\nIn the box\n• HI76301D four-ring probe, 1 m cable\n• HI70032 1382 mg/L calibration sachet\n• 9V battery\n• Instruction manual",
@@ -4745,9 +4744,9 @@ window.SHOP={
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "sub": "sn3e4hq",
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1"
    ],
    "short": "pH -2.00 to 16.00, ±0.02 pH, mV ±825, temp -5 to 105°C. IP67, titanium probe.",
    "long": "Waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction, which resists clogging. Automatic one or two-point calibration and automatic temperature compensation.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nIn the box\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• Cleaning solution sachets (2)\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
