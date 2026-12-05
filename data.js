@@ -4758,7 +4758,12 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "Taiwan",
-   "images": [],
+   "images": [
+    "images/wt-001-cnd3duox.jpg",
+    "images/wt-001-69jhtt2m.jpg",
+    "images/wt-001-fsj76wcj.jpg",
+    "images/wt-001-xd35zxks.jpg"
+   ],
    "variants": []
   },
   {
