@@ -5048,7 +5048,9 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-061-lzmntzol.jpg"
+   ],
    "variants": []
   },
   {
