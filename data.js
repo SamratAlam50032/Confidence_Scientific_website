@@ -481,7 +481,6 @@ window.SHOP={
   {
    "code": "HN-009",
    "name": "Hanna Total Chlorine Test Kit Replacement Reagents (50 tests) HI3831T",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -496,7 +495,8 @@ window.SHOP={
     "images/hn-009-xdtmuymu.jpg",
     "images/hn-009-pnd9jzz8.jpg",
     "images/hn-009-hwpro1g0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-36866",
@@ -701,7 +701,6 @@ window.SHOP={
   {
    "code": "HN-025",
    "name": "Hanna HI721 Iron Checker Handheld Colorimeter 0.00 to 5.00 ppm Range",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -715,7 +714,8 @@ window.SHOP={
    "images": [
     "images/hn-025-a8il6xzq.jpg",
     "images/hn-025-hlmitzez.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-4444",
@@ -823,7 +823,6 @@ window.SHOP={
   {
    "code": "HN-003",
    "name": "Hanna Dissolved Oxygen Test Kit (DO Test Kit) HI3810",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -837,7 +836,8 @@ window.SHOP={
    "images": [
     "images/hn-003-ngdwcupt.jpg",
     "images/hn-003-p5505wo4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-1041",
@@ -897,7 +897,8 @@ window.SHOP={
   },
   {
    "code": "HN-015",
-   "name": "Buffer Solution pH 4.01 Hanna 1000 ml Bottle HI-7004",
+   "name": "Buffer Solution pH 4.01 Hanna 1000 ml Bottle HI7004",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -911,8 +912,7 @@ window.SHOP={
    "images": [
     "images/hn-025-e0qocnu3.jpg",
     "images/hn-025-xzte2p8w.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-042",
@@ -972,7 +972,6 @@ window.SHOP={
   {
    "code": "HN-028",
    "name": "Nitrate Test kit Hanna HI3874 (100 tests)",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -986,11 +985,13 @@ window.SHOP={
    "images": [
     "images/hn-028-tsj0n6n7.jpg",
     "images/hn-028-1zbx98ck.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-017",
    "name": "Hanna HI7031L 1413 µS/cm Conductivity Standard (1413), 500mL",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1003,12 +1004,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-017-w7nzue45.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-022",
    "name": "Hanna HI7061L General Purpose Cleaning Solution (500 mL)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1021,8 +1022,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-022-3nq19v5v.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71559",
@@ -1238,7 +1238,6 @@ window.SHOP={
   {
    "code": "HN-012",
    "name": "Ammonia Test Kit for Fresh Water Replacement Reagents (25 tests) - HI3824",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1252,7 +1251,8 @@ window.SHOP={
    "images": [
     "images/hn-012-cb2ofd6q.jpg",
     "images/hn-012-ouo0deqc.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-43125",
@@ -1379,7 +1379,6 @@ window.SHOP={
   {
    "code": "HN-004",
    "name": "Hanna HI98303 Pocket Conductivity Tester (0 to 2000 µS/cm)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -1395,11 +1394,13 @@ window.SHOP={
     "images/hn-004-et7qb3y1.jpg",
     "images/hn-004-nyk8d5cu.jpg",
     "images/hn-004-sc41l6ri.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-018",
    "name": "HI7032L 1382 mg/L (ppm) TDS Calibration Solution (500mL Bottle)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1412,8 +1413,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-018-rjsvwheu.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-17391",
@@ -1551,7 +1551,6 @@ window.SHOP={
   {
    "code": "HN-031",
    "name": "Sulfite Chemical Test Kit Hanna–HI3822 (110 Tests)",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1565,12 +1564,12 @@ window.SHOP={
    "images": [
     "images/hn-031-8zj1qg15.jpg",
     "images/hn-031-d9zw3hn5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-6234",
    "name": "HI98302 Pocket TDS Tester DiST-2 (0.00 to 10.00ppt)",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -1585,7 +1584,8 @@ window.SHOP={
    "images": [
     "images/cs-6234-z7j8cacj.jpg",
     "images/cs-6234-w6i7fbp2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71903",
@@ -1688,6 +1688,7 @@ window.SHOP={
   {
    "code": "CS-41521",
    "name": "Free Chlorine Checker Reagents (25 Tests)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1700,8 +1701,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/cs-41521-fzyryblk.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-74987",
@@ -1841,6 +1841,7 @@ window.SHOP={
   {
    "code": "HN-023",
    "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1853,8 +1854,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-023-7idl6wpf.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-90128",
@@ -2325,7 +2325,6 @@ window.SHOP={
   {
    "code": "HN-005",
    "name": "Hanna HI98304 Pocket Conductivity Tester (0 to 20.00 mS/cm)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -2342,7 +2341,8 @@ window.SHOP={
     "images/hn-005-h7zam21k.jpg",
     "images/hn-005-20yvm3q1.jpg",
     "images/hn-005-gz4bj52n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-28132",
@@ -3103,7 +3103,6 @@ window.SHOP={
   {
    "code": "CS-2951",
    "name": "Total Hardness Test Kit for Water. HI3812",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3116,7 +3115,8 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/cs-2951-6vmgucvf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-89376",
@@ -3138,7 +3138,8 @@ window.SHOP={
   },
   {
    "code": "HN-016",
-   "name": "Buffer Solution pH 10.01 Hanna 1000 ml Bottle HI-710",
+   "name": "Buffer Solution pH 10.01 Hanna 1000 ml Bottle HI710",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3152,8 +3153,7 @@ window.SHOP={
    "images": [
     "images/hn-026-lmf1jqhw.jpg",
     "images/hn-026-0l93ds2x.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-16801",
@@ -3453,6 +3453,7 @@ window.SHOP={
   {
    "code": "HN-021",
    "name": "Hanna HI70300 pH Electrode Storage Solution, 500mL",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3465,8 +3466,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-021-1xg6xtmp.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-010",
@@ -3509,7 +3509,8 @@ window.SHOP={
   },
   {
    "code": "HN-014",
-   "name": "Buffer Solution pH 7.01 Hanna 1000 ml Bottle HI-707",
+   "name": "Buffer Solution pH 7.01 Hanna 1000 ml Bottle HI707",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3523,8 +3524,7 @@ window.SHOP={
    "images": [
     "images/hn-024-hu0k3l26.jpg",
     "images/hn-024-4yeolmk8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-9385",
@@ -3587,7 +3587,6 @@ window.SHOP={
   {
    "code": "HN-008",
    "name": "Hanna Free Chlorine Test Kit Replacement Reagents (50 tests) HI3831F",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3601,7 +3600,8 @@ window.SHOP={
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-13805",
@@ -3742,7 +3742,6 @@ window.SHOP={
   {
    "code": "HN-029",
    "name": "Nitrite Test kit Hanna-HI3873 (100 tests)",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3756,7 +3755,8 @@ window.SHOP={
    "images": [
     "images/hn-029-rrw47a0d.jpg",
     "images/hn-029-qciw4blo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-046",
@@ -3779,6 +3779,7 @@ window.SHOP={
   {
    "code": "HN-019",
    "name": "84 µS/cm Conductivity Standard (500mL Bottle)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -3791,8 +3792,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/hn-019-hm5bfj39.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-91727",
@@ -4386,7 +4386,6 @@ window.SHOP={
   {
    "code": "CS-64136",
    "name": "Hanna HI839800 25 Vial COD Reactor",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -4401,11 +4400,26 @@ window.SHOP={
     "images/cs-64136-zo1k2avz.jpg",
     "images/cs-64136-1dn2b7np.jpg",
     "images/cs-64136-oqsh496b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-36894",
    "name": "COD High/Medium/Low Range Reagent Vials with Barcode, Dichromate Method (25 tests)",
+   "sub": "c1s2",
+   "subs": [
+    "c1s2",
+    "c1s3"
+   ],
+   "short": "COD reagent vials with barcode, dichromate method, 25 tests.",
+   "long": "Ready-to-use COD reagent vials with barcode for the dichromate method. Each pack has 25 tests. COD is measured in three ranges, so you can pick the vial that fits your sample: low range, medium range and high range.\n\nSpecifications\n• Parameter: Chemical oxygen demand (COD)\n• Method: dichromate\n• Number of tests: 25 per pack\n• Ranges: low (0 to 150 mg/L), medium (0 to 1500 mg/L), high (0 to 15000 mg/L)\n• Barcode on vials\n• Brand: Hanna Instruments\n\nIn the box\n• 25 COD reagent vials in the range you order (low, medium or high)",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "images": [
+    "images/cs-36894-vroe1i4k.jpg"
+   ],
    "variants": [
     {
      "name": "Low Range 0-150",
@@ -4428,20 +4442,6 @@ window.SHOP={
       "images/cs-36894-pu8xce5c.jpg"
      ]
     }
-   ],
-   "sub": "c1s2",
-   "subs": [
-    "c1s2",
-    "c1s3"
-   ],
-   "short": "COD reagent vials with barcode, dichromate method, 25 tests.",
-   "long": "Ready-to-use COD reagent vials with barcode for the dichromate method. Each pack has 25 tests. COD is measured in three ranges, so you can pick the vial that fits your sample: low range, medium range and high range.\n\nSpecifications\n• Parameter: Chemical oxygen demand (COD)\n• Method: dichromate\n• Number of tests: 25 per pack\n• Ranges: low (0 to 150 mg/L), medium (0 to 1500 mg/L), high (0 to 15000 mg/L)\n• Barcode on vials\n• Brand: Hanna Instruments\n\nIn the box\n• 25 COD reagent vials in the range you order (low, medium or high)",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "images": [
-    "images/cs-36894-vroe1i4k.jpg"
    ]
   },
   {
