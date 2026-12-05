@@ -662,6 +662,24 @@ window.SHOP={
    ]
   },
   {
+   "code": "HN-037",
+   "name": "James Heal ECE (A) Non-Phosphate Detergent 2kg Tub",
+   "sub": "sllqrmv",
+   "subs": [
+    "sllqrmv"
+   ],
+   "short": "James Heal ECE (A) non-phosphate reference detergent, 2 kg tub.",
+   "long": "Non-phosphate ECE reference detergent (A) from James Heal for standard textile laboratory washing. Used in colour fastness to washing and domestic laundering shrinkage tests where a standard reference detergent is required.\n\nSpecifications\n• Type: ECE reference detergent, non-phosphate (A)\n• Pack size: 2 kg tub\n• Use: colour fastness to washing and dimensional change tests\n• Brand: James Heal\n\nIn the box\n• ECE non-phosphate reference detergent (A), 2 kg tub",
+   "price": 2799,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/hn-037-d12aqafb.jpg"
+   ],
+   "variants": []
+  },
+  {
    "code": "CS-6696",
    "name": "UNI-T UT306s Infrared Thermometer(-50~500°C) (-58~932°F)",
    "sub": "seja7me",
@@ -677,24 +695,6 @@ window.SHOP={
    "images": [
     "images/cs-6696-aqjpjcq9.jpg",
     "images/cs-6696-3whbce5q.jpg"
-   ],
-   "variants": []
-  },
-  {
-   "code": "HN-037",
-   "name": "James Heal ECE (A) Non-Phosphate Detergent 2kg Tub",
-   "sub": "sllqrmv",
-   "subs": [
-    "sllqrmv"
-   ],
-   "short": "James Heal ECE (A) non-phosphate reference detergent, 2 kg tub.",
-   "long": "Non-phosphate ECE reference detergent (A) from James Heal for standard textile laboratory washing. Used in colour fastness to washing and domestic laundering shrinkage tests where a standard reference detergent is required.\n\nSpecifications\n• Type: ECE reference detergent, non-phosphate (A)\n• Pack size: 2 kg tub\n• Use: colour fastness to washing and dimensional change tests\n• Brand: James Heal\n\nIn the box\n• ECE non-phosphate reference detergent (A), 2 kg tub",
-   "price": 2799,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "images": [
-    "images/hn-037-d12aqafb.jpg"
    ],
    "variants": []
   },
