@@ -47,7 +47,8 @@ window.SHOP={
     "sczggb8",
     "smg0c8b",
     "s6dmdpe",
-    "s1vde7z"
+    "s1vde7z",
+    "s7fmpz6"
    ]
   },
   {
@@ -5595,6 +5596,561 @@ window.SHOP={
     "images/c-028-gfpe514z.jpg"
    ],
    "variants": []
+  },
+  {
+   "code": "C-029",
+   "name": "Potassium Phosphate Dibasic 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "K2HPO4, CAS 7758-11-4, M.W. 174.18. Buffer salt for phosphate buffers, culture media, fertiliser and biochemistry work.",
+   "long": "Buffer salt for phosphate buffers, culture media, fertiliser and biochemistry work.\n\nSpecifications\n• Chemical formula: K2HPO4\n• CAS number: 7758-11-4\n• Molecular weight: 174.18\n• Pack: 500 g\n• Appearance: white crystalline powder, very soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-030",
+   "name": "Thiourea Extra Pure 500g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Used in metal extraction and gold leaching, silver polish, photography, rubber and dye chemicals, and as an analytical reagent (bismuth test).",
+   "long": "Used in metal extraction and gold leaching, silver polish, photography, rubber and dye chemicals, and as an analytical reagent (bismuth test).\n\nSafety note\nHarmful if swallowed and suspected carcinogen. Avoid dust and skin contact.\n\nSpecifications\n• Chemical formula: CH4N2S (SC(NH2)2)\n• CAS number: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Pack: 500 g\n• Appearance: white crystalline solid, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-031",
+   "name": "Potassium Sulphate 99% 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "K2SO4, CAS 7778-80-5, M.W. 174.26. Source of potassium and sulfur in fertiliser, used in analytical chemistry, glass and as a reagent.",
+   "long": "Source of potassium and sulfur in fertiliser, used in analytical chemistry, glass and as a reagent.\n\nSpecifications\n• Chemical formula: K2SO4\n• CAS number: 7778-80-5\n• Molecular weight: 174.26\n• Assay: 99%\n• Pack: 500 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-032",
+   "name": "Magnesium Carbonate 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "MgCO3 (often supplied as basic magnesium carbonate, 4MgCO3·Mg(OH)2·5H2O), CAS 546-93-0, M.W. 84.31. Used as a drying and anti-caking agent, antacid base, in refractory and rubber, as a filler and in climbing chalk.",
+   "long": "Used as a drying and anti-caking agent, antacid base, in refractory and rubber, as a filler and in climbing chalk.\n\nSpecifications\n• Chemical formula: MgCO3 (often supplied as basic magnesium carbonate, 4MgCO3·Mg(OH)2·5H2O)\n• CAS number: 546-93-0\n• Molecular weight: 84.31\n• Pack: 500 g\n• Appearance: white light powder, almost insoluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-033",
+   "name": "Ammonium Ferric Sulphate Dodecahydrate 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "NH4Fe(SO4)2·12H2O (ferric alum), CAS 7783-83-7, M.W. 482.19. Indicator in Volhard titration of chloride and silver, mordant, and an analytical reagent.",
+   "long": "Indicator in Volhard titration of chloride and silver, mordant, and an analytical reagent.\n\nSpecifications\n• Chemical formula: NH4Fe(SO4)2·12H2O (ferric alum)\n• CAS number: 7783-83-7\n• Molecular weight: 482.19\n• Form: dodecahydrate\n• Pack: 500 g\n• Appearance: pale violet crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-034",
+   "name": "Sodium Arsenate Heptahydrate 100g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Na2HAsO4·7H2O, CAS 10048-95-0, M.W. 312.01. Analytical reagent and arsenic standard, used in chemistry and biology research and in wood and glass work.",
+   "long": "Analytical reagent and arsenic standard, used in chemistry and biology research and in wood and glass work.\n\nSafety note\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste.\n\nSpecifications\n• Chemical formula: Na2HAsO4·7H2O\n• CAS number: 10048-95-0\n• Molecular weight: 312.01\n• Form: heptahydrate\n• Pack: 100 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-035",
+   "name": "Safranine 85% 25g Powder Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Biological stain used as the counterstain in Gram staining (pink-red), for plant tissue and cartilage staining.",
+   "long": "Biological stain used as the counterstain in Gram staining (pink-red), for plant tissue and cartilage staining.\n\nSpecifications\n• Chemical formula: C20H19ClN4 (Safranin O)\n• CAS number: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Pack: 25 g\n• Appearance: dark red powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-036",
+   "name": "Calcium Sulfate Dihydrate 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "CaSO4·2H2O (gypsum), CAS 10101-41-4, M.W. 172.17. Used for making plaster and cement additives, as a drying agent (when heated to anhydrous), in water hardness work and in food and medicine.",
+   "long": "Used for making plaster and cement additives, as a drying agent (when heated to anhydrous), in water hardness work and in food and medicine.\n\nSpecifications\n• Chemical formula: CaSO4·2H2O (gypsum)\n• CAS number: 10101-41-4\n• Molecular weight: 172.17\n• Form: dihydrate\n• Pack: 500 g\n• Appearance: white powder, slightly soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-037",
+   "name": "Methylene Blue AR 25g (Microscopy Stain) Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85 (anhydrous). Biological stain for bacteria and cells in microscopy, redox indicator and dye, also used in aquarium and water tests.",
+   "long": "Biological stain for bacteria and cells in microscopy, redox indicator and dye, also used in aquarium and water tests.\n\nSpecifications\n• Chemical formula: C16H18ClN3S (anhydrous)\n• CAS number: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Grade: AR\n• Pack: 25 g\n• Appearance: dark green crystals or powder, blue in solution\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-038",
+   "name": "Sodium Chloride Extra Pure 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "NaCl, CAS 7647-14-5, M.W. 58.44. General laboratory salt for solutions, buffers, titrations, culture media and as a reagent.",
+   "long": "General laboratory salt for solutions, buffers, titrations, culture media and as a reagent.\n\nSpecifications\n• Chemical formula: NaCl\n• CAS number: 7647-14-5\n• Molecular weight: 58.44\n• Grade: Extra Pure\n• Pack: 500 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-039",
+   "name": "Potassium Iodide 100g For Chromatography Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "KI, CAS 7681-11-0, M.W. 166.00. Used as iodine source and reagent in chromatography (TLC spray, mobile phase additive), iodometric titration and analytical work.",
+   "long": "Used as iodine source and reagent in chromatography (TLC spray, mobile phase additive), iodometric titration and analytical work.\n\nSpecifications\n• Chemical formula: KI\n• CAS number: 7681-11-0\n• Molecular weight: 166.00\n• Grade: for chromatography\n• Pack: 100 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-040",
+   "name": "Ethylene Glycol Mono 500mL Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "HOCH2CH2OR (ethylene glycol monoalkyl ether, e.g. monomethyl C3H8O2, monoethyl C4H10O2, monobutyl C6H14O2), CAS 109-86-4 (mono methyl), 110-80-5 (mono ethyl), 111-76-2 (mono butyl), M.W. 76.09 / 90.12 / 118.17. Glycol ether solvent used in paints, inks, resins, cleaners and extraction. The name on your list is cut after Mono, so choose the exact ether from the pack label and delete the others.",
+   "long": "Glycol ether solvent used in paints, inks, resins, cleaners and extraction. The name on your list is cut after Mono, so choose the exact ether from the pack label and delete the others.\n\nSafety note\nFlammable, harmful if inhaled or swallowed, and may affect fertility. Use with good ventilation.\n\nSpecifications\n• Chemical formula: HOCH2CH2OR (ethylene glycol monoalkyl ether, e.g. monomethyl C3H8O2, monoethyl C4H10O2, monobutyl C6H14O2)\n• CAS number: 109-86-4 (mono methyl), 110-80-5 (mono ethyl), 111-76-2 (mono butyl)\n• Molecular weight: 76.09 / 90.12 / 118.17\n• Pack: 500 mL\n• Appearance: clear colourless liquid\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-041",
+   "name": "Phenolphthalein Indicator 25g Powder Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator for titrations. Colourless below pH 8.2 and pink-red above pH 10.0.",
+   "long": "Acid-base indicator for titrations. Colourless below pH 8.2 and pink-red above pH 10.0.\n\nSpecifications\n• Chemical formula: C20H14O4\n• CAS number: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Pack: 25 g\n• Appearance: white to pale yellow powder, dissolve in ethanol\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-042",
+   "name": "L-Histidine Monohydrochloride 25g for Biochemistry Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H9N3O2·HCl·H2O, CAS 5934-29-2, M.W. 209.63. Essential amino acid salt used in cell culture media, buffers, protein and enzyme research and biochemistry.",
+   "long": "Essential amino acid salt used in cell culture media, buffers, protein and enzyme research and biochemistry.\n\nSpecifications\n• Chemical formula: C6H9N3O2·HCl·H2O\n• CAS number: 5934-29-2\n• Molecular weight: 209.63\n• Grade: for biochemistry\n• Pack: 25 g\n• Appearance: white crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-043",
+   "name": "Methyl Orange pH Indicator 25g Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C14H14N3NaO3S, CAS 547-58-0, M.W. 327.33. Acid-base indicator for titrations of strong acids with weak bases. Red below pH 3.1 and yellow-orange above pH 4.4.",
+   "long": "Acid-base indicator for titrations of strong acids with weak bases. Red below pH 3.1 and yellow-orange above pH 4.4.\n\nSafety note\nToxic if swallowed.\n\nSpecifications\n• Chemical formula: C14H14N3NaO3S\n• CAS number: 547-58-0\n• Molecular weight: 327.33\n• pH transition range: 3.1 (red) to 4.4 (yellow)\n• Pack: 25 g\n• Appearance: orange-yellow powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-044",
+   "name": "Sodium Bromide (NaBr) 500gm Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "NaBr, CAS 7647-15-6, M.W. 102.89. Bromide source for chemical synthesis, photography, drilling fluids, water treatment and as a reagent.",
+   "long": "Bromide source for chemical synthesis, photography, drilling fluids, water treatment and as a reagent.\n\nSpecifications\n• Chemical formula: NaBr\n• CAS number: 7647-15-6\n• Molecular weight: 102.89\n• Pack: 500 g\n• Appearance: white crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-045",
+   "name": "2,4-Dinitrophenylhydrazine 25gm Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H6N4O4 ((O2N)2C6H3NHNH2), CAS 119-26-6, M.W. 198.14. Brady's reagent for testing aldehydes and ketones (orange-yellow precipitate), used to prepare hydrazone derivatives.",
+   "long": "Brady's reagent for testing aldehydes and ketones (orange-yellow precipitate), used to prepare hydrazone derivatives.\n\nSafety note\nFlammable solid, can be explosive when dry. Keep wetted, away from heat and shock.\n\nSpecifications\n• Chemical formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS number: 119-26-6\n• Molecular weight: 198.14\n• Pack: 25 g\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-046",
+   "name": "Aluminium Oxide 500g Neutral (Alumina) SRL",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Al2O3, CAS 1344-28-1, M.W. 101.96. Neutral alumina used as an adsorbent for column chromatography, as a catalyst support, desiccant and abrasive.",
+   "long": "Neutral alumina used as an adsorbent for column chromatography, as a catalyst support, desiccant and abrasive.\n\nSpecifications\n• Chemical formula: Al2O3\n• CAS number: 1344-28-1\n• Molecular weight: 101.96\n• Type: neutral\n• Pack: 500 g\n• Brand: SRL\n• Appearance: white powder, insoluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-047",
+   "name": "Sodium Metabisulphite 500g Research Lab Sodium Metabisulfite",
+   "variants": [],
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Na2S2O5, CAS 7681-57-4, M.W. 190.11. Reducing agent, antioxidant and preservative for food and wine, dechlorination, photographic and analytical use.",
+   "long": "Reducing agent, antioxidant and preservative for food and wine, dechlorination, photographic and analytical use.\n\nSafety note\nHarmful if swallowed. Do not mix with acids, it releases sulfur dioxide gas.\n\nSpecifications\n• Chemical formula: Na2S2O5\n• CAS number: 7681-57-4\n• Molecular weight: 190.11\n• Pack: 500 g\n• Appearance: white crystalline powder, soluble in water, releases sulfur dioxide with acids\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 900,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-047-c8nyd35n.jpg"
+   ]
+  },
+  {
+   "code": "C-048",
+   "name": "Hydroxy Propyl Methyl Cellulose 500gm Research Lab",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "Cellulose ether, polymer (R = H, CH3, CH2CH(OH)CH3 on the cellulose chain), CAS 9004-65-3, M.W. varies (polymer). Thickener, binder, film former and stabiliser used in pharmaceutical tablets and coatings, construction materials, food and cosmetics, and in research.",
+   "long": "Thickener, binder, film former and stabiliser used in pharmaceutical tablets and coatings, construction materials, food and cosmetics, and in research.\n\nSpecifications\n• Chemical formula: Cellulose ether, polymer (R = H, CH3, CH2CH(OH)CH3 on the cellulose chain)\n• CAS number: 9004-65-3\n• Molecular weight: varies (polymer)\n• Abbreviation: HPMC\n• Pack: 500 g\n• Appearance: white to off-white powder, dissolves in cold water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 3000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-048-3d4u51k1.jpg"
+   ]
+  },
+  {
+   "code": "C-049",
+   "name": "L-Proline Extra Pure 25gm SRL",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C5H9NO2, CAS 147-85-3, M.W. 115.13. Non-essential amino acid used in cell culture media, peptide synthesis, organocatalysis and biochemistry work.",
+   "long": "Non-essential amino acid used in cell culture media, peptide synthesis, organocatalysis and biochemistry work.\n\nSpecifications\n• Chemical formula: C5H9NO2\n• CAS number: 147-85-3\n• Molecular weight: 115.13\n• Grade: Extra Pure\n• Pack: 25 g\n• Brand: SRL\n• Appearance: white crystalline powder, very soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-049-w3d7l072.jpg"
+   ]
+  },
+  {
+   "code": "C-050",
+   "name": "Pepsin 100g 1:3000 (From Hog Stomach) Research Lab",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "Enzyme (aspartic protease, EC 3.4.23.1, protein), CAS 9001-75-6, M.W. about 35,000 g/mol. Digestive enzyme from hog stomach, used for protein digestion, in food and pharmaceutical work, peptide mapping and biochemistry. Activity 1:3000.",
+   "long": "Digestive enzyme from hog stomach, used for protein digestion, in food and pharmaceutical work, peptide mapping and biochemistry. Activity 1:3000.\n\nSpecifications\n• Chemical formula: Enzyme (aspartic protease, EC 3.4.23.1, protein)\n• CAS number: 9001-75-6\n• Molecular weight: about 35,000 g/mol\n• Activity: 1:3000\n• Source: hog stomach\n• Pack: 100 g\n• Appearance: light yellow to white powder\n• Store: cool, in a tightly closed container\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 4500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-050-6071eyt2.jpg"
+   ]
+  },
+  {
+   "code": "C-051",
+   "name": "Trichloroacetic Acid 500gm Research Lab, India",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "CCl3COOH (C2HCl3O2), CAS 76-03-9, M.W. 163.39. Used to precipitate proteins and nucleic acids, for sample preparation, in dermatology peels and in organic synthesis.",
+   "long": "Used to precipitate proteins and nucleic acids, for sample preparation, in dermatology peels and in organic synthesis.\n\nSafety note\nCorrosive. Causes severe burns. Wear gloves and eye protection.\n\nSpecifications\n• Chemical formula: CCl3COOH (C2HCl3O2)\n• CAS number: 76-03-9\n• Molecular weight: 163.39\n• Pack: 500 g\n• Appearance: white crystalline solid, very soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2400,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-051-dautpx83.jpg"
+   ]
+  },
+  {
+   "code": "C-052",
+   "name": "Ethyl Acetate 2.5L LabScan, Thailand",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "s7fmpz6"
+   ],
+   "short": "C4H8O2 (CH3COOC2H5), CAS 141-78-6, M.W. 88.11. Common solvent for extraction, chromatography, cleaning, paints and synthesis of esters.",
+   "long": "Common solvent for extraction, chromatography, cleaning, paints and synthesis of esters.\n\nSafety note\nHighly flammable. Keep away from heat and flames, use with good ventilation.\n\nSpecifications\n• Chemical formula: C4H8O2 (CH3COOC2H5)\n• CAS number: 141-78-6\n• Molecular weight: 88.11\n• Pack: 2.5 L\n• Brand: LabScan\n• Appearance: clear colourless liquid, fruity odour\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 4000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Thailand",
+   "images": [
+    "images/c-052-90wpyvf0.jpg"
+   ]
+  },
+  {
+   "code": "C-053",
+   "name": "Thymolphthalein Indicator 25g Research Lab, India",
+   "variants": [],
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C28H30O4, CAS 125-20-2, M.W. 430.54. Acid-base indicator for titrations. Colourless below pH 9.3 and blue above pH 10.5.",
+   "long": "Acid-base indicator for titrations. Colourless below pH 9.3 and blue above pH 10.5.\n\nSpecifications\n• Chemical formula: C28H30O4\n• CAS number: 125-20-2\n• Molecular weight: 430.54\n• pH transition range: 9.3 (colourless) to 10.5 (blue)\n• Pack: 25 g\n• Appearance: white to pale yellow powder, dissolve in ethanol\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": []
+  },
+  {
+   "code": "C-054",
+   "name": "Amyl Alcohol 500mL Loba India",
+   "variants": [],
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C5H12O (C5H11OH, pentanol), CAS 71-41-0 (1-pentanol), M.W. 88.15. Solvent for extraction, in Gerber method for fat in milk, in paints, lacquers and organic synthesis. Check the label for the isomer supplied.",
+   "long": "Solvent for extraction, in Gerber method for fat in milk, in paints, lacquers and organic synthesis. Check the label for the isomer supplied.\n\nSafety note\nFlammable and harmful if inhaled. Use with good ventilation.\n\nSpecifications\n• Chemical formula: C5H12O (C5H11OH, pentanol)\n• CAS number: 71-41-0 (1-pentanol)\n• Molecular weight: 88.15\n• Pack: 500 mL\n• Brand: LOBA\n• Appearance: clear colourless liquid\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1200,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-054-l8i0lt42.jpg"
+   ]
+  },
+  {
+   "code": "C-055",
+   "name": "Phenolphthalein Indicator 100g Pallav India",
+   "variants": [],
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator for titrations. Colourless below pH 8.2 and pink-red above pH 10.0.",
+   "long": "Acid-base indicator for titrations. Colourless below pH 8.2 and pink-red above pH 10.0.\n\nSpecifications\n• Chemical formula: C20H14O4\n• CAS number: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Pack: 100 g\n• Brand: Pallav\n• Appearance: white to pale yellow powder, dissolve in ethanol\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2100,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-055-obmq5rao.jpg"
+   ]
+  },
+  {
+   "code": "C-056",
+   "name": "Ammonium Acetate 1Kg Scharlau Spain",
+   "variants": [],
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "CH3COONH4, CAS 631-61-8, M.W. 77.08. Volatile buffer salt for HPLC and LC-MS, protein and DNA precipitation, in analytical chemistry and biochemistry.",
+   "long": "Volatile buffer salt for HPLC and LC-MS, protein and DNA precipitation, in analytical chemistry and biochemistry.\n\nSpecifications\n• Chemical formula: CH3COONH4\n• CAS number: 631-61-8\n• Molecular weight: 77.08\n• Pack: 1 kg\n• Brand: Scharlau\n• Appearance: white crystals, very soluble in water, hygroscopic\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 4800,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Spain",
+   "images": [
+    "images/c-056-2ienspga.jpg"
+   ]
+  },
+  {
+   "code": "C-057",
+   "name": "Ammonium Acetate 500gm Research Lab",
+   "variants": [],
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "CH3COONH4, CAS 631-61-8, M.W. 77.08. Volatile buffer salt for HPLC and LC-MS, protein and DNA precipitation, in analytical chemistry and biochemistry.",
+   "long": "Volatile buffer salt for HPLC and LC-MS, protein and DNA precipitation, in analytical chemistry and biochemistry.\n\nSpecifications\n• Chemical formula: CH3COONH4\n• CAS number: 631-61-8\n• Molecular weight: 77.08\n• Pack: 500 g\n• Appearance: white crystals, very soluble in water, hygroscopic\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 900,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-057-tjl9hntn.jpg"
+   ]
+  },
+  {
+   "code": "C-058",
+   "name": "Potassium Antimony Tartrate 250g Research Lab",
+   "variants": [],
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "C8H4K2O12Sb2·3H2O (potassium antimony(III) tartrate trihydrate, tartar emetic), CAS 28300-74-5, M.W. 667.87. Used as mordant in dyeing, in analytical chemistry and in the preparation of antimony compounds, and in research.",
+   "long": "Used as mordant in dyeing, in analytical chemistry and in the preparation of antimony compounds, and in research.\n\nSafety note\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous.\n\nSpecifications\n• Chemical formula: C8H4K2O12Sb2·3H2O (potassium antimony(III) tartrate trihydrate, tartar emetic)\n• CAS number: 28300-74-5\n• Molecular weight: 667.87\n• Pack: 250 g\n• Appearance: white crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 6000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": []
+  },
+  {
+   "code": "C-059",
+   "name": "Nickel Nitrate 250g Research Lab",
+   "variants": [],
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "Ni(NO3)2 (commonly supplied as hexahydrate Ni(NO3)2·6H2O), CAS 13138-45-9 (anhydrous), 13478-00-7 (hexahydrate), M.W. 182.70 (anhydrous), 290.79 (hexahydrate). Source of nickel for catalyst preparation, electroplating, ceramics and glass colouring, and analytical chemistry.",
+   "long": "Source of nickel for catalyst preparation, electroplating, ceramics and glass colouring, and analytical chemistry.\n\nSafety note\nOxidiser, toxic and a suspected carcinogen. Avoid dust and skin contact.\n\nSpecifications\n• Chemical formula: Ni(NO3)2 (commonly supplied as hexahydrate Ni(NO3)2·6H2O)\n• CAS number: 13138-45-9 (anhydrous), 13478-00-7 (hexahydrate)\n• Molecular weight: 182.70 (anhydrous), 290.79 (hexahydrate)\n• Pack: 250 g\n• Appearance: green crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2400,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-059-jluq7m3m.jpg"
+   ]
+  },
+  {
+   "code": "C-061",
+   "name": "Cadmium Nitrate 100g Research Lab",
+   "variants": [],
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "Cd(NO3)2 (commonly supplied as tetrahydrate Cd(NO3)2·4H2O), CAS 10325-94-7 (anhydrous), 10022-68-1 (tetrahydrate), M.W. 236.42 (anhydrous), 308.48 (tetrahydrate). Source of cadmium for analytical standards, glass and ceramic colouring, and research.",
+   "long": "Source of cadmium for analytical standards, glass and ceramic colouring, and research.\n\nSafety note\nVery toxic and carcinogenic (cadmium compound). Use only with proper protection in a fume hood, and dispose of as hazardous waste.\n\nSpecifications\n• Chemical formula: Cd(NO3)2 (commonly supplied as tetrahydrate Cd(NO3)2·4H2O)\n• CAS number: 10325-94-7 (anhydrous), 10022-68-1 (tetrahydrate)\n• Molecular weight: 236.42 (anhydrous), 308.48 (tetrahydrate)\n• Pack: 100 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1700,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-061-y8m8wki0.jpg"
+   ]
+  },
+  {
+   "code": "C-062",
+   "name": "Lead Nitrate 500g Research Lab",
+   "variants": [],
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. Used as analytical reagent (lead standards, precipitation tests), in matches and pyrotechnics, and in mineral processing.",
+   "long": "Used as analytical reagent (lead standards, precipitation tests), in matches and pyrotechnics, and in mineral processing.\n\nSafety note\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, dispose of as hazardous waste.\n\nSpecifications\n• Chemical formula: Pb(NO3)2\n• CAS number: 10099-74-8\n• Molecular weight: 331.21\n• Pack: 500 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-062-03w67irr.jpg"
+   ]
   }
  ],
  "subs": [
@@ -5873,6 +6429,10 @@ window.SHOP={
   {
    "id": "s6dmdpe",
    "name": "Indicators & Dyes"
+  },
+  {
+   "id": "s7fmpz6",
+   "name": "LabScan"
   }
  ]
 };
