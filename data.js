@@ -2180,8 +2180,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "images": [
-    "images/cs-42480-4a591srj.jpg",
-    "images/cs-42480-j87crx30.jpg"
+    "images/cs-42480-j87crx30.jpg",
+    "images/cs-42480-4a591srj.jpg"
    ],
    "variants": []
   },
