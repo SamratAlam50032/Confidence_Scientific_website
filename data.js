@@ -5066,7 +5066,14 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-062-0bugry4c.jpg",
+    "images/hn-062-k1y1szkm.jpg",
+    "images/hn-062-cztis0w0.jpg",
+    "images/hn-062-3wjcm2y7.jpg",
+    "images/hn-062-vmsqy4ba.jpg",
+    "images/hn-062-9gwtx626.jpg"
+   ],
    "variants": []
   }
  ],
