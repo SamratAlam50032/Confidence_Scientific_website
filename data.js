@@ -4909,7 +4909,11 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/cs-99739-889x84mo.jpg",
+    "images/cs-99739-cuiu05x9.jpg",
+    "images/cs-99739-lkx6h7d8.jpg"
+   ],
    "variants": []
   },
   {
