@@ -4595,6 +4595,7 @@ window.SHOP={
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4604,25 +4605,36 @@ window.SHOP={
    "price": null,
    "stock": "ask",
    "featured": 0,
-   "origin": "",
-   "images": [],
-   "variants": []
+   "origin": "Romania",
+   "images": [
+    "images/hn-050-154yg01a.jpg",
+    "images/hn-050-ka0es1fr.jpg",
+    "images/hn-050-4xegc2qk.jpg",
+    "images/hn-050-45z5t4ca.jpg",
+    "images/hn-050-1v9cj5p4.jpg"
+   ]
   },
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq"
+    "c1s1"
    ],
    "short": "pH 0.00 to 14.00, EC 0 to 3999 µS/cm, TDS 0 to 2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. Low range model for drinking water, hydroponics, aquariums and RO systems. Automatic temperature compensation and automatic one or two-point pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
    "price": null,
-   "stock": "ask",
+   "stock": "in",
    "featured": 0,
-   "origin": "",
-   "images": [],
-   "variants": []
+   "origin": "Romania",
+   "images": [
+    "images/hn-051-any6i85z.jpg",
+    "images/hn-051-zxdej6yt.jpg",
+    "images/hn-051-1uvy5abf.jpg",
+    "images/hn-051-tzox5chg.jpg",
+    "images/hn-051-p3nsfdsa.jpg"
+   ]
   },
   {
    "code": "HN-052",
@@ -4637,7 +4649,13 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-052-1i5hxf60.jpg",
+    "images/hn-052-2p2fwk7s.jpg",
+    "images/hn-052-s48vghmq.jpg",
+    "images/hn-052-y1424gdb.jpg",
+    "images/hn-052-x4ijsiyl.jpg"
+   ],
    "variants": []
   },
   {
