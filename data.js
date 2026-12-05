@@ -4661,22 +4661,31 @@ window.SHOP={
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
-    "sn3e4hq"
+    "sn3e4hq",
+    "c1s1",
+    "c2s1"
    ],
    "short": "pH -2.000 to 16.000, ±0.01 pH, mV ±2000, temp -20 to 120°C. 5.5-inch touch display.",
    "long": "Hanna edge dedicated pH/ORP meter with a 5.5-inch display and a slim, modern body. Supports up to 5-point calibration in extended mode and shows GLP information. Comes with the HI11310 refillable glass-body pH electrode with built-in temperature sensor, for bench use in teaching and quality labs.\n\nSpecifications\n• pH: -2.000 to 16.000 pH, resolution 0.001 / 0.01 pH, accuracy ±0.01 pH\n• mV (ORP): ±2000 mV, resolution 0.1 mV, accuracy ±0.2 mV (within ±999.9 mV)\n• Temperature: -20.0 to 120.0°C, accuracy ±0.5°C\n• Calibration: automatic, up to 3 points (5 points in extended mode)\n• Display: 5.5-inch, 150° viewing angle\n• Power: 5 VDC adapter, rechargeable battery about 8 hours\n\nIn the box\n• HI2002 meter with docking station and electrode holder\n• HI11310 pH electrode with temperature sensor\n• pH 4, 7 and 10 buffer sachets\n• Cleaning solution\n• 5 VDC adapter and USB cable\n• Instruction manual",
    "price": null,
-   "stock": "ask",
+   "stock": "in",
    "featured": 0,
    "origin": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/hn-053-me9t36a0.jpg",
+    "images/hn-053-s6bexamv.jpg",
+    "images/hn-053-r4571bwr.jpg",
+    "images/hn-053-xoiso95p.jpg",
+    "images/hn-053-uullp7se.jpg"
+   ]
   },
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4687,8 +4696,11 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/hn-054-kfgtvd7i.jpg",
+    "images/hn-054-j2t2sef6.jpg",
+    "images/hn-054-u0ssgfot.jpg"
+   ]
   },
   {
    "code": "HN-055",
@@ -4703,7 +4715,12 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-055-xqn4mgyu.jpg",
+    "images/hn-055-8eptkicl.jpg",
+    "images/hn-055-evr6vjrs.jpg",
+    "images/hn-055-kh77ql83.jpg"
+   ],
    "variants": []
   },
   {
