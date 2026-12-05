@@ -4931,7 +4931,10 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/cs-99740-ce1jxqhs.jpg",
+    "images/cs-99740-4bko5s5n.jpg"
+   ],
    "variants": [
     {
      "name": "0.5 inch",
