@@ -43,7 +43,11 @@ window.SHOP={
     "c4s2",
     "s0amlle",
     "sf8t0p4",
-    "se65abx"
+    "se65abx",
+    "sczggb8",
+    "smg0c8b",
+    "s6dmdpe",
+    "s1vde7z"
    ]
   },
   {
@@ -4402,6 +4406,20 @@ window.SHOP={
   {
    "code": "CS-36894",
    "name": "COD High/Medium/Low Range Reagent Vials with Barcode, Dichromate Method (25 tests)",
+   "sub": "c1s2",
+   "subs": [
+    "c1s2",
+    "c1s3"
+   ],
+   "short": "COD reagent vials with barcode, dichromate method, 25 tests.",
+   "long": "Ready-to-use COD reagent vials with barcode for the dichromate method. Each pack has 25 tests. COD is measured in three ranges, so you can pick the vial that fits your sample: low range, medium range and high range.\n\nSpecifications\n• Parameter: Chemical oxygen demand (COD)\n• Method: dichromate\n• Number of tests: 25 per pack\n• Ranges: low (0 to 150 mg/L), medium (0 to 1500 mg/L), high (0 to 15000 mg/L)\n• Barcode on vials\n• Brand: Hanna Instruments\n\nIn the box\n• 25 COD reagent vials in the range you order (low, medium or high)",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "images": [
+    "images/cs-36894-vroe1i4k.jpg"
+   ],
    "variants": [
     {
      "name": "Low Range 0-150",
@@ -4424,20 +4442,6 @@ window.SHOP={
       "images/cs-36894-pu8xce5c.jpg"
      ]
     }
-   ],
-   "sub": "c1s2",
-   "subs": [
-    "c1s2",
-    "c1s3"
-   ],
-   "short": "COD reagent vials with barcode, dichromate method, 25 tests.",
-   "long": "Ready-to-use COD reagent vials with barcode for the dichromate method. Each pack has 25 tests. COD is measured in three ranges, so you can pick the vial that fits your sample: low range, medium range and high range.\n\nSpecifications\n• Parameter: Chemical oxygen demand (COD)\n• Method: dichromate\n• Number of tests: 25 per pack\n• Ranges: low (0 to 150 mg/L), medium (0 to 1500 mg/L), high (0 to 15000 mg/L)\n• Barcode on vials\n• Brand: Hanna Instruments\n\nIn the box\n• 25 COD reagent vials in the range you order (low, medium or high)",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "images": [
-    "images/cs-36894-vroe1i4k.jpg"
    ]
   },
   {
@@ -4575,7 +4579,6 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -4590,12 +4593,12 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4612,12 +4615,12 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -4634,7 +4637,8 @@ window.SHOP={
     "images/hn-051-1uvy5abf.jpg",
     "images/hn-051-tzox5chg.jpg",
     "images/hn-051-p3nsfdsa.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-052",
@@ -4661,7 +4665,6 @@ window.SHOP={
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq",
@@ -4680,12 +4683,12 @@ window.SHOP={
     "images/hn-053-r4571bwr.jpg",
     "images/hn-053-xoiso95p.jpg",
     "images/hn-053-uullp7se.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4700,7 +4703,8 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-055",
@@ -4769,7 +4773,6 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4784,12 +4787,12 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4803,7 +4806,8 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-004",
@@ -4961,7 +4965,6 @@ window.SHOP={
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
-   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq"
@@ -4976,7 +4979,8 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-058",
@@ -5073,6 +5077,522 @@ window.SHOP={
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
     "images/hn-062-9gwtx626.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-001",
+   "name": "Potassium Iodide AR Grade Research Lab",
+   "sub": "c4s2",
+   "subs": [
+    "c4s2"
+   ],
+   "short": "KI, CAS 7681-11-0, M.W. 166.00. Used in iodometric titrations, iodine solutions, analytical reagent preparation and as an iodine source.",
+   "long": "Used in iodometric titrations, iodine solutions, analytical reagent preparation and as an iodine source.\n\nSpecifications\n• Chemical formula: KI\n• CAS number: 7681-11-0\n• Molecular weight: 166.00\n• Grade: AR (analytical reagent)\n• Pack: 250g/500 g\n• Appearance: white crystalline solid, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-001-a5t8hxnw.jpg"
+   ],
+   "variants": [
+    {
+     "name": "250g",
+     "price": 5500,
+     "images": []
+    },
+    {
+     "name": "500g",
+     "price": 10500,
+     "images": []
+    }
+   ]
+  },
+  {
+   "code": "C-002",
+   "name": "Pectin 100gm Extra Pure, LOBA",
+   "sub": "s1vde7z",
+   "subs": [
+    "s1vde7z"
+   ],
+   "short": "(C6H10O7)n (polygalacturonic acid, partly methylated), CAS 9000-69-5, M.W. varies (polymer). Natural gelling polysaccharide used for jams and jellies, food and pharmaceutical formulations and microbiology and research work.",
+   "long": "Natural gelling polysaccharide used for jams and jellies, food and pharmaceutical formulations and microbiology and research work.\n\nSpecifications\n• Chemical formula: (C6H10O7)n (polygalacturonic acid, partly methylated)\n• CAS number: 9000-69-5\n• Molecular weight: varies (polymer)\n• Grade: Extra Pure\n• Pack: 100 g\n• Brand: LOBA\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1800,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-002-lbon8z1f.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-003",
+   "name": "Silicon Dioxide 99% 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s2"
+   ],
+   "short": "SiO2, CAS 7631-86-9, M.W. 60.08. Silica powder used as filler, anti-caking agent, abrasive, in chromatography supports, ceramics and glass research.",
+   "long": "Silica powder used as filler, anti-caking agent, abrasive, in chromatography supports, ceramics and glass research.\n\nSpecifications\n• Chemical formula: SiO2\n• CAS number: 7631-86-9\n• Molecular weight: 60.08\n• Assay: 99%\n• Pack: 500 g\n• Appearance: white powder, insoluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1900,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-003-ukk0i0jf.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-004",
+   "name": "Sodium Thiosulphate Pentahydrate 99% 500g LOBA",
+   "sub": "s1vde7z",
+   "subs": [
+    "s1vde7z"
+   ],
+   "short": "Na2S2O3·5H2O, CAS 10102-17-7, M.W. 248.18. Standard titrant for iodometric titration (iodine, chlorine, peroxide tests), dechlorination of water, photographic fixing.",
+   "long": "Standard titrant for iodometric titration (iodine, chlorine, peroxide tests), dechlorination of water, photographic fixing.\n\nSpecifications\n• Chemical formula: Na2S2O3·5H2O\n• CAS number: 10102-17-7\n• Molecular weight: 248.18\n• Assay: 99%\n• Pack: 500 g\n• Brand: LOBA\n• Appearance: colourless crystals, very soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-004-w27821zq.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-005",
+   "name": "Potassium Bromide 500g Loba",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "KBr, CAS 7758-02-3, M.W. 119.00. Used in infrared (IR) spectroscopy pellets, photography, analytical work and as a bromide source.",
+   "long": "Used in infrared (IR) spectroscopy pellets, photography, analytical work and as a bromide source.\n\nSpecifications\n• Chemical formula: KBr\n• CAS number: 7758-02-3\n• Molecular weight: 119.00\n• Pack: 500 g\n• Brand: LOBA\n• Appearance: white crystalline solid, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-005-vt4gy3gx.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-006",
+   "name": "Aluminium Ammonium Sulfate 500g Dodecahydrate Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "AlNH4(SO4)2·12H2O (ammonium alum), CAS 7784-26-1, M.W. 453.33. Used in water purification (coagulant), mordant in dyeing, crystal growing experiments, pickling and deodorant preparations.",
+   "long": "Used in water purification (coagulant), mordant in dyeing, crystal growing experiments, pickling and deodorant preparations.\n\nSpecifications\n• Chemical formula: AlNH4(SO4)2·12H2O (ammonium alum)\n• CAS number: 7784-26-1\n• Molecular weight: 453.33\n• Form: dodecahydrate\n• Pack: 500 g\n• Appearance: colourless crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-006-mis4k503.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-007",
+   "name": "Isopropyl Alcohol (IPA) 2.5L (2 Propanol) LabScan",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C3H8O ((CH3)2CHOH, 2-propanol), CAS 67-63-0, M.W. 60.10. Solvent for cleaning, disinfecting and degreasing, used for sample preparation, extraction and general lab work.",
+   "long": "Solvent for cleaning, disinfecting and degreasing, used for sample preparation, extraction and general lab work.\n\nSafety note\nHighly flammable liquid and vapour. Keep away from heat and flames.\n\nSpecifications\n• Chemical formula: C3H8O ((CH3)2CHOH, 2-propanol)\n• CAS number: 67-63-0\n• Molecular weight: 60.10\n• Pack: 2.5 L\n• Brand: LabScan\n• Appearance: clear colourless liquid, miscible with water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-007-ycv1c6gj.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-008",
+   "name": "Sodium Iodide 100g Loba",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "NaI, CAS 7681-82-5, M.W. 149.89. Iodide source for organic synthesis (Finkelstein reaction), analytical reagent and radiopharmaceutical research.",
+   "long": "Iodide source for organic synthesis (Finkelstein reaction), analytical reagent and radiopharmaceutical research.\n\nSpecifications\n• Chemical formula: NaI\n• CAS number: 7681-82-5\n• Molecular weight: 149.89\n• Pack: 100 g\n• Brand: LOBA\n• Appearance: white crystalline solid, soluble in water, hygroscopic\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-008-zg7ca7uq.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-009",
+   "name": "Ethylene Glycol 500mL Qualikems",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C2H6O2 (HOCH2CH2OH, 1,2-ethanediol), CAS 107-21-1, M.W. 62.07. Used as solvent, coolant and antifreeze base, in polyester synthesis and as laboratory reagent.",
+   "long": "Used as solvent, coolant and antifreeze base, in polyester synthesis and as laboratory reagent.\n\nSafety note\nHarmful if swallowed. Keep out of reach of children.\n\nSpecifications\n• Chemical formula: C2H6O2 (HOCH2CH2OH, 1,2-ethanediol)\n• CAS number: 107-21-1\n• Molecular weight: 62.07\n• Pack: 500 mL\n• Brand: Qualikems\n• Appearance: clear colourless viscous liquid, miscible with water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-009-m1kxj968.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-010",
+   "name": "Starch Soluble AR 500g Potato Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "(C6H10O5)n, CAS 9005-84-9, M.W. varies (polymer). Indicator for iodine in iodometric titrations (blue colour), also used in culture media and general analytical work. Potato starch, soluble form.",
+   "long": "Indicator for iodine in iodometric titrations (blue colour), also used in culture media and general analytical work. Potato starch, soluble form.\n\nSpecifications\n• Chemical formula: (C6H10O5)n\n• CAS number: 9005-84-9\n• Molecular weight: varies (polymer)\n• Grade: AR\n• Pack: 500 g\n• Source: potato\n• Appearance: white powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-010-yyt72agg.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-011",
+   "name": "Sodium Azide 99% 100g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "NaN3, CAS 26628-22-8, M.W. 65.01. Used as a preservative in laboratory reagents and buffers, in organic synthesis and as a reagent in analytical work.",
+   "long": "Used as a preservative in laboratory reagents and buffers, in organic synthesis and as a reagent in analytical work.\n\nSafety note\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid, and with heavy metals to form explosive azides. Handle with gloves and in a fume hood.\n\nSpecifications\n• Chemical formula: NaN3\n• CAS number: 26628-22-8\n• Molecular weight: 65.01\n• Assay: 99%\n• Pack: 100 g\n• Appearance: white crystalline solid, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-011-lx5bfbyf.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-012",
+   "name": "Polyvinyl Alcohol for Synthesis 500g LOBA",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "(C2H4O)n, CAS 9002-89-5, M.W. varies (polymer). Water-soluble synthetic polymer used as adhesive, film former, emulsion stabiliser and in polymer research and synthesis.",
+   "long": "Water-soluble synthetic polymer used as adhesive, film former, emulsion stabiliser and in polymer research and synthesis.\n\nSpecifications\n• Chemical formula: (C2H4O)n\n• CAS number: 9002-89-5\n• Molecular weight: varies (polymer)\n• Grade: for synthesis\n• Pack: 500 g\n• Brand: LOBA\n• Appearance: white to cream granules or powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-012-l6w3te00.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-013",
+   "name": "Calcium Metal Granular 100g SRL",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Ca, CAS 7440-70-2, M.W. 40.08. Used as a reducing agent, for drying solvents (calcium hydride route), in alloy and metallurgical research and hydrogen generation.",
+   "long": "Used as a reducing agent, for drying solvents (calcium hydride route), in alloy and metallurgical research and hydrogen generation.\n\nSafety note\nReacts with water releasing hydrogen gas and heat. Keep dry and tightly closed, away from moisture.\n\nSpecifications\n• Chemical formula: Ca\n• CAS number: 7440-70-2\n• Molecular weight: 40.08\n• Form: granular\n• Pack: 100 g\n• Brand: SRL\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-013-h00f6ffy.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-014",
+   "name": "Sodium Sulfite Anhydrous 500g SRL",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Na2SO3, CAS 7757-83-7, M.W. 126.04. Reducing agent and oxygen scavenger, used for dechlorination, in photography, paper and food preservation and in water analysis.",
+   "long": "Reducing agent and oxygen scavenger, used for dechlorination, in photography, paper and food preservation and in water analysis.\n\nSpecifications\n• Chemical formula: Na2SO3\n• CAS number: 7757-83-7\n• Molecular weight: 126.04\n• Form: anhydrous\n• Pack: 500 g\n• Brand: SRL\n• Appearance: white powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-014-7gpoogr8.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-015",
+   "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H8O6, CAS 50-81-7, M.W. 176.12. Vitamin C. Used as antioxidant and reducing agent, in food and pharmaceutical preparations and in analytical tests such as titration with iodine or DCPIP.",
+   "long": "Vitamin C. Used as antioxidant and reducing agent, in food and pharmaceutical preparations and in analytical tests such as titration with iodine or DCPIP.\n\nSpecifications\n• Chemical formula: C6H8O6\n• CAS number: 50-81-7\n• Molecular weight: 176.12\n• Assay: 99%\n• Pack: 100 g\n• Appearance: white to pale yellow crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-015-mnjdniav.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-016",
+   "name": "Barium Chloride Dihydrate 500g 99% AR Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "BaCl2·2H2O, CAS 10326-27-9, M.W. 244.26. Reagent for sulfate testing and gravimetric analysis of sulfate (forms white BaSO4 precipitate), used in water analysis.",
+   "long": "Reagent for sulfate testing and gravimetric analysis of sulfate (forms white BaSO4 precipitate), used in water analysis.\n\nSafety note\nToxic if swallowed. Soluble barium salts are poisonous.\n\nSpecifications\n• Chemical formula: BaCl2·2H2O\n• CAS number: 10326-27-9\n• Molecular weight: 244.26\n• Grade: AR, assay 99%\n• Pack: 500 g\n• Appearance: white crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-016-xwzgjjm3.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-017",
+   "name": "Copper Acetate 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Cu(CH3COO)2 (commonly supplied as the monohydrate Cu(CH3COO)2·H2O), CAS 142-71-2 (anhydrous), 6046-93-1 (monohydrate), M.W. 181.63 (anhydrous), 199.65 (monohydrate). Used as a catalyst and oxidiser in organic synthesis, as a pigment and fungicide base, in electroplating and as an analytical reagent.",
+   "long": "Used as a catalyst and oxidiser in organic synthesis, as a pigment and fungicide base, in electroplating and as an analytical reagent.\n\nSpecifications\n• Chemical formula: Cu(CH3COO)2 (commonly supplied as the monohydrate Cu(CH3COO)2·H2O)\n• CAS number: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Pack: 500 g\n• Appearance: blue-green crystals or powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-017-0ugrtkvj.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-018",
+   "name": "Sulphanilic Acid 100g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H7NO3S (4-aminobenzenesulfonic acid), CAS 121-57-3, M.W. 173.19. Used in preparation of azo dyes, in diazotisation reagents (Griess test for nitrite) and as an analytical reagent.",
+   "long": "Used in preparation of azo dyes, in diazotisation reagents (Griess test for nitrite) and as an analytical reagent.\n\nSpecifications\n• Chemical formula: C6H7NO3S (4-aminobenzenesulfonic acid)\n• CAS number: 121-57-3\n• Molecular weight: 173.19\n• Pack: 100 g\n• Appearance: white to off-white crystals\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-018-hu0gcm72.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-019",
+   "name": "Sodium Bitartrate 500g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "NaHC4H4O6·H2O (sodium hydrogen tartrate monohydrate), CAS 6131-98-2, M.W. 190.08. Used as an acid-buffering salt, analytical reagent and in food and pharmaceutical preparations.",
+   "long": "Used as an acid-buffering salt, analytical reagent and in food and pharmaceutical preparations.\n\nSpecifications\n• Chemical formula: NaHC4H4O6·H2O (sodium hydrogen tartrate monohydrate)\n• CAS number: 6131-98-2\n• Molecular weight: 190.08\n• Pack: 500 g\n• Appearance: white crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 4200,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-019-1n7ptnxl.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-020",
+   "name": "Phloroglucinol 25g 99% AR Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H6O3 (1,3,5-trihydroxybenzene), CAS 108-73-6, M.W. 126.11. Used in tests for pentoses and lignin (Wiesner test), in histology, in synthesis and as an analytical reagent.",
+   "long": "Used in tests for pentoses and lignin (Wiesner test), in histology, in synthesis and as an analytical reagent.\n\nSpecifications\n• Chemical formula: C6H6O3 (1,3,5-trihydroxybenzene)\n• CAS number: 108-73-6\n• Molecular weight: 126.11\n• Grade: AR, assay 99%\n• Pack: 25 g\n• Appearance: white to off-white crystalline powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 3000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-020-e3oiep77.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-021",
+   "name": "Diphenyl Carbazide 25g 98.5% Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "C13H14N4O (1,5-diphenylcarbohydrazide), CAS 140-22-7, M.W. 242.28. Colorimetric reagent for chromium (VI) (violet colour), also used as a redox indicator and for mercury and other metal tests.",
+   "long": "Colorimetric reagent for chromium (VI) (violet colour), also used as a redox indicator and for mercury and other metal tests.\n\nSpecifications\n• Chemical formula: C13H14N4O (1,5-diphenylcarbohydrazide)\n• CAS number: 140-22-7\n• Molecular weight: 242.28\n• Assay: 98.5%\n• Pack: 25 g\n• Appearance: white to pale pink crystalline powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2400,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-021-4cjwzqn4.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-022",
+   "name": "Manganese Chloride Tetrahydrate 500g LOBA India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "MnCl2·4H2O, CAS 13446-34-9, M.W. 197.91. Used in the Winkler method for dissolved oxygen (BOD) testing, as a catalyst, in dry cell batteries and as a micronutrient source.",
+   "long": "Used in the Winkler method for dissolved oxygen (BOD) testing, as a catalyst, in dry cell batteries and as a micronutrient source.\n\nSpecifications\n• Chemical formula: MnCl2·4H2O\n• CAS number: 13446-34-9\n• Molecular weight: 197.91\n• Pack: 500 g\n• Brand: LOBA\n• Appearance: pale pink crystals, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 2500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "images": [
+    "images/c-022-ojum0s72.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-023",
+   "name": "Catechin Hydrate 1g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C15H14O6·xH2O, CAS 7295-85-4, M.W. 290.27 (anhydrous). Natural flavan-3-ol polyphenol (antioxidant) used as an analytical standard for tea and plant polyphenol research and HPLC.",
+   "long": "Natural flavan-3-ol polyphenol (antioxidant) used as an analytical standard for tea and plant polyphenol research and HPLC.\n\nSpecifications\n• Chemical formula: C15H14O6·xH2O\n• CAS number: 7295-85-4\n• Molecular weight: 290.27 (anhydrous)\n• Pack: 1 g\n• Appearance: white to pale yellow powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 7200,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-023-n845lu45.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-024",
+   "name": "Benzoyl Peroxide 75% 500g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "(C6H5CO)2O2, CAS 94-36-0, M.W. 242.23. Used as a polymerisation initiator, in curing of resins and polyester, as a bleaching agent and in organic synthesis.",
+   "long": "Used as a polymerisation initiator, in curing of resins and polyester, as a bleaching agent and in organic synthesis.\n\nSafety note\nStrong oxidiser. Can explode when dry or heated. Keep moist, cool and away from flames, acids and combustible material.\n\nSpecifications\n• Chemical formula: (C6H5CO)2O2\n• CAS number: 94-36-0\n• Molecular weight: 242.23\n• Assay: 75% (wetted with water)\n• Pack: 500 g\n• Appearance: white granular solid\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1600,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-024-3frkhviq.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-025",
+   "name": "Malachite Green 100gm Research Lab",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe"
+   ],
+   "short": "Malachite green (triarylmethane dye), chloride salt C23H25ClN2, CAS 569-64-2 (chloride), M.W. 364.91 (chloride salt). Biological and histological stain, used for staining bacterial spores, as a dye and as an indicator. Check the label for the salt form supplied (chloride or oxalate).",
+   "long": "Biological and histological stain, used for staining bacterial spores, as a dye and as an indicator. Check the label for the salt form supplied (chloride or oxalate).\n\nSafety note\nHarmful if swallowed and an irritant. Not for use in food or aquaculture.\n\nSpecifications\n• Chemical formula: Malachite green (triarylmethane dye), chloride salt C23H25ClN2\n• CAS number: 569-64-2 (chloride)\n• Molecular weight: 364.91 (chloride salt)\n• Pack: 100 g\n• Appearance: green crystalline powder, soluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 3000,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-025-2mzijx42.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-026",
+   "name": "Hydroquinone Powder 100g Research Lab",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "C6H6O2 (benzene-1,4-diol), CAS 123-31-9, M.W. 110.11. Used as photographic developer, polymerisation inhibitor, antioxidant and in analytical and organic synthesis.",
+   "long": "Used as photographic developer, polymerisation inhibitor, antioxidant and in analytical and organic synthesis.\n\nSafety note\nHarmful if swallowed and may cause skin irritation. Avoid dust.\n\nSpecifications\n• Chemical formula: C6H6O2 (benzene-1,4-diol)\n• CAS number: 123-31-9\n• Molecular weight: 110.11\n• Pack: 100 g\n• Appearance: white to light grey crystalline powder\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-026-2kbn4yim.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-027",
+   "name": "Barium Sulphate AR 500g Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "BaSO4, CAS 7727-43-7, M.W. 233.39. Insoluble white salt used as a filler and pigment, in the barium meal for X-ray imaging, gravimetric sulfate analysis and in paints and paper.",
+   "long": "Insoluble white salt used as a filler and pigment, in the barium meal for X-ray imaging, gravimetric sulfate analysis and in paints and paper.\n\nSpecifications\n• Chemical formula: BaSO4\n• CAS number: 7727-43-7\n• Molecular weight: 233.39\n• Grade: AR\n• Pack: 500 g\n• Appearance: fine white powder, insoluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1100,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-027-cvcnrzv0.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "C-028",
+   "name": "Ferric Oxide Red 500g Extra Pure Research Lab",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "Fe2O3 (iron(III) oxide), CAS 1309-37-1, M.W. 159.69. Red pigment for paints, ceramics, cement and glass, polishing compound and catalyst.",
+   "long": "Red pigment for paints, ceramics, cement and glass, polishing compound and catalyst.\n\nSpecifications\n• Chemical formula: Fe2O3 (iron(III) oxide)\n• CAS number: 1309-37-1\n• Molecular weight: 159.69\n• Grade: Extra Pure\n• Pack: 500 g\n• Appearance: red-brown powder, insoluble in water\n\nFor laboratory and research use. Check the label on the pack for the exact grade and purity.",
+   "price": 1500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "images": [
+    "images/c-028-gfpe514z.jpg"
    ],
    "variants": []
   }
@@ -5337,6 +5857,22 @@ window.SHOP={
   {
    "id": "ssskcnd",
    "name": "Refractometers"
+  },
+  {
+   "id": "sczggb8",
+   "name": "Inorganic Chemicals"
+  },
+  {
+   "id": "smg0c8b",
+   "name": "Organic Chemicals"
+  },
+  {
+   "id": "s6dmdpe",
+   "name": "Indicators & Dyes"
+  },
+  {
+   "id": "s1vde7z",
+   "name": "LOBA"
   }
  ]
 };
