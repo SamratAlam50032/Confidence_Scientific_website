@@ -3528,7 +3528,8 @@ window.SHOP={
   },
   {
    "code": "CS-9385",
-   "name": "Hanna HI-98108 pHep+ pH Meter with Auto Calibration",
+   "name": "Hanna HI98108 pHep+ pH Meter with Auto Calibration",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -3537,15 +3538,14 @@ window.SHOP={
    "long": "Waterproof pocket pH tester from the Hanna pHep+ range. Automatic calibration recognises the buffer solutions and guides you through the procedure, so accurate pH readings are easy to get even for new users. Suitable for laboratory, school, water and food work.\n\nSpecifications\n• Parameter: pH\n• Range: 0.0 to 14.0 pH\n• Resolution: 0.1 pH\n• Calibration: automatic\n• Waterproof body with LCD display\n• Model: HI98108 (pHep+)\n\nIn the box\n• HI98108 pHep+ pH meter\n• Instruction manual\n• HI70007 pH 7.01 calibration solution sachet, \n• HI70032 1382 ppm (mg/L) calibration solution sachet,\n• HI70031 1413 µS/cm calibration solution sachet, \n• HI700661 electrode cleaning solution sachets (2), \n• 9v battery (1), \n• instructions and rugged carrying case.",
    "price": 8500,
    "stock": "in",
-   "featured": 1,
+   "featured": 0,
    "origin": "",
    "images": [
     "images/cs-9385-4ren8haj.jpg",
     "images/cs-9385-6jtoqinn.jpg",
     "images/cs-9385-atlq7k1z.jpg",
     "images/cs-9385-v7ej1lil.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-95549",
