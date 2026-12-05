@@ -5011,7 +5011,10 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "",
-   "images": [],
+   "images": [
+    "images/hn-059-98ewa0tr.jpg",
+    "images/hn-059-d8rfd2ej.jpg"
+   ],
    "variants": []
   },
   {
