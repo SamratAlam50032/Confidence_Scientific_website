@@ -4769,6 +4769,7 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4779,12 +4780,16 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "Taiwan",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/wt-002-be7apikg.jpg",
+    "images/wt-002-il6ypk8m.jpg",
+    "images/wt-002-60lfeli8.jpg"
+   ]
   },
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
@@ -4795,8 +4800,10 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "Taiwan",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/wt-003-888kimya.jpg",
+    "images/wt-003-7bifio6r.jpg"
+   ]
   },
   {
    "code": "WT-004",
@@ -4811,7 +4818,11 @@ window.SHOP={
    "stock": "ask",
    "featured": 0,
    "origin": "Taiwan",
-   "images": [],
+   "images": [
+    "images/wt-004-z9pkdpuw.jpg",
+    "images/wt-004-rlflvr0p.jpg",
+    "images/wt-004-jlqa6sb1.jpg"
+   ],
    "variants": []
   },
   {
