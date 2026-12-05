@@ -4766,9 +4766,10 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1"
    ],
    "short": "pH 0 to 14.0, resolution 0.1 pH, accuracy ±0.2 pH. Pocket size, 9V battery.",
    "long": "Compact EZDO pocket pH meter for quick checks of water, hydroponic solutions and aquariums. Splash-proof membrane keypad, extendable electrode and a pocket clip on the case.\n\nSpecifications\n• pH range: 0 to 14.0 pH\n• Resolution: 0.1 pH, accuracy ±0.2 pH\n• Operating temperature: 0 to 50°C\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 120 g\n\nIn the box\n• Meter with electrode\n• 9V battery\n• Carrying case",
@@ -4781,15 +4782,15 @@ window.SHOP={
     "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2"
    ],
    "short": "TDS 0 to 9990 ppm, resolution 10 ppm, ±1% F.S. Automatic temperature compensation.",
    "long": "EZDO pocket TDS meter for drinking water, RO plants, aquariums and hydroponics. Automatic temperature compensation, splash-proof keypad, extendable electrode and pocket clip.\n\nSpecifications\n• TDS range: 0 to 9990 ppm\n• Resolution: 10 ppm, accuracy ±1% F.S.\n• Automatic temperature compensation (ATC)\n• Electrode extends up to 80 mm\n• Power: 9V battery (included)\n• Warranty: 6 months\n\nIn the box\n• Meter with electrode\n• Standard calibration solution\n• 9V battery\n• Carrying case",
@@ -4801,15 +4802,15 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2"
    ],
    "short": "Conductivity 0 to 19,990 µS/cm, ±1% F.S., ATC. Stores 200 readings.",
    "long": "EZDO pocket conductivity meter with one-button calibration and automatic temperature compensation. Stores up to 200 readings. Used for water quality, fertiliser solutions and general lab checks.\n\nSpecifications\n• Conductivity range: 0 to 19,990 µS/cm\n• Accuracy: ±1% of full scale\n• Automatic temperature compensation (ATC)\n• Calibration: one point, push-button\n• Data storage: 200 readings\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 85 g without battery\n\nIn the box\n• Meter with electrode\n• Calibration solution\n• 9V battery\n• Carrying case",
@@ -4820,15 +4821,15 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2"
    ],
    "short": "TDS 0 to 19,990 ppm. Waterproof ABS case, large LCD, replaceable electrode module.",
    "long": "EZDO pen-style TDS meter with a large LCD and an impact-resistant waterproof ABS case. The electrode module can be replaced by the user. Suitable for drinking water, aquaculture and hydroponic work.\n\nSpecifications\n• TDS range: 0 to 19,990 ppm\n• Display: large LCD, 21 x 18 mm\n• Calibration: manual, screw trim pot\n• Replaceable electrode module\n• Waterproof ABS housing",
@@ -4840,15 +4841,15 @@ window.SHOP={
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
     "images/wt-004-jlqa6sb1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1"
    ],
    "short": "pH 0 to 14, resolution 0.1 pH, accuracy ±0.1 pH, automatic temperature compensation. Waterproof pen type.",
    "long": "EZDO pen-style pH meter with a large LCD and impact-resistant ABS housing. Screw-on storage bottle keeps the electrode wet. Used for hydroponics, aquaculture, pools, food production and chemical work.\n\nSpecifications\n• pH range: 0 to 14 pH\n• Resolution: 0.1 pH, accuracy ±0.1 pH\n• Automatic temperature compensation\n• Display: large LCD, 21 x 18 mm\n• Size and weight: 33.5 x 179 mm, 90 g",
@@ -4859,15 +4860,16 @@ window.SHOP={
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99736",
    "name": "Kett HX-400 Jute Moisture Meter",
+   "variants": [],
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b"
+    "sxdx86b",
+    "sypo0sw"
    ],
    "short": "Jute moisture 6 to 100% (dry basis), electrical resistance method, standard error 0.9% below 20%.",
    "long": "Kett hand-held jute moisture tester for quick moisture checks on domestic and imported jute, including Bangladesh and Indian jute. Measures by electrical resistance and shows the result on a digital LCD.\n\nSpecifications\n• Measuring range: 6 to 100% moisture (dry basis)\n• Method: electrical resistance\n• Accuracy: standard error 0.9% for moisture of 20% or lower\n• Display: digital LCD\n• Power: 6 x 1.5V AA alkaline batteries\n• Size and weight: 110 x 210 x 50 mm, about 0.5 kg",
@@ -4877,15 +4879,16 @@ window.SHOP={
    "origin": "Japan",
    "images": [
     "images/cs-99736-w1ujxt6z.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99737",
    "name": "Kett FG529 Grain Moisture Meter",
+   "variants": [],
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b"
+    "sxdx86b",
+    "sypo0sw"
    ],
    "short": "Grain moisture 9 to 20% (±0.5%), seeds and others 5 to 20% (±1.5%). Electric resistance.",
    "long": "Kett Riceter FG529 compact grain moisture meter. Gives a quick moisture reading of a grain sample by electrical resistance. Used at mills, godowns and farms.\n\nSpecifications\n• Measuring range: 9 to 20% for grain; 5 to 20% for seeds and other samples\n• Accuracy: 0.5% (SEC) for grain; 1.5% (SEC) for seeds and other samples\n• Method: electric resistance\n• Power: 4 x 1.5V AA batteries\n• Size and weight: 164 x 94 x 65 mm, about 0.45 kg",
@@ -4895,12 +4898,12 @@ window.SHOP={
    "origin": "Japan",
    "images": [
     "images/cs-99737-qxk8nddp.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99738",
    "name": "Magnet U Type (Horseshoe Magnet)",
+   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -4913,12 +4916,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/cs-99738-lbgaj69a.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99739",
    "name": "Magnet North South (Bar Magnet)",
+   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -4933,27 +4936,11 @@ window.SHOP={
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
     "images/cs-99739-lkx6h7d8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99740",
    "name": "Magnetic Stirrer Bar (PTFE Coated)",
-   "sub": "swzogqr",
-   "subs": [
-    "swzogqr",
-    "sdvmx8q"
-   ],
-   "short": "PTFE-coated magnetic stirring bar, sizes 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
-   "long": "PTFE-coated magnetic stirring bar for use with magnetic stirrers and hot plate stirrers in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample. Select the size from the options: 0.5 inch for small test tubes and vials, 1 inch for 100 to 250 mL beakers, 1.5 and 2 inch for larger flasks and beakers.\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Sizes: 0.5, 1, 1.5, 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "images": [
-    "images/cs-99740-ce1jxqhs.jpg",
-    "images/cs-99740-4bko5s5n.jpg"
-   ],
    "variants": [
     {
      "name": "0.5 inch",
@@ -4975,13 +4962,30 @@ window.SHOP={
      "price": null,
      "images": []
     }
+   ],
+   "sub": "swzogqr",
+   "subs": [
+    "swzogqr",
+    "sdvmx8q"
+   ],
+   "short": "PTFE-coated magnetic stirring bar, sizes 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
+   "long": "PTFE-coated magnetic stirring bar for use with magnetic stirrers and hot plate stirrers in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample. Select the size from the options: 0.5 inch for small test tubes and vials, 1 inch for 100 to 250 mL beakers, 1.5 and 2 inch for larger flasks and beakers.\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Sizes: 0.5, 1, 1.5, 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "images": [
+    "images/cs-99740-ce1jxqhs.jpg",
+    "images/cs-99740-4bko5s5n.jpg"
    ]
   },
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
-   "sub": "s2shlbq",
+   "variants": [],
+   "sub": "c1s2",
    "subs": [
+    "c1s2",
     "s2shlbq"
    ],
    "short": "Chloride (Cl⁻) 0-100 and 0-1000 mg/L (ppm), mercuric nitrate titration, about 110 tests.",
@@ -4994,12 +4998,12 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-058",
    "name": "Hanna HI3838 Formaldehyde Test Kit",
+   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq",
@@ -5015,12 +5019,12 @@ window.SHOP={
     "images/hn-058-xxs2v9w4.jpg",
     "images/hn-058-v8h84bps.jpg",
     "images/hn-058-u21upcym.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
+   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq",
@@ -5031,62 +5035,69 @@ window.SHOP={
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Romania",
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
+   "variants": [],
    "sub": "ssskcnd",
    "subs": [
-    "ssskcnd"
+    "ssskcnd",
+    "c1s1"
    ],
    "short": "Sugar 0 to 85% Brix, ±0.2% Brix, temp 0 to 80°C. 100 µL sample, 1.5 s reading, IP65.",
    "long": "Digital refractometer for measuring sugar content (sucrose) in % Brix. Reading in about 1.5 seconds from 100 µL of sample, with automatic temperature compensation between 10 and 40°C. Used for juice, syrup, honey, jam, soft drinks and dairy.\n\nSpecifications\n• Brix range: 0 to 85% Brix, resolution 0.1% Brix, accuracy ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, measurement time about 1.5 seconds\n• Sample cell: stainless steel ring and flint glass prism\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n• Warranty: 2 years\n\nIn the box\n• HI96801 refractometer\n• Battery\n• Instruction manual",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Romania",
    "images": [
     "images/hn-060-m17u52in.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-061",
    "name": "Hanna HI96800 Digital Refractometer (Refractive Index and Brix)",
+   "variants": [],
    "sub": "ssskcnd",
    "subs": [
-    "ssskcnd"
+    "ssskcnd",
+    "c1s1"
    ],
    "short": "Refractive index nD 1.3300 to 1.5080 (±0.0005), Brix 0 to 85% (±0.2). Includes oils, 100 µL sample.",
    "long": "Digital refractometer that reads refractive index (nD) and % Brix. Used for edible oils and fats, syrups, juices and other liquids where refractive index is needed. Reading in about 1.5 seconds from 100 µL of sample, with automatic temperature compensation between 10 and 40°C.\n\nSpecifications\n• Refractive index: nD 1.3300 to 1.5080, nD20 1.3330 to 1.5040, resolution 0.0001, accuracy ±0.0005\n• Brix: 0.0 to 85.0% Brix, resolution 0.1, accuracy ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, about 1.5 seconds\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n• Warranty: 2 years\n\nIn the box\n• HI96800 refractometer\n• Battery\n• Instruction manual",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Romania",
    "images": [
     "images/hn-061-lzmntzol.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-062",
    "name": "Hanna HI9829 Multiparameter Meter with GPS Option",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq"
+    "c1s1",
+    "s3nmkz5",
+    "sycngbl",
+    "c2s1",
+    "c2s2",
+    "c2s3"
    ],
    "short": "pH, ORP ±2000 mV, EC/TDS, DO 0 to 500%, turbidity, ISE (NH4, Cl, NO3), temp -5 to 55°C. IP67, 44,000 samples.",
    "long": "Rugged portable multiparameter meter for water quality surveys. One multisensor probe can measure pH, ORP, conductivity, TDS, dissolved oxygen, turbidity and ion selective electrodes for ammonium, chloride and nitrate, with an optional GPS to record the sampling position. Autonomous logging probe available.\n\nSpecifications\n• pH accuracy ±0.02 pH, 1 to 3 point calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• DO: 0.0 to 500.0% saturation, 0.00 to 50.00 ppm\n• EC accuracy: ±1% of reading or ±1 µS/cm\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• ISE: ammonium, chloride, nitrate with probe sensors\n• Memory: 44,000 samples; logging probe up to 140,000 readings\n• Protection: meter IP67, probe IP68\n• Power: 4 x C NiMH rechargeable, about 140 hours without GPS/turbidity\n• GPS (optional): 12 channel receiver\n• Probe cable: 4, 10 or 20 m\n\nIn the box\n• Meter and multiparameter probe\n• Carrying case\n• USB adapter and PC software (see kit option)",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Romania",
    "images": [
     "images/hn-062-0bugry4c.jpg",
     "images/hn-062-k1y1szkm.jpg",
@@ -5094,8 +5105,7 @@ window.SHOP={
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
     "images/hn-062-9gwtx626.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-001",
