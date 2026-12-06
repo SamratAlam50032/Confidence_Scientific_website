@@ -6816,7 +6816,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-097-ysgddiaf.jpg"
+    "images/c-097-s3hy2aec.jpg"
    ]
   },
   {
