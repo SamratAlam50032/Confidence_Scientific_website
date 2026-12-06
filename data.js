@@ -6671,7 +6671,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": []
+   "images": [
+    "images/c-089-h9ek3e60.jpg"
+   ]
   },
   {
    "code": "C-090",
@@ -6705,7 +6707,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": []
+   "images": [
+    "images/c-091-zp0rmfqa.jpg"
+   ]
   },
   {
    "code": "C-092",
@@ -6952,7 +6956,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-105-5li6xbm7.jpg"
+    "images/c-105-tqozz0ij.jpg"
    ]
   },
   {
