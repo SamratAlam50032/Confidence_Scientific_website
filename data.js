@@ -224,6 +224,26 @@ window.SHOP={
  ],
  "products": [
   {
+   "code": "CS-92660",
+   "name": "TDS Meter (China)",
+   "sub": "c2s2",
+   "subs": [
+    "c2s2",
+    "sjad3r2"
+   ],
+   "short": "Pen-type digital TDS meter.",
+   "long": "Pen-type digital TDS meter for checking total dissolved solids in drinking water and general water quality.\n\nSpecifications\n• Parameter: Total dissolved solids (TDS)\n• Type: pen-type digital TDS meter\n• Origin: China\n\nIn the box\n• TDS meter\n• Battery",
+   "price": 700,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-92660-d3nnh41a.jpg"
+   ],
+   "variants": []
+  },
+  {
    "code": "CS-22219",
    "name": "Pocket pH Meter Range 0-14",
    "sub": "c2s1",
@@ -321,26 +341,6 @@ window.SHOP={
     "images/hn-007-uh6nbrh6.jpg",
     "images/hn-007-to0trsv4.jpg",
     "images/hn-007-1ci8wujn.jpg"
-   ],
-   "variants": []
-  },
-  {
-   "code": "CS-92660",
-   "name": "TDS Meter (China)",
-   "sub": "c2s2",
-   "subs": [
-    "c2s2",
-    "sjad3r2"
-   ],
-   "short": "Pen-type digital TDS meter.",
-   "long": "Pen-type digital TDS meter for checking total dissolved solids in drinking water and general water quality.\n\nSpecifications\n• Parameter: Total dissolved solids (TDS)\n• Type: pen-type digital TDS meter\n• Origin: China\n\nIn the box\n• TDS meter\n• Battery",
-   "price": 700,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-92660-d3nnh41a.jpg"
    ],
    "variants": []
   },
