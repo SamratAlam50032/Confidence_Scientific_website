@@ -7092,6 +7092,7 @@ window.SHOP={
   {
    "code": "C-115",
    "name": "Lactose 98% 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -7102,8 +7103,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-115-epulei67.jpg"
+   ]
   },
   {
    "code": "C-116",
@@ -7124,6 +7126,7 @@ window.SHOP={
   {
    "code": "C-117",
    "name": "Lead Nitrate 99% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7134,8 +7137,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-117-pfifgjx6.jpg"
+   ]
   },
   {
    "code": "C-118",
