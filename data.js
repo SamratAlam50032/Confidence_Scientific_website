@@ -238,6 +238,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-25081-oja78ex6.jpg",
     "images/cs-25081-jtxk6gsr.jpg"
@@ -257,6 +258,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-70738-5hu45yug.jpg",
     "images/cs-70738-oblzl0g2.jpg"
@@ -302,6 +304,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-76494-eoxsk70f.jpg",
     "images/cs-76494-unscs8t2.jpg"
@@ -322,6 +325,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-25922-hcaifn5l.jpg"
    ],
@@ -342,6 +346,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-82861-o5omv226.jpg"
    ],
@@ -362,6 +367,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-56060-fu2dlptm.jpg",
     "images/cs-56060-e5q0zrey.jpg"
@@ -382,6 +388,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-60374-gr9fyd55.jpg"
    ],
@@ -400,6 +407,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-28177-fnfl8o3p.jpg",
     "images/cs-28177-clpeepgz.jpg"
@@ -455,6 +463,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-11676-1hn5i30f.jpg"
    ],
@@ -473,6 +482,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "SDC",
    "images": [
     "images/hn-041-zq0nul3t.jpg",
     "images/hn-041-6vgnoml6.jpg"
@@ -492,6 +502,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-009-xdtmuymu.jpg",
     "images/hn-009-pnd9jzz8.jpg",
@@ -512,6 +523,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-36866-wlxiz2zm.jpg"
    ],
@@ -530,6 +542,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Lutron",
    "images": [
     "images/cs-13716-96yi5y90.jpg",
     "images/cs-13716-flclzwmh.jpg"
@@ -549,6 +562,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Whatman",
    "images": [
     "images/cs-85614-u9aj0810.jpg",
     "images/cs-85614-e5ma2a4i.jpg"
@@ -568,6 +582,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-35313-dc8r0d8k.jpg"
    ],
@@ -588,6 +603,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-68295-uj0fwl7j.jpg",
     "images/cs-68295-y3dqamxg.jpg"
@@ -613,6 +629,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-4931-s4kfwf0z.jpg"
    ],
@@ -631,6 +648,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-90449-e3oz5x86.jpg"
    ],
@@ -675,6 +693,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "James Heal",
    "images": [
     "images/hn-037-d12aqafb.jpg"
    ],
@@ -693,6 +712,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "UNI-T",
    "images": [
     "images/cs-6696-aqjpjcq9.jpg",
     "images/cs-6696-3whbce5q.jpg"
@@ -712,6 +732,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-025-a8il6xzq.jpg",
     "images/hn-025-hlmitzez.jpg"
@@ -733,6 +754,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Zeal",
    "images": [
     "images/cs-4444-7pdpn2s8.jpg",
     "images/cs-4444-ltpr04l2.jpg"
@@ -752,6 +774,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-58974-ujrgd9pa.jpg",
     "images/cs-58974-k8s7q8b9.jpg"
@@ -797,6 +820,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-035-gdeov5zn.jpg"
    ],
@@ -815,6 +839,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Whatman",
    "images": [
     "images/cs-70455-1vuh9cyz.jpg",
     "images/cs-70455-lqqp0beb.jpg"
@@ -834,6 +859,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-003-ngdwcupt.jpg",
     "images/hn-003-p5505wo4.jpg"
@@ -853,6 +879,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-1041-trc0juhp.jpg"
    ],
@@ -872,6 +899,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-9414-mb39sjcd.jpg"
    ],
@@ -890,6 +918,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "James Heal",
    "images": [
     "images/hn-038-hrpa7bxo.jpg",
     "images/hn-038-mhhgndd4.jpg"
@@ -909,6 +938,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-025-e0qocnu3.jpg",
     "images/hn-025-xzte2p8w.jpg"
@@ -928,6 +958,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Testfabrics",
    "images": [
     "images/hn-042-zufjbnxn.jpg",
     "images/hn-042-ltq06pjy.jpg"
@@ -947,6 +978,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-20000-la8s7mdq.jpg"
    ],
@@ -965,6 +997,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-79988-1f864t7k.jpg"
    ],
@@ -983,6 +1016,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-028-tsj0n6n7.jpg",
     "images/hn-028-1zbx98ck.jpg"
@@ -1002,6 +1036,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-017-w7nzue45.jpg"
    ],
@@ -1020,6 +1055,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-022-3nq19v5v.jpg"
    ],
@@ -1038,6 +1074,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-71559-de3op6of.jpg"
    ],
@@ -1056,6 +1093,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-34420-ue5ellqn.jpg"
    ],
@@ -1105,6 +1143,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-62962-odw9u58w.jpg"
    ],
@@ -1123,6 +1162,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-44125-et476wqu.jpg"
    ],
@@ -1141,6 +1181,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-10844-bl96d6wk.jpg"
    ],
@@ -1185,6 +1226,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Whatman",
    "images": [
     "images/cs-22441-gd8i45el.jpg",
     "images/cs-22441-9yjs86s8.jpg"
@@ -1204,6 +1246,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-54388-rj7e3rad.jpg",
     "images/cs-54388-a55v3spb.jpg"
@@ -1249,6 +1292,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-012-cb2ofd6q.jpg",
     "images/hn-012-ouo0deqc.jpg"
@@ -1268,6 +1312,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-43125-hhzkcz8p.jpg",
     "images/cs-43125-694ex128.jpg"
@@ -1287,6 +1332,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-57042-1hnwnql4.jpg",
     "images/cs-57042-esm6rsnf.jpg"
@@ -1307,6 +1353,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "HBG",
    "images": [
     "images/cs-43519-yo0wav7r.jpg",
     "images/cs-43519-sf0w4wu0.jpg"
@@ -1372,6 +1419,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-79595-3rwfbr8u.jpg"
    ],
@@ -1391,6 +1439,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-004-et7qb3y1.jpg",
     "images/hn-004-nyk8d5cu.jpg",
@@ -1411,6 +1460,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-018-rjsvwheu.jpg"
    ],
@@ -1430,6 +1480,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-17391-gluqoocl.jpg"
    ],
@@ -1448,6 +1499,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-86351-1stoy6wu.jpg"
    ],
@@ -1466,6 +1518,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Lutron",
    "images": [
     "images/cs-46692-43aaetdj.jpg",
     "images/cs-46692-2nopvv52.jpg"
@@ -1485,6 +1538,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-32633-53gwm1qw.jpg",
     "images/cs-32633-fwr4pcwj.jpg"
@@ -1506,6 +1560,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-23956-pm0l9lbq.jpg",
     "images/cs-23956-dhkw6n7a.jpg"
@@ -1525,6 +1580,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-047-harajzj3.jpg"
    ],
@@ -1544,6 +1600,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-2322-zjqdmw7s.jpg"
    ],
@@ -1562,6 +1619,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-031-8zj1qg15.jpg",
     "images/hn-031-d9zw3hn5.jpg"
@@ -1582,6 +1640,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-6234-z7j8cacj.jpg",
     "images/cs-6234-w6i7fbp2.jpg"
@@ -1602,6 +1661,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-71903-pr9dzi95.jpg",
     "images/cs-71903-pa2i2jrd.jpg"
@@ -1621,6 +1681,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-35124-jb43ea0x.jpg"
    ],
@@ -1640,6 +1701,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-001-smw5zjdp.jpg",
     "images/hn-001-cc3j1l1d.jpg",
@@ -1662,6 +1724,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "AND",
    "images": [
     "images/cs-16846-i7rv7xte.jpg"
    ],
@@ -1680,6 +1743,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "SDC",
    "images": [
     "images/hn-039-ktqwgeoq.jpg",
     "images/hn-039-sfsy5gfk.jpg"
@@ -1699,6 +1763,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-41521-fzyryblk.jpg"
    ],
@@ -1717,6 +1782,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-74987-dgb3sj7p.jpg",
     "images/cs-74987-awfxvkvu.jpg"
@@ -1736,6 +1802,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-67362-a09t9hec.jpg"
    ],
@@ -1754,6 +1821,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-35862-6tb0y8d7.jpg",
     "images/cs-35862-uvrlh9vr.jpg"
@@ -1774,6 +1842,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Zeal",
    "images": [
     "images/cs-2814-dkn6wxp7.jpg"
    ],
@@ -1792,6 +1861,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-007-uh6nbrh6.jpg",
     "images/hn-007-to0trsv4.jpg",
@@ -1812,6 +1882,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-75957-cb6getzx.jpg",
     "images/cs-75957-mri49vfw.jpg"
@@ -1852,6 +1923,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-023-7idl6wpf.jpg"
    ],
@@ -1870,6 +1942,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-90128-ohwkmq55.jpg",
     "images/cs-90128-uvslyrk5.jpg",
@@ -1892,6 +1965,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-72421-frxiu730.jpg"
    ],
@@ -1911,6 +1985,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-30580-01vjw9rv.jpg",
     "images/cs-30580-8k65lbjc.jpg"
@@ -1930,6 +2005,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-024-lbvbbzmp.jpg",
     "images/hn-024-z0oze16t.jpg"
@@ -1949,6 +2025,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-033-zvwhqm8n.jpg",
     "images/hn-033-wcnafnzj.jpg"
@@ -1968,6 +2045,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-88029-uvqe0ixt.jpg"
    ],
@@ -1988,6 +2066,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-45641-jepkisxk.jpg",
     "images/cs-45641-1abm6uif.jpg"
@@ -2007,6 +2086,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-7891-um47kkv1.jpg"
    ],
@@ -2025,6 +2105,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-020-junwofzm.jpg"
    ],
@@ -2043,6 +2124,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-41170-46r8pv4a.jpg",
     "images/cs-41170-fajiawoy.jpg"
@@ -2063,6 +2145,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-79540-pn35fvyg.jpg"
    ],
@@ -2082,6 +2165,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-83124-dckn9mhh.jpg",
     "images/cs-83124-59e4boju.jpg"
@@ -2101,6 +2185,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-19421-f532mthd.jpg"
    ],
@@ -2119,6 +2204,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-25375-1u57eo46.jpg",
     "images/cs-25375-h2fb5pw9.jpg"
@@ -2159,6 +2245,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-034-qunfa8qv.jpg",
     "images/hn-034-vij23afu.jpg"
@@ -2178,6 +2265,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-42480-4a591srj.jpg",
     "images/cs-42480-j87crx30.jpg"
@@ -2199,6 +2287,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-79431-f1pus2gx.jpg",
     "images/cs-79431-axkip3on.jpg"
@@ -2219,6 +2308,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-006-nmvmz6tx.jpg",
     "images/hn-006-23r6a8ar.jpg"
@@ -2238,6 +2328,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Whatman",
    "images": [
     "images/cs-21503-7vlju29q.jpg",
     "images/cs-21503-71lwb3yj.jpg"
@@ -2257,6 +2348,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-032-cp784j5y.jpg",
     "images/hn-032-p6o2lkno.jpg"
@@ -2278,6 +2370,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-33969-p3cliatx.jpg",
     "images/cs-33969-hiztkd7b.jpg"
@@ -2297,6 +2390,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-1188-mz82aai5.jpg",
     "images/cs-1188-9ddfkbzw.jpg",
@@ -2317,6 +2411,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-026-o0reo0ua.jpg",
     "images/hn-026-zh2je2e4.jpg"
@@ -2337,6 +2432,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-005-kn9ctt0v.jpg",
     "images/hn-005-h7zam21k.jpg",
@@ -2359,6 +2455,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-28132-yrbgmbmi.jpg"
    ],
@@ -2379,6 +2476,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-045-s9669v04.jpg",
     "images/hn-045-2ci8rwgz.jpg"
@@ -2398,6 +2496,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-9032-dv5bnmnl.jpg"
    ],
@@ -2416,6 +2515,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-80614-cd8jzkpq.jpg"
    ],
@@ -2435,6 +2535,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-002-pjqkbq9g.jpg",
     "images/hn-002-whnvjzl2.jpg",
@@ -2457,6 +2558,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-75617-gqeee9c5.jpg"
    ],
@@ -2476,6 +2578,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Zeal",
    "images": [
     "images/cs-6148-vogvcof6.jpg"
    ],
@@ -2494,6 +2597,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-52137-ieb2hgtq.jpg",
     "images/cs-52137-j73vpiku.jpg"
@@ -2513,6 +2617,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Cowbell",
    "images": [
     "images/cs-53448-9a6qg4ei.jpg",
     "images/cs-53448-lncl75pu.jpg"
@@ -2532,6 +2637,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-21427-7ighluwn.jpg"
    ],
@@ -2553,6 +2659,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-85060-p1oqu7sk.jpg"
    ],
@@ -2571,6 +2678,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-14600-pz39rszv.jpg",
     "images/cs-14600-d0ku8ulb.jpg"
@@ -2590,6 +2698,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Zeal",
    "images": [
     "images/cs-5706-f9yzxz5d.jpg"
    ],
@@ -2608,6 +2717,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-39569-unzql8iv.jpg"
    ],
@@ -2626,6 +2736,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-030-pbceydaa.jpg",
     "images/hn-030-qtladen0.jpg"
@@ -2645,6 +2756,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-20610-78j72buo.jpg"
    ],
@@ -2664,6 +2776,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-92660-d3nnh41a.jpg"
    ],
@@ -2684,6 +2797,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-38725-x1r1y5gx.jpg"
    ],
@@ -2702,6 +2816,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-8226-65nxhp9e.jpg"
    ],
@@ -2720,6 +2835,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-013-o5gt0g9v.jpg",
     "images/hn-013-rt6hqhz6.jpg",
@@ -2740,6 +2856,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-98767-7os9i41l.jpg",
     "images/cs-98767-tcn401yu.jpg"
@@ -2790,6 +2907,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-2250-1m36nwq5.jpg"
    ],
@@ -2808,6 +2926,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-36231-tq535dj8.jpg"
    ],
@@ -2826,6 +2945,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-42680-hqpixyn6.jpg"
    ],
@@ -2850,6 +2970,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Sartorius",
    "images": [
     "images/cs-60928-vr5mmiz7.jpg"
    ],
@@ -2868,6 +2989,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-9042-fbz55nt1.jpg"
    ],
@@ -2886,6 +3008,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-52717-j0emn4rh.jpg",
     "images/cs-52717-c6pfd6hw.jpg"
@@ -2906,6 +3029,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-7166-kjta7hse.jpg",
     "images/cs-7166-gghukg2e.jpg"
@@ -2925,6 +3049,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-82358-tq9mrpmf.jpg"
    ],
@@ -2943,6 +3068,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-048-be0tr136.jpg"
    ],
@@ -2963,6 +3089,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/hn-044-tgwcesb9.jpg",
     "images/hn-044-p71jltjw.jpg"
@@ -2982,6 +3109,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-2606-45fkn0dm.jpg",
     "images/cs-2606-nmzk226b.jpg",
@@ -3002,6 +3130,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-71088-oyuyux8i.jpg"
    ],
@@ -3020,6 +3149,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-80513-sjdrcphm.jpg",
     "images/cs-80513-ws3f5r1u.jpg"
@@ -3039,6 +3169,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-35064-4cwfn3c8.jpg",
     "images/cs-35064-ymrzs5bl.jpg"
@@ -3059,6 +3190,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-62775-ewol99hb.jpg"
    ],
@@ -3077,6 +3209,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-9975-bljfbmdj.jpg"
    ],
@@ -3095,6 +3228,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-37792-7msybusz.jpg",
     "images/cs-37792-qwchyw7i.jpg"
@@ -3114,6 +3248,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-2951-6vmgucvf.jpg"
    ],
@@ -3132,6 +3267,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-89376-bbzil8hw.jpg"
    ],
@@ -3150,6 +3286,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-026-lmf1jqhw.jpg",
     "images/hn-026-0l93ds2x.jpg"
@@ -3169,6 +3306,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-16801-5fq4w7tt.jpg"
    ],
@@ -3187,6 +3325,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Parafilm",
    "images": [
     "images/cs-10318-fs7mkpnz.jpg",
     "images/cs-10318-5qvuprmi.jpg"
@@ -3207,6 +3346,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Smart Sensor",
    "images": [
     "images/cs-8367-7dw9458v.jpg",
     "images/cs-8367-1kjkj73s.jpg",
@@ -3227,6 +3367,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-23086-x3a8so0s.jpg"
    ],
@@ -3245,6 +3386,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "TES",
    "images": [
     "images/cs-5120-n19969mx.jpg",
     "images/cs-5120-p6jf8b68.jpg"
@@ -3264,6 +3406,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-011-460qj8v7.jpg",
     "images/hn-011-z89w9a79.jpg",
@@ -3284,6 +3427,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "James Heal",
    "images": [
     "images/hn-036-5m1oz7u5.jpg"
    ],
@@ -3303,6 +3447,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-043-0451xqye.jpg"
    ],
@@ -3321,6 +3466,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-82219-lbks0rf4.jpg"
    ],
@@ -3339,6 +3485,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-4658-sdsotiz6.jpg"
    ],
@@ -3358,6 +3505,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-9233-gic0oeas.jpg",
     "images/cs-9233-oadvafkt.jpg"
@@ -3379,6 +3527,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-53106-c450wz5k.jpg",
     "images/cs-53106-hd17e0v3.jpg"
@@ -3400,6 +3549,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-48315-1bk18j12.jpg",
     "images/cs-48315-vy0afkx6.jpg"
@@ -3419,6 +3569,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-45049-394ntcre.jpg",
     "images/cs-45049-wnxmubb4.jpg"
@@ -3464,6 +3615,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-021-1xg6xtmp.jpg"
    ],
@@ -3482,6 +3634,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-010-fc49238x.jpg",
     "images/hn-010-rrv1m4pw.jpg",
@@ -3503,6 +3656,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
+   "brand": "Merck",
    "images": [
     "images/cs-2681-1gscbh9q.jpg"
    ],
@@ -3521,6 +3675,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-024-hu0k3l26.jpg",
     "images/hn-024-4yeolmk8.jpg"
@@ -3540,6 +3695,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-9385-4ren8haj.jpg",
     "images/cs-9385-6jtoqinn.jpg",
@@ -3561,6 +3717,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-95549-2nethub3.jpg"
    ],
@@ -3579,6 +3736,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-027-z8isz3or.jpg",
     "images/hn-027-c02bw55o.jpg"
@@ -3598,6 +3756,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
@@ -3617,6 +3776,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-13805-5icq6y4h.jpg",
     "images/cs-13805-tqr4azue.jpg"
@@ -3657,6 +3817,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-20398-tggtby2p.jpg"
    ],
@@ -3675,6 +3836,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Lutron",
    "images": [
     "images/cs-7508-t5jdv68d.jpg",
     "images/cs-7508-2knrl7tl.jpg"
@@ -3694,6 +3856,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-29067-zoy9fy9p.jpg",
     "images/cs-29067-rq2ve05x.jpg"
@@ -3713,6 +3876,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "AND",
    "images": [
     "images/cs-92899-tjn3ieu6.jpg",
     "images/cs-92899-y7f1sgg5.jpg"
@@ -3734,6 +3898,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-96654-1pxpu5ut.jpg",
     "images/cs-96654-8elbp7ra.jpg"
@@ -3753,6 +3918,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-029-rrw47a0d.jpg",
     "images/hn-029-qciw4blo.jpg"
@@ -3772,6 +3938,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-046-wuycdxuc.jpg"
    ],
@@ -3790,6 +3957,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/hn-019-hm5bfj39.jpg"
    ],
@@ -3808,6 +3976,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Pyrex",
    "images": [
     "images/cs-91727-0qogrszh.jpg"
    ],
@@ -3862,6 +4031,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "James Heal",
    "images": [
     "images/hn-040-8pngjhrj.jpg",
     "images/hn-040-5ukjnj66.jpg"
@@ -3881,6 +4051,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-95148-x2vxm04c.jpg",
     "images/cs-95148-q75pv2dg.jpg",
@@ -3901,6 +4072,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/cs-83413-sw6p6fdm.jpg"
    ],
@@ -3909,7 +4081,6 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -3922,18 +4093,19 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Japan",
+   "brand": "Takemura",
    "images": [
     "images/cs-11611-79k4u9ul.jpg",
     "images/cs-11611-frqnwwub.jpg",
     "images/cs-11611-3143b8h4.jpg",
     "images/cs-11611-zcbclbgo.jpg",
     "images/cs-11611-p79tvdn9.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71614",
    "name": "Soil pH Meter Takemura DM-13",
-   "variants": [],
    "sub": "c1s4",
    "subs": [
     "c1s4",
@@ -3945,12 +4117,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Japan",
+   "brand": "Takemura",
    "images": [
     "images/cs-71614-mglepgwz.jpg",
     "images/cs-71614-ib5wpfm5.jpg",
     "images/cs-71614-fas6ii97.jpg",
     "images/cs-71614-i41jnjoj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-24750",
@@ -3966,6 +4140,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Pyrex",
    "images": [
     "images/cs-24750-1qtcwnhl.jpg",
     "images/cs-24750-lfbaykvd.jpg",
@@ -3986,6 +4161,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-61547-t73i1oq3.jpg",
     "images/cs-61547-g87fjrdw.jpg",
@@ -4007,6 +4183,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-28485-a1esiud5.jpg",
     "images/cs-28485-yoywasqf.jpg",
@@ -4027,6 +4204,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-99734-6if6d1rn.jpg",
     "images/cs-99734-9mjzyyxp.jpg",
@@ -4047,6 +4225,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Pyrex",
    "images": [
     "images/cs-15677-vlc0x3ja.jpg",
     "images/cs-15677-1of3r5fb.jpg"
@@ -4066,6 +4245,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-28201-tiflc7ck.jpg",
     "images/cs-28201-ye3xxh6b.jpg",
@@ -4087,6 +4267,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "South Korea",
+   "brand": "",
    "images": [
     "images/cs-24756-dlfl8l30.jpg",
     "images/cs-24756-nnb0imts.jpg",
@@ -4108,6 +4289,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Pyrex",
    "images": [
     "images/cs-80228-rhdszr7g.jpg",
     "images/cs-80228-ftizrskl.jpg",
@@ -4129,6 +4311,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-40419-h8tpfv9x.jpg",
     "images/cs-40419-90xzowgc.jpg",
@@ -4149,6 +4332,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Anam",
    "images": [
     "images/cs-28319-9di2t0iw.jpg",
     "images/cs-28319-gu9kk21e.jpg",
@@ -4170,6 +4354,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Poland",
+   "brand": "Draminski",
    "images": [
     "images/cs-29344-kn6hk5qo.jpg",
     "images/cs-29344-6tna97jp.jpg",
@@ -4192,6 +4377,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-14345-ahcm9cav.jpg",
     "images/cs-14345-vxft2dht.jpg",
@@ -4212,6 +4398,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "Diamond",
    "images": [
     "images/cs-96889-14v8qgxa.jpg",
     "images/cs-96889-q1lb2iir.jpg"
@@ -4231,6 +4418,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "Diamond",
    "images": [
     "images/cs-17954-b2p6pjrq.jpg",
     "images/cs-17954-fw9lxlb1.jpg"
@@ -4250,6 +4438,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Polylab",
    "images": [
     "images/cs-27922-chevdr32.jpg",
     "images/cs-27922-ouw44zy7.jpg",
@@ -4302,6 +4491,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Polylab",
    "images": [
     "images/cs-40336-450vrt4i.jpg",
     "images/cs-40336-blbgoue4.jpg"
@@ -4337,6 +4527,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Polylab",
    "images": [
     "images/cs-80287-npdgoymo.jpg",
     "images/cs-80287-w3kypvph.jpg",
@@ -4358,6 +4549,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "",
    "images": [
     "images/cs-68749-kekns48v.jpg"
    ],
@@ -4376,6 +4568,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/cs-79025-794s8goq.jpg",
     "images/cs-79025-983t2f2m.jpg",
@@ -4397,6 +4590,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/cs-64136-zo1k2avz.jpg",
     "images/cs-64136-1dn2b7np.jpg",
@@ -4418,6 +4612,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "",
    "images": [
     "images/cs-36894-vroe1i4k.jpg"
    ],
@@ -4458,6 +4653,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-22219-c2cex2td.jpg",
     "images/cs-22219-fnzsx49b.jpg"
@@ -4477,6 +4673,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "United Kingdom",
+   "brand": "James Heal",
    "images": [
     "images/cs-25505-r3qvy5fe.jpg",
     "images/cs-25505-5vob96un.jpg",
@@ -4497,6 +4694,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "United Kingdom",
+   "brand": "James Heal",
    "images": [
     "images/cs-12672-d74o6ae7.jpg",
     "images/cs-12672-p7xx0cfo.jpg"
@@ -4516,6 +4714,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "",
    "images": [
     "images/cs-62873-rq1pjkp6.jpg"
    ],
@@ -4534,6 +4733,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "",
    "images": [
     "images/cs-54818-fzqbdmov.jpg"
    ],
@@ -4552,6 +4752,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "China",
+   "brand": "",
    "images": [
     "images/cs-36049-8xa4kogl.jpg",
     "images/cs-36049-c5d2upqo.jpg",
@@ -4572,6 +4773,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Cowbell",
    "images": [
     "images/cs-99735-xogepo2n.jpg"
    ],
@@ -4590,6 +4792,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
@@ -4610,6 +4813,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/hn-050-154yg01a.jpg",
     "images/hn-050-ka0es1fr.jpg",
@@ -4632,6 +4836,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/hn-051-any6i85z.jpg",
     "images/hn-051-zxdej6yt.jpg",
@@ -4654,6 +4859,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-052-1i5hxf60.jpg",
     "images/hn-052-2p2fwk7s.jpg",
@@ -4678,6 +4884,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-053-me9t36a0.jpg",
     "images/hn-053-s6bexamv.jpg",
@@ -4700,6 +4907,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
@@ -4720,6 +4928,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-055-xqn4mgyu.jpg",
     "images/hn-055-8eptkicl.jpg",
@@ -4741,6 +4950,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-056-j3xrqfy6.jpg",
     "images/hn-056-y1g849l6.jpg",
@@ -4763,6 +4973,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
+   "brand": "EZDO",
    "images": [
     "images/wt-001-cnd3duox.jpg",
     "images/wt-001-69jhtt2m.jpg",
@@ -4784,6 +4995,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
+   "brand": "EZDO",
    "images": [
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
@@ -4804,6 +5016,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
+   "brand": "EZDO",
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
@@ -4823,6 +5036,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
+   "brand": "EZDO",
    "images": [
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
@@ -4843,6 +5057,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
+   "brand": "EZDO",
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
@@ -4862,6 +5077,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Japan",
+   "brand": "Kett",
    "images": [
     "images/cs-99736-w1ujxt6z.jpg"
    ],
@@ -4880,6 +5096,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Japan",
+   "brand": "Kett",
    "images": [
     "images/cs-99737-qxk8nddp.jpg"
    ],
@@ -4898,6 +5115,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-99738-lbgaj69a.jpg"
    ],
@@ -4916,6 +5134,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "",
    "images": [
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
@@ -4937,6 +5156,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "",
    "images": [
     "images/cs-99740-ce1jxqhs.jpg",
     "images/cs-99740-4bko5s5n.jpg"
@@ -4977,6 +5197,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
@@ -4998,6 +5219,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
+   "brand": "Hanna",
    "images": [
     "images/hn-058-xxs2v9w4.jpg",
     "images/hn-058-v8h84bps.jpg",
@@ -5019,6 +5241,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
@@ -5038,6 +5261,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-060-m17u52in.jpg"
    ],
@@ -5056,6 +5280,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-061-lzmntzol.jpg"
    ],
@@ -5074,6 +5299,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-062-0bugry4c.jpg",
     "images/hn-062-k1y1szkm.jpg",
@@ -5097,6 +5323,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-001-a5t8hxnw.jpg"
    ],
@@ -5126,6 +5353,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Loba",
    "images": [
     "images/c-002-lbon8z1f.jpg"
    ],
@@ -5145,6 +5373,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-003-ukk0i0jf.jpg"
    ],
@@ -5163,6 +5392,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Loba",
    "images": [
     "images/c-004-w27821zq.jpg"
    ],
@@ -5181,6 +5411,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Loba",
    "images": [
     "images/c-005-vt4gy3gx.jpg"
    ],
@@ -5199,6 +5430,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-006-mis4k503.jpg"
    ],
@@ -5217,6 +5449,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "LabScan",
    "images": [
     "images/c-007-ycv1c6gj.jpg"
    ],
@@ -5235,6 +5468,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Loba",
    "images": [
     "images/c-008-zg7ca7uq.jpg"
    ],
@@ -5253,6 +5487,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Qualikems",
    "images": [
     "images/c-009-m1kxj968.jpg"
    ],
@@ -5271,6 +5506,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-010-yyt72agg.jpg"
    ],
@@ -5289,6 +5525,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-011-lx5bfbyf.jpg"
    ],
@@ -5307,6 +5544,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Loba",
    "images": [
     "images/c-012-l6w3te00.jpg"
    ],
@@ -5325,6 +5563,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "SRL",
    "images": [
     "images/c-013-h00f6ffy.jpg"
    ],
@@ -5343,6 +5582,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "SRL",
    "images": [
     "images/c-014-7gpoogr8.jpg"
    ],
@@ -5361,6 +5601,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
    ],
@@ -5379,6 +5620,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-016-xwzgjjm3.jpg"
    ],
@@ -5397,6 +5639,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-017-0ugrtkvj.jpg"
    ],
@@ -5415,6 +5658,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-018-hu0gcm72.jpg"
    ],
@@ -5433,6 +5677,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-019-1n7ptnxl.jpg"
    ],
@@ -5451,6 +5696,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-020-e3oiep77.jpg"
    ],
@@ -5469,6 +5715,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-021-4cjwzqn4.jpg"
    ],
@@ -5487,6 +5734,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Loba",
    "images": [
     "images/c-022-ojum0s72.jpg"
    ],
@@ -5505,6 +5753,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-023-n845lu45.jpg"
    ],
@@ -5523,6 +5772,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-024-3frkhviq.jpg"
    ],
@@ -5541,6 +5791,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-025-2mzijx42.jpg"
    ],
@@ -5559,6 +5810,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-026-2kbn4yim.jpg"
    ],
@@ -5577,6 +5829,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-027-cvcnrzv0.jpg"
    ],
@@ -5595,6 +5848,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-028-gfpe514z.jpg"
    ],
@@ -5613,6 +5867,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-029-puj2qcls.jpg"
    ],
@@ -5631,6 +5886,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-030-a3miob8p.jpg"
    ],
@@ -5649,6 +5905,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-031-dfhgu9qd.jpg"
    ],
@@ -5667,6 +5924,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-032-u3gcp7rp.jpg"
    ],
@@ -5685,6 +5943,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-033-64lml60g.jpg"
    ],
@@ -5703,6 +5962,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-034-y9lyh4et.jpg"
    ],
@@ -5721,6 +5981,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-035-0kx9o2ij.jpg"
    ],
@@ -5739,6 +6000,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-036-m4yn20m4.jpg"
    ],
@@ -5757,6 +6019,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-037-2cd0oxxo.jpg"
    ],
@@ -5775,6 +6038,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-038-is0pzz5b.jpg"
    ],
@@ -5793,6 +6057,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-039-oel16wgz.jpg"
    ],
@@ -5811,6 +6076,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-040-8usb5v67.jpg"
    ],
@@ -5829,6 +6095,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-041-hk9z4trb.jpg"
    ],
@@ -5847,6 +6114,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-042-ejgcps2z.jpg"
    ],
@@ -5865,6 +6133,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-043-yjc58qtu.jpg"
    ],
@@ -5883,6 +6152,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-044-2fi3epeq.jpg"
    ],
@@ -5901,6 +6171,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-045-onay1nhi.jpg"
    ],
@@ -5909,7 +6180,6 @@ window.SHOP={
   {
    "code": "C-046",
    "name": "Aluminium Oxide 500g Neutral (Alumina) SRL",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5920,9 +6190,11 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "SRL",
    "images": [
     "images/c-046-cf1keovm.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-047",
@@ -5937,6 +6209,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-047-c8nyd35n.jpg"
    ],
@@ -5955,6 +6228,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-048-3d4u51k1.jpg"
    ],
@@ -5973,6 +6247,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
+   "brand": "SRL",
    "images": [
     "images/c-049-w3d7l072.jpg"
    ],
@@ -5991,6 +6266,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-050-6071eyt2.jpg"
    ],
@@ -6009,6 +6285,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-051-dautpx83.jpg"
    ],
@@ -6028,6 +6305,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Thailand",
+   "brand": "LabScan",
    "images": [
     "images/c-052-90wpyvf0.jpg"
    ],
@@ -6036,7 +6314,6 @@ window.SHOP={
   {
    "code": "C-053",
    "name": "Thymolphthalein Indicator 25g Research Lab, India",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6047,9 +6324,11 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-053-1gsg9qfm.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-054",
@@ -6064,6 +6343,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Loba",
    "images": [
     "images/c-054-l8i0lt42.jpg"
    ],
@@ -6082,6 +6362,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Pallav",
    "images": [
     "images/c-055-obmq5rao.jpg"
    ],
@@ -6100,6 +6381,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Spain",
+   "brand": "Scharlau",
    "images": [
     "images/c-056-2ienspga.jpg"
    ],
@@ -6118,6 +6400,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-057-tjl9hntn.jpg"
    ],
@@ -6136,6 +6419,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-058-r3ezfvyv.jpg"
    ],
@@ -6154,6 +6438,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-059-jluq7m3m.jpg"
    ],
@@ -6172,6 +6457,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-061-y8m8wki0.jpg"
    ],
@@ -6190,6 +6476,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-062-03w67irr.jpg"
    ],
@@ -6208,6 +6495,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-063-41n05a9a.jpg"
    ],
@@ -6226,6 +6514,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-064-kj7vka4y.jpg"
    ],
@@ -6244,6 +6533,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-065-nr2jqmf2.jpg"
    ],
@@ -6262,6 +6552,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-066-n22e6kvy.jpg"
    ],
@@ -6270,7 +6561,6 @@ window.SHOP={
   {
    "code": "C-067",
    "name": "Ammonia Solution 25% 2.5L Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6281,9 +6571,11 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-067-ea6xdt3g.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-068",
@@ -6298,6 +6590,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-068-gz9q5brc.jpg"
    ],
@@ -6316,6 +6609,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-069-rv50p1lb.jpg"
    ],
@@ -6334,6 +6628,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-070-rn0f8p2f.jpg"
    ],
@@ -6352,6 +6647,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-071-51o3vey7.jpg"
    ],
@@ -6370,6 +6666,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-072-ohwz6qmv.jpg"
    ],
@@ -6388,6 +6685,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-073-4d5az6an.jpg"
    ],
@@ -6406,6 +6704,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-074-4imbrash.jpg"
    ],
@@ -6424,6 +6723,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-075-aay5wb85.jpg"
    ],
@@ -6442,6 +6742,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-076-9erd1t98.jpg"
    ],
@@ -6460,6 +6761,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-077-r69x59t1.jpg"
    ],
@@ -6478,6 +6780,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-078-oeq98uhl.jpg"
    ],
@@ -6496,6 +6799,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-079-n2nt88ir.jpg"
    ],
@@ -6514,6 +6818,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-080-rdrt4x9e.jpg"
    ],
@@ -6532,6 +6837,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-081-yllsr758.jpg"
    ],
@@ -6550,6 +6856,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "",
    "images": [
     "images/c-082-abh2ayjd.jpg"
    ],
@@ -6568,6 +6875,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-083-h8sjv5x4.jpg"
    ],
@@ -6586,6 +6894,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-084-eqwsczub.jpg"
    ],
@@ -6604,6 +6913,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-085-se3mk45m.jpg"
    ],
@@ -6622,6 +6932,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-086-dsnwd189.jpg"
    ],
@@ -6640,6 +6951,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-087-64s0q2pa.jpg"
    ],
@@ -6658,6 +6970,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-088-14ns2950.jpg"
    ],
@@ -6676,6 +6989,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-089-h9ek3e60.jpg"
    ],
@@ -6694,6 +7008,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-090-nf3xh654.jpg"
    ],
@@ -6712,6 +7027,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-091-zp0rmfqa.jpg"
    ],
@@ -6730,6 +7046,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-092-7p1os7ow.jpg"
    ],
@@ -6748,6 +7065,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-093-p1rdr743.jpg"
    ],
@@ -6766,6 +7084,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-094-0g4ok8lv.jpg"
    ],
@@ -6784,6 +7103,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-095-4c9una1h.jpg"
    ],
@@ -6802,6 +7122,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-096-k0hg9fis.jpg"
    ],
@@ -6820,6 +7141,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-097-s3hy2aec.jpg"
    ],
@@ -6828,7 +7150,6 @@ window.SHOP={
   {
    "code": "C-098",
    "name": "Cetramide 99% 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6839,14 +7160,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-098-8cn8rpk6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-099",
    "name": "Chitosan 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6857,9 +7179,11 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-099-4snmfr6v.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-100",
@@ -6874,6 +7198,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-100-tr36gbjj.jpg"
    ],
@@ -6892,6 +7217,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-101-cwl9ce6b.jpg"
    ],
@@ -6910,6 +7236,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-102-jvx6mcxs.jpg"
    ],
@@ -6928,6 +7255,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-103-z265ngx5.jpg"
    ],
@@ -6946,6 +7274,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-104-augnmqq1.jpg"
    ],
@@ -6964,6 +7293,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-105-tqozz0ij.jpg"
    ],
@@ -6982,6 +7312,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-106-tyavqagl.jpg"
    ],
@@ -7000,6 +7331,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-107-puaum8vt.jpg"
    ],
@@ -7018,6 +7350,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-108-ie0n1mr2.jpg"
    ],
@@ -7036,6 +7369,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-109-57u2euut.jpg"
    ],
@@ -7044,7 +7378,6 @@ window.SHOP={
   {
    "code": "C-110",
    "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7055,14 +7388,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-110-6bcyv96l.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-111",
    "name": "Diphenyl Carbazide 98.5% 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7073,14 +7407,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-111-9ni111lu.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-112",
    "name": "Eosin Yellow 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7091,14 +7426,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-112-0wujj1d2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-113",
    "name": "Ethylene Glycol 2.5 Lit Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7109,14 +7445,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-113-o9idjbcx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-114",
    "name": "Ferrous Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7127,14 +7464,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-114-51pd1cpy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-115",
    "name": "Lactose 98% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7145,14 +7483,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-115-epulei67.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-116",
    "name": "Lead Acetate 99.5% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7163,14 +7502,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-116-ism12rgq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-117",
    "name": "Lead Nitrate 99% 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7181,14 +7521,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-117-pfifgjx6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-118",
    "name": "Leishman Stain 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7199,14 +7540,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-118-xcdv4pv2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-119",
    "name": "Magnesium Sulphate 99% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7217,14 +7559,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-119-ny1emb7q.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-120",
    "name": "Magnesium Acetate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7235,14 +7578,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-120-rr69xi0v.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-121",
    "name": "Magnesium Carbonate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7253,14 +7597,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-121-rdxqcp46.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-122",
    "name": "Magnesium Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7271,14 +7616,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-122-lb84mobo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-123",
    "name": "Magnesium Hydroxide 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7289,14 +7635,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-123-2m3zbn4i.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-124",
    "name": "Magnesium Nitrate 98% Hexahydrate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7307,14 +7654,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-124-deu7d4wy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-125",
    "name": "Magnesium Oxide 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7325,14 +7673,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-125-r0erq4zp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-126",
    "name": "Manganese Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7343,14 +7692,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-126-jj8xk9sj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7361,14 +7711,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-127-4we6h37m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-128",
    "name": "Methyl Orange 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7379,14 +7730,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-128-sk6sn8ef.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-129",
    "name": "Methyl Red 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7397,14 +7749,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-129-3ygrt6pz.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-130",
    "name": "Methylene Blue 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7415,14 +7768,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-130-h98dd5r0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-131",
    "name": "Potassium Bromate 99.8% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7433,14 +7787,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-131-73qxb1oc.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-132",
    "name": "Potassium Chromate 99.5% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7451,14 +7806,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-132-436ea8s7.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-133",
    "name": "Potassium Hydroxide 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7469,14 +7825,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-133-4amwv7a4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-134",
    "name": "Potassium Persulfate 98% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7487,14 +7844,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-134-e8gv05sr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-135",
    "name": "Potassium Pyroantimonate 99% 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7505,14 +7863,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-135-o0jg845e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-136",
    "name": "Safranine 85% 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7523,14 +7882,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-136-lffnxuln.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-137",
    "name": "Salicylic Acid 99% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7541,14 +7901,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-137-7tqehssj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-138",
    "name": "Silica Gel Blue 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7559,14 +7920,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-138-ebgzfgph.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-139",
    "name": "Sodium Alginate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7577,14 +7939,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-139-peo26lhj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-140",
    "name": "Sodium Azide 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7595,14 +7958,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-140-32uycqk8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-141",
    "name": "Sodium Benzoate 99.5% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7613,14 +7977,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-141-1csvfopp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-142",
    "name": "Sodium Carbonate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7631,14 +7996,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-142-tynvck1w.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-143",
    "name": "Sodium dihydrogen Phosphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7649,14 +8015,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-143-8nqwmkix.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-144",
    "name": "Sodium Metabisulfite 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7667,14 +8034,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-144-3g75dtq0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-145",
    "name": "Sodium Lauryl Sulphate Extra Pure 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7685,14 +8053,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-145-fmojpm65.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-146",
    "name": "Sodium Metasilicate Powder 98% 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7703,14 +8072,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-146-z50v5lam.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-147",
    "name": "Sodium Molybdate 99% 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7721,14 +8091,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-147-a6236nmv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-148",
    "name": "Sodium Nitroprusside 98% 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7739,14 +8110,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-148-owl7ws2b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-149",
    "name": "Sodium Oxalate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7757,14 +8129,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-149-zo40eqs6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-150",
    "name": "Sodium Perborate 97% 1kg Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7775,14 +8148,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-150-4kvttp1w.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-151",
    "name": "Sodium Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7793,9 +8167,11 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
+   "brand": "Research Lab",
    "images": [
     "images/c-151-57hit5l4.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
