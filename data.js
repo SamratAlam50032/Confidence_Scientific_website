@@ -5920,9 +5920,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "images": [
-    "images/c-046-0lcz2jol.jpg"
-   ]
+   "images": []
   },
   {
    "code": "C-047",
@@ -6724,6 +6722,7 @@ window.SHOP={
   {
    "code": "C-093",
    "name": "Calcium Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6734,12 +6733,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-093-p1rdr743.jpg"
+   ]
   },
   {
    "code": "C-094",
    "name": "Calcium Hydroxide 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6750,12 +6751,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-094-0g4ok8lv.jpg"
+   ]
   },
   {
    "code": "C-095",
    "name": "Calcium Nitrate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6766,12 +6769,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-095-4c9una1h.jpg"
+   ]
   },
   {
    "code": "C-096",
    "name": "Calcium Oxide 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6782,12 +6787,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-096-k0hg9fis.jpg"
+   ]
   },
   {
    "code": "C-097",
    "name": "Calcium Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6798,8 +6805,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-097-ysgddiaf.jpg"
+   ]
   },
   {
    "code": "C-098",
@@ -6836,6 +6844,7 @@ window.SHOP={
   {
    "code": "C-100",
    "name": "Chromium Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6846,12 +6855,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-100-tr36gbjj.jpg"
+   ]
   },
   {
    "code": "C-101",
    "name": "Citric Acid 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6862,12 +6873,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-101-cwl9ce6b.jpg"
+   ]
   },
   {
    "code": "C-102",
    "name": "Cobalt(II) Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6878,12 +6891,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-102-jvx6mcxs.jpg"
+   ]
   },
   {
    "code": "C-103",
    "name": "Cupric Acetate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6894,8 +6909,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-103-z265ngx5.jpg"
+   ]
   },
   {
    "code": "C-104",
@@ -7464,6 +7480,7 @@ window.SHOP={
   {
    "code": "C-139",
    "name": "Sodium Alginate 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -7474,8 +7491,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-139-peo26lhj.jpg"
+   ]
   },
   {
    "code": "C-140",
@@ -7512,6 +7530,7 @@ window.SHOP={
   {
    "code": "C-142",
    "name": "Sodium Carbonate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7522,8 +7541,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-142-tynvck1w.jpg"
+   ]
   },
   {
    "code": "C-143",
