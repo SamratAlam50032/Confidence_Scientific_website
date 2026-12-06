@@ -7572,6 +7572,7 @@ window.SHOP={
   {
    "code": "C-143",
    "name": "Sodium dihydrogen Phosphate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7582,8 +7583,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-143-8nqwmkix.jpg"
+   ]
   },
   {
    "code": "C-144",
@@ -7606,6 +7608,7 @@ window.SHOP={
   {
    "code": "C-145",
    "name": "Sodium Lauryl Sulphate Extra Pure 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -7616,8 +7619,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-145-fmojpm65.jpg"
+   ]
   },
   {
    "code": "C-146",
@@ -7650,7 +7654,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-147-a6236nmv.jpg"
+   ],
    "variants": []
   },
   {
