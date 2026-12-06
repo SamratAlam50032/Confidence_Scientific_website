@@ -6723,13 +6723,13 @@ window.SHOP={
    "code": "C-093",
    "name": "Calcium Chloride 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CaCl2 (anhydrous; also dihydrate CaCl2·2H2O), CAS 10043-52-4 (anhydrous), 10035-04-8 (dihydrate), M.W. 110.98 (anhydrous), 147.01 (dihydrate). Desiccant, de-icing, drying tubes, coagulation, food additive and a calcium source in biology.",
    "long": "Desiccant, de-icing, drying tubes, coagulation, food additive and a calcium source in biology.\n\nSafety note\nIrritant. Hygroscopic, keep tightly closed.\n\nSpecifications\n• Chemical formula: CaCl2 (anhydrous; also dihydrate CaCl2·2H2O)\n• CAS number: 10043-52-4 (anhydrous), 10035-04-8 (dihydrate)\n• Molecular weight: 110.98 (anhydrous), 147.01 (dihydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6741,13 +6741,13 @@ window.SHOP={
    "code": "C-094",
    "name": "Calcium Hydroxide 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Ca(OH)2 (slaked lime), CAS 1305-62-0, M.W. 74.09. Limewater (CO2 test), pH adjustment, water softening, mortar, tanning and agriculture.",
    "long": "Limewater (CO2 test), pH adjustment, water softening, mortar, tanning and agriculture.\n\nSafety note\nIrritant. Avoid dust.\n\nSpecifications\n• Chemical formula: Ca(OH)2 (slaked lime)\n• CAS number: 1305-62-0\n• Molecular weight: 74.09\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6759,13 +6759,13 @@ window.SHOP={
    "code": "C-095",
    "name": "Calcium Nitrate 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Ca(NO3)2 (commonly supplied as tetrahydrate Ca(NO3)2·4H2O), CAS 10124-37-5 (anhydrous), 13477-34-4 (tetrahydrate), M.W. 164.09 (anhydrous), 236.15 (tetrahydrate). Fertiliser and nutrient solutions, concrete additive, reagent and in chemical synthesis.",
    "long": "Fertiliser and nutrient solutions, concrete additive, reagent and in chemical synthesis.\n\nSafety note\nOxidiser.\n\nSpecifications\n• Chemical formula: Ca(NO3)2 (commonly supplied as tetrahydrate Ca(NO3)2·4H2O)\n• CAS number: 10124-37-5 (anhydrous), 13477-34-4 (tetrahydrate)\n• Molecular weight: 164.09 (anhydrous), 236.15 (tetrahydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6777,13 +6777,13 @@ window.SHOP={
    "code": "C-096",
    "name": "Calcium Oxide 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CaO (quicklime), CAS 1305-78-8, M.W. 56.08. Drying agent, flux, soda-lime and lime production, cement, used to dry alcohol.",
    "long": "Drying agent, flux, soda-lime and lime production, cement, used to dry alcohol.\n\nSafety note\nCorrosive. Reacts violently with water, generating heat.\n\nSpecifications\n• Chemical formula: CaO (quicklime)\n• CAS number: 1305-78-8\n• Molecular weight: 56.08\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6795,13 +6795,13 @@ window.SHOP={
    "code": "C-097",
    "name": "Calcium Sulphate 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CaSO4 (anhydrous; also dihydrate CaSO4·2H2O), CAS 7778-18-9 (anhydrous), 10101-41-4 (dihydrate), M.W. 136.14 (anhydrous), 172.17 (dihydrate). Drying agent (anhydrous), plaster, cement additive and general reagent.",
    "long": "Drying agent (anhydrous), plaster, cement additive and general reagent.\n\nSpecifications\n• Chemical formula: CaSO4 (anhydrous; also dihydrate CaSO4·2H2O)\n• CAS number: 7778-18-9 (anhydrous), 10101-41-4 (dihydrate)\n• Molecular weight: 136.14 (anhydrous), 172.17 (dihydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6811,47 +6811,47 @@ window.SHOP={
   },
   {
    "code": "C-098",
-   "name": "Cetrimide 99% 100gm Research Lab",
-   "sub": "smg0c8b",
+   "name": "Cetramide 99% 100gm Research Lab",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "Mainly C19H42BrN (cetyltrimethylammonium bromide, CTAB) with other alkyltrimethylammonium bromides, CAS 8044-71-1, M.W. 364.45 (CTAB). Cationic surfactant and antiseptic, used in culture media (Pseudomonas selective agar), DNA extraction and cleaning.",
    "long": "Cationic surfactant and antiseptic, used in culture media (Pseudomonas selective agar), DNA extraction and cleaning.\n\nSafety note\nHarmful if swallowed. Irritant to skin and eyes.\n\nSpecifications\n• Chemical formula: Mainly C19H42BrN (cetyltrimethylammonium bromide, CTAB) with other alkyltrimethylammonium bromides\n• CAS number: 8044-71-1\n• Molecular weight: 364.45 (CTAB)\n• Assay / purity: 99%\n• Pack: 100 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-099",
    "name": "Chitosan 25gm Research Lab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "(C6H11NO4)n (poly-D-glucosamine), CAS 9012-76-4, M.W. varies (polymer). Natural biopolymer from chitin, used in water treatment, wound dressings, drug delivery, food coatings and research.",
    "long": "Natural biopolymer from chitin, used in water treatment, wound dressings, drug delivery, food coatings and research.\n\nSpecifications\n• Chemical formula: (C6H11NO4)n (poly-D-glucosamine)\n• CAS number: 9012-76-4\n• Molecular weight: varies (polymer)\n• Pack: 25 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-100",
    "name": "Chromium Chloride 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CrCl3 (commonly supplied as hexahydrate CrCl3·6H2O), CAS 10025-73-7 (anhydrous), 10060-12-5 (hexahydrate), M.W. 158.36 (anhydrous), 266.45 (hexahydrate). Source of chromium(III) for catalysts, dyes, plating, mordant and analytical use.",
    "long": "Source of chromium(III) for catalysts, dyes, plating, mordant and analytical use.\n\nSafety note\nHarmful if swallowed. Irritant.\n\nSpecifications\n• Chemical formula: CrCl3 (commonly supplied as hexahydrate CrCl3·6H2O)\n• CAS number: 10025-73-7 (anhydrous), 10060-12-5 (hexahydrate)\n• Molecular weight: 158.36 (anhydrous), 266.45 (hexahydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6863,13 +6863,13 @@ window.SHOP={
    "code": "C-101",
    "name": "Citric Acid 500gm Research Lab",
    "variants": [],
-   "sub": "smg0c8b",
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C6H8O7 (anhydrous; also monohydrate C6H8O7·H2O), CAS 77-92-9 (anhydrous), 5949-29-1 (monohydrate), M.W. 192.12 (anhydrous), 210.14 (monohydrate). Acidulant, buffer, chelating agent, preservative, descaling and used in culture media and cosmetics.",
    "long": "Acidulant, buffer, chelating agent, preservative, descaling and used in culture media and cosmetics.\n\nSpecifications\n• Chemical formula: C6H8O7 (anhydrous; also monohydrate C6H8O7·H2O)\n• CAS number: 77-92-9 (anhydrous), 5949-29-1 (monohydrate)\n• Molecular weight: 192.12 (anhydrous), 210.14 (monohydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6881,13 +6881,13 @@ window.SHOP={
    "code": "C-102",
    "name": "Cobalt(II) Chloride 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O), CAS 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate), M.W. 129.84 (anhydrous), 237.93 (hexahydrate). Humidity indicator (blue dry, pink wet), catalyst, electroplating, ceramics and analytical reagent.",
    "long": "Humidity indicator (blue dry, pink wet), catalyst, electroplating, ceramics and analytical reagent.\n\nSafety note\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact.\n\nSpecifications\n• Chemical formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS number: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 8000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6899,13 +6899,13 @@ window.SHOP={
    "code": "C-103",
    "name": "Cupric Acetate 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Cu(CH3COO)2 (commonly supplied as monohydrate Cu(CH3COO)2·H2O), CAS 142-71-2 (anhydrous), 6046-93-1 (monohydrate), M.W. 181.63 (anhydrous), 199.65 (monohydrate). Catalyst and oxidiser in organic synthesis, pigment, fungicide base and analytical reagent.",
    "long": "Catalyst and oxidiser in organic synthesis, pigment, fungicide base and analytical reagent.\n\nSafety note\nHarmful if swallowed. Toxic to aquatic life.\n\nSpecifications\n• Chemical formula: Cu(CH3COO)2 (commonly supplied as monohydrate Cu(CH3COO)2·H2O)\n• CAS number: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6916,68 +6916,68 @@ window.SHOP={
   {
    "code": "C-104",
    "name": "Cupric Chloride 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CuCl2 (commonly supplied as dihydrate CuCl2·2H2O), CAS 7447-39-4 (anhydrous), 10125-13-0 (dihydrate), M.W. 134.45 (anhydrous), 170.48 (dihydrate). Catalyst, etchant for circuit boards, mordant, pigments and analytical reagent.",
    "long": "Catalyst, etchant for circuit boards, mordant, pigments and analytical reagent.\n\nSafety note\nHarmful if swallowed. Toxic to aquatic life.\n\nSpecifications\n• Chemical formula: CuCl2 (commonly supplied as dihydrate CuCl2·2H2O)\n• CAS number: 7447-39-4 (anhydrous), 10125-13-0 (dihydrate)\n• Molecular weight: 134.45 (anhydrous), 170.48 (dihydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-104-augnmqq1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-105",
    "name": "Cupric Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CuSO4 (commonly supplied as pentahydrate CuSO4·5H2O), CAS 7758-98-7 (anhydrous), 7758-99-8 (pentahydrate), M.W. 159.61 (anhydrous), 249.69 (pentahydrate). Fehling's and Benedict's reagent (sugar test), fungicide, copper plating, algae control and analytical reagent.",
    "long": "Fehling's and Benedict's reagent (sugar test), fungicide, copper plating, algae control and analytical reagent.\n\nSafety note\nHarmful if swallowed. Toxic to aquatic life.\n\nSpecifications\n• Chemical formula: CuSO4 (commonly supplied as pentahydrate CuSO4·5H2O)\n• CAS number: 7758-98-7 (anhydrous), 7758-99-8 (pentahydrate)\n• Molecular weight: 159.61 (anhydrous), 249.69 (pentahydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-105-5li6xbm7.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-106",
    "name": "Dextrose 500gm Research Lab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C6H12O6 (anhydrous; also monohydrate C6H12O6·H2O), CAS 50-99-7 (anhydrous), 5996-10-1 (monohydrate), M.W. 180.16 (anhydrous), 198.17 (monohydrate). D-glucose used in culture media, carbohydrate tests, reducing sugar assays and as a carbon source in biology.",
    "long": "D-glucose used in culture media, carbohydrate tests, reducing sugar assays and as a carbon source in biology.\n\nSpecifications\n• Chemical formula: C6H12O6 (anhydrous; also monohydrate C6H12O6·H2O)\n• CAS number: 50-99-7 (anhydrous), 5996-10-1 (monohydrate)\n• Molecular weight: 180.16 (anhydrous), 198.17 (monohydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-106-tyavqagl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-107",
    "name": "Di-Potassium Hydrogen Phosphate Anhydrous 500gm Research Lab",
    "variants": [],
-   "sub": "sczggb8",
+   "sub": "sllqrmv",
    "subs": [
-    "sczggb8"
+    "sllqrmv"
    ],
    "short": "K2HPO4, CAS 7758-11-4, M.W. 174.18. Buffer salt for phosphate buffers, culture media, fertiliser and biochemistry.",
    "long": "Buffer salt for phosphate buffers, culture media, fertiliser and biochemistry.\n\nSpecifications\n• Chemical formula: K2HPO4\n• CAS number: 7758-11-4\n• Molecular weight: 174.18\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -6988,52 +6988,52 @@ window.SHOP={
   {
    "code": "C-108",
    "name": "Di-Sodium Hydrogen Phosphate Dihydrate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Na2HPO4·2H2O, CAS 10028-24-7, M.W. 177.99. Buffer salt for phosphate buffers, culture media, water treatment and food use.",
    "long": "Buffer salt for phosphate buffers, culture media, water treatment and food use.\n\nSpecifications\n• Chemical formula: Na2HPO4·2H2O\n• CAS number: 10028-24-7\n• Molecular weight: 177.99\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-108-ie0n1mr2.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-109",
    "name": "Diethyl Ether 99% 2.5 Lit Research Lab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C4H10O ((C2H5)2O), CAS 60-29-7, M.W. 74.12. Solvent for extraction and organic synthesis, Grignard reactions and used in chromatography.",
    "long": "Solvent for extraction and organic synthesis, Grignard reactions and used in chromatography.\n\nSafety note\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood.\n\nSpecifications\n• Chemical formula: C4H10O ((C2H5)2O)\n• CAS number: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack: 2.5 L\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 3500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-110",
    "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C3H7NO (HCON(CH3)2, DMF), CAS 68-12-2, M.W. 73.09. Polar aprotic solvent for organic synthesis, polymers, dyes, peptide chemistry and chromatography.",
    "long": "Polar aprotic solvent for organic synthesis, polymers, dyes, peptide chemistry and chromatography.\n\nSafety note\nFlammable. Harmful in contact with skin and by inhalation, may damage the unborn child. Use in a fume hood.\n\nSpecifications\n• Chemical formula: C3H7NO (HCON(CH3)2, DMF)\n• CAS number: 68-12-2\n• Molecular weight: 73.09\n• Assay / purity: 99.5%\n• Pack: 2.5 L\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 3200,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-111",
