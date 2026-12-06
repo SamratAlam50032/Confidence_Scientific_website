@@ -7460,12 +7460,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-136-lffnxuln.jpg"
+   ],
    "variants": []
   },
   {
    "code": "C-137",
    "name": "Salicylic Acid 99% 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -7476,8 +7479,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-137-7tqehssj.jpg"
+   ]
   },
   {
    "code": "C-138",
@@ -7680,6 +7684,7 @@ window.SHOP={
   {
    "code": "C-149",
    "name": "Sodium Oxalate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7690,8 +7695,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-149-zo40eqs6.jpg"
+   ]
   },
   {
    "code": "C-150",
