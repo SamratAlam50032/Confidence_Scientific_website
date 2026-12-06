@@ -7086,7 +7086,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-114-51pd1cpy.jpg"
+   ],
    "variants": []
   },
   {
@@ -7160,6 +7162,7 @@ window.SHOP={
   {
    "code": "C-119",
    "name": "Magnesium Sulphate 99% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7170,8 +7173,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-119-ny1emb7q.jpg"
+   ]
   },
   {
    "code": "C-120",
@@ -7262,6 +7266,7 @@ window.SHOP={
   {
    "code": "C-125",
    "name": "Magnesium Oxide 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7272,12 +7277,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-125-r0erq4zp.jpg"
+   ]
   },
   {
    "code": "C-126",
    "name": "Manganese Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7288,8 +7295,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-126-jj8xk9sj.jpg"
+   ]
   },
   {
    "code": "C-127",
@@ -7310,6 +7318,7 @@ window.SHOP={
   {
    "code": "C-128",
    "name": "Methyl Orange 25gm Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -7320,12 +7329,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-128-sk6sn8ef.jpg"
+   ]
   },
   {
    "code": "C-129",
    "name": "Methyl Red 25gm Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -7336,8 +7347,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-129-3ygrt6pz.jpg"
+   ]
   },
   {
    "code": "C-130",
