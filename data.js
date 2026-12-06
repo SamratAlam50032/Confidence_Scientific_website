@@ -6958,12 +6958,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-106-tyavqagl.jpg"
+   ],
    "variants": []
   },
   {
    "code": "C-107",
    "name": "Di-Potassium Hydrogen Phosphate Anhydrous 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6974,8 +6977,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-107-puaum8vt.jpg"
+   ]
   },
   {
    "code": "C-108",
@@ -6990,7 +6994,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-108-ie0n1mr2.jpg"
+   ],
    "variants": []
   },
   {
