@@ -129,7 +129,7 @@ body.editing .pmv{display:none}
     <div class="split" id="split">
       <div class="listpane">
         <div class="tools"><input id="ps" type="search" placeholder="Search name or code" aria-label="Search products"><select id="pf" aria-label="Filter by sub category" style="flex:1 1 140px"></select></div>
-        <div class="tools"><button class="btn" id="pnew" type="button" style="flex:1 1 auto">+ New product</button><button class="btn ghost" id="pimp" type="button" style="flex:1 1 auto">Import products from file</button><button class="btn ghost" id="pshuf" type="button" style="flex:1 1 auto">Shuffle order</button></div><input id="pimpf" type="file" accept=".json,application/json" class="hid" aria-label="Product file">
+        <div class="tools"><button class="btn" id="pnew" type="button" style="flex:1 1 auto">+ New product</button><button class="btn ghost" id="pimp" type="button" style="flex:1 1 auto">Import products from file</button><button class="btn ghost" id="pshuf" type="button" style="flex:1 1 auto">Shuffle order</button><button class="btn ghost" id="pbrand" type="button" style="flex:1 1 auto">Detect brands</button></div><input id="pimpf" type="file" accept=".json,application/json" class="hid" aria-label="Product file">
         <div id="plist"></div>
       </div>
       <div class="card" id="pedit" hidden></div>
@@ -222,7 +222,7 @@ function normalise(d){
   d.settings=Object.assign({name:"",tagline:"",headline:"",intro:"",whatsapp:"",phones:[],email:"",address:"",map:"",tgToken:"",tgChat:"",w3Key:""},d.settings||{});
   d.subs=(d.subs||[]).map(function(x){return {id:x.id||uid("s"),name:x.name||""}});
   d.categories=(d.categories||[]).map(function(c){var seen={};return {id:c.id||uid("c"),name:c.name||"",prefix:c.prefix||"CS",image:c.image||"",subs:(c.subs||[]).filter(function(x){if(seen[x])return false;seen[x]=1;return true})}});
-  d.products=(d.products||[]).map(function(p){var sl=(p.subs&&p.subs.length?p.subs:(p.sub?[p.sub]:[])).filter(function(x,i,a){return a.indexOf(x)===i});return {code:p.code||"",name:p.name||"",sub:sl[0]||"",subs:sl,short:p.short||"",long:p.long||"",price:p.price==null?null:p.price,stock:p.stock||"in",featured:p.featured?1:0,origin:p.origin||"",images:p.images||[],variants:(p.variants||[]).map(function(v){return {name:v.name||"",price:(v.price==null||v.price==="")?null:v.price,images:v.images||[]}})}});
+  d.products=(d.products||[]).map(function(p){var sl=(p.subs&&p.subs.length?p.subs:(p.sub?[p.sub]:[])).filter(function(x,i,a){return a.indexOf(x)===i});return {code:p.code||"",name:p.name||"",sub:sl[0]||"",subs:sl,short:p.short||"",long:p.long||"",price:p.price==null?null:p.price,stock:p.stock||"in",featured:p.featured?1:0,origin:p.origin||"",brand:p.brand||"",images:p.images||[],variants:(p.variants||[]).map(function(v){return {name:v.name||"",price:(v.price==null||v.price==="")?null:v.price,images:v.images||[]}})}});
   return d}
 function catById(id){return D.categories.find(function(c){return c.id===id})}
 function subById(id){return D.subs.find(function(x){return x.id===id})}
@@ -269,7 +269,7 @@ function renderList(){
       el("span",{class:"pm"},el("span",{text:p.price?"৳"+Number(p.price).toLocaleString("en-US"):"No price"}),el("span",{class:"chip "+p.stock,text:STOCK[p.stock]||""}),p.featured?el("span",{class:"chip feat",text:"Featured"}):null)),x,items))});
 }
 $("#pshuf").onclick=shuffleP;$("#ps").oninput=renderList;$("#pf").onchange=renderList;$("#pnew").onclick=function(){hideMsg();openEditor(-1)};
-$("#pimp").onclick=function(){$("#pimpf").click()};
+$("#pimp").onclick=function(){$("#pimpf").click()};$("#pbrand").onclick=detectBrands;
 function nk(s){return String(s||"").trim().toLowerCase().replace(/\s+/g," ")}
 function toJpeg(u){return new Promise(function(res,rej){var im=new Image();im.onload=function(){var M=1400,w=im.naturalWidth,h=im.naturalHeight,k=Math.min(1,M/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);
   var c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,w,h);x.drawImage(im,0,0,w,h);res(c.toDataURL("image/jpeg",0.9))};
@@ -306,7 +306,7 @@ $("#pimpf").onchange=async function(){var f=this.files[0];this.value="";if(!f)re
     if(cat)sl.forEach(function(s){if(cat.subs.indexOf(s)<0)cat.subs.push(s)});
     if(!code||byCode[code])code=nextCode(cat?cat.prefix:"");
     var pr=(it.price==null||it.price==="")?null:Number(String(it.price).replace(/,/g,""));if(!isFinite(pr)||pr<=0)pr=null;
-    var prod={code:code,name:name,sub:sl[0],subs:sl,short:String(it.short||"").trim(),long:String(it.long||"").trim(),price:pr,stock:STOCK[it.stock]?it.stock:"in",featured:it.featured?1:0,origin:String(it.origin||"").trim(),images:imgs,variants:(Array.isArray(it.variants)?it.variants:[]).filter(function(v){return v&&String(v.name||"").trim()}).map(function(v){var vp=(v.price==null||v.price==="")?null:Number(String(v.price).replace(/,/g,""));return {name:String(v.name).trim(),price:(isFinite(vp)&&vp>0)?vp:null,images:[]}})};
+    var prod={code:code,name:name,sub:sl[0],subs:sl,short:String(it.short||"").trim(),long:String(it.long||"").trim(),price:pr,stock:STOCK[it.stock]?it.stock:"in",featured:it.featured?1:0,origin:String(it.origin||"").trim(),brand:String(it.brand||"").trim(),images:imgs,variants:(Array.isArray(it.variants)?it.variants:[]).filter(function(v){return v&&String(v.name||"").trim()}).map(function(v){var vp=(v.price==null||v.price==="")?null:Number(String(v.price).replace(/,/g,""));return {name:String(v.name).trim(),price:(isFinite(vp)&&vp>0)?vp:null,images:[]}})};
     D.products.push(prod);byName[nk(name)]=prod;byCode[code]=prod;add++}
   if(ed)closeEditor();prunePend();persist();renderFilter();renderList();renderCats();
   var t="Imported "+add+" new product"+(add===1?"":"s")+".";
@@ -316,6 +316,16 @@ $("#pimpf").onchange=async function(){var f=this.files[0];this.value="";if(!f)re
 
 /* ---------- product editor ---------- */
 var COUNTRIES=["Afghanistan", "Albania", "Algeria", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahrain", "Bangladesh", "Belarus", "Belgium", "Bhutan", "Bosnia and Herzegovina", "Brazil", "Bulgaria", "Cambodia", "Canada", "Chile", "China", "Colombia", "Croatia", "Cyprus", "Czech Republic", "Denmark", "Egypt", "Estonia", "Finland", "France", "Georgia", "Germany", "Ghana", "Greece", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kuwait", "Latvia", "Lebanon", "Lithuania", "Luxembourg", "Malaysia", "Maldives", "Mexico", "Morocco", "Myanmar", "Nepal", "Netherlands", "New Zealand", "Nigeria", "Norway", "Oman", "Pakistan", "Philippines", "Poland", "Portugal", "Qatar", "Romania", "Russia", "Saudi Arabia", "Serbia", "Singapore", "Slovakia", "Slovenia", "South Africa", "South Korea", "Spain", "Sri Lanka", "Sweden", "Switzerland", "Taiwan", "Thailand", "Turkey", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Uzbekistan", "Vietnam"];
+function brandList(){var m={};D.products.forEach(function(p){if(p.brand)m[p.brand]=(m[p.brand]||0)+1});return Object.keys(m).sort(function(a,b){return m[b]-m[a]||a.localeCompare(b)})}
+function brandInput(){var dl=el("datalist",{id:"brandlist"});brandList().forEach(function(b){dl.append(el("option",{value:b}))});
+  var i=el("input",{type:"text",id:"ebrand",list:"brandlist",placeholder:"e.g. Hanna, Merck, Research Lab",autocomplete:"off"});i.value=ed.brand||"";return el("div",{},i,dl)}
+var BRAND_RULES=[["Hanna",/hanna|\bHI-?\d{3,5}/i],["Merck",/merck/i],["Research Lab",/research ?lab|\bRL\b/i],["SRL",/\bSRL\b/],["Loba",/\bloba\b/i],["LabScan",/labscan/i],["Qualikems",/qualikems/i],["Pallav",/pallav/i],["Scharlau",/scharlau/i],["Whatman",/whatman/i],["James Heal",/james heal/i],["Testfabrics",/testfabrics/i],["SDC",/^SDC\b|\bSDC\b/],["EZDO",/\bezdo\b/i],["Zeal",/\bzeal\b/i],["Lutron",/lutron/i],["UNI-T",/uni-t/i],["Kett",/\bkett\b/i],["Pyrex",/pyrex/i],["Smart Sensor",/smart sensor/i],["AND",/\bAND[- ](?:GULF|FGH|HL|FX|GX)|\bAND FGH/],["Takemura",/takemura/i],["Polylab",/polylab/i],["Parafilm",/parafilm/i],["Sartorius",/sartorius/i],["Cowbell",/cowbell/i],["Diamond",/^diamond\b/i],["Draminski",/draminski/i],["HBG",/\bHBG\b/],["TES",/\bTES-\d/],["Anam",/\banam\b/i]];
+function detectBrand(name){for(var i=0;i<BRAND_RULES.length;i++)if(BRAND_RULES[i][1].test(name))return BRAND_RULES[i][0];return ""}
+function detectBrands(){var res={},n=0;D.products.forEach(function(p){if(p.brand)return;var b=detectBrand(p.name);if(b){res[b]=(res[b]||0)+1;n++}});
+  if(!n){showMsg("No new brands found in product names. Products that already have a brand were left alone.","info");return}
+  var lines=Object.keys(res).sort(function(a,b){return res[b]-res[a]}).map(function(b){return b+": "+res[b]}).join("\n");
+  if(!confirm("Set the brand on "+n+" product(s) that have no brand yet?\n\n"+lines+"\n\nProducts that already have a brand are not changed. You can edit any product afterwards.\nPress OK to apply, then Publish."))return;
+  D.products.forEach(function(p){if(!p.brand){var b=detectBrand(p.name);if(b)p.brand=b}});persist();renderList();showMsg("Brand set on "+n+" product(s). Press Publish to put it on the website.","ok")}
 function originBox(){var box=el("div",{class:"cbx"});
   var btn=el("button",{type:"button",id:"eorigin",class:"cbb"});
   var panel=el("div",{class:"cbp",hidden:true});
@@ -343,7 +353,7 @@ function openEditor(idx){
   if(!D.subs.length){setTab("categories");showMsg("Add a sub category first (product types like Meters).","bad");return}
   edIdx=idx;codeTouched=false;
   if(idx>=0)ed=JSON.parse(JSON.stringify(D.products[idx]));
-  else{ed={code:"",name:"",sub:D.subs[0].id,subs:[D.subs[0].id],short:"",long:"",price:null,stock:"in",featured:0,origin:"",images:[],variants:[]};ed.code=nextCode()}
+  else{ed={code:"",name:"",sub:D.subs[0].id,subs:[D.subs[0].id],short:"",long:"",price:null,stock:"in",featured:0,origin:"",brand:"",images:[],variants:[]};ed.code=nextCode()}
   var rr=idx>=0?document.querySelector('#plist .pwrap[data-i="'+idx+'"]'):null;
   if(!document.body.classList.contains("editing")||rr){listY=window.scrollY;rowOff=rr?rr.getBoundingClientRect().top:null;restoreIdx=idx}
   document.body.classList.add("editing");renderEditor();renderList();
@@ -397,7 +407,7 @@ function renderEditor(){
     del.onclick=function(){if(!armed){armed=true;del.textContent="Click again to delete";setTimeout(function(){armed=false;del.textContent="Delete product"},3500);return}
       D.products.splice(edIdx,1);prunePend();persist();closeEditor();showMsg("Product deleted. Press Publish to remove it from the website.","ok")}}
   box.append(top,fld("ename","Product name",name),
-    el("div",{class:"g2"},fld("ecode","Product code",code,"Your internal code. Search finds it."),fld("estock","Stock",sk)),fld("eorigin","Origin (country)",originBox(),"Shows on the product page, just above Buy now. Optional."),
+    el("div",{class:"g2"},fld("ecode","Product code",code,"Your internal code. Search finds it."),fld("estock","Stock",sk)),fld("eorigin","Origin (country)",originBox(),"Shows on the product page, just above Buy now. Optional."),fld("ebrand","Brand",brandInput(),"Customers can filter by brand inside a category. Pick one or type a new brand. Optional."),
     el("div",{class:"f"},el("label",{text:"Sub categories (tap one or more)"}),sub,where,nsRow),
     fld("eshort","Short description",sh,"One line shown on the product card."),
     fld("elong","Full description",lg,"Shown on the product page. Leave a blank line between parts. Start lines with • for bullet points."),
@@ -472,7 +482,7 @@ function saveProduct(){
     if(!vn)return err("Give every size or option a name, or remove the empty one.");
     var vpn=null;if(vp!==""){vpn=Number(vp);if(!isFinite(vpn)||vpn<0)return err("Option price must be a number, like 6799.");if(vpn===0)vpn=null}
     vl.push({name:vn,price:vpn,images:v.images.slice()})}
-  var prod={code:code,name:name,variants:vl,sub:ed.sub,subs:ed.subs.slice(),short:g("eshort").value.trim(),long:g("elong").value.trim(),price:price||null,stock:g("estock").value,featured:g("efeat").checked?1:0,origin:ed.origin||"",images:ed.images.slice()};
+  var prod={code:code,name:name,variants:vl,sub:ed.sub,subs:ed.subs.slice(),short:g("eshort").value.trim(),long:g("elong").value.trim(),price:price||null,stock:g("estock").value,featured:g("efeat").checked?1:0,origin:ed.origin||"",brand:(g("ebrand").value||"").trim(),images:ed.images.slice()};
   if(edIdx>=0)D.products[edIdx]=prod;else D.products.push(prod);
   prunePend();persist();closeEditor();showMsg("Saved "+code+". Press Publish to put it on the website.","ok")}
 
