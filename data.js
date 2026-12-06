@@ -2726,9 +2726,10 @@ window.SHOP={
   {
    "code": "HN-030",
    "name": "Sulphate Test kit Hanna-HI38000(100 tests)",
-   "sub": "s2n9u18",
+   "variants": [],
+   "sub": "c1s2",
    "subs": [
-    "s2n9u18"
+    "c1s2"
    ],
    "short": "Hanna HI38000 sulphate test kit, 100 tests.",
    "long": "Chemical test kit for determining sulphate in water samples. Used for water treatment, boiler and cooling water, irrigation water and general laboratory screening where a quick field result is needed.\n\nSpecifications\n• Parameter: Sulphate\n• Number of tests: 100\n• Type: chemical test kit\n• Manufacturer: Hanna Instruments\n• Model: HI38000\n\nIn the box\n• Sulphate reagents for 100 tests\n• Sample vials and accessories\n• Instruction sheet",
@@ -2740,8 +2741,7 @@ window.SHOP={
    "images": [
     "images/hn-030-pbceydaa.jpg",
     "images/hn-030-qtladen0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-20610",
@@ -4963,9 +4963,10 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1"
    ],
    "short": "pH 0 to 14.0, resolution 0.1 pH, accuracy ±0.2 pH. Pocket size, 9V battery.",
    "long": "Compact EZDO pocket pH meter for quick checks of water, hydroponic solutions and aquariums. Splash-proof membrane keypad, extendable electrode and a pocket clip on the case.\n\nSpecifications\n• pH range: 0 to 14.0 pH\n• Resolution: 0.1 pH, accuracy ±0.2 pH\n• Operating temperature: 0 to 50°C\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 120 g\n\nIn the box\n• Meter with electrode\n• 9V battery\n• Carrying case",
@@ -4979,8 +4980,7 @@ window.SHOP={
     "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-002",
