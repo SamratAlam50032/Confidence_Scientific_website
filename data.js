@@ -7536,6 +7536,7 @@ window.SHOP={
   {
    "code": "C-141",
    "name": "Sodium Benzoate 99.5% 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -7546,8 +7547,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-141-1csvfopp.jpg"
+   ]
   },
   {
    "code": "C-142",
@@ -7620,6 +7622,7 @@ window.SHOP={
   {
    "code": "C-146",
    "name": "Sodium Metasilicate Powder 98% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7630,8 +7633,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-146-z50v5lam.jpg"
+   ]
   },
   {
    "code": "C-147",
