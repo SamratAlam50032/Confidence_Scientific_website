@@ -7396,12 +7396,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-132-436ea8s7.jpg"
+   ],
    "variants": []
   },
   {
    "code": "C-133",
    "name": "Potassium Hydroxide 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7412,12 +7415,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-133-4amwv7a4.jpg"
+   ]
   },
   {
    "code": "C-134",
-   "name": "Potassium Persulphate 98% 500gm Research Lab",
+   "name": "Potassium Persulfate 98% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7428,12 +7433,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-134-e8gv05sr.jpg"
+   ]
   },
   {
    "code": "C-135",
    "name": "Potassium Pyroantimonate 99% 100gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7444,8 +7451,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-135-o0jg845e.jpg"
+   ]
   },
   {
    "code": "C-136",
