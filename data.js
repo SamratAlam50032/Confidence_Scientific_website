@@ -7204,7 +7204,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-121-rdxqcp46.jpg"
+   ],
    "variants": []
   },
   {
@@ -7226,6 +7228,7 @@ window.SHOP={
   {
    "code": "C-123",
    "name": "Magnesium Hydroxide 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7236,8 +7239,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-123-2m3zbn4i.jpg"
+   ]
   },
   {
    "code": "C-124",
