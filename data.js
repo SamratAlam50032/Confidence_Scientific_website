@@ -6312,7 +6312,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-069-xyartfcc.jpg"
+    "images/c-069-rv50p1lb.jpg"
    ]
   },
   {
