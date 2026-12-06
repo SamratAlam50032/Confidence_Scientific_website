@@ -6944,7 +6944,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-105-5li6xbm7.jpg"
+   ],
    "variants": []
   },
   {
