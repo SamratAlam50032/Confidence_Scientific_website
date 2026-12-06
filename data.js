@@ -3917,7 +3917,7 @@ window.SHOP={
     "c2s1"
    ],
    "short": "Takemura DM-15 soil moisture meter.",
-   "long": "Soil moisture meter from Takemura. Push the probe into the soil to check the moisture level, helping with watering, farming, gardening and soil testing.\n\nSpecifications\n• Parameter: Soil moisture\n• Model: DM-15\n• Brand: Takemura\n• Type: probe-type meter\n\nIn the box\n• Meter\n• Battery\n• Instruction manual",
+   "long": "Soil pH & moisture meter from Takemura. Push the probe into the soil to check the moisture level, helping with watering, farming, gardening and soil testing.\n\nSpecifications\n• Parameter: Soil moisture\n• Model: DM-15\n• Brand: Takemura\n• Type: probe-type meter\n\nIn the box\n• Meter\n• Battery\n• Instruction manual",
    "price": 7000,
    "stock": "in",
    "featured": 0,
@@ -3932,14 +3932,15 @@ window.SHOP={
   },
   {
    "code": "CS-71614",
-   "name": "Soil Moisture Meter Takemura DM-13",
+   "name": "Soil pH Meter Takemura DM-13",
+   "variants": [],
    "sub": "c1s4",
    "subs": [
     "c1s4",
     "c2s1"
    ],
    "short": "Takemura DM-13 soil moisture meter.",
-   "long": "Soil moisture meter from Takemura. Push the probe into the soil to check the moisture level, helping with watering, farming, gardening and soil testing.\n\nSpecifications\n• Parameter: Soil moisture\n• Model: DM-13\n• Brand: Takemura\n• Type: probe-type meter\n\nIn the box\n• Meter\n• Battery\n• Instruction manual",
+   "long": "Soil pH meter from Takemura. Push the probe into the soil to check the moisture level, helping with watering, farming, gardening and soil testing.\n\nSpecifications\n• Parameter: Soil pH\n• Model: DM-13\n• Brand: Takemura\n• Type: probe-type meter\n\nIn the box\n• Meter\n• Battery\n• Instruction manual",
    "price": 6500,
    "stock": "in",
    "featured": 0,
@@ -3949,8 +3950,7 @@ window.SHOP={
     "images/cs-71614-ib5wpfm5.jpg",
     "images/cs-71614-fas6ii97.jpg",
     "images/cs-71614-i41jnjoj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-24750",
