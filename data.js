@@ -7038,7 +7038,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-111-9ni111lu.jpg"
+   ],
    "variants": []
   },
   {
