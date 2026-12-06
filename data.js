@@ -7680,6 +7680,7 @@ window.SHOP={
   {
    "code": "C-151",
    "name": "Sodium Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7690,8 +7691,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-151-57hit5l4.jpg"
+   ]
   }
  ],
  "subs": [
