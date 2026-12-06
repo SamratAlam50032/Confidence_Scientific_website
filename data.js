@@ -7032,6 +7032,7 @@ window.SHOP={
   {
    "code": "C-110",
    "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -7042,8 +7043,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-110-6bcyv96l.jpg"
+   ]
   },
   {
    "code": "C-111",
@@ -7095,7 +7097,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": []
+   "images": [
+    "images/c-113-o9idjbcx.jpg"
+   ]
   },
   {
    "code": "C-114",
