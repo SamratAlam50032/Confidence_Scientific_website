@@ -7044,6 +7044,7 @@ window.SHOP={
   {
    "code": "C-112",
    "name": "Eosin Yellow 25gm Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -7054,8 +7055,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-112-0wujj1d2.jpg"
+   ]
   },
   {
    "code": "C-113",
