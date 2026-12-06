@@ -6402,7 +6402,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-074-tho2ls1d.jpg"
+    "images/c-074-4imbrash.jpg"
    ]
   },
   {
@@ -6461,7 +6461,7 @@ window.SHOP={
   },
   {
    "code": "C-078",
-   "name": "Ammonium Persulphate 500gm Research Lab",
+   "name": "Ammonium Persulfate 500gm Research Lab",
    "variants": [],
    "sub": "c4s2",
    "subs": [
@@ -6479,7 +6479,7 @@ window.SHOP={
   },
   {
    "code": "C-079",
-   "name": "Ammonium Sulphate 500gm Research Lab",
+   "name": "Ammonium Sulfate 500gm Research Lab",
    "variants": [],
    "sub": "c4s2",
    "subs": [
