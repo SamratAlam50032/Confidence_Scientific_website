@@ -7260,7 +7260,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-124-deu7d4wy.jpg"
+   ],
    "variants": []
   },
   {
@@ -7302,6 +7304,7 @@ window.SHOP={
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7312,8 +7315,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-127-4we6h37m.jpg"
+   ]
   },
   {
    "code": "C-128",
@@ -7364,12 +7368,15 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-130-h98dd5r0.jpg"
+   ],
    "variants": []
   },
   {
    "code": "C-131",
    "name": "Potassium Bromate 99.8% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7380,8 +7387,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-131-73qxb1oc.jpg"
+   ]
   },
   {
    "code": "C-132",
