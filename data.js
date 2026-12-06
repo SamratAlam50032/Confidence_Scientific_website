@@ -7518,6 +7518,7 @@ window.SHOP={
   {
    "code": "C-140",
    "name": "Sodium Azide 100gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7528,8 +7529,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-140-32uycqk8.jpg"
+   ]
   },
   {
    "code": "C-141",
@@ -7584,6 +7586,7 @@ window.SHOP={
   {
    "code": "C-144",
    "name": "Sodium Metabisulfite 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7594,8 +7597,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-144-3g75dtq0.jpg"
+   ]
   },
   {
    "code": "C-145",
@@ -7648,6 +7652,7 @@ window.SHOP={
   {
    "code": "C-148",
    "name": "Sodium Nitroprusside 98% 100gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7658,8 +7663,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-148-owl7ws2b.jpg"
+   ]
   },
   {
    "code": "C-149",
@@ -7680,6 +7686,7 @@ window.SHOP={
   {
    "code": "C-150",
    "name": "Sodium Perborate 97% 1kg Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7690,8 +7697,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-150-4kvttp1w.jpg"
+   ]
   },
   {
    "code": "C-151",
