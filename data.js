@@ -5909,6 +5909,7 @@ window.SHOP={
   {
    "code": "C-046",
    "name": "Aluminium Oxide 500g Neutral (Alumina) SRL",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5919,8 +5920,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-046-cf1keovm.jpg"
+   ]
   },
   {
    "code": "C-047",
@@ -6034,6 +6036,7 @@ window.SHOP={
   {
    "code": "C-053",
    "name": "Thymolphthalein Indicator 25g Research Lab, India",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6044,8 +6047,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-053-1gsg9qfm.jpg"
+   ]
   },
   {
    "code": "C-054",
