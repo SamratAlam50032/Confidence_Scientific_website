@@ -30,8 +30,7 @@ window.SHOP={
     "s1ev2ev",
     "sn3e4hq",
     "s2shlbq",
-    "ssskcnd",
-    "s3nmkz5"
+    "ssskcnd"
    ]
   },
   {
@@ -2180,8 +2179,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "images": [
-    "images/cs-42480-j87crx30.jpg",
-    "images/cs-42480-4a591srj.jpg"
+    "images/cs-42480-4a591srj.jpg",
+    "images/cs-42480-j87crx30.jpg"
    ],
    "variants": []
   },
@@ -4581,13 +4580,10 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1",
-    "s3nmkz5",
-    "swxfygo",
-    "c2s2",
-    "c2s1"
+    "c1s1"
    ],
    "short": "pH -2.00 to 16.00, ORP ±2000 mV, EC 0 to 400 mS/cm, DO 0 to 50 mg/L (500%), temp -5 to 55°C. IP67, 45,000 sample memory.",
    "long": "Professional waterproof multiparameter meter that measures pH, ORP, conductivity, TDS, resistivity, salinity, dissolved oxygen, barometric pressure and temperature with one multi-sensor probe. Up to 12 parameters can be shown at once. Built for field sampling of rivers, ponds, wastewater, aquaculture and drinking water, with GLP data and USB transfer to a PC.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, accuracy ±0.02 pH, 1 to 3 point automatic calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: 0 to 400 mS/cm (auto-ranging), accuracy ±1% of reading or ±1 µS/cm\n• TDS: 0 to 400 ppt (g/L), auto-ranging\n• Dissolved oxygen: 0.0 to 500.0 % saturation, 0.00 to 50.00 mg/L, accuracy ±1.5% of reading\n• Salinity: practical salinity/seawater scale, accuracy ±2% of reading\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• Memory: up to 45,000 samples, logging interval 1 second to 3 hours\n• Protection: meter IP67, probe IP68\n• Power: 4 x 1.5V AA batteries, about 360 hours without backlight\n• Size: 185 x 93 x 35.2 mm\n• Warranty: 2 years\n\nIn the box\n• HI98194 meter\n• Multi-sensor probe with pH/ORP, EC and DO sensors\n• Probe maintenance kit (DO electrolyte, DO membrane caps, O-rings)\n• Micro USB cable\n• Rugged carrying case\n• Instruction manual and quality certificate",
@@ -4599,17 +4595,15 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "sub": "c1s1",
+   "variants": [],
+   "sub": "sn3e4hq",
    "subs": [
-    "c1s1",
-    "c2s2",
-    "swxfygo"
+    "sn3e4hq"
    ],
    "short": "EC 0 to 400 mS/cm, TDS 0 to 400 g/L, salinity 0.00 to 80.00 ppt, temp -20 to 120°C. IP67 waterproof.",
    "long": "Professional waterproof meter for conductivity, TDS, resistivity and salinity with a four-ring stainless steel probe. Five-point calibration, adjustable cell constant and a choice of temperature compensation modes make it suitable for lab work and for field checks of water, brine and process liquids.\n\nSpecifications\n• EC: 0 to 400 mS/cm (temperature compensated), up to 1000 mS/cm actual; accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, conversion factor 0.40 to 1.00\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0°C, accuracy ±0.2°C\n• Calibration: automatic, up to 5 points, 7 memorized standards\n• Logging: 400 samples on demand, up to 1000 samples at intervals\n• Protection: IP67\n• Power: 4 x 1.5V AA batteries, about 100 hours without backlight\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n• Warranty: 2 years\n\nIn the box\n• HI98192 meter with HI763133 four-ring probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm calibration solutions (230 mL each)\n• Two 100 mL beakers\n• Micro USB cable and PC software\n• 4 x AA batteries\n• Rugged carrying case\n• Instruction manual, quick start guide, quality certificate",
@@ -4623,17 +4617,14 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
    "sub": "c1s1",
    "subs": [
-    "c1s1",
-    "c2s2",
-    "c2s1"
+    "c1s1"
    ],
    "short": "pH 0.00 to 14.00, EC 0 to 3999 µS/cm, TDS 0 to 2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. Low range model for drinking water, hydroponics, aquariums and RO systems. Automatic temperature compensation and automatic one or two-point pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4653,11 +4644,10 @@ window.SHOP={
   {
    "code": "HN-052",
    "name": "Hanna HI98130 Combo pH/EC/TDS Tester (High Range)",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
-    "sn3e4hq",
-    "c2s1",
-    "c2s2"
+    "sn3e4hq"
    ],
    "short": "pH 0.00 to 14.00, EC 0.00 to 20.00 mS/cm, TDS 0.00 to 10.00 g/L, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester for pH, conductivity, TDS and temperature, with the high EC range needed for fertiliser solutions, nutrient tanks, brackish water and saline samples. Automatic temperature compensation and automatic pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L (ppt), resolution 0.01 g/L, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 12.88 mS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98130 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 12,880 µS/cm and 6.44 ppt standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -4671,17 +4661,16 @@ window.SHOP={
     "images/hn-052-s48vghmq.jpg",
     "images/hn-052-y1424gdb.jpg",
     "images/hn-052-x4ijsiyl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
-   "sub": "c1s1",
+   "sub": "sn3e4hq",
    "subs": [
+    "sn3e4hq",
     "c1s1",
-    "c2s1",
-    "s3nmkz5"
+    "c2s1"
    ],
    "short": "pH -2.000 to 16.000, ±0.01 pH, mV ±2000, temp -20 to 120°C. 5.5-inch touch display.",
    "long": "Hanna edge dedicated pH/ORP meter with a 5.5-inch display and a slim, modern body. Supports up to 5-point calibration in extended mode and shows GLP information. Comes with the HI11310 refillable glass-body pH electrode with built-in temperature sensor, for bench use in teaching and quality labs.\n\nSpecifications\n• pH: -2.000 to 16.000 pH, resolution 0.001 / 0.01 pH, accuracy ±0.01 pH\n• mV (ORP): ±2000 mV, resolution 0.1 mV, accuracy ±0.2 mV (within ±999.9 mV)\n• Temperature: -20.0 to 120.0°C, accuracy ±0.5°C\n• Calibration: automatic, up to 3 points (5 points in extended mode)\n• Display: 5.5-inch, 150° viewing angle\n• Power: 5 VDC adapter, rechargeable battery about 8 hours\n\nIn the box\n• HI2002 meter with docking station and electrode holder\n• HI11310 pH electrode with temperature sensor\n• pH 4, 7 and 10 buffer sachets\n• Cleaning solution\n• 5 VDC adapter and USB cable\n• Instruction manual",
@@ -4701,10 +4690,10 @@ window.SHOP={
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "sub": "c1s1",
+   "variants": [],
+   "sub": "sn3e4hq",
    "subs": [
-    "c1s1",
-    "sycngbl"
+    "sn3e4hq"
    ],
    "short": "Dissolved oxygen 0.0 to 50.0 mg/L (0 to 600%), ±1%, temp -5 to 50°C. Galvanic probe, no polarization wait.",
    "long": "Rugged portable dissolved oxygen meter with a galvanic probe, so there is no warm-up period. Automatic temperature compensation and manual salinity compensation make it suitable for ponds, aquaculture, fish and hatchery water, wastewater and river sampling.\n\nSpecifications\n• Dissolved oxygen: 0.0 to 50.0 mg/L O2 and 0 to 600% O2\n• Resolution: 0.1 mg/L or 1%\n• Accuracy: ±1% of reading\n• Temperature: -5.0 to 50.0°C, accuracy ±0.2°C, automatic compensation\n• Salinity compensation: 0 to 51 g/L\n• Calibration: manual, in saturated air\n• Power: 3 x 1.5V AAA batteries, about 1000 hours (backlight off)\n\nIn the box\n• HI76409 galvanic DO probe\n• Spare HDPE membranes (2)\n• HI7042S electrolyte solution, 30 mL\n• Batteries\n• Rugged carrying case\n• Instruction manual",
@@ -4716,16 +4705,15 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "sub": "c1s1",
+   "variants": [],
+   "sub": "sn3e4hq",
    "subs": [
-    "c1s1",
-    "c2s2"
+    "sn3e4hq"
    ],
    "short": "TDS 0.0 to 199.9 ppm, 0 to 1999 ppm, 0.00 to 19.99 g/L. ±1% F.S., 0 to 50°C.",
    "long": "Portable analog-dial TDS meter with three ranges for water of very different purity, from RO and distilled water up to brackish samples. Four-ring conductivity probe with manual temperature compensation and one-point calibration with the TDS knob.\n\nSpecifications\n• TDS ranges: 0.0 to 199.9 mg/L, 0 to 1999 mg/L, 0.00 to 19.99 g/L\n• Resolution: 0.1 mg/L, 1 mg/L, 0.01 g/L\n• Accuracy: ±1% of full scale\n• Conversion factor: 0.5 (1 µS/cm = 0.5 mg/L)\n• Temperature compensation: manual, 0 to 50°C, 2%/°C\n• Power: 9V alkaline battery, about 100 hours\n• Size and weight: 145 x 80 x 36 mm, 230 g\n• Warranty: 2 years\n\nIn the box\n• HI76301D four-ring probe, 1 m cable\n• HI70032 1382 mg/L calibration sachet\n• 9V battery\n• Instruction manual",
@@ -4738,15 +4726,15 @@ window.SHOP={
     "images/hn-055-8eptkicl.jpg",
     "images/hn-055-evr6vjrs.jpg",
     "images/hn-055-kh77ql83.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "sub": "c2s1",
+   "variants": [],
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s1"
+    "sn3e4hq"
    ],
    "short": "pH -2.00 to 16.00, ±0.02 pH, mV ±825, temp -5 to 105°C. IP67, titanium probe.",
    "long": "Waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction, which resists clogging. Automatic one or two-point calibration and automatic temperature compensation.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nIn the box\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• Cleaning solution sachets (2)\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
@@ -4760,16 +4748,15 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
    "variants": [],
-   "sub": "c2s1",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s1"
+    "sn3e4hq"
    ],
    "short": "pH 0 to 14.0, resolution 0.1 pH, accuracy ±0.2 pH. Pocket size, 9V battery.",
    "long": "Compact EZDO pocket pH meter for quick checks of water, hydroponic solutions and aquariums. Splash-proof membrane keypad, extendable electrode and a pocket clip on the case.\n\nSpecifications\n• pH range: 0 to 14.0 pH\n• Resolution: 0.1 pH, accuracy ±0.2 pH\n• Operating temperature: 0 to 50°C\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 120 g\n\nIn the box\n• Meter with electrode\n• 9V battery\n• Carrying case",
@@ -4788,9 +4775,9 @@ window.SHOP={
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
    "variants": [],
-   "sub": "c2s2",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s2"
+    "sn3e4hq"
    ],
    "short": "TDS 0 to 9990 ppm, resolution 10 ppm, ±1% F.S. Automatic temperature compensation.",
    "long": "EZDO pocket TDS meter for drinking water, RO plants, aquariums and hydroponics. Automatic temperature compensation, splash-proof keypad, extendable electrode and pocket clip.\n\nSpecifications\n• TDS range: 0 to 9990 ppm\n• Resolution: 10 ppm, accuracy ±1% F.S.\n• Automatic temperature compensation (ATC)\n• Electrode extends up to 80 mm\n• Power: 9V battery (included)\n• Warranty: 6 months\n\nIn the box\n• Meter with electrode\n• Standard calibration solution\n• 9V battery\n• Carrying case",
@@ -4808,9 +4795,9 @@ window.SHOP={
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
    "variants": [],
-   "sub": "c2s2",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s2"
+    "sn3e4hq"
    ],
    "short": "Conductivity 0 to 19,990 µS/cm, ±1% F.S., ATC. Stores 200 readings.",
    "long": "EZDO pocket conductivity meter with one-button calibration and automatic temperature compensation. Stores up to 200 readings. Used for water quality, fertiliser solutions and general lab checks.\n\nSpecifications\n• Conductivity range: 0 to 19,990 µS/cm\n• Accuracy: ±1% of full scale\n• Automatic temperature compensation (ATC)\n• Calibration: one point, push-button\n• Data storage: 200 readings\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 85 g without battery\n\nIn the box\n• Meter with electrode\n• Calibration solution\n• 9V battery\n• Carrying case",
@@ -4827,9 +4814,9 @@ window.SHOP={
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
    "variants": [],
-   "sub": "c2s2",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s2"
+    "sn3e4hq"
    ],
    "short": "TDS 0 to 19,990 ppm. Waterproof ABS case, large LCD, replaceable electrode module.",
    "long": "EZDO pen-style TDS meter with a large LCD and an impact-resistant waterproof ABS case. The electrode module can be replaced by the user. Suitable for drinking water, aquaculture and hydroponic work.\n\nSpecifications\n• TDS range: 0 to 19,990 ppm\n• Display: large LCD, 21 x 18 mm\n• Calibration: manual, screw trim pot\n• Replaceable electrode module\n• Waterproof ABS housing",
@@ -4847,9 +4834,9 @@ window.SHOP={
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
    "variants": [],
-   "sub": "c2s1",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s1"
+    "sn3e4hq"
    ],
    "short": "pH 0 to 14, resolution 0.1 pH, accuracy ±0.1 pH, automatic temperature compensation. Waterproof pen type.",
    "long": "EZDO pen-style pH meter with a large LCD and impact-resistant ABS housing. Screw-on storage bottle keeps the electrode wet. Used for hydroponics, aquaculture, pools, food production and chemical work.\n\nSpecifications\n• pH range: 0 to 14 pH\n• Resolution: 0.1 pH, accuracy ±0.1 pH\n• Automatic temperature compensation\n• Display: large LCD, 21 x 18 mm\n• Size and weight: 33.5 x 179 mm, 90 g",
@@ -4868,8 +4855,7 @@ window.SHOP={
    "variants": [],
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b",
-    "sypo0sw"
+    "sxdx86b"
    ],
    "short": "Jute moisture 6 to 100% (dry basis), electrical resistance method, standard error 0.9% below 20%.",
    "long": "Kett hand-held jute moisture tester for quick moisture checks on domestic and imported jute, including Bangladesh and Indian jute. Measures by electrical resistance and shows the result on a digital LCD.\n\nSpecifications\n• Measuring range: 6 to 100% moisture (dry basis)\n• Method: electrical resistance\n• Accuracy: standard error 0.9% for moisture of 20% or lower\n• Display: digital LCD\n• Power: 6 x 1.5V AA alkaline batteries\n• Size and weight: 110 x 210 x 50 mm, about 0.5 kg",
@@ -4887,8 +4873,7 @@ window.SHOP={
    "variants": [],
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b",
-    "sypo0sw"
+    "sxdx86b"
    ],
    "short": "Grain moisture 9 to 20% (±0.5%), seeds and others 5 to 20% (±1.5%). Electric resistance.",
    "long": "Kett Riceter FG529 compact grain moisture meter. Gives a quick moisture reading of a grain sample by electrical resistance. Used at mills, godowns and farms.\n\nSpecifications\n• Measuring range: 9 to 20% for grain; 5 to 20% for seeds and other samples\n• Accuracy: 0.5% (SEC) for grain; 1.5% (SEC) for seeds and other samples\n• Method: electric resistance\n• Power: 4 x 1.5V AA batteries\n• Size and weight: 164 x 94 x 65 mm, about 0.45 kg",
@@ -4982,10 +4967,8 @@ window.SHOP={
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
-   "variants": [],
-   "sub": "c1s2",
+   "sub": "s2shlbq",
    "subs": [
-    "c1s2",
     "s2shlbq"
    ],
    "short": "Chloride (Cl⁻) 0-100 and 0-1000 mg/L (ppm), mercuric nitrate titration, about 110 tests.",
@@ -4998,7 +4981,8 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-058",
@@ -5035,7 +5019,7 @@ window.SHOP={
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Romania",
+   "origin": "",
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
@@ -5047,15 +5031,14 @@ window.SHOP={
    "variants": [],
    "sub": "ssskcnd",
    "subs": [
-    "ssskcnd",
-    "c1s1"
+    "ssskcnd"
    ],
    "short": "Sugar 0 to 85% Brix, ±0.2% Brix, temp 0 to 80°C. 100 µL sample, 1.5 s reading, IP65.",
    "long": "Digital refractometer for measuring sugar content (sucrose) in % Brix. Reading in about 1.5 seconds from 100 µL of sample, with automatic temperature compensation between 10 and 40°C. Used for juice, syrup, honey, jam, soft drinks and dairy.\n\nSpecifications\n• Brix range: 0 to 85% Brix, resolution 0.1% Brix, accuracy ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, measurement time about 1.5 seconds\n• Sample cell: stainless steel ring and flint glass prism\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n• Warranty: 2 years\n\nIn the box\n• HI96801 refractometer\n• Battery\n• Instruction manual",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Romania",
+   "origin": "",
    "images": [
     "images/hn-060-m17u52in.jpg"
    ]
@@ -5066,15 +5049,14 @@ window.SHOP={
    "variants": [],
    "sub": "ssskcnd",
    "subs": [
-    "ssskcnd",
-    "c1s1"
+    "ssskcnd"
    ],
    "short": "Refractive index nD 1.3300 to 1.5080 (±0.0005), Brix 0 to 85% (±0.2). Includes oils, 100 µL sample.",
    "long": "Digital refractometer that reads refractive index (nD) and % Brix. Used for edible oils and fats, syrups, juices and other liquids where refractive index is needed. Reading in about 1.5 seconds from 100 µL of sample, with automatic temperature compensation between 10 and 40°C.\n\nSpecifications\n• Refractive index: nD 1.3300 to 1.5080, nD20 1.3330 to 1.5040, resolution 0.0001, accuracy ±0.0005\n• Brix: 0.0 to 85.0% Brix, resolution 0.1, accuracy ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, about 1.5 seconds\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n• Warranty: 2 years\n\nIn the box\n• HI96800 refractometer\n• Battery\n• Instruction manual",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Romania",
+   "origin": "",
    "images": [
     "images/hn-061-lzmntzol.jpg"
    ]
@@ -5083,21 +5065,16 @@ window.SHOP={
    "code": "HN-062",
    "name": "Hanna HI9829 Multiparameter Meter with GPS Option",
    "variants": [],
-   "sub": "c1s1",
+   "sub": "sn3e4hq",
    "subs": [
-    "c1s1",
-    "s3nmkz5",
-    "sycngbl",
-    "c2s1",
-    "c2s2",
-    "c2s3"
+    "sn3e4hq"
    ],
    "short": "pH, ORP ±2000 mV, EC/TDS, DO 0 to 500%, turbidity, ISE (NH4, Cl, NO3), temp -5 to 55°C. IP67, 44,000 samples.",
    "long": "Rugged portable multiparameter meter for water quality surveys. One multisensor probe can measure pH, ORP, conductivity, TDS, dissolved oxygen, turbidity and ion selective electrodes for ammonium, chloride and nitrate, with an optional GPS to record the sampling position. Autonomous logging probe available.\n\nSpecifications\n• pH accuracy ±0.02 pH, 1 to 3 point calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• DO: 0.0 to 500.0% saturation, 0.00 to 50.00 ppm\n• EC accuracy: ±1% of reading or ±1 µS/cm\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• ISE: ammonium, chloride, nitrate with probe sensors\n• Memory: 44,000 samples; logging probe up to 140,000 readings\n• Protection: meter IP67, probe IP68\n• Power: 4 x C NiMH rechargeable, about 140 hours without GPS/turbidity\n• GPS (optional): 12 channel receiver\n• Probe cable: 4, 10 or 20 m\n\nIn the box\n• Meter and multiparameter probe\n• Carrying case\n• USB adapter and PC software (see kit option)",
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Romania",
+   "origin": "",
    "images": [
     "images/hn-062-0bugry4c.jpg",
     "images/hn-062-k1y1szkm.jpg",
@@ -5157,6 +5134,7 @@ window.SHOP={
   {
    "code": "C-003",
    "name": "Silicon Dioxide 99% 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -5170,12 +5148,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-003-ukk0i0jf.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-004",
    "name": "Sodium Thiosulphate Pentahydrate 99% 500g LOBA",
+   "variants": [],
    "sub": "s1vde7z",
    "subs": [
     "s1vde7z"
@@ -5188,12 +5166,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-004-w27821zq.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-005",
    "name": "Potassium Bromide 500g Loba",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5206,12 +5184,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-005-vt4gy3gx.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-006",
    "name": "Aluminium Ammonium Sulfate 500g Dodecahydrate Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5224,12 +5202,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-006-mis4k503.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-007",
    "name": "Isopropyl Alcohol (IPA) 2.5L (2 Propanol) LabScan",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5242,12 +5220,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-007-ycv1c6gj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-008",
    "name": "Sodium Iodide 100g Loba",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5260,12 +5238,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-008-zg7ca7uq.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-009",
    "name": "Ethylene Glycol 500mL Qualikems",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5278,12 +5256,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-009-m1kxj968.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-010",
    "name": "Starch Soluble AR 500g Potato Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5296,12 +5274,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-010-yyt72agg.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-011",
    "name": "Sodium Azide 99% 100g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5314,12 +5292,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-011-lx5bfbyf.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-012",
    "name": "Polyvinyl Alcohol for Synthesis 500g LOBA",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5332,12 +5310,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-012-l6w3te00.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-013",
    "name": "Calcium Metal Granular 100g SRL",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5350,12 +5328,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-013-h00f6ffy.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-014",
    "name": "Sodium Sulfite Anhydrous 500g SRL",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5368,12 +5346,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-014-7gpoogr8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5386,12 +5364,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-016",
    "name": "Barium Chloride Dihydrate 500g 99% AR Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5404,12 +5382,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-016-xwzgjjm3.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-017",
    "name": "Copper Acetate 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5422,8 +5400,7 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-017-0ugrtkvj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-018",
@@ -5626,6 +5603,7 @@ window.SHOP={
   {
    "code": "C-029",
    "name": "Potassium Phosphate Dibasic 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5638,12 +5616,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-029-puj2qcls.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5656,12 +5634,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-031",
    "name": "Potassium Sulphate 99% 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5674,12 +5652,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-031-dfhgu9qd.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-032",
    "name": "Magnesium Carbonate 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5692,12 +5670,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-032-u3gcp7rp.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-033",
    "name": "Ammonium Ferric Sulphate Dodecahydrate 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5710,12 +5688,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-033-64lml60g.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-034",
    "name": "Sodium Arsenate Heptahydrate 100g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5728,12 +5706,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-034-y9lyh4et.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-035",
    "name": "Safranine 85% 25g Powder Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5746,12 +5724,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-035-0kx9o2ij.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-036",
    "name": "Calcium Sulfate Dihydrate 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5764,12 +5742,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-036-m4yn20m4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-037",
    "name": "Methylene Blue AR 25g (Microscopy Stain) Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5782,12 +5760,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-037-2cd0oxxo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-038",
    "name": "Sodium Chloride Extra Pure 500g Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5800,12 +5778,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-038-is0pzz5b.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-039",
    "name": "Potassium Iodide 100g For Chromatography Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5818,12 +5796,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-039-oel16wgz.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-040",
    "name": "Ethylene Glycol Mono 500mL Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5836,12 +5814,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-040-8usb5v67.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-041",
    "name": "Phenolphthalein Indicator 25g Powder Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5854,12 +5832,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-041-hk9z4trb.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-042",
    "name": "L-Histidine Monohydrochloride 25g for Biochemistry Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5872,12 +5850,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-042-ejgcps2z.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-043",
    "name": "Methyl Orange pH Indicator 25g Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -5890,12 +5868,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-043-yjc58qtu.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-044",
    "name": "Sodium Bromide (NaBr) 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5908,12 +5886,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-044-2fi3epeq.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-045",
    "name": "2,4-Dinitrophenylhydrazine 25gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5926,12 +5904,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-045-onay1nhi.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-046",
    "name": "Aluminium Oxide 500g Neutral (Alumina) SRL",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5944,12 +5922,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-046-0lcz2jol.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-047",
    "name": "Sodium Metabisulphite 500g Research Lab Sodium Metabisulfite",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -5962,12 +5940,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-047-c8nyd35n.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-048",
    "name": "Hydroxy Propyl Methyl Cellulose 500gm Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5980,12 +5958,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-048-3d4u51k1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-049",
    "name": "L-Proline Extra Pure 25gm SRL",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -5998,12 +5976,12 @@ window.SHOP={
    "origin": "",
    "images": [
     "images/c-049-w3d7l072.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-050",
    "name": "Pepsin 100g 1:3000 (From Hog Stomach) Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6016,12 +5994,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-050-6071eyt2.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-051",
    "name": "Trichloroacetic Acid 500gm Research Lab, India",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6034,12 +6012,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-051-dautpx83.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-052",
    "name": "Ethyl Acetate 2.5L LabScan, Thailand",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -6053,12 +6031,12 @@ window.SHOP={
    "origin": "Thailand",
    "images": [
     "images/c-052-90wpyvf0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-053",
    "name": "Thymolphthalein Indicator 25g Research Lab, India",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6069,12 +6047,12 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6087,12 +6065,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-055",
    "name": "Phenolphthalein Indicator 100g Pallav India",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -6105,12 +6083,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-055-obmq5rao.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-056",
    "name": "Ammonium Acetate 1Kg Scharlau Spain",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -6123,12 +6101,12 @@ window.SHOP={
    "origin": "Spain",
    "images": [
     "images/c-056-2ienspga.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-057",
    "name": "Ammonium Acetate 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6141,12 +6119,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-057-tjl9hntn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-058",
    "name": "Potassium Antimony Tartrate 250g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6159,12 +6137,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-058-r3ezfvyv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-059",
    "name": "Nickel Nitrate 250g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6177,12 +6155,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-059-jluq7m3m.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-061",
    "name": "Cadmium Nitrate 100g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6195,12 +6173,12 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-061-y8m8wki0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-062",
    "name": "Lead Nitrate 500g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6213,536 +6191,535 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-062-03w67irr.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-063",
    "name": "Aluminium Chloride 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "AlCl3 (anhydrous) or AlCl3·6H2O (hexahydrate), CAS 7446-70-0 (anhydrous), 7784-13-6 (hexahydrate), M.W. 133.34 (anhydrous), 241.43 (hexahydrate). Lewis acid catalyst (Friedel-Crafts reactions), coagulant in water treatment, antiperspirant base and analytical reagent.",
    "long": "Lewis acid catalyst (Friedel-Crafts reactions), coagulant in water treatment, antiperspirant base and analytical reagent.\n\nSafety note\nCorrosive. Anhydrous form reacts with moisture and releases HCl fumes, keep tightly closed.\n\nSpecifications\n• Chemical formula: AlCl3 (anhydrous) or AlCl3·6H2O (hexahydrate)\n• CAS number: 7446-70-0 (anhydrous), 7784-13-6 (hexahydrate)\n• Molecular weight: 133.34 (anhydrous), 241.43 (hexahydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-063-a84q9ifk.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-064",
    "name": "Aluminium Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Al2(SO4)3 (also supplied as Al2(SO4)3·18H2O), CAS 10043-01-3 (anhydrous), 7784-31-8 (octadecahydrate), M.W. 342.15 (anhydrous), 666.43 (hydrate). Alum for water and wastewater coagulation, paper sizing, dyeing mordant, fire-fighting foam and analytical reagent.",
    "long": "Alum for water and wastewater coagulation, paper sizing, dyeing mordant, fire-fighting foam and analytical reagent.\n\nSpecifications\n• Chemical formula: Al2(SO4)3 (also supplied as Al2(SO4)3·18H2O)\n• CAS number: 10043-01-3 (anhydrous), 7784-31-8 (octadecahydrate)\n• Molecular weight: 342.15 (anhydrous), 666.43 (hydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-064-7au6lguc.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-065",
    "name": "Aluminium Hydroxide 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Al(OH)3, CAS 21645-51-2, M.W. 78.00. Antacid base, flame retardant filler, source of alumina, water treatment and chemical synthesis.",
    "long": "Antacid base, flame retardant filler, source of alumina, water treatment and chemical synthesis.\n\nSpecifications\n• Chemical formula: Al(OH)3\n• CAS number: 21645-51-2\n• Molecular weight: 78.00\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-065-nr2jqmf2.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-066",
    "name": "Aluminium oxide 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Al2O3, CAS 1344-28-1, M.W. 101.96. Adsorbent for chromatography, catalyst support, abrasive, refractory ceramics and desiccant.",
    "long": "Adsorbent for chromatography, catalyst support, abrasive, refractory ceramics and desiccant.\n\nSpecifications\n• Chemical formula: Al2O3\n• CAS number: 1344-28-1\n• Molecular weight: 101.96\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-066-n22e6kvy.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-067",
    "name": "Ammonia Solution 25% 2.5L Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH3(aq) / NH4OH (ammonium hydroxide), CAS 1336-21-6 (7664-41-7 for NH3), M.W. 35.05 (NH4OH), 17.03 (NH3). Alkali for neutralisation, buffers (with NH4Cl), qualitative analysis, cleaning and Kjeldahl nitrogen work.",
    "long": "Alkali for neutralisation, buffers (with NH4Cl), qualitative analysis, cleaning and Kjeldahl nitrogen work.\n\nSafety note\nCorrosive and a respiratory irritant. Use in a fume hood and keep the bottle cool and tightly closed.\n\nSpecifications\n• Chemical formula: NH3(aq) / NH4OH (ammonium hydroxide)\n• CAS number: 1336-21-6 (7664-41-7 for NH3)\n• Molecular weight: 35.05 (NH4OH), 17.03 (NH3)\n• Assay / purity: 25%\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-068",
    "name": "Ammonium Bicarbonate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH4HCO3, CAS 1066-33-7, M.W. 79.06. Volatile buffer, raising agent in baking, fertiliser, used in protein digestion and LC-MS sample preparation.",
    "long": "Volatile buffer, raising agent in baking, fertiliser, used in protein digestion and LC-MS sample preparation.\n\nSpecifications\n• Chemical formula: NH4HCO3\n• CAS number: 1066-33-7\n• Molecular weight: 79.06\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-068-xn68nnto.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-069",
    "name": "Ammonium Carbonate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2CO3, CAS 506-87-6, M.W. 96.09. Smelling salt, raising agent, buffer, used in analytical chemistry (precipitation of Ca, Ba, Sr carbonates).",
    "long": "Smelling salt, raising agent, buffer, used in analytical chemistry (precipitation of Ca, Ba, Sr carbonates).\n\nSafety note\nReleases ammonia on standing, keep tightly closed.\n\nSpecifications\n• Chemical formula: (NH4)2CO3\n• CAS number: 506-87-6\n• Molecular weight: 96.09\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-069-xyartfcc.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-070",
    "name": "Ammonium Ceric nitrate 100gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2Ce(NO3)6 (ceric ammonium nitrate, CAN), CAS 16774-21-3, M.W. 548.22. Strong oxidising agent for cerimetric titration, oxidant in organic synthesis and etchant for chromium.",
    "long": "Strong oxidising agent for cerimetric titration, oxidant in organic synthesis and etchant for chromium.\n\nSafety note\nOxidiser. Keep away from combustible materials and avoid skin contact.\n\nSpecifications\n• Chemical formula: (NH4)2Ce(NO3)6 (ceric ammonium nitrate, CAN)\n• CAS number: 16774-21-3\n• Molecular weight: 548.22\n• Pack: 100 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-070-rn0f8p2f.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-071",
    "name": "Ammonium Chloride 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH4Cl, CAS 12125-02-9, M.W. 53.49. Used in buffers (ammonia buffer), flux for soldering, electrolyte in dry cells, fertiliser and analytical work.",
    "long": "Used in buffers (ammonia buffer), flux for soldering, electrolyte in dry cells, fertiliser and analytical work.\n\nSpecifications\n• Chemical formula: NH4Cl\n• CAS number: 12125-02-9\n• Molecular weight: 53.49\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-071-hkg9tco0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-072",
    "name": "Ammonium dihydrogen Phosphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH4H2PO4, CAS 7722-76-1, M.W. 115.03. Phosphate buffer and fertiliser, flame retardant, used in analytical and plant nutrition work.",
    "long": "Phosphate buffer and fertiliser, flame retardant, used in analytical and plant nutrition work.\n\nSpecifications\n• Chemical formula: NH4H2PO4\n• CAS number: 7722-76-1\n• Molecular weight: 115.03\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-072-ohwz6qmv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-073",
    "name": "Ammonium Ferric Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH4Fe(SO4)2·12H2O (ferric alum), CAS 7783-83-7, M.W. 482.19. Indicator in Volhard titration, mordant and analytical reagent.",
    "long": "Indicator in Volhard titration, mordant and analytical reagent.\n\nSpecifications\n• Chemical formula: NH4Fe(SO4)2·12H2O (ferric alum)\n• CAS number: 7783-83-7\n• Molecular weight: 482.19\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-073-8711odvm.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-074",
    "name": "Ammonium Ferrous Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2Fe(SO4)2·6H2O (Mohr's salt), CAS 7783-85-9, M.W. 392.14. Stable primary-type standard for iron(II), used in titrations with KMnO4 and K2Cr2O7 and in dosimetry.",
    "long": "Stable primary-type standard for iron(II), used in titrations with KMnO4 and K2Cr2O7 and in dosimetry.\n\nSpecifications\n• Chemical formula: (NH4)2Fe(SO4)2·6H2O (Mohr's salt)\n• CAS number: 7783-85-9\n• Molecular weight: 392.14\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-074-tho2ls1d.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-075",
    "name": "Ammonium Molybdate 99%AR 250gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)6Mo7O24·4H2O, CAS 12054-85-2, M.W. 1235.86. Reagent for phosphate and silicate (molybdenum blue method), catalyst and in biological stains.",
    "long": "Reagent for phosphate and silicate (molybdenum blue method), catalyst and in biological stains.\n\nSpecifications\n• Chemical formula: (NH4)6Mo7O24·4H2O\n• CAS number: 12054-85-2\n• Molecular weight: 1235.86\n• Assay / purity: 99%\n• Pack: 250 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 3500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-075-aay5wb85.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-076",
    "name": "Ammonium Monovanadate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "NH4VO3, CAS 7803-55-6, M.W. 116.98. Source of vanadium for catalysts, analytical reagent (Gutzeit, phosphate test) and in ceramics.",
    "long": "Source of vanadium for catalysts, analytical reagent (Gutzeit, phosphate test) and in ceramics.\n\nSafety note\nToxic if swallowed or inhaled.\n\nSpecifications\n• Chemical formula: NH4VO3\n• CAS number: 7803-55-6\n• Molecular weight: 116.98\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 7500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-076-9erd1t98.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-077",
    "name": "Ammonium Oxalate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2C2O4·H2O, CAS 6009-70-7 (monohydrate), M.W. 142.11 (monohydrate). Precipitant for calcium (calcium oxalate), anticoagulant in blood tests and analytical reagent.",
    "long": "Precipitant for calcium (calcium oxalate), anticoagulant in blood tests and analytical reagent.\n\nSafety note\nHarmful if swallowed or in contact with skin.\n\nSpecifications\n• Chemical formula: (NH4)2C2O4·H2O\n• CAS number: 6009-70-7 (monohydrate)\n• Molecular weight: 142.11 (monohydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-077-r69x59t1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-078",
    "name": "Ammonium Persulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2S2O8, CAS 7727-54-0, M.W. 228.20. Strong oxidiser and radical initiator for polymerisation, used in polyacrylamide gel electrophoresis (PAGE), etching and bleaching.",
    "long": "Strong oxidiser and radical initiator for polymerisation, used in polyacrylamide gel electrophoresis (PAGE), etching and bleaching.\n\nSafety note\nOxidiser. Can cause allergic reactions, avoid dust.\n\nSpecifications\n• Chemical formula: (NH4)2S2O8\n• CAS number: 7727-54-0\n• Molecular weight: 228.20\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-078-oeq98uhl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-079",
    "name": "Ammonium Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "(NH4)2SO4, CAS 7783-20-2, M.W. 132.14. Fertiliser, protein salting-out in biochemistry, Kjeldahl digestion and general reagent.",
    "long": "Fertiliser, protein salting-out in biochemistry, Kjeldahl digestion and general reagent.\n\nSpecifications\n• Chemical formula: (NH4)2SO4\n• CAS number: 7783-20-2\n• Molecular weight: 132.14\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-079-n2nt88ir.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-080",
    "name": "Aniline 500gm Research Lab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C6H7N (C6H5NH2), CAS 62-53-3, M.W. 93.13. Used for dyes, rubber chemicals, polymers and pharmaceuticals, and as an organic synthesis reagent.",
    "long": "Used for dyes, rubber chemicals, polymers and pharmaceuticals, and as an organic synthesis reagent.\n\nSafety note\nToxic by skin contact, inhalation and swallowing. Suspected carcinogen. Use in a fume hood.\n\nSpecifications\n• Chemical formula: C6H7N (C6H5NH2)\n• CAS number: 62-53-3\n• Molecular weight: 93.13\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-080-rdrt4x9e.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-081",
    "name": "Antimony potassium tartrate 250gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "C8H4K2O12Sb2·3H2O, CAS 28300-74-5, M.W. 667.87. Mordant in dyeing, analytical chemistry and the preparation of antimony compounds.",
    "long": "Mordant in dyeing, analytical chemistry and the preparation of antimony compounds.\n\nSafety note\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous.\n\nSpecifications\n• Chemical formula: C8H4K2O12Sb2·3H2O\n• CAS number: 28300-74-5\n• Molecular weight: 667.87\n• Pack: 250 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 3000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-081-yllsr758.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-082",
    "name": "Barium Carbonate 500gm",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "BaCO3, CAS 513-77-9, M.W. 197.34. Used in glass and ceramics, rat poison base, to remove sulfate from brine and as a reagent.",
    "long": "Used in glass and ceramics, rat poison base, to remove sulfate from brine and as a reagent.\n\nSafety note\nToxic if swallowed.\n\nSpecifications\n• Chemical formula: BaCO3\n• CAS number: 513-77-9\n• Molecular weight: 197.34\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "images": [
     "images/c-082-abh2ayjd.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-083",
    "name": "Barium Chloride 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "BaCl2 (commonly supplied as BaCl2·2H2O), CAS 10361-37-2 (anhydrous), 10326-27-9 (dihydrate), M.W. 208.23 (anhydrous), 244.26 (dihydrate). Reagent for sulfate testing and gravimetric analysis, in water analysis and heat treatment salts.",
    "long": "Reagent for sulfate testing and gravimetric analysis, in water analysis and heat treatment salts.\n\nSafety note\nToxic if swallowed. Soluble barium salts are poisonous.\n\nSpecifications\n• Chemical formula: BaCl2 (commonly supplied as BaCl2·2H2O)\n• CAS number: 10361-37-2 (anhydrous), 10326-27-9 (dihydrate)\n• Molecular weight: 208.23 (anhydrous), 244.26 (dihydrate)\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-083-h8sjv5x4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-084",
    "name": "Barium Hydroxide 500gm 98% Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O), CAS 17194-00-2 (anhydrous), 12230-71-6 (octahydrate), M.W. 171.34 (anhydrous), 315.46 (octahydrate). Strong base for titration of weak acids (carbonate free), CO2 absorption, organic synthesis and analytical reagent.",
    "long": "Strong base for titration of weak acids (carbonate free), CO2 absorption, organic synthesis and analytical reagent.\n\nSafety note\nCorrosive and toxic. Absorbs CO2 from air, keep tightly closed.\n\nSpecifications\n• Chemical formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS number: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-084-eqwsczub.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-085",
    "name": "Barium Nitrate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Ba(NO3)2, CAS 10022-31-8, M.W. 261.34. Used in pyrotechnics (green flame), glass, ceramics and as an analytical reagent.",
    "long": "Used in pyrotechnics (green flame), glass, ceramics and as an analytical reagent.\n\nSafety note\nOxidiser and toxic if swallowed.\n\nSpecifications\n• Chemical formula: Ba(NO3)2\n• CAS number: 10022-31-8\n• Molecular weight: 261.34\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-085-se3mk45m.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-086",
    "name": "Barium Sulphate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "BaSO4, CAS 7727-43-7, M.W. 233.39. Insoluble white salt used as filler and pigment, in X-ray contrast meals, gravimetric analysis, paints and paper.",
    "long": "Insoluble white salt used as filler and pigment, in X-ray contrast meals, gravimetric analysis, paints and paper.\n\nSpecifications\n• Chemical formula: BaSO4\n• CAS number: 7727-43-7\n• Molecular weight: 233.39\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-086-dsnwd189.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-087",
    "name": "Benzoic Acid 500gm Research Lab",
-   "sub": "smg0c8b",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "smg0c8b"
+    "c4s2"
    ],
    "short": "C7H6O2 (C6H5COOH), CAS 65-85-0, M.W. 122.12. Primary standard for acid-base titration and calorimetry, food preservative base and used in organic synthesis.",
    "long": "Primary standard for acid-base titration and calorimetry, food preservative base and used in organic synthesis.\n\nSpecifications\n• Chemical formula: C7H6O2 (C6H5COOH)\n• CAS number: 65-85-0\n• Molecular weight: 122.12\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "images": [
     "images/c-087-64s0q2pa.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-088",
    "name": "Bismuth(III) Nitrate 100gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Bi(NO3)3·5H2O (bismuth(III) nitrate pentahydrate), CAS 10035-06-0 (pentahydrate), M.W. 485.07 (pentahydrate). Reagent for bismuth compounds, in analytical chemistry (Dragendorff reagent) and catalysis.",
    "long": "Reagent for bismuth compounds, in analytical chemistry (Dragendorff reagent) and catalysis.\n\nSafety note\nOxidiser. Irritant to skin and eyes.\n\nSpecifications\n• Chemical formula: Bi(NO3)3·5H2O (bismuth(III) nitrate pentahydrate)\n• CAS number: 10035-06-0 (pentahydrate)\n• Molecular weight: 485.07 (pentahydrate)\n• Pack: 100 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-089",
    "name": "Bromocresol Green 100gm Research Lab",
-   "sub": "s6dmdpe",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "s6dmdpe"
+    "c4s2"
    ],
    "short": "C21H14Br4O5S, CAS 76-60-8, M.W. 698.01. Acid-base indicator, yellow at pH 3.8 and blue at pH 5.4. Used in titration, albumin assay and TLC.",
    "long": "Acid-base indicator, yellow at pH 3.8 and blue at pH 5.4. Used in titration, albumin assay and TLC.\n\nSpecifications\n• Chemical formula: C21H14Br4O5S\n• CAS number: 76-60-8\n• Molecular weight: 698.01\n• Pack: 100 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 8500,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-090",
    "name": "Bromothymol Blue 25gm Research Lab",
-   "sub": "s6dmdpe",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "s6dmdpe"
+    "c4s2"
    ],
    "short": "C27H28Br2O5S, CAS 76-59-5, M.W. 624.38. Acid-base indicator, yellow at pH 6.0 and blue at pH 7.6. Used for pH near neutral, in aquarium tests and microscopy.",
    "long": "Acid-base indicator, yellow at pH 6.0 and blue at pH 7.6. Used for pH near neutral, in aquarium tests and microscopy.\n\nSpecifications\n• Chemical formula: C27H28Br2O5S\n• CAS number: 76-59-5\n• Molecular weight: 624.38\n• Pack: 25 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 2200,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-091",
    "name": "Calcium Bicarbonate 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "Ca(HCO3)2, CAS 3983-19-5, M.W. 162.11. Calcium hydrogen carbonate. Note: it exists only in solution, so the pack on your shelf is normally calcium carbonate. Confirm the label before selling.",
    "long": "Calcium hydrogen carbonate. Note: it exists only in solution, so the pack on your shelf is normally calcium carbonate. Confirm the label before selling.\n\nSpecifications\n• Chemical formula: Ca(HCO3)2\n• CAS number: 3983-19-5\n• Molecular weight: 162.11\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-092",
    "name": "Calcium Carbonate 99% 500gm Research Lab",
-   "sub": "sczggb8",
+   "variants": [],
+   "sub": "c4s2",
    "subs": [
-    "sczggb8"
+    "c4s2"
    ],
    "short": "CaCO3, CAS 471-34-1, M.W. 100.09. Antacid base, filler, acid neutraliser, source of calcium and CO2, and used in titration standards and culture media.",
    "long": "Antacid base, filler, acid neutraliser, source of calcium and CO2, and used in titration standards and culture media.\n\nSpecifications\n• Chemical formula: CaCO3\n• CAS number: 471-34-1\n• Molecular weight: 100.09\n• Assay / purity: 99%\n• Pack: 500 g\n• Brand: Research Lab\n\nFor laboratory and research use. Check the label on the pack for the exact grade, hydrate form and purity.",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "C-093",
@@ -7179,6 +7156,7 @@ window.SHOP={
   {
    "code": "C-120",
    "name": "Magnesium Acetate 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7191,8 +7169,7 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-120-rr69xi0v.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-121",
@@ -7469,6 +7446,7 @@ window.SHOP={
   {
    "code": "C-138",
    "name": "Silica Gel Blue 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7481,8 +7459,7 @@ window.SHOP={
    "origin": "India",
    "images": [
     "images/c-138-ebgzfgph.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-139",
@@ -7973,10 +7950,6 @@ window.SHOP={
   {
    "id": "s7fmpz6",
    "name": "LabScan"
-  },
-  {
-   "id": "s3nmkz5",
-   "name": "ORP meters"
   }
  ]
 };
