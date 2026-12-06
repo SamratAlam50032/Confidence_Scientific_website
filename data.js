@@ -6266,6 +6266,7 @@ window.SHOP={
   {
    "code": "C-067",
    "name": "Ammonia Solution 25% 2.5L Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6276,8 +6277,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-067-ea6xdt3g.jpg"
+   ]
   },
   {
    "code": "C-068",
@@ -6822,6 +6824,7 @@ window.SHOP={
   {
    "code": "C-098",
    "name": "Cetramide 99% 100gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6832,12 +6835,14 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-098-8cn8rpk6.jpg"
+   ]
   },
   {
    "code": "C-099",
    "name": "Chitosan 25gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -6848,8 +6853,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-099-4snmfr6v.jpg"
+   ]
   },
   {
    "code": "C-100",
@@ -7026,7 +7032,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-109-57u2euut.jpg"
+   ],
    "variants": []
   },
   {
