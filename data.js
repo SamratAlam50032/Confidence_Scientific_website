@@ -4580,6 +4580,7 @@ window.SHOP={
   {
    "code": "CS-64136",
    "name": "Hanna HI839800 25 Vial COD Reactor",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -4587,7 +4588,7 @@ window.SHOP={
    "short": "Hanna HI839800 COD reactor, 25 vials.",
    "long": "COD reactor for heating COD reagent vials during digestion. Holds up to 25 vials at a time, so many samples can be digested together before the COD reading.\n\nSpecifications\n• Type: COD reactor\n• Model: HI839800\n• Capacity: 25 vials\n• Brand: Hanna Instruments\n\nIn the box\n• COD reactor\n• Power cord\n• Instruction manual",
    "price": null,
-   "stock": "in",
+   "stock": "ask",
    "featured": 0,
    "origin": "Romania",
    "brand": "Hanna",
@@ -4595,8 +4596,7 @@ window.SHOP={
     "images/cs-64136-zo1k2avz.jpg",
     "images/cs-64136-1dn2b7np.jpg",
     "images/cs-64136-oqsh496b.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-36894",
@@ -4782,13 +4782,14 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
    ],
    "short": "pH -2.00 to 16.00, ORP ±2000 mV, EC 0 to 400 mS/cm, DO 0 to 50 mg/L (500%), temp -5 to 55°C. IP67, 45,000 sample memory.",
    "long": "Professional waterproof multiparameter meter that measures pH, ORP, conductivity, TDS, resistivity, salinity, dissolved oxygen, barometric pressure and temperature with one multi-sensor probe. Up to 12 parameters can be shown at once. Built for field sampling of rivers, ponds, wastewater, aquaculture and drinking water, with GLP data and USB transfer to a PC.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, accuracy ±0.02 pH, 1 to 3 point automatic calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: 0 to 400 mS/cm (auto-ranging), accuracy ±1% of reading or ±1 µS/cm\n• TDS: 0 to 400 ppt (g/L), auto-ranging\n• Dissolved oxygen: 0.0 to 500.0 % saturation, 0.00 to 50.00 mg/L, accuracy ±1.5% of reading\n• Salinity: practical salinity/seawater scale, accuracy ±2% of reading\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• Memory: up to 45,000 samples, logging interval 1 second to 3 hours\n• Protection: meter IP67, probe IP68\n• Power: 4 x 1.5V AA batteries, about 360 hours without backlight\n• Size: 185 x 93 x 35.2 mm\n• Warranty: 2 years\n\nIn the box\n• HI98194 meter\n• Multi-sensor probe with pH/ORP, EC and DO sensors\n• Probe maintenance kit (DO electrolyte, DO membrane caps, O-rings)\n• Micro USB cable\n• Rugged carrying case\n• Instruction manual and quality certificate",
-   "price": null,
+   "price": 205000,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -4797,19 +4798,19 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "EC 0 to 400 mS/cm, TDS 0 to 400 g/L, salinity 0.00 to 80.00 ppt, temp -20 to 120°C. IP67 waterproof.",
    "long": "Professional waterproof meter for conductivity, TDS, resistivity and salinity with a four-ring stainless steel probe. Five-point calibration, adjustable cell constant and a choice of temperature compensation modes make it suitable for lab work and for field checks of water, brine and process liquids.\n\nSpecifications\n• EC: 0 to 400 mS/cm (temperature compensated), up to 1000 mS/cm actual; accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, conversion factor 0.40 to 1.00\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0°C, accuracy ±0.2°C\n• Calibration: automatic, up to 5 points, 7 memorized standards\n• Logging: 400 samples on demand, up to 1000 samples at intervals\n• Protection: IP67\n• Power: 4 x 1.5V AA batteries, about 100 hours without backlight\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n• Warranty: 2 years\n\nIn the box\n• HI98192 meter with HI763133 four-ring probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm calibration solutions (230 mL each)\n• Two 100 mL beakers\n• Micro USB cable and PC software\n• 4 x AA batteries\n• Rugged carrying case\n• Instruction manual, quick start guide, quality certificate",
-   "price": null,
+   "price": 105000,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -4820,19 +4821,19 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
    ],
    "short": "pH 0.00 to 14.00, EC 0 to 3999 µS/cm, TDS 0 to 2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. Low range model for drinking water, hydroponics, aquariums and RO systems. Automatic temperature compensation and automatic one or two-point pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
-   "price": null,
+   "price": 26800,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -4843,19 +4844,19 @@ window.SHOP={
     "images/hn-051-1uvy5abf.jpg",
     "images/hn-051-tzox5chg.jpg",
     "images/hn-051-p3nsfdsa.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-052",
    "name": "Hanna HI98130 Combo pH/EC/TDS Tester (High Range)",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "pH 0.00 to 14.00, EC 0.00 to 20.00 mS/cm, TDS 0.00 to 10.00 g/L, temp -5 to 60°C. Waterproof, floats.",
    "long": "Waterproof pocket tester for pH, conductivity, TDS and temperature, with the high EC range needed for fertiliser solutions, nutrient tanks, brackish water and saline samples. Automatic temperature compensation and automatic pH calibration, with a replaceable pH electrode.\n\nSpecifications\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L (ppt), resolution 0.01 g/L, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 12.88 mS/cm\n• Power: 4 x 1.5V batteries, about 100 hours; auto-off after 8 minutes\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nIn the box\n• HI98130 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 12,880 µS/cm and 6.44 ppt standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
-   "price": null,
+   "price": 26800,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -4866,12 +4867,12 @@ window.SHOP={
     "images/hn-052-s48vghmq.jpg",
     "images/hn-052-y1424gdb.jpg",
     "images/hn-052-x4ijsiyl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq",
@@ -4880,7 +4881,7 @@ window.SHOP={
    ],
    "short": "pH -2.000 to 16.000, ±0.01 pH, mV ±2000, temp -20 to 120°C. 5.5-inch touch display.",
    "long": "Hanna edge dedicated pH/ORP meter with a 5.5-inch display and a slim, modern body. Supports up to 5-point calibration in extended mode and shows GLP information. Comes with the HI11310 refillable glass-body pH electrode with built-in temperature sensor, for bench use in teaching and quality labs.\n\nSpecifications\n• pH: -2.000 to 16.000 pH, resolution 0.001 / 0.01 pH, accuracy ±0.01 pH\n• mV (ORP): ±2000 mV, resolution 0.1 mV, accuracy ±0.2 mV (within ±999.9 mV)\n• Temperature: -20.0 to 120.0°C, accuracy ±0.5°C\n• Calibration: automatic, up to 3 points (5 points in extended mode)\n• Display: 5.5-inch, 150° viewing angle\n• Power: 5 VDC adapter, rechargeable battery about 8 hours\n\nIn the box\n• HI2002 meter with docking station and electrode holder\n• HI11310 pH electrode with temperature sensor\n• pH 4, 7 and 10 buffer sachets\n• Cleaning solution\n• 5 VDC adapter and USB cable\n• Instruction manual",
-   "price": null,
+   "price": 65000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -4891,19 +4892,19 @@ window.SHOP={
     "images/hn-053-r4571bwr.jpg",
     "images/hn-053-xoiso95p.jpg",
     "images/hn-053-uullp7se.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "Dissolved oxygen 0.0 to 50.0 mg/L (0 to 600%), ±1%, temp -5 to 50°C. Galvanic probe, no polarization wait.",
    "long": "Rugged portable dissolved oxygen meter with a galvanic probe, so there is no warm-up period. Automatic temperature compensation and manual salinity compensation make it suitable for ponds, aquaculture, fish and hatchery water, wastewater and river sampling.\n\nSpecifications\n• Dissolved oxygen: 0.0 to 50.0 mg/L O2 and 0 to 600% O2\n• Resolution: 0.1 mg/L or 1%\n• Accuracy: ±1% of reading\n• Temperature: -5.0 to 50.0°C, accuracy ±0.2°C, automatic compensation\n• Salinity compensation: 0 to 51 g/L\n• Calibration: manual, in saturated air\n• Power: 3 x 1.5V AAA batteries, about 1000 hours (backlight off)\n\nIn the box\n• HI76409 galvanic DO probe\n• Spare HDPE membranes (2)\n• HI7042S electrolyte solution, 30 mL\n• Batteries\n• Rugged carrying case\n• Instruction manual",
-   "price": null,
+   "price": 75000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -4912,19 +4913,19 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "TDS 0.0 to 199.9 ppm, 0 to 1999 ppm, 0.00 to 19.99 g/L. ±1% F.S., 0 to 50°C.",
    "long": "Portable analog-dial TDS meter with three ranges for water of very different purity, from RO and distilled water up to brackish samples. Four-ring conductivity probe with manual temperature compensation and one-point calibration with the TDS knob.\n\nSpecifications\n• TDS ranges: 0.0 to 199.9 mg/L, 0 to 1999 mg/L, 0.00 to 19.99 g/L\n• Resolution: 0.1 mg/L, 1 mg/L, 0.01 g/L\n• Accuracy: ±1% of full scale\n• Conversion factor: 0.5 (1 µS/cm = 0.5 mg/L)\n• Temperature compensation: manual, 0 to 50°C, 2%/°C\n• Power: 9V alkaline battery, about 100 hours\n• Size and weight: 145 x 80 x 36 mm, 230 g\n• Warranty: 2 years\n\nIn the box\n• HI76301D four-ring probe, 1 m cable\n• HI70032 1382 mg/L calibration sachet\n• 9V battery\n• Instruction manual",
-   "price": null,
+   "price": 68000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -4934,19 +4935,19 @@ window.SHOP={
     "images/hn-055-8eptkicl.jpg",
     "images/hn-055-evr6vjrs.jpg",
     "images/hn-055-kh77ql83.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "pH -2.00 to 16.00, ±0.02 pH, mV ±825, temp -5 to 105°C. IP67, titanium probe.",
    "long": "Waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction, which resists clogging. Automatic one or two-point calibration and automatic temperature compensation.\n\nSpecifications\n• pH: -2.00 to 16.00 pH, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nIn the box\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• Cleaning solution sachets (2)\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
-   "price": null,
+   "price": 55000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -4957,8 +4958,7 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-001",
@@ -4970,7 +4970,7 @@ window.SHOP={
    ],
    "short": "pH 0 to 14.0, resolution 0.1 pH, accuracy ±0.2 pH. Pocket size, 9V battery.",
    "long": "Compact EZDO pocket pH meter for quick checks of water, hydroponic solutions and aquariums. Splash-proof membrane keypad, extendable electrode and a pocket clip on the case.\n\nSpecifications\n• pH range: 0 to 14.0 pH\n• Resolution: 0.1 pH, accuracy ±0.2 pH\n• Operating temperature: 0 to 50°C\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 120 g\n\nIn the box\n• Meter with electrode\n• 9V battery\n• Carrying case",
-   "price": null,
+   "price": 5000,
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
@@ -4985,13 +4985,14 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "TDS 0 to 9990 ppm, resolution 10 ppm, ±1% F.S. Automatic temperature compensation.",
    "long": "EZDO pocket TDS meter for drinking water, RO plants, aquariums and hydroponics. Automatic temperature compensation, splash-proof keypad, extendable electrode and pocket clip.\n\nSpecifications\n• TDS range: 0 to 9990 ppm\n• Resolution: 10 ppm, accuracy ±1% F.S.\n• Automatic temperature compensation (ATC)\n• Electrode extends up to 80 mm\n• Power: 9V battery (included)\n• Warranty: 6 months\n\nIn the box\n• Meter with electrode\n• Standard calibration solution\n• 9V battery\n• Carrying case",
-   "price": null,
+   "price": 5000,
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
@@ -5000,19 +5001,19 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "Conductivity 0 to 19,990 µS/cm, ±1% F.S., ATC. Stores 200 readings.",
    "long": "EZDO pocket conductivity meter with one-button calibration and automatic temperature compensation. Stores up to 200 readings. Used for water quality, fertiliser solutions and general lab checks.\n\nSpecifications\n• Conductivity range: 0 to 19,990 µS/cm\n• Accuracy: ±1% of full scale\n• Automatic temperature compensation (ATC)\n• Calibration: one point, push-button\n• Data storage: 200 readings\n• Electrode extends up to 80 mm\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 85 g without battery\n\nIn the box\n• Meter with electrode\n• Calibration solution\n• 9V battery\n• Carrying case",
-   "price": null,
+   "price": 5200,
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
@@ -5020,19 +5021,19 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "TDS 0 to 19,990 ppm. Waterproof ABS case, large LCD, replaceable electrode module.",
    "long": "EZDO pen-style TDS meter with a large LCD and an impact-resistant waterproof ABS case. The electrode module can be replaced by the user. Suitable for drinking water, aquaculture and hydroponic work.\n\nSpecifications\n• TDS range: 0 to 19,990 ppm\n• Display: large LCD, 21 x 18 mm\n• Calibration: manual, screw trim pot\n• Replaceable electrode module\n• Waterproof ABS housing",
-   "price": null,
+   "price": 6000,
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
@@ -5041,19 +5042,19 @@ window.SHOP={
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
     "images/wt-004-jlqa6sb1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
+   "variants": [],
    "sub": "sn3e4hq",
    "subs": [
     "sn3e4hq"
    ],
    "short": "pH 0 to 14, resolution 0.1 pH, accuracy ±0.1 pH, automatic temperature compensation. Waterproof pen type.",
    "long": "EZDO pen-style pH meter with a large LCD and impact-resistant ABS housing. Screw-on storage bottle keeps the electrode wet. Used for hydroponics, aquaculture, pools, food production and chemical work.\n\nSpecifications\n• pH range: 0 to 14 pH\n• Resolution: 0.1 pH, accuracy ±0.1 pH\n• Automatic temperature compensation\n• Display: large LCD, 21 x 18 mm\n• Size and weight: 33.5 x 179 mm, 90 g",
-   "price": null,
+   "price": 6000,
    "stock": "in",
    "featured": 0,
    "origin": "Taiwan",
@@ -5061,27 +5062,26 @@ window.SHOP={
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99736",
    "name": "Kett HX-400 Jute Moisture Meter",
+   "variants": [],
    "sub": "sxdx86b",
    "subs": [
     "sxdx86b"
    ],
    "short": "Jute moisture 6 to 100% (dry basis), electrical resistance method, standard error 0.9% below 20%.",
    "long": "Kett hand-held jute moisture tester for quick moisture checks on domestic and imported jute, including Bangladesh and Indian jute. Measures by electrical resistance and shows the result on a digital LCD.\n\nSpecifications\n• Measuring range: 6 to 100% moisture (dry basis)\n• Method: electrical resistance\n• Accuracy: standard error 0.9% for moisture of 20% or lower\n• Display: digital LCD\n• Power: 6 x 1.5V AA alkaline batteries\n• Size and weight: 110 x 210 x 50 mm, about 0.5 kg",
-   "price": null,
+   "price": 235000,
    "stock": "in",
    "featured": 0,
    "origin": "Japan",
    "brand": "Kett",
    "images": [
     "images/cs-99736-w1ujxt6z.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99737",
@@ -5105,32 +5105,33 @@ window.SHOP={
   {
    "code": "CS-99738",
    "name": "Magnet U Type (Horseshoe Magnet)",
+   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
    ],
    "short": "Permanent steel horseshoe (U-type) magnet for school physics, shows magnetic field lines with iron filings.",
    "long": "U-shaped permanent magnet with both poles on the same side, so the field is strong between the two ends. Used in school and college physics to show magnetic poles, attraction and repulsion, and magnetic field lines with iron filings. Keep with a soft iron keeper when stored to retain strength.\n\nSpecifications\n• Type: U-shaped (horseshoe) permanent magnet\n• Material: magnetised steel, painted body with marked poles\n• Use: field pattern demonstration, attraction of iron, nickel and cobalt\n• Storage: keep away from heat, shocks and electronic media",
-   "price": null,
+   "price": 350,
    "stock": "in",
    "featured": 0,
    "origin": "",
    "brand": "",
    "images": [
     "images/cs-99738-lbgaj69a.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99739",
    "name": "Magnet North South (Bar Magnet)",
+   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
    ],
    "short": "Permanent bar magnet with N and S poles marked, for school physics: poles, field lines, compass tests.",
    "long": "Rectangular bar magnet with the north and south poles marked on the ends. Used in school and college physics to show poles, attraction and repulsion, field lines with iron filings, and magnetic induction. Supplied as a pair in many sets; keep opposite poles together when stored.\n\nSpecifications\n• Type: bar magnet, N and S poles marked\n• Material: magnetised steel\n• Use: field line plotting with iron filings or a compass, pole identification\n• Storage: keep away from heat, shocks and electronic media",
-   "price": null,
+   "price": 350,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -5139,12 +5140,33 @@ window.SHOP={
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
     "images/cs-99739-lkx6h7d8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99740",
    "name": "Magnetic Stirrer Bar (PTFE Coated)",
+   "variants": [
+    {
+     "name": "0.5 inch",
+     "price": 250,
+     "images": []
+    },
+    {
+     "name": "1 inch",
+     "price": 320,
+     "images": []
+    },
+    {
+     "name": "1.5 inch",
+     "price": 350,
+     "images": []
+    },
+    {
+     "name": "2 inch",
+     "price": 580,
+     "images": []
+    }
+   ],
    "sub": "swzogqr",
    "subs": [
     "swzogqr",
@@ -5160,40 +5182,19 @@ window.SHOP={
    "images": [
     "images/cs-99740-ce1jxqhs.jpg",
     "images/cs-99740-4bko5s5n.jpg"
-   ],
-   "variants": [
-    {
-     "name": "0.5 inch",
-     "price": null,
-     "images": []
-    },
-    {
-     "name": "1 inch",
-     "price": null,
-     "images": []
-    },
-    {
-     "name": "1.5 inch",
-     "price": null,
-     "images": []
-    },
-    {
-     "name": "2 inch",
-     "price": null,
-     "images": []
-    }
    ]
   },
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
+   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq"
    ],
    "short": "Chloride (Cl⁻) 0-100 and 0-1000 mg/L (ppm), mercuric nitrate titration, about 110 tests.",
    "long": "Manual titration test kit for chloride (Cl⁻) in water, using mercuric nitrate and a diphenylcarbazone indicator. Two ranges cover low and high chloride samples. Used for drinking water, boiler and cooling water, aquaculture and food process checks.\n\nSpecifications\n• Analyte: chloride (Cl⁻)\n• Ranges: 0 to 100 mg/L (ppm) and 0 to 1000 mg/L (ppm)\n• Smallest increment: 1 mg/L (low range), 10 mg/L (high range)\n• Method: titration with mercuric nitrate, Hg(NO3)2\n• About 110 tests per kit\n\nIn the box\n• Diphenylcarbazone indicator, 15 mL\n• Nitric acid solution, 30 mL\n• Mercuric nitrate solution, 120 mL\n• Titration syringe, beaker and accessories",
-   "price": null,
+   "price": 6800,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -5202,12 +5203,12 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-058",
    "name": "Hanna HI3838 Formaldehyde Test Kit",
+   "variants": [],
    "sub": "s2shlbq",
    "subs": [
     "s2shlbq",
@@ -5215,7 +5216,7 @@ window.SHOP={
    ],
    "short": "Formaldehyde (HCHO) 0.0-1.0% and 0-10%, titration, about 110 tests.",
    "long": "Titration test kit for formaldehyde (HCHO) in solutions such as preservatives, disinfectant baths and process water. Sodium sulfite titration with an Alizarin Yellow R indicator, two ranges.\n\nSpecifications\n• Analyte: formaldehyde (HCHO)\n• Ranges: 0.0 to 1.0% and 0 to 10%\n• Smallest increment: 0.1% (low range), 1% (high range)\n• Method: titration with sodium sulfite, Na2SO3, and Alizarin Yellow R indicator\n• About 110 tests per kit\n\nIn the box\n• Alizarin Yellow R indicator, 15 mL\n• Sodium sulfite, 30 g\n• Titrant solution, 120 mL\n• Sample beaker, 10 mL vessel, filter cartridge and titration syringe",
-   "price": null,
+   "price": 13000,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -5224,8 +5225,7 @@ window.SHOP={
     "images/hn-058-xxs2v9w4.jpg",
     "images/hn-058-v8h84bps.jpg",
     "images/hn-058-u21upcym.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-059",
