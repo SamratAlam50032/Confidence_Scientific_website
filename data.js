@@ -6206,7 +6206,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-063-a84q9ifk.jpg"
+    "images/c-063-41n05a9a.jpg"
    ]
   },
   {
@@ -6294,7 +6294,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "images": [
-    "images/c-068-xn68nnto.jpg"
+    "images/c-068-gz9q5brc.jpg"
    ]
   },
   {
