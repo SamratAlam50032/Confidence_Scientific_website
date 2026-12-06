@@ -3908,7 +3908,8 @@ window.SHOP={
   },
   {
    "code": "CS-11611",
-   "name": "Soil Moisture Meter Takemura DM-15",
+   "name": "Soil pH & Moisture Meter Takemura DM-15",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -3927,8 +3928,7 @@ window.SHOP={
     "images/cs-11611-3143b8h4.jpg",
     "images/cs-11611-zcbclbgo.jpg",
     "images/cs-11611-p79tvdn9.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71614",
