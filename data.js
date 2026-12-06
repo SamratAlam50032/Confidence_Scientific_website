@@ -7122,7 +7122,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
+   "images": [
+    "images/c-116-ism12rgq.jpg"
+   ],
    "variants": []
   },
   {
@@ -7146,6 +7148,7 @@ window.SHOP={
   {
    "code": "C-118",
    "name": "Leishman Stain 25gm Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe"
@@ -7156,8 +7159,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-118-xcdv4pv2.jpg"
+   ]
   },
   {
    "code": "C-119",
@@ -7216,6 +7220,7 @@ window.SHOP={
   {
    "code": "C-122",
    "name": "Magnesium Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8"
@@ -7226,8 +7231,9 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-122-lb84mobo.jpg"
+   ]
   },
   {
    "code": "C-123",
