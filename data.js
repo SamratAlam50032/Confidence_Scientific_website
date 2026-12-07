@@ -1209,12 +1209,13 @@ window.SHOP={
   {
    "code": "CS-16846",
    "name": "AND-GULF HL-600 Digital Balance",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
    ],
    "short": "AND-GULF HL-600 digital balance for routine laboratory weighing. Compact bench unit.",
-   "long": "The AND-GULF HL-600 is a digital balance for weighing samples in the laboratory and in routine work. A simple bench balance for schools, labs and workshops.\n\nIdeal for\n• School and college laboratories\n• Quality control checks\n• Weighing samples and chemicals\n• Workshops and small production\n\nKey features\n• Digital display for quick reading\n• Compact bench-top size\n• Easy to operate for daily use\n• Suitable for routine weighing\n\nSpecifications\n• Type: digital balance\n• Model: HL-600\n• Brand: AND-GULF\n• Display: digital\n• Use: laboratory and routine weighing\n\nSupplied with\n• HL-600 balance\n• Power adapter or battery\n• Instruction manual",
+   "long": "The AND-GULF HL-600 is a digital balance for weighing samples in the laboratory and in routine work. A simple bench balance for schools, labs and workshops.\n\nIdeal for\n• School and college laboratories\n• Quality control checks\n• Weighing samples and chemicals\n• Workshops and small production\n\nKey features\n• 0.01 g (2 digit) readability\n• 600 g capacity\n• Digital display for quick reading\n• Compact bench-top size\n• Easy to operate for daily use\n• Suitable for routine weighing\n\nSpecifications\n• Type: digital balance\n• Model: HL-600\n• Brand: AND-GULF\n• Display: digital\n• Use: laboratory and routine weighing\n\nSupplied with\n• HL-600 balance\n• Power adapter or battery\n• Instruction manual",
    "price": 1800,
    "stock": "in",
    "featured": 0,
@@ -1222,8 +1223,7 @@ window.SHOP={
    "brand": "AND",
    "images": [
     "images/cs-16846-i7rv7xte.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-010",
