@@ -2,7 +2,7 @@ window.SHOP={
  "settings": {
   "name": "Confidence Scientific",
   "tagline": "Laboratory instruments",
-  "headline": "All lab and testing instruments in just one click",
+  "headline": "All lab and testing instruments in just one click. Visit out shop to get flat 10% discount on all products!!",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments",
   "whatsapp": "8801931587679",
   "phones": [
@@ -1209,7 +1209,6 @@ window.SHOP={
   {
    "code": "CS-16846",
    "name": "AND-GULF HL-600 Digital Balance",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
@@ -1223,7 +1222,8 @@ window.SHOP={
    "brand": "AND",
    "images": [
     "images/cs-16846-i7rv7xte.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-010",
@@ -4098,7 +4098,6 @@ window.SHOP={
   {
    "code": "CS-2250",
    "name": "SF 400C Electronic Compact Scale",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
@@ -4112,7 +4111,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-2250-1m36nwq5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-002",
