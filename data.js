@@ -4098,12 +4098,13 @@ window.SHOP={
   {
    "code": "CS-2250",
    "name": "SF 400C Electronic Compact Scale",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
    ],
-   "short": "SF-400C electronic compact scale for everyday weighing in lab, workshop, kitchen or shop.",
-   "long": "The SF-400C is a small electronic scale for everyday weighing. It is handy where a simple, light and portable scale is enough.\n\nIdeal for\n• Laboratory and workshop weighing\n• Kitchen use\n• Shops and small packing\n• Hobby and craft work\n\nKey features\n• Compact and lightweight\n• Electronic digital display\n• Battery operated\n• Simple to use\n\nSpecifications\n• Model: SF-400C\n• Type: electronic compact scale\n• Display: digital\n• Power: battery\n• Use: general weighing\n\nSupplied with\n• SF-400C scale\n• Battery",
+   "short": "SF-400C(0.01-600gm) electronic compact scale for everyday weighing in lab, workshop, kitchen or shop.",
+   "long": "The SF-400C is a small electronic scale for everyday weighing. It is handy where a simple, light and portable scale is enough.\n\nIdeal for\n• Laboratory and workshop weighing\n• 0.01-600gm\n• Shops and small packing\n\n\nKey features\n• Compact and lightweight\n• Electronic digital display\n• Battery operated\n• Simple to use\n\nSpecifications\n• Model: SF-400C\n• Type: electronic compact scale\n• Display: digital\n• Power: battery\n• Use: general weighing\n\nSupplied with\n• SF-400C scale\n• Battery",
    "price": 1600,
    "stock": "in",
    "featured": 0,
@@ -4111,8 +4112,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-2250-1m36nwq5.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-002",
