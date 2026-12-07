@@ -129,7 +129,7 @@ body.editing .pmv{display:none}
     <div class="split" id="split">
       <div class="listpane">
         <div class="tools"><input id="ps" type="search" placeholder="Search name or code" aria-label="Search products"><select id="pf" aria-label="Filter by sub category" style="flex:1 1 140px"></select></div>
-        <div class="tools"><button class="btn" id="pnew" type="button" style="flex:1 1 auto">+ New product</button><button class="btn ghost" id="pimp" type="button" style="flex:1 1 auto">Import products from file</button><button class="btn ghost" id="pshuf" type="button" style="flex:1 1 auto">Shuffle order</button><button class="btn ghost" id="pbrand" type="button" style="flex:1 1 auto">Detect brands</button></div><input id="pimpf" type="file" accept=".json,application/json" class="hid" aria-label="Product file">
+        <div class="tools"><button class="btn" id="pnew" type="button" style="flex:1 1 auto">+ New product</button><button class="btn ghost" id="pimp" type="button" style="flex:1 1 auto">Import products from file</button><button class="btn ghost" id="pshuf" type="button" style="flex:1 1 auto">Shuffle order</button><button class="btn ghost" id="pbrand" type="button" style="flex:1 1 auto">Detect brands</button><button class="btn ghost" id="pdesc" type="button" style="flex:1 1 auto">Update descriptions</button><input id="pdescf" type="file" accept=".json,application/json" class="hid" aria-label="Descriptions file"></div><input id="pimpf" type="file" accept=".json,application/json" class="hid" aria-label="Product file">
         <div id="plist"></div>
       </div>
       <div class="card" id="pedit" hidden></div>
@@ -270,6 +270,16 @@ function renderList(){
 }
 $("#pshuf").onclick=shuffleP;$("#ps").oninput=renderList;$("#pf").onchange=renderList;$("#pnew").onclick=function(){hideMsg();openEditor(-1)};
 $("#pimp").onclick=function(){$("#pimpf").click()};$("#pbrand").onclick=detectBrands;
+$("#pdesc").onclick=function(){$("#pdescf").click()};
+$("#pdescf").onchange=async function(){var f=this.files[0];this.value="";if(!f)return;
+  var data;try{data=JSON.parse(await f.text())}catch(e){showMsg("That file is not valid JSON.","bad");return}
+  var map={};if(Array.isArray(data))data.forEach(function(x){if(x&&x.code)map[String(x.code).toLowerCase()]=x});else if(data&&typeof data==="object")Object.keys(data).forEach(function(k){map[k.toLowerCase()]=data[k]});
+  var ch=[],miss=0;D.products.forEach(function(p){var u=map[String(p.code).toLowerCase()];if(!u)return;var s2=String(u.short==null?p.short:u.short).trim(),l2=String(u.long==null?p.long:u.long).trim();if(s2!==p.short||l2!==p.long)ch.push([p,s2,l2])});
+  var found=0;D.products.forEach(function(p){if(map[String(p.code).toLowerCase()])found++});miss=Object.keys(map).length-found;
+  if(!ch.length){showMsg("Nothing to change. "+found+" product(s) matched and their descriptions are already the same.","info");return}
+  var ex=ch.slice(0,3).map(function(c){return "• "+c[0].name}).join("\n");
+  if(!confirm("Replace the short and long description of "+ch.length+" product(s)?"+(miss?"\n("+miss+" code(s) in the file were not found and are skipped.)":"")+"\n\nFor example:\n"+ex+"\n\nOnly the descriptions change. Price, photos, stock and everything else stay. This becomes a draft until you press Publish. If you do not like it, use Discard draft."))return;
+  ch.forEach(function(c){c[0].short=c[1];c[0].long=c[2]});persist();renderList();showMsg("Updated "+ch.length+" description(s). Open a product to check, then press Publish.","ok")};
 function nk(s){return String(s||"").trim().toLowerCase().replace(/\s+/g," ")}
 function toJpeg(u){return new Promise(function(res,rej){var im=new Image();im.onload=function(){var M=1400,w=im.naturalWidth,h=im.naturalHeight,k=Math.min(1,M/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);
   var c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,w,h);x.drawImage(im,0,0,w,h);res(c.toDataURL("image/jpeg",0.9))};
