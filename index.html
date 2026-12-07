@@ -271,7 +271,7 @@ header.top{padding:8px 0 0!important}.bar{gap:10px!important}.cband{margin-top:6
 .fchip{display:inline-flex;align-items:center;gap:8px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 4px 3px 14px;font-size:14px;font-weight:500}
 .fchip>span{padding:0}
 .crum .x{}
-.crumb .fclose{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:600 12.5px var(--f-body);padding:5px 12px;cursor:pointer}
+.crumb .sortsel{margin-left:auto;font:600 13px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 10px;cursor:pointer;max-width:100%}.crumb .sortsel:focus-visible{outline:2px solid var(--accent)}.crumb .fclose{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:600 12.5px var(--f-body);padding:5px 12px;cursor:pointer}
 .crumb .fclose:hover{background:#000;color:#fff}
 section.contact{background:#1B1C1E;color:#F1EADF;border-top:0;border-radius:0;padding:36px 0 44px;margin:34px 0 0;box-shadow:0 0 0 100vmax #1B1C1E;clip-path:inset(0 -100vmax)}
 section.contact h2{color:#fff}section.contact h2 #cn{color:#D9A85E}
@@ -433,7 +433,7 @@ const ICONS=[
 '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>'
 ];
 const FEAT=(()=>{const a=P.filter(p=>p[5]);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,12)})();
-const $=s=>document.querySelector(s); let cat=-1,sub=-1,q="",br="",lastKey="";
+const $=s=>document.querySelector(s); let cat=-1,sub=-1,q="",br="",lastKey="",so="";
 const inC=(p,c)=>p[10].some(x=>x[0]===c), inS=(p,c,s)=>p[10].some(x=>x[0]===c&&x[1]===s);
 const plc=p=>{const x=cat>=0?(p[10].find(y=>y[0]===cat&&(sub<0||y[1]===sub))||p[10][0]):p[10][0];return C[x[0]][0]+" / "+C[x[0]][1][x[1]]};
 const svg=i=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[i%ICONS.length]+'</svg>';
@@ -490,13 +490,15 @@ function drawBrands(base){const b=$("#brandbar");b.textContent="";const m={};bas
   mk("All brands",base.length,!br,()=>{br="";draw()});ks.forEach(k=>mk(k,m[k],br===k,()=>{br=br===k?"":k;draw()}))}
 function draw(){
   const key=cat+"|"+sub;if(key!==lastKey){lastKey=key;br=""}
-  const t=q.toLowerCase(), base=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||(p[0]+" "+p[13]+" "+p[6]+" "+p[3]+" "+p[10].map(x=>C[x[0]][0]+" "+C[x[0]][1][x[1]]).join(" ")).toLowerCase().includes(t))),list=br?base.filter(p=>p[13]===br):base;
+  const t=q.toLowerCase(), base=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||(p[0]+" "+p[13]+" "+p[6]+" "+p[3]+" "+p[10].map(x=>C[x[0]][0]+" "+C[x[0]][1][x[1]]).join(" ")).toLowerCase().includes(t)));let list=br?base.filter(p=>p[13]===br):base;
   drawBrands(base);drawSubs();const cr=$("#crumb");cr.textContent="";
   const add=(txt,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.onclick=fn;cr.appendChild(b)};
   const sp=document.createElement("span");sp.textContent=list.length+(list.length===1?" item":" items");cr.appendChild(sp);
   const clr=(txt,fn)=>{const w=document.createElement("span");w.className="fchip";const l=document.createElement("span");l.textContent=txt;const b=document.createElement("button");b.type="button";b.className="fclose";b.textContent="Close \u2715";b.setAttribute("aria-label","Clear this filter");b.onclick=fn;w.append(l,b);cr.appendChild(w)};
   if(cat>=0)clr(C[cat][0]+(sub>=0?" / "+C[cat][1][sub]:""),()=>{cat=-1;sub=-1;draw()});
   if(q)clr("Search: "+q,()=>{q="";$("#q").value="";draw()});
+  {const sl=document.createElement("select");sl.className="sortsel";sl.setAttribute("aria-label","Sort products");[["","Sort: Default"],["asc","Price: Low to High"],["desc","Price: High to Low"]].forEach(o=>{const e=document.createElement("option");e.value=o[0];e.textContent=o[1];if(o[0]===so)e.selected=true;sl.appendChild(e)});sl.onchange=()=>{so=sl.value;draw()};cr.appendChild(sl)}
+  if(so){const pr=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};list=list.slice().sort((a,b)=>{const x=pr(a),y=pr(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
   const g=$("#grid");g.textContent="";list.forEach(p=>g.appendChild(card(p)));
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});
