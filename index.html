@@ -289,8 +289,8 @@ section.contact .btn.ghost{background:transparent;color:#fff;border-color:#D9A85
 @media(max-width:560px){.ccard.has{min-height:130px}}
 html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 @media(max-width:820px){input,select,textarea{font-size:16px!important}}
-.brand{border-radius:10px;padding:4px 10px;margin-left:-10px;transition:background .15s,box-shadow .15s}
-.brand:active,.brand.tap{background:var(--tint);box-shadow:0 0 0 2px var(--accent)}
+.brand{border-radius:10px;padding:4px 10px;margin-left:-10px;transition:background .12s,box-shadow .12s,transform .12s}
+.brand:active,.brand.tap{background:rgba(0,0,0,.07);box-shadow:inset 0 3px 9px rgba(0,0,0,.32),inset 0 0 0 1px rgba(0,0,0,.1);transform:translateY(1px) scale(.97)}
 .brand:focus-visible{outline:2px solid var(--accent)}
 .card .body p{display:none}
 .sug .sx{flex:1;min-width:0}.sug .sp{font-style:normal;font-weight:700;font-size:13px;white-space:nowrap;flex:none;margin-left:8px}
@@ -651,7 +651,8 @@ try{const vm=document.querySelector('meta[name=viewport]'),base=vm.content,vv=wi
   const rst=()=>{vm.content=base+",maximum-scale=1";setTimeout(()=>{vm.content=base},250)};
   ["touchstart","touchend","touchcancel"].forEach(ev=>window.addEventListener(ev,e=>{tc=e.touches.length;if(!tc&&vv&&vv.scale>1.02){clearTimeout(tm);tm=setTimeout(()=>{if(!tc&&vv.scale>1.02)rst()},700)}},{passive:true}));
   if(vv)vv.addEventListener("resize",()=>{if(vv.scale>1.02){clearTimeout(tm);tm=setTimeout(()=>{if(!tc&&vv.scale>1.02)rst()},900)}})}catch(e){}
-$("#brand").addEventListener("click",()=>{const b=$("#brand");b.classList.add("tap");setTimeout(()=>b.classList.remove("tap"),300)});
+{const b=$("#brand");let bt=0;const on=()=>{clearTimeout(bt);b.classList.add("tap")},off=()=>{clearTimeout(bt);bt=setTimeout(()=>b.classList.remove("tap"),380)};
+b.addEventListener("pointerdown",on);["pointerup","pointercancel","pointerleave"].forEach(ev=>b.addEventListener(ev,off));b.addEventListener("click",()=>{on();off()})}
 route();
 if(!location.hash){let moved=false;const stop=()=>{moved=true};
   ["touchstart","pointerdown","wheel","keydown","mousedown"].forEach(ev=>window.addEventListener(ev,stop,{once:true,passive:true}));
