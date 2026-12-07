@@ -2,7 +2,7 @@ window.SHOP={
  "settings": {
   "name": "Confidence Scientific",
   "tagline": "Laboratory instruments",
-  "headline": "All lab and testing instruments in just one click. Visit out shop to get flat 10% discount on all products!!",
+  "headline": "All lab and testing instruments in just one click.            Also vsit out shop to get flat 10% discount on all products!!",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments",
   "whatsapp": "8801931587679",
   "phones": [
