@@ -5105,13 +5105,14 @@ window.SHOP={
   {
    "code": "CS-79025",
    "name": "pH EC TDS Temperature Multipara Meter HI9811-51 with HI1285-51 Electrode; EC Range: 0 to 6000 µS/cm, TDS Range: 00 to 3000 ppm (mg/L) Hanna, Romania",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
    ],
    "short": "Hanna HI9811-51 pH/EC/TDS/temp meter with HI1285-51 electrode. EC 0-6000 µS/cm, TDS 0-3000 ppm. Romania.",
    "long": "The Hanna HI9811-51 is a portable multiparameter meter that measures pH, EC, TDS and temperature with one HI1285-51 electrode. It suits water quality checks in the laboratory and in the field.\n\nIdeal for\n• Water quality checks in the field\n• Laboratory and school use\n• Hydroponics and agriculture\n• Drinking and process water\n\nKey features\n• pH, EC, TDS and temperature with one electrode\n• Single HI1285-51 multi-sensor electrode\n• Portable meter with carrying case\n• Calibration solution sachets included\n\nSpecifications\n• Model: HI9811-51\n• Parameters: pH, EC, TDS and temperature\n• Electrode: HI1285-51\n• EC range: 0 to 6000 µS/cm\n• TDS range: 0 to 3000 ppm (mg/L)\n• Brand: Hanna Instruments\n• Origin: Romania\n\nSupplied with\n• Meter with HI1285-51 electrode\n• HI70007 pH 7.01 calibration solution sachet\n• HI70032 1382 ppm (mg/L) calibration solution sachet\n• HI70031 1413 µS/cm calibration solution sachet\n• HI700661 electrode cleaning solution sachets (2)\n• 9 V battery\n• Instruction manual\n• Rugged carrying case",
-   "price": 32000,
+   "price": 30500,
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
@@ -5121,8 +5122,7 @@ window.SHOP={
     "images/cs-79025-983t2f2m.jpg",
     "images/cs-79025-xm349dl6.jpg",
     "images/cs-79025-6bri0c98.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-037",
