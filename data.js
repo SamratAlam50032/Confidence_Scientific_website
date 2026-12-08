@@ -2,7 +2,7 @@ window.SHOP={
  "settings": {
   "name": "Confidence Scientific",
   "tagline": "Laboratory instruments",
-  "headline": "All lab and testing instruments in just one click .  Also visit our shop to get 10% discount on every product .",
+  "headline": "All lab and testing instruments in just one click .  Also visit our shop to get up to 10% discount on every product .",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments.",
   "whatsapp": "8801931587679",
   "phones": [
@@ -229,6 +229,7 @@ window.SHOP={
   {
    "code": "CS-92660",
    "name": "TDS Meter (China)",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -239,12 +240,11 @@ window.SHOP={
    "price": 700,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/cs-92660-d3nnh41a.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-22219",
@@ -7882,6 +7882,7 @@ window.SHOP={
   {
    "code": "CS-12672",
    "name": "James Heal Impregnated Test Paper 100mm x 75mm Test Fabrics",
+   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -7896,8 +7897,7 @@ window.SHOP={
    "images": [
     "images/cs-12672-d74o6ae7.jpg",
     "images/cs-12672-p7xx0cfo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-090",
