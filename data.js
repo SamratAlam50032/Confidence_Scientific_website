@@ -21,7 +21,7 @@ window.SHOP={
    "id": "c1",
    "name": "Hanna Instruments",
    "prefix": "HN",
-   "image": "images/cat-hannainstruments-uydofiro.jpg",
+   "image": "images/cat-hannainstruments-7kfumhhl.jpg",
    "subs": [
     "c1s1",
     "c1s2",
