@@ -579,7 +579,9 @@ function api(p){return "https://api.github.com/repos/"+encodeURIComponent(cfg.ow
 async function ghErr(r){var m="";try{m=(await r.json()).message}catch(e){}
   var hint=r.status===401?"The token was rejected. Make a new token and paste it in the GitHub tab.":r.status===403?"The token cannot write to this repository. It needs Contents: Read and write.":r.status===404?"Repository or branch not found. Check the username, repository name and branch.":(r.status===409||r.status===422)?"GitHub says the file changed. Press Publish again.":"";
   return new Error("GitHub error "+r.status+(m?": "+m:"")+(hint?". "+hint:""))}
-async function ghGetSha(path){var r=await fetch(api("contents/"+path)+"?ref="+encodeURIComponent(cfg.branch),{headers:ghH()});if(r.status===404)return null;if(!r.ok)throw await ghErr(r);return (await r.json()).sha}
+async function ghGetSha(path){var i=path.lastIndexOf("/"),dir=i>=0?path.slice(0,i):"",nm=i>=0?path.slice(i+1):path;
+  var r=await fetch(api("contents"+(dir?"/"+dir:""))+"?ref="+encodeURIComponent(cfg.branch),{headers:ghH(),cache:"no-store"});if(r.status===404)return null;if(!r.ok)throw await ghErr(r);
+  var L=await r.json();if(!Array.isArray(L))return null;var f=L.find(function(x){return x.name===nm&&x.type==="file"});return f?f.sha:null}
 async function ghPut(path,b64,msg,sha){var body={message:msg,content:b64,branch:cfg.branch};if(sha)body.sha=sha;
   var r=await fetch(api("contents/"+path),{method:"PUT",headers:Object.assign({"Content-Type":"application/json"},ghH()),body:JSON.stringify(body)});if(!r.ok)throw await ghErr(r);return r.json()}
 function b64(s){var b=new TextEncoder().encode(s),bin="";for(var i=0;i<b.length;i+=0x8000)bin+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(bin)}
