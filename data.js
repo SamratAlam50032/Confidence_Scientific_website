@@ -2,7 +2,7 @@ window.SHOP={
  "settings": {
   "name": "Confidence Scientific",
   "tagline": "Laboratory instruments",
-  "headline": "All lab and testing instruments in just one click.            Also vsit out shop to get flat 10% discount on all products!!",
+  "headline": "All lab and testing instruments in just one click",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments",
   "whatsapp": "8801931587679",
   "phones": [
@@ -1823,7 +1823,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-82219-lbks0rf4.jpg"
    ],
@@ -2653,7 +2653,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-9975-bljfbmdj.jpg"
    ],
@@ -2890,7 +2890,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-36866-wlxiz2zm.jpg"
    ],
@@ -3340,7 +3340,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-9042-fbz55nt1.jpg"
    ],
@@ -3418,7 +3418,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "ATC",
    "images": [
     "images/cs-76494-eoxsk70f.jpg",
     "images/cs-76494-unscs8t2.jpg"
@@ -4070,7 +4070,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-4658-sdsotiz6.jpg"
    ],
@@ -4391,7 +4391,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-020-junwofzm.jpg"
    ],
@@ -5239,7 +5239,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-44125-et476wqu.jpg"
    ],
@@ -5297,7 +5297,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "SDL",
    "images": [
     "images/cs-30580-01vjw9rv.jpg",
     "images/cs-30580-8k65lbjc.jpg"
@@ -5434,7 +5434,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "Hanna",
    "images": [
     "images/hn-019-hm5bfj39.jpg"
    ],
@@ -5510,7 +5510,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck India",
    "images": [
     "images/cs-2681-1gscbh9q.jpg"
    ],
@@ -5783,7 +5783,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-41521-fzyryblk.jpg"
    ],
@@ -6302,7 +6302,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck India",
    "images": [
     "images/cs-71559-de3op6of.jpg"
    ],
@@ -6540,7 +6540,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-7891-um47kkv1.jpg"
    ],
@@ -6718,7 +6718,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "Romania",
-   "brand": "",
+   "brand": "Hanna",
    "images": [
     "images/cs-36894-vroe1i4k.jpg"
    ],
@@ -6798,7 +6798,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/cs-35313-dc8r0d8k.jpg"
    ],
@@ -7324,7 +7324,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "India",
-   "brand": "",
+   "brand": "Research Lab",
    "images": [
     "images/c-082-abh2ayjd.jpg"
    ],
@@ -7562,7 +7562,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "DIGI",
    "images": [
     "images/cs-74987-dgb3sj7p.jpg",
     "images/cs-74987-awfxvkvu.jpg"
@@ -7785,7 +7785,7 @@ window.SHOP={
    "stock": "in",
    "featured": 1,
    "origin": "",
-   "brand": "Merck",
+   "brand": "Merck Germany",
    "images": [
     "images/hn-044-tgwcesb9.jpg",
     "images/hn-044-p71jltjw.jpg"
@@ -8046,7 +8046,7 @@ window.SHOP={
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "",
+   "brand": "ATC",
    "images": [
     "images/cs-32633-53gwm1qw.jpg",
     "images/cs-32633-fwr4pcwj.jpg"
