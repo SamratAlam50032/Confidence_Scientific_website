@@ -2345,6 +2345,7 @@ window.SHOP={
   {
    "code": "HN-036",
    "name": "James Heal ECE Phosphate Reference Detergent (B) 2kg Tub",
+   "variants": [],
    "sub": "sllqrmv",
    "subs": [
     "sllqrmv"
@@ -2354,12 +2355,11 @@ window.SHOP={
    "price": 2399,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "United Kingdom",
    "brand": "James Heal",
    "images": [
     "images/hn-036-5m1oz7u5.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-14345",
@@ -6931,6 +6931,7 @@ window.SHOP={
   {
    "code": "HN-037",
    "name": "James Heal ECE (A) Non-Phosphate Detergent 2kg Tub",
+   "variants": [],
    "sub": "sllqrmv",
    "subs": [
     "sllqrmv"
@@ -6940,12 +6941,11 @@ window.SHOP={
    "price": 2799,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "United Kingdom",
    "brand": "James Heal",
    "images": [
     "images/hn-037-d12aqafb.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-087",
