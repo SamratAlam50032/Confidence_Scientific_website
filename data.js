@@ -6988,6 +6988,7 @@ window.SHOP={
   {
    "code": "HN-038",
    "name": "ISO Crocking Cloth James Heal (5x5cm)",
+   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -6997,13 +6998,12 @@ window.SHOP={
    "price": 1799,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "United Kingdom",
    "brand": "James Heal",
    "images": [
     "images/hn-038-hrpa7bxo.jpg",
     "images/hn-038-mhhgndd4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-118",
