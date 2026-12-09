@@ -229,7 +229,7 @@ window.SHOP={
    "id": "czjwhwd",
    "name": "Medical Item",
    "prefix": "CS",
-   "image": "",
+   "image": "images/cat-medicalitem-dpzcnehq.jpg",
    "subs": [
     "sbh5wuc"
    ]
