@@ -8564,21 +8564,6 @@ window.SHOP={
   {
    "code": "GW-001",
    "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
-   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
-   ],
    "variants": [
     {
      "name": "100ml",
@@ -8610,6 +8595,21 @@ window.SHOP={
      "price": null,
      "images": []
     }
+   ],
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
    ]
   },
   {
@@ -8714,6 +8714,7 @@ window.SHOP={
   {
    "code": "GW-004",
    "name": "Pipette Filler Germany",
+   "variants": [],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8729,8 +8730,7 @@ window.SHOP={
     "images/gw-004-iyp30r3q.jpg",
     "images/gw-004-tn8gdsio.jpg",
     "images/gw-004-dtn9ppo1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99743",
@@ -8837,9 +8837,10 @@ window.SHOP={
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
-   "sub": "s700fib",
+   "variants": [],
+   "sub": "sbh5wuc",
    "subs": [
-    "s700fib"
+    "sbh5wuc"
    ],
    "short": "Aneroid blood pressure monitor with stethoscope, ALPK2",
    "long": "ALPK2 aneroid blood pressure set with cuff, gauge and stethoscope for manual BP measurement.\n\nIdeal for:\n• Clinics and home use\n• Nursing and medical teaching\n\nKey features:\n• Dial gauge with cuff\n• Stethoscope included\n• Carry pouch\n\nSpecifications:\n• Brand: ALPK2\n• Type: Aneroid BP monitor\n• Includes: Stethoscope\n\nSupplied with:\nBP unit, cuff, stethoscope and pouch",
@@ -8854,8 +8855,7 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
