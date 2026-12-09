@@ -8178,33 +8178,34 @@ window.SHOP={
   },
   {
    "code": "WT-006",
-   "name": "Keen Iron Test Kit 200 Tests for water",
+   "name": "Keen Iron Test Kit 30 Tests for water",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Iron test kit, 200 tests, 0 – 5 ppm (approx.). Fast colour-comparison field test",
-   "long": "Keen Iron Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking and tube-well water\n• Aquaculture and hatchery\n• Boiler and industrial water\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Iron\n• Number of tests: 200\n• Range: 0 – 5 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "long": "Keen Iron Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking and tube-well water\n• Aquaculture and hatchery\n• Boiler and industrial water\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Iron\n• Number of tests: 30\n• Range: 0 – 5 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
+   "price": 1800,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-007",
    "name": "Keen Dissolved Oxygen Test Kit (100 Tests) – Water DO Test Kit",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Dissolved Oxygen (DO) test kit, 100 tests, 0 – 10 ppm (approx.). Fast colour-comparison field test",
    "long": "Keen Dissolved Oxygen (DO) Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Fish and shrimp ponds\n• Aquarium and hatchery\n• Water quality labs\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Dissolved Oxygen (DO)\n• Number of tests: 100\n• Range: 0 – 10 ppm (approx.)\n• Method: Titration / colour comparison\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8212,19 +8213,19 @@ window.SHOP={
    "images": [
     "images/wt-007-ejmqsro1.jpg",
     "images/wt-007-ih2vyzsx.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-008",
    "name": "Keen Alkalinity Test Kit 200 Tests for Water",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Alkalinity test kit, 200 tests, Drop-count titration. Fast colour-comparison field test",
    "long": "Keen Alkalinity Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Aquaculture ponds\n• Swimming pools\n• Drinking water testing\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Alkalinity\n• Number of tests: 200\n• Range: Drop-count titration\n• Method: Titration\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8232,57 +8233,57 @@ window.SHOP={
    "images": [
     "images/wt-008-bdb48t0w.jpg",
     "images/wt-008-xsvwlydi.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-009",
    "name": "Keen pH Test Kit 400 Tests pH 4.0-10.0",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "pH test kit, 400 tests, pH 4.0 – 10.0. Fast colour-comparison field test",
    "long": "Keen pH Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Ponds and aquariums\n• Soil extract and water\n• School and lab use\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: pH\n• Number of tests: 400\n• Range: pH 4.0 – 10.0\n• Method: Colorimetric indicator\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
     "images/wt-009-u22k3otr.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-010",
    "name": "Total Hardness Test Kit 100 Test Keen",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Total Hardness test kit, 100 tests, Drop-count titration. Fast colour-comparison field test",
    "long": "Keen Total Hardness Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking water\n• Boiler water\n• Aquaculture\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Total Hardness\n• Number of tests: 100\n• Range: Drop-count titration\n• Method: Titration\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
     "images/wt-010-un27juq6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-011",
    "name": "Keen Ammonia Test Kit 250 Test",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Ammonia test kit, 250 tests, 0 – 6 ppm (approx.). Fast colour-comparison field test",
    "long": "Keen Ammonia Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Fish and shrimp ponds\n• Aquarium\n• Wastewater checks\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Ammonia\n• Number of tests: 250\n• Range: 0 – 6 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8291,140 +8292,144 @@ window.SHOP={
     "images/wt-011-akfh9q8n.jpg",
     "images/wt-011-6sexin8p.jpg",
     "images/wt-011-8hgqywfn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-001",
    "name": "Calibration Weight Bar 1000g Weight Box (1g to 500g)",
+   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 1g to 500g, total 1000g, 1g×1 2g×2 5g×1 10g×1 20g×2 50g×1 100g×2 200g×1 500g×1",
    "long": "Calibration weight box with bar weights from 1g to 500g (total 1000g) for checking and calibrating balances and scales.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Shop and workshop scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 1000g, 9 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 1000g\n• Range: 1g to 500g\n• Weights: 1g × 1, 2g × 2, 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 2, 200g × 1, 500g × 1\n• Pieces: 11\n\nSupplied with:\nWeights, box and forceps",
-   "price": null,
+   "price": 2200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-001-2crf2xpp.jpg",
     "images/bl-001-4bzjnzvo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
+   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 5g to 100g, total 200g, 5g×1 10g×1 20g×2 50g×1 100g×1",
    "long": "Calibration weight box with bar weights from 5g to 100g (total 200g) for checking and calibrating balances.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Jewellery and small scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 200g, 5 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 200g\n• Range: 5g to 100g\n• Weights: 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 1\n• Pieces: 6\n\nSupplied with:\nWeights, box and forceps",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 100 kg. Clear LCD display, rugged platform",
    "long": "Mega 100 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 100 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "price": 5600,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-004",
-   "name": "Mega 30 Kg Digital Weight Scale",
+   "name": "Mega 1 gm-30 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
-   "short": "Digital weight scale, capacity 30 kg. Clear LCD display, rugged platform",
-   "long": "Mega 30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "short": "Digital weight scale, capacity 1 gm-30 kg. Clear LCD display, rugged platform",
+   "long": "Mega  1 gm-30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity:  1 gm-30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
+   "price": 2800,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-005",
-   "name": "Mega 40 Kg Digital Weight Scale",
+   "name": "Mega 1 gm-40 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
-   "short": "Digital weight scale, capacity 40 kg. Clear LCD display, rugged platform",
-   "long": "Mega 40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "short": "Digital weight scale, capacity 1 gm-40 kg. Clear LCD display, rugged platform",
+   "long": "Mega 1 gm-40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity:  1 gm-40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
+   "price": 3200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
-    "susfg99"
+    "susfg99",
+    "sxnmns4"
    ],
    "short": "0.01g to 600g, pcs counting, model MH-999. Compact precision pocket scale",
    "long": "MH-999 is a compact precision digital scale with 0.01g readability and a piece-counting function.\n\nIdeal for:\n• Lab and school use\n• Jewellery, spices and herbs\n• Small parts counting\n\nKey features:\n• 0.01g readability\n• PCS counting function\n• Tare function\n• Backlit LCD\n• Compact and portable\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600g\n• Readability: 0.01g\n• Functions: Weighing, tare, pcs counting\n\nSupplied with:\nScale, weighing tray, batteries and manual",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
+   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
    ],
    "short": "310g × 0.001g (1 mg) digital analytical balance. Lab-grade accuracy",
    "long": "US Solution Digital Analytical Balance gives lab-grade accuracy of 1 mg for research, quality control and teaching labs.\n\nIdeal for:\n• Research and QC labs\n• Pharmacy and chemistry labs\n• University teaching labs\n\nKey features:\n• Readability 0.001g (1 mg)\n• Draft shield for stable readings\n• Internal/external calibration support\n• Clear LCD display\n\nSpecifications:\n• Capacity: 310g\n• Readability: 0.001g (1 mg)\n• Type: Digital analytical balance\n• Display: LCD\n\nSupplied with:\nBalance, draft shield, power adapter and manual",
-   "price": null,
+   "price": 11000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -8433,8 +8438,7 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99741",
@@ -8459,97 +8463,97 @@ window.SHOP={
   {
    "code": "C-152",
    "name": "Universal Indicator Solution 500ml PH 1-14  Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "pH 1-14, liquid. Multi-colour indicator for pH testing",
    "long": "Universal Indicator Solution changes colour across the full pH range, giving a quick visual estimate of pH.\n\nIdeal for:\n• School and college labs\n• Titration and pH checks\n\nKey features:\n• Covers pH 1–14\n• Sharp colour change\n• Ready-to-use solution\n\nSpecifications:\n• Range: pH 1 – 14\n• Form: Liquid\n\nSafety:\nKeep away from eyes and flame.\n\nSupplied with:\nBottle with dropper cap",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-152-guktvea4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-153",
    "name": "Tris Buffer 100gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "C4H11NO3, CAS 77-86-1, M.W. 121.14. Buffer for biochemistry and molecular biology",
    "long": "Tris (hydroxymethyl) aminomethane buffer for biochemistry and molecular biology.\n\nIdeal for:\n• Buffer preparation\n• Electrophoresis\n• Research labs\n\nKey features:\n• White crystalline powder\n• Effective buffering pH 7.0–9.0\n\nSpecifications:\n• Formula: C4H11NO3\n• CAS: 77-86-1\n• M.W.: 121.14\n• Pack: 100g\n\nSafety:\nAvoid contact with eyes and skin.\n\nSupplied with:\n100g bottle",
-   "price": null,
+   "price": 1600,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-153-trjk1cue.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-154",
    "name": "Zinc Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnCl2, CAS 7646-85-7, M.W. 136.30. Flux, reagent",
    "long": "Zinc Chloride is a white hygroscopic salt used as a reagent, flux and catalyst.\n\nIdeal for:\n• Lab reagent\n• Soldering flux\n• Textile and chemical processing\n\nKey features:\n• Highly soluble in water\n• Hygroscopic, keep sealed\n\nSpecifications:\n• Formula: ZnCl2\n• CAS: 7646-85-7\n• M.W.: 136.30\n• Pack: 500g\n\nSafety:\nCorrosive. Wear gloves and eye protection.\n\nSupplied with:\n500g bottle",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-154-qrpfqbcn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-155",
    "name": "Zinc Oxide 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnO, CAS 1314-13-2, M.W. 81.38. White powder, reagent",
    "long": "Zinc Oxide is a fine white powder used as a reagent and in ceramics, rubber and cosmetics.\n\nIdeal for:\n• Lab reagent\n• Rubber and ceramics\n• Ointment preparation\n\nKey features:\n• Fine white powder\n• Insoluble in water\n\nSpecifications:\n• Formula: ZnO\n• CAS: 1314-13-2\n• M.W.: 81.38\n• Pack: 500g\n\nSafety:\nAvoid inhaling dust.\n\nSupplied with:\n500g bottle",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-155-ngml37s6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-156",
    "name": "Tween 80 500ml Research lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
    "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-156-tdrc09jb.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
