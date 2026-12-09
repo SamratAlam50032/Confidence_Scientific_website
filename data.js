@@ -8340,7 +8340,8 @@ window.SHOP={
    "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 100 kg. Clear LCD display, rugged platform",
    "long": "Mega 100 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 100 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
