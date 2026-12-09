@@ -48,7 +48,8 @@ window.SHOP={
     "smg0c8b",
     "s6dmdpe",
     "s1vde7z",
-    "s7fmpz6"
+    "s7fmpz6",
+    "sc0xb4g"
    ]
   },
   {
@@ -8745,20 +8746,23 @@ window.SHOP={
   },
   {
    "code": "C-157",
-   "name": "Distilled Water 5 Lit",
+   "name": "Distilled Water",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
-    "sczggb8"
+    "sczggb8",
+    "sc0xb4g"
    ],
-   "short": "H2O, M.W. 18.02. Distilled water, 5 litre pack",
-   "long": "Distilled water for laboratory use, battery filling, reagent preparation and cleaning.\n\nIdeal for:\n• Reagent and solution preparation\n• Lab rinsing\n• Battery and steam iron use\n\nKey features:\n• Low conductivity\n• 5 litre can\n\nSpecifications:\n• Formula: H2O\n• M.W.: 18.02\n• Pack: 5 litre\n\nSupplied with:\n5 litre can",
+   "short": "H2O, M.W. 18.02. Distilled water",
+   "long": "Distilled water for laboratory use, battery filling, reagent preparation and cleaning.\n\nIdeal for:\n• Reagent and solution preparation\n• Lab rinsing\n• Battery and steam iron use\n\nKey features:\n• Low conductivity\n• \n\nSpecifications:\n• Formula: H2O\n• M.W.: 18.02\n• Pack: 5 litre\n\nSupplied with:\n5 litre can",
    "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-157-ypmybbw6.jpg"
+   ]
   },
   {
    "code": "C-158",
@@ -9121,6 +9125,10 @@ window.SHOP={
   {
    "id": "sv479dm",
    "name": "Analytical Balance"
+  },
+  {
+   "id": "sc0xb4g",
+   "name": "Distilled Water"
   }
  ]
 };
