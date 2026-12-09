@@ -524,6 +524,22 @@ window.SHOP={
   {
    "code": "CS-27922",
    "name": "Plastic Beaker Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
+   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/cs-27922-chevdr32.jpg",
+    "images/cs-27922-ouw44zy7.jpg",
+    "images/cs-27922-azc1z18b.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -555,22 +571,6 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
-   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/cs-27922-chevdr32.jpg",
-    "images/cs-27922-ouw44zy7.jpg",
-    "images/cs-27922-azc1z18b.jpg"
    ]
   },
   {
@@ -7798,6 +7798,21 @@ window.SHOP={
   {
    "code": "CS-54388",
    "name": "Lab Bottle Pyrex (50ml/100ml/250ml/500ml/1000ml/2000ml)",
+   "sub": "s4qm7uc",
+   "subs": [
+    "s4qm7uc"
+   ],
+   "short": "Pyrex lab bottle with cap. Sizes 50, 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
+   "long": "A Pyrex laboratory bottle with a cap for storing reagents, solutions and samples. Six sizes are available, from 50 ml to 2000 ml.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Media and buffer storage\n\nKey features\n• Pyrex brand laboratory bottle\n• Cap included for secure closure\n• Six sizes to choose from\n• Suited to everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Brand: Pyrex\n• Available sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-54388-rj7e3rad.jpg",
+    "images/cs-54388-a55v3spb.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -7824,21 +7839,6 @@ window.SHOP={
      "price": 800,
      "images": []
     }
-   ],
-   "sub": "s4qm7uc",
-   "subs": [
-    "s4qm7uc"
-   ],
-   "short": "Pyrex lab bottle with cap. Sizes 50, 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
-   "long": "A Pyrex laboratory bottle with a cap for storing reagents, solutions and samples. Six sizes are available, from 50 ml to 2000 ml.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Media and buffer storage\n\nKey features\n• Pyrex brand laboratory bottle\n• Cap included for secure closure\n• Six sizes to choose from\n• Suited to everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Brand: Pyrex\n• Available sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-54388-rj7e3rad.jpg",
-    "images/cs-54388-a55v3spb.jpg"
    ]
   },
   {
@@ -8178,34 +8178,33 @@ window.SHOP={
   },
   {
    "code": "WT-006",
-   "name": "Keen Iron Test Kit 30 Tests for water",
-   "variants": [],
+   "name": "Keen Iron Test Kit 200 Tests for water",
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Iron test kit, 200 tests, 0 – 5 ppm (approx.). Fast colour-comparison field test",
-   "long": "Keen Iron Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking and tube-well water\n• Aquaculture and hatchery\n• Boiler and industrial water\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Iron\n• Number of tests: 30\n• Range: 0 – 5 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 1800,
+   "long": "Keen Iron Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking and tube-well water\n• Aquaculture and hatchery\n• Boiler and industrial water\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Iron\n• Number of tests: 200\n• Range: 0 – 5 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Bangladesh",
+   "origin": "China",
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-007",
    "name": "Keen Dissolved Oxygen Test Kit (100 Tests) – Water DO Test Kit",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Dissolved Oxygen (DO) test kit, 100 tests, 0 – 10 ppm (approx.). Fast colour-comparison field test",
    "long": "Keen Dissolved Oxygen (DO) Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Fish and shrimp ponds\n• Aquarium and hatchery\n• Water quality labs\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Dissolved Oxygen (DO)\n• Number of tests: 100\n• Range: 0 – 10 ppm (approx.)\n• Method: Titration / colour comparison\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 2500,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8213,19 +8212,19 @@ window.SHOP={
    "images": [
     "images/wt-007-ejmqsro1.jpg",
     "images/wt-007-ih2vyzsx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-008",
    "name": "Keen Alkalinity Test Kit 200 Tests for Water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Alkalinity test kit, 200 tests, Drop-count titration. Fast colour-comparison field test",
    "long": "Keen Alkalinity Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Aquaculture ponds\n• Swimming pools\n• Drinking water testing\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Alkalinity\n• Number of tests: 200\n• Range: Drop-count titration\n• Method: Titration\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 2500,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8233,57 +8232,57 @@ window.SHOP={
    "images": [
     "images/wt-008-bdb48t0w.jpg",
     "images/wt-008-xsvwlydi.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-009",
    "name": "Keen pH Test Kit 400 Tests pH 4.0-10.0",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "pH test kit, 400 tests, pH 4.0 – 10.0. Fast colour-comparison field test",
    "long": "Keen pH Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Ponds and aquariums\n• Soil extract and water\n• School and lab use\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: pH\n• Number of tests: 400\n• Range: pH 4.0 – 10.0\n• Method: Colorimetric indicator\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 1200,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
     "images/wt-009-u22k3otr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-010",
    "name": "Total Hardness Test Kit 100 Test Keen",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Total Hardness test kit, 100 tests, Drop-count titration. Fast colour-comparison field test",
    "long": "Keen Total Hardness Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Drinking water\n• Boiler water\n• Aquaculture\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Total Hardness\n• Number of tests: 100\n• Range: Drop-count titration\n• Method: Titration\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 1800,
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "Bangladesh",
+   "origin": "China",
    "brand": "Keen",
    "images": [
     "images/wt-010-un27juq6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-011",
    "name": "Keen Ammonia Test Kit 250 Test",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Ammonia test kit, 250 tests, 0 – 6 ppm (approx.). Fast colour-comparison field test",
    "long": "Keen Ammonia Test Kit is a simple colour-comparison kit for quick on-site water testing, giving a reliable result in minutes without any instrument.\n\nIdeal for:\n• Fish and shrimp ponds\n• Aquarium\n• Wastewater checks\n\nKey features:\n• Easy step-by-step test, no training needed\n• Portable kit for pond, farm and lab use\n• Clear colour chart for direct reading\n• Reagents sealed for long shelf life\n\nSpecifications:\n• Parameter: Ammonia\n• Number of tests: 250\n• Range: 0 – 6 ppm (approx.)\n• Method: Colorimetric\n\nSupplied with:\nReagents, test tube/vial, colour chart and instruction sheet",
-   "price": 1800,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
@@ -8292,144 +8291,140 @@ window.SHOP={
     "images/wt-011-akfh9q8n.jpg",
     "images/wt-011-6sexin8p.jpg",
     "images/wt-011-8hgqywfn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-001",
    "name": "Calibration Weight Bar 1000g Weight Box (1g to 500g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 1g to 500g, total 1000g, 1g×1 2g×2 5g×1 10g×1 20g×2 50g×1 100g×2 200g×1 500g×1",
    "long": "Calibration weight box with bar weights from 1g to 500g (total 1000g) for checking and calibrating balances and scales.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Shop and workshop scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 1000g, 9 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 1000g\n• Range: 1g to 500g\n• Weights: 1g × 1, 2g × 2, 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 2, 200g × 1, 500g × 1\n• Pieces: 11\n\nSupplied with:\nWeights, box and forceps",
-   "price": 2200,
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "",
    "images": [
     "images/bl-001-2crf2xpp.jpg",
     "images/bl-001-4bzjnzvo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 5g to 100g, total 200g, 5g×1 10g×1 20g×2 50g×1 100g×1",
    "long": "Calibration weight box with bar weights from 5g to 100g (total 200g) for checking and calibrating balances.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Jewellery and small scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 200g, 5 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 200g\n• Range: 5g to 100g\n• Weights: 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 1\n• Pieces: 6\n\nSupplied with:\nWeights, box and forceps",
-   "price": 800,
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "",
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u",
-    "sv479dm"
+    "sx8mw8u"
    ],
    "short": "Digital weight scale, capacity 100 kg. Clear LCD display, rugged platform",
    "long": "Mega 100 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 100 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": 5600,
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-004",
-   "name": "Mega 1 gm-30 Kg Digital Weight Scale",
-   "variants": [],
+   "name": "Mega 30 Kg Digital Weight Scale",
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u",
-    "sv479dm"
+    "sx8mw8u"
    ],
-   "short": "Digital weight scale, capacity 1 gm-30 kg. Clear LCD display, rugged platform",
-   "long": "Mega  1 gm-30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity:  1 gm-30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": 2800,
+   "short": "Digital weight scale, capacity 30 kg. Clear LCD display, rugged platform",
+   "long": "Mega 30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "Mega",
    "images": [
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-005",
-   "name": "Mega 1 gm-40 Kg Digital Weight Scale",
-   "variants": [],
+   "name": "Mega 40 Kg Digital Weight Scale",
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u",
-    "sv479dm"
+    "sx8mw8u"
    ],
-   "short": "Digital weight scale, capacity 1 gm-40 kg. Clear LCD display, rugged platform",
-   "long": "Mega 1 gm-40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity:  1 gm-40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": 3200,
+   "short": "Digital weight scale, capacity 40 kg. Clear LCD display, rugged platform",
+   "long": "Mega 40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "Mega",
    "images": [
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
-    "susfg99",
-    "sxnmns4"
+    "susfg99"
    ],
    "short": "0.01g to 600g, pcs counting, model MH-999. Compact precision pocket scale",
    "long": "MH-999 is a compact precision digital scale with 0.01g readability and a piece-counting function.\n\nIdeal for:\n• Lab and school use\n• Jewellery, spices and herbs\n• Small parts counting\n\nKey features:\n• 0.01g readability\n• PCS counting function\n• Tare function\n• Backlit LCD\n• Compact and portable\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600g\n• Readability: 0.01g\n• Functions: Weighing, tare, pcs counting\n\nSupplied with:\nScale, weighing tray, batteries and manual",
-   "price": 800,
+   "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "",
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
-   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
    ],
    "short": "310g × 0.001g (1 mg) digital analytical balance. Lab-grade accuracy",
    "long": "US Solution Digital Analytical Balance gives lab-grade accuracy of 1 mg for research, quality control and teaching labs.\n\nIdeal for:\n• Research and QC labs\n• Pharmacy and chemistry labs\n• University teaching labs\n\nKey features:\n• Readability 0.001g (1 mg)\n• Draft shield for stable readings\n• Internal/external calibration support\n• Clear LCD display\n\nSpecifications:\n• Capacity: 310g\n• Readability: 0.001g (1 mg)\n• Type: Digital analytical balance\n• Display: LCD\n\nSupplied with:\nBalance, draft shield, power adapter and manual",
-   "price": 11000,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -8438,12 +8433,12 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99741",
    "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
-   "variants": [],
    "sub": "sbaxipc",
    "subs": [
     "sbaxipc"
@@ -8458,102 +8453,349 @@ window.SHOP={
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-152",
    "name": "Universal Indicator Solution 500ml PH 1-14  Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "pH 1-14, liquid. Multi-colour indicator for pH testing",
    "long": "Universal Indicator Solution changes colour across the full pH range, giving a quick visual estimate of pH.\n\nIdeal for:\n• School and college labs\n• Titration and pH checks\n\nKey features:\n• Covers pH 1–14\n• Sharp colour change\n• Ready-to-use solution\n\nSpecifications:\n• Range: pH 1 – 14\n• Form: Liquid\n\nSafety:\nKeep away from eyes and flame.\n\nSupplied with:\nBottle with dropper cap",
-   "price": 1400,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-152-guktvea4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-153",
    "name": "Tris Buffer 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "C4H11NO3, CAS 77-86-1, M.W. 121.14. Buffer for biochemistry and molecular biology",
    "long": "Tris (hydroxymethyl) aminomethane buffer for biochemistry and molecular biology.\n\nIdeal for:\n• Buffer preparation\n• Electrophoresis\n• Research labs\n\nKey features:\n• White crystalline powder\n• Effective buffering pH 7.0–9.0\n\nSpecifications:\n• Formula: C4H11NO3\n• CAS: 77-86-1\n• M.W.: 121.14\n• Pack: 100g\n\nSafety:\nAvoid contact with eyes and skin.\n\nSupplied with:\n100g bottle",
-   "price": 1600,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-153-trjk1cue.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-154",
    "name": "Zinc Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnCl2, CAS 7646-85-7, M.W. 136.30. Flux, reagent",
    "long": "Zinc Chloride is a white hygroscopic salt used as a reagent, flux and catalyst.\n\nIdeal for:\n• Lab reagent\n• Soldering flux\n• Textile and chemical processing\n\nKey features:\n• Highly soluble in water\n• Hygroscopic, keep sealed\n\nSpecifications:\n• Formula: ZnCl2\n• CAS: 7646-85-7\n• M.W.: 136.30\n• Pack: 500g\n\nSafety:\nCorrosive. Wear gloves and eye protection.\n\nSupplied with:\n500g bottle",
-   "price": 1400,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-154-qrpfqbcn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-155",
    "name": "Zinc Oxide 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnO, CAS 1314-13-2, M.W. 81.38. White powder, reagent",
    "long": "Zinc Oxide is a fine white powder used as a reagent and in ceramics, rubber and cosmetics.\n\nIdeal for:\n• Lab reagent\n• Rubber and ceramics\n• Ointment preparation\n\nKey features:\n• Fine white powder\n• Insoluble in water\n\nSpecifications:\n• Formula: ZnO\n• CAS: 1314-13-2\n• M.W.: 81.38\n• Pack: 500g\n\nSafety:\nAvoid inhaling dust.\n\nSupplied with:\n500g bottle",
-   "price": 1200,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-155-ngml37s6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-156",
    "name": "Tween 80 500ml Research lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
    "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
-   "price": 1800,
+   "price": null,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-156-tdrc09jb.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "GW-001",
+   "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [],
+   "variants": [
+    {
+     "name": "100ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "250ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "500ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "1000ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "2000ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "5000ml",
+     "price": null,
+     "images": []
+    }
    ]
+  },
+  {
+   "code": "GW-002",
+   "name": "Continous Digital Burette VITLAB Continous E (2500µl/V) 25ml",
+   "variants": [],
+   "sub": "sp7hn9z",
+   "subs": [
+    "sp7hn9z"
+   ],
+   "short": "25ml, inaccuracy ±0.2%, imprecision CV 0.1%. Continuous digital burette, VITLAB",
+   "long": "VITLAB Continous E is a continuous digital burette for fast, accurate titration with a motor-driven piston and a clear digital display.\n\nIdeal for:\n• Routine titration in QC labs\n• Food, water and chemical analysis\n• Teaching labs\n\nKey features:\n• Continuous digital volume setting\n• High accuracy and repeatability\n• Digital display\n• Fits standard reagent bottles\n\nSpecifications:\n• Model: Continous E (2500µl/V)\n• Nominal volume: 25 ml\n• Inaccuracy R: ±0.2 %\n• Imprecision CV: ≤0.1 %\n\nSupplied with:\nBurette unit, adapter set and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "VITLAB",
+   "images": []
+  },
+  {
+   "code": "CS-99742",
+   "name": "Benetech GM760 pH Meter",
+   "sub": "c2s1",
+   "subs": [
+    "c2s1"
+   ],
+   "short": "Model GM760. Digital pH meter, Benetech",
+   "long": "Benetech GM760 is a handheld digital pH meter for quick and accurate pH measurement of water and solutions.\n\nIdeal for:\n• Water and aquaculture testing\n• School and college labs\n• Quick field checks\n\nKey features:\n• Clear LCD display\n• Easy calibration\n• Handheld and portable\n\nSpecifications:\n• Brand: Benetech\n• Model: GM760\n• Parameter: pH\n• Display: LCD\n\nSupplied with:\nMeter, electrode and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "China",
+   "brand": "Benetech",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "HN-063",
+   "name": "HANNA DO and BOD Meter HI98193",
+   "sub": "c1s1",
+   "subs": [
+    "c1s1"
+   ],
+   "short": "Model HI98193. Dissolved oxygen and BOD meter, Hanna",
+   "long": "Hanna HI98193 is a portable dissolved oxygen and BOD meter for accurate on-site water quality measurement.\n\nIdeal for:\n• Wastewater and effluent testing\n• Aquaculture and environmental labs\n• Field and lab DO and BOD checks\n\nKey features:\n• Measures DO and BOD\n• Portable meter\n• Clear display\n• Built for field use\n\nSpecifications:\n• Brand: Hanna Instruments\n• Model: HI98193\n• Parameters: Dissolved oxygen, BOD\n\nSupplied with:\nMeter, probe and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Hanna",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "GW-003",
+   "name": "Pipette Pump 10ml / 25ml",
+   "sub": "c16s2",
+   "subs": [
+    "c16s2"
+   ],
+   "short": "10ml and 25ml pipette pump. Safe pipetting aid",
+   "long": "Pipette pump for safe, easy liquid handling with graduated pipettes, replacing mouth pipetting.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Easy thumb-wheel control\n• Safe, no mouth pipetting\n• Fits standard pipettes\n\nSpecifications:\n• Sizes: 10 ml, 25 ml\n• Type: Pipette pump\n\nSupplied with:\nPipette pump",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "name": "10ml",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "25ml",
+     "price": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "code": "GW-004",
+   "name": "Pipette Filler Germany",
+   "sub": "c16s2",
+   "subs": [
+    "c16s2"
+   ],
+   "short": "Pipette filler, Germany. Safe pipetting aid",
+   "long": "Pipette filler for controlled filling and dispensing of pipettes with a simple valve system.\n\nIdeal for:\n• Chemistry and biology labs\n• Quality control labs\n\nKey features:\n• Three-valve control\n• Safe, no mouth pipetting\n• Fits most pipette sizes\n\nSpecifications:\n• Origin: Germany\n• Type: Pipette filler\n\nSupplied with:\nPipette filler",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99743",
+   "name": "Plastic Dropper 3ml",
+   "sub": "s916j9x",
+   "subs": [
+    "s916j9x"
+   ],
+   "short": "3ml graduated plastic dropper",
+   "long": "Plastic dropper with a graduated stem for transferring small volumes of liquid.\n\nIdeal for:\n• Labs and schools\n• Reagent handling\n\nKey features:\n• Graduated stem\n• Soft bulb\n• Low cost and disposable\n\nSpecifications:\n• Capacity: 3 ml\n• Material: Plastic\n\nSupplied with:\nDropper",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-157",
+   "name": "Distilled Water 5 Lit",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8"
+   ],
+   "short": "H2O, M.W. 18.02. Distilled water, 5 litre pack",
+   "long": "Distilled water for laboratory use, battery filling, reagent preparation and cleaning.\n\nIdeal for:\n• Reagent and solution preparation\n• Lab rinsing\n• Battery and steam iron use\n\nKey features:\n• Low conductivity\n• 5 litre can\n\nSpecifications:\n• Formula: H2O\n• M.W.: 18.02\n• Pack: 5 litre\n\nSupplied with:\n5 litre can",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-158",
+   "name": "Carbolic Acid 30ml",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b"
+   ],
+   "short": "Phenol, C6H5OH, CAS 108-95-2, M.W. 94.11. 30ml",
+   "long": "Carbolic acid (phenol) is used as a disinfectant and as a lab reagent.\n\nIdeal for:\n• Lab reagent\n• Disinfection\n\nKey features:\n• 30ml bottle\n\nSpecifications:\n• Name: Carbolic acid (Phenol)\n• Formula: C6H5OH\n• CAS: 108-95-2\n• M.W.: 94.11\n• Pack: 30ml\n\nSafety:\nToxic and corrosive. Wear gloves and eye protection; avoid skin contact.\n\nSupplied with:\n30ml bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99744",
+   "name": "Bunsen Burner",
+   "sub": "s916j9x",
+   "subs": [
+    "s916j9x"
+   ],
+   "short": "Laboratory gas burner with air control",
+   "long": "Bunsen burner for heating, sterilising and combustion in the lab, with adjustable air intake for the flame.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Adjustable air hole\n• Steady flame\n• Metal body\n\nSpecifications:\n• Fuel: LPG / natural gas\n• Type: Bunsen burner\n\nSupplied with:\nBunsen burner",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99745",
+   "name": "Nebulizer",
+   "sub": "s700fib",
+   "subs": [
+    "s700fib"
+   ],
+   "short": "Compact nebulizer for aerosol therapy",
+   "long": "Compact nebulizer that turns liquid medicine into a fine mist for easy inhalation.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Compact and portable\n• Includes mask and tube\n\nSpecifications:\n• Type: Compressor nebulizer\n\nSupplied with:\nNebulizer unit, mask and tube",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99746",
+   "name": "ALPK2 B.P Machine with Stethoscope",
+   "sub": "s700fib",
+   "subs": [
+    "s700fib"
+   ],
+   "short": "Aneroid blood pressure monitor with stethoscope, ALPK2",
+   "long": "ALPK2 aneroid blood pressure set with cuff, gauge and stethoscope for manual BP measurement.\n\nIdeal for:\n• Clinics and home use\n• Nursing and medical teaching\n\nKey features:\n• Dial gauge with cuff\n• Stethoscope included\n• Carry pouch\n\nSpecifications:\n• Brand: ALPK2\n• Type: Aneroid BP monitor\n• Includes: Stethoscope\n\nSupplied with:\nBP unit, cuff, stethoscope and pouch",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "ALPK2",
+   "images": [],
+   "variants": []
   }
  ],
  "subs": [
