@@ -8627,6 +8627,7 @@ window.SHOP={
   {
    "code": "CS-99742",
    "name": "Benetech GM760 pH Meter",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1"
@@ -8638,12 +8639,18 @@ window.SHOP={
    "featured": 0,
    "origin": "China",
    "brand": "Benetech",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99742-hviw41j4.jpg",
+    "images/cs-99742-wyu46366.jpg",
+    "images/cs-99742-7jop16ut.jpg",
+    "images/cs-99742-8lyg3580.jpg",
+    "images/cs-99742-3q87z8c4.jpg"
+   ]
   },
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -8655,24 +8662,17 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/hn-063-989cda8a.jpg",
+    "images/hn-063-3tqskbr8.jpg",
+    "images/hn-063-7ijapd2j.jpg",
+    "images/hn-063-9lmbhekk.jpg",
+    "images/hn-063-mjc97g9l.jpg"
+   ]
   },
   {
    "code": "GW-003",
    "name": "Pipette Pump 10ml / 25ml",
-   "sub": "c16s2",
-   "subs": [
-    "c16s2"
-   ],
-   "short": "10ml and 25ml pipette pump. Safe pipetting aid",
-   "long": "Pipette pump for safe, easy liquid handling with graduated pipettes, replacing mouth pipetting.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Easy thumb-wheel control\n• Safe, no mouth pipetting\n• Fits standard pipettes\n\nSpecifications:\n• Sizes: 10 ml, 25 ml\n• Type: Pipette pump\n\nSupplied with:\nPipette pump",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [],
    "variants": [
     {
      "name": "10ml",
@@ -8684,6 +8684,21 @@ window.SHOP={
      "price": null,
      "images": []
     }
+   ],
+   "sub": "c16s2",
+   "subs": [
+    "c16s2"
+   ],
+   "short": "10ml and 25ml pipette pump. Safe pipetting aid",
+   "long": "Pipette pump for safe, easy liquid handling with graduated pipettes, replacing mouth pipetting.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Easy thumb-wheel control\n• Safe, no mouth pipetting\n• Fits standard pipettes\n\nSpecifications:\n• Sizes: 10 ml, 25 ml\n• Type: Pipette pump\n\nSupplied with:\nPipette pump",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/gw-003-qkl4dj9j.jpg",
+    "images/gw-003-u31ouhse.jpg"
    ]
   },
   {
@@ -8700,12 +8715,17 @@ window.SHOP={
    "featured": 0,
    "origin": "Germany",
    "brand": "",
-   "images": [],
+   "images": [
+    "images/gw-004-iyp30r3q.jpg",
+    "images/gw-004-tn8gdsio.jpg",
+    "images/gw-004-dtn9ppo1.jpg"
+   ],
    "variants": []
   },
   {
    "code": "CS-99743",
    "name": "Plastic Dropper 3ml",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8717,8 +8737,11 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99743-bbd65kr0.jpg",
+    "images/cs-99743-356gvm9h.jpg",
+    "images/cs-99743-yxrxyo22.jpg"
+   ]
   },
   {
    "code": "C-157",
