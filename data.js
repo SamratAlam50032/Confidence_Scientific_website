@@ -8809,6 +8809,7 @@ window.SHOP={
   {
    "code": "CS-99745",
    "name": "Nebulizer",
+   "variants": [],
    "sub": "s700fib",
    "subs": [
     "s700fib"
@@ -8820,8 +8821,9 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99745-i2vta68y.jpg"
+   ]
   },
   {
    "code": "CS-99746",
