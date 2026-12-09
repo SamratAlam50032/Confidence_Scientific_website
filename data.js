@@ -2,7 +2,7 @@ window.SHOP={
  "settings": {
   "name": "Confidence Scientific",
   "tagline": "Laboratory instruments",
-  "headline": "All lab and testing instruments in just one click .  Also visit our shop to get up to 10% discount on every product .",
+  "headline": "All lab and testing instruments in just one click .  Also visit our shop to get up to 10% discount.",
   "intro": "We supply all kind of chemicals, glass wares,  school-college lab items , textile equipment's, hatchery items & scientific instruments.",
   "whatsapp": "8801931587679",
   "phones": [
@@ -8565,7 +8565,10 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "Polylab",
-   "images": [],
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -8614,7 +8617,12 @@ window.SHOP={
    "featured": 0,
    "origin": "Germany",
    "brand": "VITLAB",
-   "images": []
+   "images": [
+    "images/gw-002-090xfou0.jpg",
+    "images/gw-002-64i6flk1.jpg",
+    "images/gw-002-4hf04jzi.jpg",
+    "images/gw-002-uhgc2ndl.jpg"
+   ]
   },
   {
    "code": "CS-99742",
