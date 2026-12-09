@@ -8427,7 +8427,7 @@ window.SHOP={
    ],
    "short": "310g × 0.001g (1 mg) digital analytical balance. Lab-grade accuracy",
    "long": "US Solution Digital Analytical Balance gives lab-grade accuracy of 1 mg for research, quality control and teaching labs.\n\nIdeal for:\n• Research and QC labs\n• Pharmacy and chemistry labs\n• University teaching labs\n\nKey features:\n• Readability 0.001g (1 mg)\n• Draft shield for stable readings\n• Internal/external calibration support\n• Clear LCD display\n\nSpecifications:\n• Capacity: 310g\n• Readability: 0.001g (1 mg)\n• Type: Digital analytical balance\n• Display: LCD\n\nSupplied with:\nBalance, draft shield, power adapter and manual",
-   "price": null,
+   "price": 11000,
    "stock": "in",
    "featured": 0,
    "origin": "",
