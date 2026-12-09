@@ -8567,32 +8567,32 @@ window.SHOP={
    "variants": [
     {
      "name": "100ml",
-     "price": null,
+     "price": 45,
      "images": []
     },
     {
      "name": "250ml",
-     "price": null,
+     "price": 80,
      "images": []
     },
     {
      "name": "500ml",
-     "price": null,
+     "price": 110,
      "images": []
     },
     {
      "name": "1000ml",
-     "price": null,
+     "price": 165,
      "images": []
     },
     {
      "name": "2000ml",
-     "price": null,
+     "price": 260,
      "images": []
     },
     {
      "name": "5000ml",
-     "price": null,
+     "price": 650,
      "images": []
     }
    ],
@@ -8743,7 +8743,7 @@ window.SHOP={
    ],
    "short": "3ml graduated plastic dropper",
    "long": "Plastic dropper with a graduated stem for transferring small volumes of liquid.\n\nIdeal for:\n• Labs and schools\n• Reagent handling\n\nKey features:\n• Graduated stem\n• Soft bulb\n• Low cost and disposable\n\nSpecifications:\n• Capacity: 3 ml\n• Material: Plastic\n\nSupplied with:\nDropper",
-   "price": null,
+   "price": 10,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -8784,7 +8784,7 @@ window.SHOP={
    ],
    "short": "Phenol, C6H5OH, CAS 108-95-2, M.W. 94.11. 30ml",
    "long": "Carbolic acid (phenol) is used as a disinfectant and as a lab reagent.\n\nIdeal for:\n• Lab reagent\n• Disinfection\n\nKey features:\n• 30ml bottle\n\nSpecifications:\n• Name: Carbolic acid (Phenol)\n• Formula: C6H5OH\n• CAS: 108-95-2\n• M.W.: 94.11\n• Pack: 30ml\n\nSafety:\nToxic and corrosive. Wear gloves and eye protection; avoid skin contact.\n\nSupplied with:\n30ml bottle",
-   "price": null,
+   "price": 80,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -8810,8 +8810,8 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-99744-r19xzi9c.jpg",
-    "images/cs-99744-ou5fbkcu.jpg",
+    "images/cs-99744-uqm1wh6w.jpg",
+    "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
    ],
    "variants": []
