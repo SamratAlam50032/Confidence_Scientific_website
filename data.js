@@ -8702,7 +8702,7 @@ window.SHOP={
    ],
    "short": "10ml and 25ml pipette pump. Safe pipetting aid",
    "long": "Pipette pump for safe, easy liquid handling with graduated pipettes, replacing mouth pipetting.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Easy thumb-wheel control\n• Safe, no mouth pipetting\n• Fits standard pipettes\n\nSpecifications:\n• Sizes: 10 ml, 25 ml\n• Type: Pipette pump\n\nSupplied with:\nPipette pump",
-   "price": null,
+   "price": 450,
    "stock": "in",
    "featured": 0,
    "origin": "India",
