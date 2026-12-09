@@ -229,7 +229,6 @@ window.SHOP={
   {
    "code": "CS-92660",
    "name": "TDS Meter (China)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -244,7 +243,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-92660-d3nnh41a.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-22219",
@@ -2345,7 +2345,6 @@ window.SHOP={
   {
    "code": "HN-036",
    "name": "James Heal ECE Phosphate Reference Detergent (B) 2kg Tub",
-   "variants": [],
    "sub": "sllqrmv",
    "subs": [
     "sllqrmv"
@@ -2359,7 +2358,8 @@ window.SHOP={
    "brand": "James Heal",
    "images": [
     "images/hn-036-5m1oz7u5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-14345",
@@ -5105,7 +5105,6 @@ window.SHOP={
   {
    "code": "CS-79025",
    "name": "pH EC TDS Temperature Multipara Meter HI9811-51 with HI1285-51 Electrode; EC Range: 0 to 6000 µS/cm, TDS Range: 00 to 3000 ppm (mg/L) Hanna, Romania",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -5122,7 +5121,8 @@ window.SHOP={
     "images/cs-79025-983t2f2m.jpg",
     "images/cs-79025-xm349dl6.jpg",
     "images/cs-79025-6bri0c98.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-037",
@@ -6931,7 +6931,6 @@ window.SHOP={
   {
    "code": "HN-037",
    "name": "James Heal ECE (A) Non-Phosphate Detergent 2kg Tub",
-   "variants": [],
    "sub": "sllqrmv",
    "subs": [
     "sllqrmv"
@@ -6945,7 +6944,8 @@ window.SHOP={
    "brand": "James Heal",
    "images": [
     "images/hn-037-d12aqafb.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-087",
@@ -6988,7 +6988,6 @@ window.SHOP={
   {
    "code": "HN-038",
    "name": "ISO Crocking Cloth James Heal (5x5cm)",
-   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -7003,7 +7002,8 @@ window.SHOP={
    "images": [
     "images/hn-038-hrpa7bxo.jpg",
     "images/hn-038-mhhgndd4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-118",
@@ -7882,7 +7882,6 @@ window.SHOP={
   {
    "code": "CS-12672",
    "name": "James Heal Impregnated Test Paper 100mm x 75mm Test Fabrics",
-   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -7897,7 +7896,8 @@ window.SHOP={
    "images": [
     "images/cs-12672-d74o6ae7.jpg",
     "images/cs-12672-p7xx0cfo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-090",
@@ -8179,6 +8179,7 @@ window.SHOP={
   {
    "code": "WT-006",
    "name": "Keen Iron Test Kit 200 Tests for water",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8192,8 +8193,7 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-007",
@@ -8297,127 +8297,130 @@ window.SHOP={
   {
    "code": "BL-001",
    "name": "Calibration Weight Bar 1000g Weight Box (1g to 500g)",
+   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 1g to 500g, total 1000g, 1g×1 2g×2 5g×1 10g×1 20g×2 50g×1 100g×2 200g×1 500g×1",
    "long": "Calibration weight box with bar weights from 1g to 500g (total 1000g) for checking and calibrating balances and scales.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Shop and workshop scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 1000g, 9 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 1000g\n• Range: 1g to 500g\n• Weights: 1g × 1, 2g × 2, 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 2, 200g × 1, 500g × 1\n• Pieces: 11\n\nSupplied with:\nWeights, box and forceps",
-   "price": null,
+   "price": 2200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-001-2crf2xpp.jpg",
     "images/bl-001-4bzjnzvo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
+   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
    ],
    "short": "Calibration weight set 5g to 100g, total 200g, 5g×1 10g×1 20g×2 50g×1 100g×1",
    "long": "Calibration weight box with bar weights from 5g to 100g (total 200g) for checking and calibrating balances.\n\nIdeal for:\n• Lab balance calibration\n• School and college labs\n• Jewellery and small scale checks\n\nKey features:\n• Complete set in a fitted box\n• Total 200g, 5 denominations\n• Includes forceps for handling\n\nSpecifications:\n• Total weight: 200g\n• Range: 5g to 100g\n• Weights: 5g × 1, 10g × 1, 20g × 2, 50g × 1, 100g × 1\n• Pieces: 6\n\nSupplied with:\nWeights, box and forceps",
-   "price": null,
+   "price": 700,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
    ],
    "short": "Digital weight scale, capacity 100 kg. Clear LCD display, rugged platform",
    "long": "Mega 100 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 100 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "price": 5600,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 30 kg. Clear LCD display, rugged platform",
    "long": "Mega 30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "price": 2800,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-005",
    "name": "Mega 40 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 40 kg. Clear LCD display, rugged platform",
    "long": "Mega 40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
-   "price": null,
+   "price": 3200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "Mega",
    "images": [
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
    ],
    "short": "0.01g to 600g, pcs counting, model MH-999. Compact precision pocket scale",
    "long": "MH-999 is a compact precision digital scale with 0.01g readability and a piece-counting function.\n\nIdeal for:\n• Lab and school use\n• Jewellery, spices and herbs\n• Small parts counting\n\nKey features:\n• 0.01g readability\n• PCS counting function\n• Tare function\n• Backlit LCD\n• Compact and portable\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600g\n• Readability: 0.01g\n• Functions: Weighing, tare, pcs counting\n\nSupplied with:\nScale, weighing tray, batteries and manual",
-   "price": null,
+   "price": 800,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
+   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
@@ -8433,123 +8436,122 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99741",
    "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
-   "sub": "sbaxipc",
+   "variants": [],
+   "sub": "s8fyg6m",
    "subs": [
-    "sbaxipc"
+    "s8fyg6m"
    ],
    "short": "50N / 5kg capacity, zeroing screw. Acrylic tubular spring balance for physics lab",
    "long": "Acrylic tubular spring scale for measuring force and weight in physics experiments, with an adjustable zeroing screw.\n\nIdeal for:\n• School and college physics labs\n• Force and weight demonstrations\n\nKey features:\n• Transparent acrylic tube\n• Zeroing screw for accuracy\n• Dual scale N and kg\n• Hook at both ends\n\nSpecifications:\n• Capacity: 50N / 5kg\n• Material: Acrylic\n• Adjustment: Zeroing screw\n\nSupplied with:\nSpring scale with hook",
-   "price": null,
+   "price": 400,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "China",
    "brand": "",
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-152",
    "name": "Universal Indicator Solution 500ml PH 1-14  Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "pH 1-14, liquid. Multi-colour indicator for pH testing",
    "long": "Universal Indicator Solution changes colour across the full pH range, giving a quick visual estimate of pH.\n\nIdeal for:\n• School and college labs\n• Titration and pH checks\n\nKey features:\n• Covers pH 1–14\n• Sharp colour change\n• Ready-to-use solution\n\nSpecifications:\n• Range: pH 1 – 14\n• Form: Liquid\n\nSafety:\nKeep away from eyes and flame.\n\nSupplied with:\nBottle with dropper cap",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-152-guktvea4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-153",
    "name": "Tris Buffer 100gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "C4H11NO3, CAS 77-86-1, M.W. 121.14. Buffer for biochemistry and molecular biology",
    "long": "Tris (hydroxymethyl) aminomethane buffer for biochemistry and molecular biology.\n\nIdeal for:\n• Buffer preparation\n• Electrophoresis\n• Research labs\n\nKey features:\n• White crystalline powder\n• Effective buffering pH 7.0–9.0\n\nSpecifications:\n• Formula: C4H11NO3\n• CAS: 77-86-1\n• M.W.: 121.14\n• Pack: 100g\n\nSafety:\nAvoid contact with eyes and skin.\n\nSupplied with:\n100g bottle",
-   "price": null,
+   "price": 1600,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-153-trjk1cue.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-154",
    "name": "Zinc Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnCl2, CAS 7646-85-7, M.W. 136.30. Flux, reagent",
    "long": "Zinc Chloride is a white hygroscopic salt used as a reagent, flux and catalyst.\n\nIdeal for:\n• Lab reagent\n• Soldering flux\n• Textile and chemical processing\n\nKey features:\n• Highly soluble in water\n• Hygroscopic, keep sealed\n\nSpecifications:\n• Formula: ZnCl2\n• CAS: 7646-85-7\n• M.W.: 136.30\n• Pack: 500g\n\nSafety:\nCorrosive. Wear gloves and eye protection.\n\nSupplied with:\n500g bottle",
-   "price": null,
+   "price": 1400,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-154-qrpfqbcn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-155",
    "name": "Zinc Oxide 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "ZnO, CAS 1314-13-2, M.W. 81.38. White powder, reagent",
    "long": "Zinc Oxide is a fine white powder used as a reagent and in ceramics, rubber and cosmetics.\n\nIdeal for:\n• Lab reagent\n• Rubber and ceramics\n• Ointment preparation\n\nKey features:\n• Fine white powder\n• Insoluble in water\n\nSpecifications:\n• Formula: ZnO\n• CAS: 1314-13-2\n• M.W.: 81.38\n• Pack: 500g\n\nSafety:\nAvoid inhaling dust.\n\nSupplied with:\n500g bottle",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-155-ngml37s6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-156",
    "name": "Tween 80 500ml Research lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
    "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-156-tdrc09jb.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
