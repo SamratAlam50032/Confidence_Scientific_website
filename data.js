@@ -224,6 +224,13 @@ window.SHOP={
     "s1csp0j",
     "sxdx86b"
    ]
+  },
+  {
+   "id": "czjwhwd",
+   "name": "Medical Item",
+   "prefix": "CS",
+   "image": "",
+   "subs": []
   }
  ],
  "products": [
