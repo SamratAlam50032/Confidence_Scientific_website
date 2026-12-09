@@ -8545,21 +8545,21 @@ window.SHOP={
   {
    "code": "C-156",
    "name": "Tween 80 500ml Research lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
    "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-156-tdrc09jb.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "GW-001",
@@ -8622,7 +8622,7 @@ window.SHOP={
    ],
    "short": "25ml, inaccuracy ±0.2%, imprecision CV 0.1%. Continuous digital burette, VITLAB",
    "long": "VITLAB Continous E is a continuous digital burette for fast, accurate titration with a motor-driven piston and a clear digital display.\n\nIdeal for:\n• Routine titration in QC labs\n• Food, water and chemical analysis\n• Teaching labs\n\nKey features:\n• Continuous digital volume setting\n• High accuracy and repeatability\n• Digital display\n• Fits standard reagent bottles\n\nSpecifications:\n• Model: Continous E (2500µl/V)\n• Nominal volume: 25 ml\n• Inaccuracy R: ±0.2 %\n• Imprecision CV: ≤0.1 %\n\nSupplied with:\nBurette unit, adapter set and manual",
-   "price": null,
+   "price": 145000,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
