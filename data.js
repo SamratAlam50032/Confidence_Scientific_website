@@ -8816,7 +8816,7 @@ window.SHOP={
    ],
    "short": "Laboratory gas burner with air control",
    "long": "Bunsen burner for heating, sterilising and combustion in the lab, with adjustable air intake for the flame.\n\nIdeal for:\n• Chemistry and biology labs\n• Schools and colleges\n\nKey features:\n• Adjustable air hole\n• Steady flame\n• Metal body\n\nSpecifications:\n• Fuel: LPG / natural gas\n• Type: Bunsen burner\n\nSupplied with:\nBunsen burner",
-   "price": null,
+   "price": 450,
    "stock": "in",
    "featured": 0,
    "origin": "Bangladesh",
