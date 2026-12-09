@@ -8945,6 +8945,7 @@ window.SHOP={
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
+   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me"
@@ -8956,8 +8957,7 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "HN-064",
