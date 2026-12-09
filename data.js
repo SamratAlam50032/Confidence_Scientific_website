@@ -230,7 +230,9 @@ window.SHOP={
    "name": "Medical Item",
    "prefix": "CS",
    "image": "",
-   "subs": []
+   "subs": [
+    "sbh5wuc"
+   ]
   }
  ],
  "products": [
@@ -9152,6 +9154,10 @@ window.SHOP={
   {
    "id": "sc0xb4g",
    "name": "Distilled Water"
+  },
+  {
+   "id": "sbh5wuc",
+   "name": "BP & Nebulizer Mechine"
   }
  ]
 };
