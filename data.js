@@ -8663,7 +8663,8 @@ window.SHOP={
    "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "sycngbl"
    ],
    "short": "Model HI98193. Dissolved oxygen and BOD meter, Hanna",
    "long": "Hanna HI98193 is a portable dissolved oxygen and BOD meter for accurate on-site water quality measurement.\n\nIdeal for:\n• Wastewater and effluent testing\n• Aquaculture and environmental labs\n• Field and lab DO and BOD checks\n\nKey features:\n• Measures DO and BOD\n• Portable meter\n• Clear display\n• Built for field use\n\nSpecifications:\n• Brand: Hanna Instruments\n• Model: HI98193\n• Parameters: Dissolved oxygen, BOD\n\nSupplied with:\nMeter, probe and manual",
@@ -8686,12 +8687,12 @@ window.SHOP={
    "variants": [
     {
      "name": "10ml",
-     "price": null,
+     "price": 450,
      "images": []
     },
     {
      "name": "25ml",
-     "price": null,
+     "price": 600,
      "images": []
     }
    ],
@@ -8704,7 +8705,7 @@ window.SHOP={
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "",
    "images": [
     "images/gw-003-qkl4dj9j.jpg",
@@ -8721,7 +8722,7 @@ window.SHOP={
    ],
    "short": "Pipette filler, Germany. Safe pipetting aid",
    "long": "Pipette filler for controlled filling and dispensing of pipettes with a simple valve system.\n\nIdeal for:\n• Chemistry and biology labs\n• Quality control labs\n\nKey features:\n• Three-valve control\n• Safe, no mouth pipetting\n• Fits most pipette sizes\n\nSpecifications:\n• Origin: Germany\n• Type: Pipette filler\n\nSupplied with:\nPipette filler",
-   "price": null,
+   "price": 650,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
