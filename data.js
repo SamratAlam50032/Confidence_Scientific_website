@@ -8960,6 +8960,14 @@ window.SHOP={
    "name": "0.1gm-6kg(counting)"
   },
   {
+   "id": "sx8mw8u",
+   "name": "Platform Scale"
+  },
+  {
+   "id": "sv479dm",
+   "name": "Analytical Balance"
+  },
+  {
    "id": "sxnmns4",
    "name": "Pocket Scale"
   },
@@ -9142,14 +9150,6 @@ window.SHOP={
   {
    "id": "s2kp0ox",
    "name": "Calibration Weights"
-  },
-  {
-   "id": "sx8mw8u",
-   "name": "Platform Scale"
-  },
-  {
-   "id": "sv479dm",
-   "name": "Analytical Balance"
   },
   {
    "id": "sc0xb4g",
