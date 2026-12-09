@@ -8856,7 +8856,7 @@ window.SHOP={
    ],
    "short": "Aneroid blood pressure monitor with stethoscope, ALPK2",
    "long": "ALPK2 aneroid blood pressure set with cuff, gauge and stethoscope for manual BP measurement.\n\nIdeal for:\n• Clinics and home use\n• Nursing and medical teaching\n\nKey features:\n• Dial gauge with cuff\n• Stethoscope included\n• Carry pouch\n\nSpecifications:\n• Brand: ALPK2\n• Type: Aneroid BP monitor\n• Includes: Stethoscope\n\nSupplied with:\nBP unit, cuff, stethoscope and pouch",
-   "price": null,
+   "price": 1600,
    "stock": "in",
    "featured": 0,
    "origin": "",
