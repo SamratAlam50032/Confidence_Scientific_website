@@ -8602,7 +8602,7 @@ window.SHOP={
    ],
    "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
    "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": null,
+   "price": 45,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -8757,7 +8757,18 @@ window.SHOP={
   {
    "code": "C-157",
    "name": "Distilled Water",
-   "variants": [],
+   "variants": [
+    {
+     "name": "5000ml/5Litre",
+     "price": 200,
+     "images": []
+    },
+    {
+     "name": "30 Litre",
+     "price": 950,
+     "images": []
+    }
+   ],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -8765,7 +8776,7 @@ window.SHOP={
    ],
    "short": "H2O, M.W. 18.02. Distilled water",
    "long": "Distilled water for laboratory use, battery filling, reagent preparation and cleaning.\n\nIdeal for:\n• Reagent and solution preparation\n• Lab rinsing\n• Battery and steam iron use\n\nKey features:\n• Low conductivity\n• \n\nSpecifications:\n• Formula: H2O\n• M.W.: 18.02\n• Pack: 5 litre\n\nSupplied with:\n5 litre can",
-   "price": null,
+   "price": 200,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -8798,6 +8809,7 @@ window.SHOP={
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8807,14 +8819,13 @@ window.SHOP={
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Bangladesh",
    "brand": "",
    "images": [
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99745",
@@ -8826,7 +8837,7 @@ window.SHOP={
    ],
    "short": "Compact nebulizer for aerosol therapy",
    "long": "Compact nebulizer that turns liquid medicine into a fine mist for easy inhalation.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Compact and portable\n• Includes mask and tube\n\nSpecifications:\n• Type: Compressor nebulizer\n\nSupplied with:\nNebulizer unit, mask and tube",
-   "price": null,
+   "price": 2150,
    "stock": "in",
    "featured": 0,
    "origin": "",
