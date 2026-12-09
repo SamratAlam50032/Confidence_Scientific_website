@@ -7798,21 +7798,6 @@ window.SHOP={
   {
    "code": "CS-54388",
    "name": "Lab Bottle Pyrex (50ml/100ml/250ml/500ml/1000ml/2000ml)",
-   "sub": "s4qm7uc",
-   "subs": [
-    "s4qm7uc"
-   ],
-   "short": "Pyrex lab bottle with cap. Sizes 50, 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
-   "long": "A Pyrex laboratory bottle with a cap for storing reagents, solutions and samples. Six sizes are available, from 50 ml to 2000 ml.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Media and buffer storage\n\nKey features\n• Pyrex brand laboratory bottle\n• Cap included for secure closure\n• Six sizes to choose from\n• Suited to everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Brand: Pyrex\n• Available sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-54388-rj7e3rad.jpg",
-    "images/cs-54388-a55v3spb.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -7839,6 +7824,21 @@ window.SHOP={
      "price": 800,
      "images": []
     }
+   ],
+   "sub": "s4qm7uc",
+   "subs": [
+    "s4qm7uc"
+   ],
+   "short": "Pyrex lab bottle with cap. Sizes 50, 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
+   "long": "A Pyrex laboratory bottle with a cap for storing reagents, solutions and samples. Six sizes are available, from 50 ml to 2000 ml.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Media and buffer storage\n\nKey features\n• Pyrex brand laboratory bottle\n• Cap included for secure closure\n• Six sizes to choose from\n• Suited to everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Brand: Pyrex\n• Available sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-54388-rj7e3rad.jpg",
+    "images/cs-54388-a55v3spb.jpg"
    ]
   },
   {
