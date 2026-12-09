@@ -8767,6 +8767,7 @@ window.SHOP={
   {
    "code": "C-158",
    "name": "Carbolic Acid 30ml",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -8778,8 +8779,11 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/c-158-kd6eld93.jpg",
+    "images/c-158-n0vz7fbu.jpg",
+    "images/c-158-x0o7tgt5.jpg"
+   ]
   },
   {
    "code": "CS-99744",
@@ -8795,7 +8799,11 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
+   "images": [
+    "images/cs-99744-r19xzi9c.jpg",
+    "images/cs-99744-ou5fbkcu.jpg",
+    "images/cs-99744-j8v2plnn.jpg"
+   ],
    "variants": []
   },
   {
