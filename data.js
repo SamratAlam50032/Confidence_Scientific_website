@@ -8488,21 +8488,21 @@ window.SHOP={
   {
    "code": "C-153",
    "name": "Tris Buffer 100gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
    ],
    "short": "C4H11NO3, CAS 77-86-1, M.W. 121.14. Buffer for biochemistry and molecular biology",
    "long": "Tris (hydroxymethyl) aminomethane buffer for biochemistry and molecular biology.\n\nIdeal for:\n• Buffer preparation\n• Electrophoresis\n• Research labs\n\nKey features:\n• White crystalline powder\n• Effective buffering pH 7.0–9.0\n\nSpecifications:\n• Formula: C4H11NO3\n• CAS: 77-86-1\n• M.W.: 121.14\n• Pack: 100g\n\nSafety:\nAvoid contact with eyes and skin.\n\nSupplied with:\n100g bottle",
-   "price": null,
+   "price": 1600,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-153-trjk1cue.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-154",
