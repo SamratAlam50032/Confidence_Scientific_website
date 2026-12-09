@@ -222,7 +222,10 @@ window.SHOP={
     "c16s2",
     "sryqr8c",
     "s1csp0j",
-    "sxdx86b"
+    "sxdx86b",
+    "sx7k1m7",
+    "sigf44a",
+    "sh8t2ih"
    ]
   },
   {
@@ -231,7 +234,9 @@ window.SHOP={
    "prefix": "CS",
    "image": "images/cat-medicalitem-dpzcnehq.jpg",
    "subs": [
-    "sbh5wuc"
+    "sbh5wuc",
+    "sehi909",
+    "seja7me"
    ]
   }
  ],
@@ -8868,6 +8873,272 @@ window.SHOP={
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
    ]
+  },
+  {
+   "code": "CS-99747",
+   "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
+   "sub": "sx7k1m7",
+   "subs": [
+    "sx7k1m7"
+   ],
+   "short": "30L, 9\"x9\" single drum, electric. Portable steam sterilizer",
+   "long": "Portable electric steam sterilizer (autoclave) with a single drum for sterilising instruments, media and lab ware.\n\nIdeal for:\n• Labs, clinics and dental use\n• Sterilising instruments and glassware\n• Microbiology and tissue culture prep\n\nKey features:\n• Electric heating\n• Single drum, 30 litre chamber\n• Portable design\n• Pressure steam sterilisation\n\nSpecifications:\n• Capacity: 30 L\n• Drum size: 9\" x 9\"\n• Type: Portable, single drum\n• Power: Electric\n\nSafety:\nDo not open until pressure is fully released.\n\nSupplied with:\nAutoclave with basket and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99748",
+   "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
+   "sub": "sigf44a",
+   "subs": [
+    "sigf44a"
+   ],
+   "short": "4 litre/hour water distillation unit. Distilled water plant",
+   "long": "Water distillation unit that produces distilled water continuously for labs, clinics and small industry.\n\nIdeal for:\n• Labs and schools\n• Clinics and pharmacies\n• Battery and reagent water\n\nKey features:\n• Continuous distilled water output\n• Easy to operate\n• Durable build\n\nSpecifications:\n• Output: 4 litre/hour\n• Type: Water distillation plant\n• Model: P21001\n\nSupplied with:\nDistillation unit and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99749",
+   "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
+   "sub": "sigf44a",
+   "subs": [
+    "sigf44a"
+   ],
+   "short": "5 litre/hour water distillation unit. Distilled water plant",
+   "long": "Water distillation unit that produces distilled water continuously for labs, clinics and small industry.\n\nIdeal for:\n• Labs and schools\n• Clinics and pharmacies\n• Battery and reagent water\n\nKey features:\n• Continuous distilled water output\n• Easy to operate\n• Durable build\n• Stainless steel body\n\nSpecifications:\n• Output: 5 litre/hour\n• Type: Water distillation plant\n• Material: Stainless steel\n\nSupplied with:\nDistillation unit and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99750",
+   "name": "Glucose Meter VivaCheck Bree",
+   "sub": "sehi909",
+   "subs": [
+    "sehi909"
+   ],
+   "short": "Blood glucose meter with test strips, VivaCheck Bree",
+   "long": "VivaCheck Bree is a blood glucose meter for quick home and clinic testing of blood sugar.\n\nIdeal for:\n• Home blood sugar monitoring\n• Clinics and pharmacies\n\nKey features:\n• Small blood sample\n• Fast result\n• Easy to read display\n\nSpecifications:\n• Brand: VivaCheck\n• Model: Bree\n• Test: Blood glucose\n\nSupplied with:\nMeter, lancing device and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "VivaCheck Bree",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99751",
+   "name": "Human Body Digital Thermometer",
+   "sub": "seja7me",
+   "subs": [
+    "seja7me"
+   ],
+   "short": "Digital body temperature thermometer, quick reading",
+   "long": "Digital thermometer for measuring human body temperature quickly and safely, a mercury-free alternative to glass thermometers.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Digital display\n• Fast reading\n• Beep alert\n• Mercury free\n\nSpecifications:\n• Type: Digital clinical thermometer\n• Use: Human body temperature\n\nSupplied with:\nThermometer and case",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "HN-064",
+   "name": "Hanna HI981030 GroLine Soil pH Tester",
+   "sub": "c1s1",
+   "subs": [
+    "c1s1"
+   ],
+   "short": "GroLine, soil pH tester. Direct soil pH testing, Hanna",
+   "long": "Hanna HI981030 GroLine is a soil pH tester for direct measurement in soil, designed for growers and farms.\n\nIdeal for:\n• Agriculture and farms\n• Greenhouses and nurseries\n• Soil testing\n\nKey features:\n• Direct soil pH measurement\n• Portable tester\n\nSpecifications:\n• Brand: Hanna Instruments\n• Model: HI981030 GroLine\n• Parameter: Soil pH\n\nSupplied with:\nTester and manual",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Hanna",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99752",
+   "name": "Smart Sensor AR814 Digital Sound Level Meter Noise Meter 30~130dB with Carry Box",
+   "sub": "sh8t2ih",
+   "subs": [
+    "sh8t2ih"
+   ],
+   "short": "30 to 130 dB, 31.5 Hz to 8.5 kHz. Digital noise (decibel) meter with carry box",
+   "long": "Smart Sensor AR814 is a digital sound level meter for measuring noise in workplaces, schools, factories and homes.\n\nIdeal for:\n• Factory and workplace noise checks\n• Schools and labs\n• Environmental noise measurement\n\nKey features:\n• Wide range of 30 to 130 dB\n• Frequency range 31.5 Hz to 8.5 kHz\n• Digital display\n• Comes in a carry box\n\nSpecifications:\n• Brand: Smart Sensor\n• Model: AR814\n• Range: 30 ~ 130 dB\n• Frequency range: 31.5 Hz ~ 8.5 kHz\n• Type: Digital sound level meter\n\nSupplied with:\nMeter and carry box",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Smart Sensor",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "WT-012",
+   "name": "Aquasol Arsenic Test Kit AE408",
+   "sub": "sjad3r2",
+   "subs": [
+    "sjad3r2"
+   ],
+   "short": "Arsenic test kit, model AE408. Field water test, Aquasol",
+   "long": "Aquasol Arsenic Test Kit AE408 is a field kit for testing arsenic in drinking and tube-well water.\n\nIdeal for:\n• Tube-well and drinking water\n• Field and community testing\n\nKey features:\n• Easy colour-comparison test\n• Portable field kit\n\nSpecifications:\n• Brand: Aquasol\n• Model: AE408\n• Parameter: Arsenic\n\nSupplied with:\nReagents and instructions",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Aquasol",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "WT-013",
+   "name": "Aquasol Iron Test Kit AE313",
+   "sub": "sjad3r2",
+   "subs": [
+    "sjad3r2"
+   ],
+   "short": "Iron test kit, model AE313. Field water test, Aquasol",
+   "long": "Aquasol Iron Test Kit AE313 is a field kit for testing iron in drinking and tube-well water.\n\nIdeal for:\n• Tube-well and drinking water\n• Field and community testing\n\nKey features:\n• Easy colour-comparison test\n• Portable field kit\n\nSpecifications:\n• Brand: Aquasol\n• Model: AE313\n• Parameter: Iron\n\nSupplied with:\nReagents and instructions",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Aquasol",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "HN-065",
+   "name": "Hanna HI70300 Storage Solution for pH and ORP Electrodes 30ml",
+   "sub": "c1s3",
+   "subs": [
+    "c1s3"
+   ],
+   "short": "30ml, HI70300. Storage solution for pH and ORP electrodes",
+   "long": "Hanna HI70300 storage solution keeps pH and ORP electrodes hydrated and ready, extending electrode life.\n\nIdeal for:\n• pH and ORP electrode storage\n\nKey features:\n• Prolongs electrode life\n• 30 ml bottle\n\nSpecifications:\n• Model: HI70300\n• Pack: 30 ml\n• Use: pH and ORP electrodes\n\nSupplied with:\n30ml bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Hanna",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99753",
+   "name": "Laboratory SS Spatula 6\" / 8\"",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
+   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": [
+    {
+     "name": "6\"",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "8\"",
+     "price": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "code": "CS-99754",
+   "name": "9V Battery",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "9V battery for meters and instruments",
+   "long": "9V battery for meters, testers and small instruments.\n\nIdeal for:\n• Digital meters and testers\n\nKey features:\n• 9V\n\nSpecifications:\n• Voltage: 9 V\n\nSupplied with:\n1 battery",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99755",
+   "name": "LR44 Battery 1.5V Top Power",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "LR44, 1.5V button cell. Top Power",
+   "long": "LR44 1.5V button cell battery for calculators, meters and small devices.\n\nIdeal for:\n• Digital meters, calculators, watches\n\nKey features:\n• 1.5V alkaline button cell\n\nSpecifications:\n• Type: LR44\n• Voltage: 1.5 V\n• Brand: Top Power\n\nSupplied with:\nBattery",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Top Power",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99756",
+   "name": "Gray Scale (Staining & Change In Colour) SDC",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "Gray scale for staining and change in colour, SDC",
+   "long": "Gray scale used in textile testing to assess colour fastness by comparing the contrast between tested and untested fabric.\n\nIdeal for:\n• Textile and garment testing labs\n• Colour fastness testing\n\nKey features:\n• Standard grey chips for rating\n• Rating from 1 to 5\n\nSpecifications:\n• Brand: SDC\n• Use: Staining and change in colour\n\nSupplied with:\nGray scale",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "SDC",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "CS-99757",
+   "name": "Gray Scale for Staining SDL",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "Gray scale for staining, SDL",
+   "long": "Gray scale used in textile testing to assess colour fastness by comparing the contrast between tested and untested fabric.\n\nIdeal for:\n• Textile and garment testing labs\n• Colour fastness testing\n\nKey features:\n• Standard grey chips for rating\n• Rating from 1 to 5\n\nSpecifications:\n• Brand: SDL\n• Use: Staining\n\nSupplied with:\nGray scale",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "SDL",
+   "images": [],
+   "variants": []
   }
  ],
  "subs": [
@@ -9170,6 +9441,22 @@ window.SHOP={
   {
    "id": "sbh5wuc",
    "name": "BP & Nebulizer Mechine"
+  },
+  {
+   "id": "sx7k1m7",
+   "name": "Autoclave"
+  },
+  {
+   "id": "sigf44a",
+   "name": "Distillation Unit"
+  },
+  {
+   "id": "sehi909",
+   "name": "Glucometer"
+  },
+  {
+   "id": "sh8t2ih",
+   "name": "Sound Level Meter"
   }
  ]
 };
