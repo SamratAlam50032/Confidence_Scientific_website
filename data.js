@@ -8837,7 +8837,13 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "ALPK2",
-   "images": [],
+   "images": [
+    "images/cs-99746-khwmywag.jpg",
+    "images/cs-99746-87ucmsoa.jpg",
+    "images/cs-99746-ko172um1.jpg",
+    "images/cs-99746-gndc2y5y.jpg",
+    "images/cs-99746-lxo4kzkl.jpg"
+   ],
    "variants": []
   }
  ],
