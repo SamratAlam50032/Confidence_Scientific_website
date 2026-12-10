@@ -388,6 +388,7 @@ window.SHOP={
   {
    "code": "C-138",
    "name": "Silica Gel Blue 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -401,8 +402,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-138-ebgzfgph.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-007",
