@@ -268,9 +268,11 @@ window.SHOP={
   {
    "code": "CS-22219",
    "name": "Pocket pH Meter Range 0-14",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "Pocket pH meter, 0 to 14 pH, made in China.",
    "long": "A pocket pH meter for quick pH checks of water and solutions in the laboratory, school and field.\n\nIdeal for\n• Water testing\n• School labs\n• Field checks\n• Aquariums\n\nKey features\n• Pocket size\n• Full 0 to 14 pH range\n• Protective cap\n\nSpecifications\n• Parameter: pH\n• Range: 0 to 14 pH\n• Type: pocket pH meter\n• Origin: China\n\nSupplied with\n• pH meter\n• Protective cap\n• Battery",
@@ -282,8 +284,7 @@ window.SHOP={
    "images": [
     "images/cs-22219-c2cex2td.jpg",
     "images/cs-22219-fnzsx49b.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-62775",
@@ -467,6 +468,7 @@ window.SHOP={
   {
    "code": "CS-21427",
    "name": "Digital Magnetic stirrer with hotplate 85-2",
+   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -480,8 +482,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-21427-7ighluwn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-20000",
@@ -1024,6 +1025,7 @@ window.SHOP={
   {
    "code": "C-110",
    "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1037,8 +1039,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-110-6bcyv96l.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-091",
