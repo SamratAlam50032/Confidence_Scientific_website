@@ -348,9 +348,11 @@ window.SHOP={
   {
    "code": "HN-007",
    "name": "Hanna Checktemp Digital Thermometer HI98501",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "seja7me"
    ],
    "short": "Hanna HI98501 Checktemp: digital probe thermometer, -50.0 to 150.0°C, 0.1°C, IP65, CAL Check at start-up.",
    "long": "The Hanna HI98501 Checktemp is a compact digital thermometer with a stainless steel penetration probe. It gives fast temperature readings in liquids and semi-solids and checks its own calibration every time it is switched on.\n\nIdeal for\n• Laboratory liquids and samples\n• Food service and HACCP temperature control\n• Kitchens, canteens and food factories\n• Quick checks of semi-solid materials\n\nKey features\n• Stainless steel penetration probe\n• CAL Check at every start-up\n• Sealed IP65 body\n• Clear digital display\n• Selectable auto shut-off\n\nSpecifications\n• Model: HI98501 (Checktemp)\n• Range: -50.0 to 150.0°C (-58.0 to 302°F)\n• Resolution: 0.1°C\n• Accuracy: ±0.2°C from -30 to 120°C, ±0.3°C outside this range\n• Probe: fixed stainless steel, 106 mm long, 3.6 mm diameter\n• Protection: IP65\n• Battery: CR2032, about 2000 hours of continuous use\n• Auto shut-off: 8 min, 60 min or off\n• Size and weight: 50 x 185 x 21 mm, 50 g\n• Brand: Hanna Instruments\n\nSupplied with\n• HI98501 Checktemp thermometer with probe\n• Protective cap\n• Battery\n• Instruction manual",
@@ -363,8 +365,7 @@ window.SHOP={
     "images/hn-007-uh6nbrh6.jpg",
     "images/hn-007-to0trsv4.jpg",
     "images/hn-007-1ci8wujn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-79988",
