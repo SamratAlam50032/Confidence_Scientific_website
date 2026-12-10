@@ -1437,20 +1437,6 @@ window.SHOP={
   {
    "code": "CS-10844",
    "name": "Volumetric Flask China (50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "ssqekpg",
-   "subs": [
-    "ssqekpg"
-   ],
-   "short": "Volumetric flask, made in China. Sizes 50, 100, 250, 500, 1000 ml.",
-   "long": "A volumetric flask with a single graduation mark and a stopper, used for preparing standard solutions and dilutions of an exact volume. Available in 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• Standard solutions\n• Dilutions\n• Analytical chemistry\n• Teaching labs\n\nKey features\n• Single graduation mark\n• Comes with stopper\n• Five sizes available\n\nSpecifications\n• Type: volumetric flask, single mark, with stopper\n• Sizes: 50ml/100ml/250ml/500ml/1000ml\n• Origin: China\n\nSupplied with\n• Volumetric flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-10844-bl96d6wk.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -1477,6 +1463,20 @@ window.SHOP={
      "price": 650,
      "images": []
     }
+   ],
+   "sub": "ssqekpg",
+   "subs": [
+    "ssqekpg"
+   ],
+   "short": "Volumetric flask, made in China. Sizes 50, 100, 250, 500, 1000 ml.",
+   "long": "A volumetric flask with a single graduation mark and a stopper, used for preparing standard solutions and dilutions of an exact volume. Available in 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• Standard solutions\n• Dilutions\n• Analytical chemistry\n• Teaching labs\n\nKey features\n• Single graduation mark\n• Comes with stopper\n• Five sizes available\n\nSpecifications\n• Type: volumetric flask, single mark, with stopper\n• Sizes: 50ml/100ml/250ml/500ml/1000ml\n• Origin: China\n\nSupplied with\n• Volumetric flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-10844-bl96d6wk.jpg"
    ]
   },
   {
@@ -3952,6 +3952,7 @@ window.SHOP={
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -3965,10 +3966,11 @@ window.SHOP={
    "origin": "Taiwan",
    "brand": "EZDO",
    "images": [
-    "images/wt-003-888kimya.jpg",
-    "images/wt-003-7bifio6r.jpg"
-   ],
-   "variants": []
+    "images/wt-003-8ul1jg4z.jpg",
+    "images/wt-003-rfsd6ckr.jpg",
+    "images/wt-003-4m329hrg.jpg",
+    "images/wt-003-cdb77elo.jpg"
+   ]
   },
   {
    "code": "C-141",
