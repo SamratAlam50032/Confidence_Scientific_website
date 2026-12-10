@@ -840,21 +840,6 @@ window.SHOP={
   {
    "code": "CS-45049",
    "name": "Conical Flask China (50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-45049-394ntcre.jpg",
-    "images/cs-45049-wnxmubb4.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -881,6 +866,21 @@ window.SHOP={
      "price": 450,
      "images": []
     }
+   ],
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-45049-394ntcre.jpg",
+    "images/cs-45049-oov3ih3h.jpg"
    ]
   },
   {
@@ -4609,21 +4609,6 @@ window.SHOP={
   {
    "code": "CS-58974",
    "name": "Conical Flask Pyrex (50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "Pyrex conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (Pyrex) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n• Borosilicate glass for heat resistance\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex\n• Material: borosilicate glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-58974-ujrgd9pa.jpg",
-    "images/cs-58974-k8s7q8b9.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -4650,6 +4635,21 @@ window.SHOP={
      "price": 450,
      "images": []
     }
+   ],
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "Pyrex conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (Pyrex) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n• Borosilicate glass for heat resistance\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex\n• Material: borosilicate glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-58974-3iprifbb.jpg",
+    "images/cs-58974-dlxsp64f.jpg"
    ]
   },
   {
