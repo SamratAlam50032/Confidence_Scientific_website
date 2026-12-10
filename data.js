@@ -543,22 +543,6 @@ window.SHOP={
   {
    "code": "CS-27922",
    "name": "Plastic Beaker Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
-   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/cs-27922-chevdr32.jpg",
-    "images/cs-27922-ouw44zy7.jpg",
-    "images/cs-27922-azc1z18b.jpg"
-   ],
    "variants": [
     {
      "name": "100ml",
@@ -590,14 +574,32 @@ window.SHOP={
      "price": 650,
      "images": []
     }
+   ],
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
+   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/cs-27922-chevdr32.jpg",
+    "images/cs-27922-ouw44zy7.jpg",
+    "images/cs-27922-azc1z18b.jpg"
    ]
   },
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "c4s2"
    ],
    "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
    "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Research Lab\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
@@ -608,12 +610,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-008",
    "name": "Hanna Free Chlorine Test Kit Replacement Reagents (50 tests) HI3831F",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -628,12 +630,12 @@ window.SHOP={
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-8367",
    "name": "Smart Sensor AR8211+ Digital TDS Meter",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -650,8 +652,7 @@ window.SHOP={
     "images/cs-8367-7dw9458v.jpg",
     "images/cs-8367-1kjkj73s.jpg",
     "images/cs-8367-5d5nq8ue.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-130",
@@ -675,28 +676,31 @@ window.SHOP={
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "c4s2"
    ],
    "short": "C6H8O6, CAS 50-81-7, M.W. 176.12. L-Ascorbic acid (Vitamin C) 99%. 100 g, Research Lab.",
    "long": "L-Ascorbic acid (Vitamin C) is a white crystalline powder, soluble in water, used as an antioxidant and reducing agent.\n\nUses\n• Antioxidant and reducing agent\n• Food and pharmaceutical preparations\n• Titration with iodine or DCPIP\n\nSpecifications\n• Chemical name: L-Ascorbic Acid (Vitamin C)\n• Formula: C6H8O6\n• CAS No.: 50-81-7\n• Molecular weight: 176.12\n• Assay: 99%\n• Appearance: white to pale yellow crystalline powder\n• Brand: Research Lab\n• Pack size: 100 g\n\nSafety\nMay cause eye irritation. Avoid dust. Store tightly closed, away from light and moisture.\n\nSupplied with\n• 100 g pack",
    "price": 1300,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "s1vde7z"
    ],
    "short": "C5H12O, CAS 71-41-0 (1-pentanol), M.W. 88.15. Amyl alcohol for Gerber milk fat test. 500 mL, LOBA, India.",
    "long": "Amyl alcohol is a solvent used for extraction and in the Gerber method for fat in milk.\n\nUses\n• Gerber method for fat in milk\n• Solvent for extraction\n• Paints and lacquers\n• Organic synthesis\n\nSpecifications\n• Chemical name: Amyl Alcohol (pentanol)\n• Formula: C5H12O (C5H11OH)\n• CAS No.: 71-41-0 (1-pentanol)\n• Molecular weight: 88.15\n• Appearance: clear colourless liquid\n• Brand: LOBA\n• Origin: India\n• Pack size: 500 mL\n• Note: check the label for the isomer supplied\n\nSafety\nFlammable and harmful if inhaled. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle",
@@ -707,8 +711,7 @@ window.SHOP={
    "brand": "Loba",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-90128",
@@ -734,6 +737,7 @@ window.SHOP={
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -747,27 +751,11 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-127-4we6h37m.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-28177",
    "name": "Measuring Cylinder Pyrex (10ml/25ml/50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "szjdhbt",
-   "subs": [
-    "szjdhbt"
-   ],
-   "short": "Graduated measuring cylinder, 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml. Pyrex borosilicate glass.",
-   "long": "Graduated measuring cylinder for measuring liquid volumes in the laboratory. Available in 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• School and college labs\n• Preparing solutions and reagents\n• Measuring liquid volumes quickly\n• Quality control and research labs\n\nKey features\n• Graduated scale for easy reading\n• Tall, narrow shape for good accuracy\n• Pouring spout\n• Wide sizes range to choose from\n\nSpecifications\n• Type: graduated measuring cylinder\n• Available sizes: 10ml/25ml/50ml/100ml/250ml/500ml/1000ml\n• Brand: Pyrex\n• Material: borosilicate glass\n\nSupplied with\n• Measuring cylinder, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-28177-fnfl8o3p.jpg",
-    "images/cs-28177-clpeepgz.jpg"
-   ],
    "variants": [
     {
      "name": "10ml",
@@ -804,6 +792,21 @@ window.SHOP={
      "price": 800,
      "images": []
     }
+   ],
+   "sub": "szjdhbt",
+   "subs": [
+    "szjdhbt"
+   ],
+   "short": "Graduated measuring cylinder, 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml. Pyrex borosilicate glass.",
+   "long": "Graduated measuring cylinder for measuring liquid volumes in the laboratory. Available in 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• School and college labs\n• Preparing solutions and reagents\n• Measuring liquid volumes quickly\n• Quality control and research labs\n\nKey features\n• Graduated scale for easy reading\n• Tall, narrow shape for good accuracy\n• Pouring spout\n• Wide sizes range to choose from\n\nSpecifications\n• Type: graduated measuring cylinder\n• Available sizes: 10ml/25ml/50ml/100ml/250ml/500ml/1000ml\n• Brand: Pyrex\n• Material: borosilicate glass\n\nSupplied with\n• Measuring cylinder, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-28177-fnfl8o3p.jpg",
+    "images/cs-28177-clpeepgz.jpg"
    ]
   },
   {
