@@ -7508,6 +7508,7 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -7521,12 +7522,10 @@ window.SHOP={
    "origin": "Taiwan",
    "brand": "EZDO",
    "images": [
-    "images/wt-001-cnd3duox.jpg",
-    "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
-    "images/wt-001-xd35zxks.jpg"
-   ],
-   "variants": []
+    "images/wt-001-xd35zxks.jpg",
+    "images/wt-001-69jhtt2m.jpg"
+   ]
   },
   {
    "code": "CS-25375",
