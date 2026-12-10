@@ -1053,6 +1053,7 @@ window.SHOP={
   {
    "code": "CS-2951",
    "name": "Total Hardness Test Kit for Water. HI3812",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1065,9 +1066,8 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/cs-2951-6vmgucvf.jpg"
-   ],
-   "variants": []
+    "images/cs-2951-ltunh37j.jpg"
+   ]
   },
   {
    "code": "C-092",
@@ -5220,20 +5220,6 @@ window.SHOP={
   {
    "code": "CS-90449",
    "name": "Glass Beaker China (50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "smv50c9",
-   "subs": [
-    "smv50c9"
-   ],
-   "short": "China glass beaker with spout and graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Glass beaker (China) with a pouring spout and graduation marks, for mixing, heating and holding liquids in the laboratory. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Mixing and dissolving solutions\n• Holding and pouring liquids\n• Heating on a burner or hot plate with gauze\n• School and college practicals\n• Sample preparation\n\nKey features\n• Pouring spout for clean transfer\n• Graduation marks for approximate volume\n• Flat base for stable standing\n• Available in 5 sizes\n\nSpecifications\n• Type: beaker, low form with spout, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Marking: graduation marks\n• Use: mixing, heating and holding liquids\n\nSupplied with\n• Glass beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-90449-e3oz5x86.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -5260,6 +5246,20 @@ window.SHOP={
      "price": 280,
      "images": []
     }
+   ],
+   "sub": "smv50c9",
+   "subs": [
+    "smv50c9"
+   ],
+   "short": "China glass beaker with spout and graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Glass beaker (China) with a pouring spout and graduation marks, for mixing, heating and holding liquids in the laboratory. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Mixing and dissolving solutions\n• Holding and pouring liquids\n• Heating on a burner or hot plate with gauze\n• School and college practicals\n• Sample preparation\n\nKey features\n• Pouring spout for clean transfer\n• Graduation marks for approximate volume\n• Flat base for stable standing\n• Available in 5 sizes\n\nSpecifications\n• Type: beaker, low form with spout, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Marking: graduation marks\n• Use: mixing, heating and holding liquids\n\nSupplied with\n• Glass beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-90449-e3oz5x86.jpg"
    ]
   },
   {
