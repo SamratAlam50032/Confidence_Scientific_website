@@ -28,7 +28,6 @@ window.SHOP={
     "c1s3",
     "c1s6",
     "s1ev2ev",
-    "sn3e4hq",
     "svytbvs"
    ]
   },
@@ -161,8 +160,7 @@ window.SHOP={
     "swxfygo",
     "seja7me",
     "sjad3r2",
-    "sx0h7dd",
-    "sn3e4hq"
+    "sx0h7dd"
    ]
   },
   {
@@ -2082,9 +2080,8 @@ window.SHOP={
   {
    "code": "HN-053",
    "name": "Hanna HI2002-02 Edge pH/ORP Meter",
-   "sub": "sn3e4hq",
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq",
     "c1s1",
     "c2s1"
    ],
@@ -7091,7 +7088,8 @@ window.SHOP={
    "name": "Army Magnetic Compass",
    "sub": "sbtuofc",
    "subs": [
-    "sbtuofc"
+    "sbtuofc",
+    "sxxpmfc"
    ],
    "short": "Army-style magnetic compass for direction finding in the field.",
    "long": "A magnetic compass in the army style for finding direction in the field, for hiking, camping and navigation.\n\nIdeal for\n• Hiking and camping\n• Field navigation\n• Scouting and training\n• Geography teaching\n\nKey features\n• Army-style field design\n• Magnetic needle for direction\n• Portable and easy to carry\n• Simple to use\n\nSpecifications\n• Type: magnetic compass\n• Style: army / field compass\n• Use: direction finding and navigation\n• Size: portable\n\nSupplied with\n• Compass",
@@ -9452,7 +9450,7 @@ window.SHOP={
   },
   {
    "id": "sryqr8c",
-   "name": "Heating Mental"
+   "name": "Heating Mental & Hot Plate"
   },
   {
    "id": "sxxpmfc",
@@ -9473,10 +9471,6 @@ window.SHOP={
   {
    "id": "s1csp0j",
    "name": "Milk Testing Item"
-  },
-  {
-   "id": "sn3e4hq",
-   "name": "Meters"
   },
   {
    "id": "sxdx86b",
