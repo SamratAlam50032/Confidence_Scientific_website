@@ -812,6 +812,7 @@ window.SHOP={
   {
    "code": "CS-20610",
    "name": "Titanium Dioxide AR 500g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -821,12 +822,11 @@ window.SHOP={
    "price": 1400,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/cs-20610-78j72buo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-88029",
@@ -850,21 +850,6 @@ window.SHOP={
   {
    "code": "CS-45049",
    "name": "Conical Flask China (50ml/100ml/250ml/500ml/1000ml)",
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-45049-394ntcre.jpg",
-    "images/cs-45049-wnxmubb4.jpg"
-   ],
    "variants": [
     {
      "name": "50ml",
@@ -891,14 +876,31 @@ window.SHOP={
      "price": 450,
      "images": []
     }
+   ],
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "China",
+   "brand": "",
+   "images": [
+    "images/cs-45049-394ntcre.jpg",
+    "images/cs-45049-wnxmubb4.jpg"
    ]
   },
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1",
+    "c1s1"
    ],
    "short": "Hanna HI991001 portable pH meter, pH -2.00 to 16.00, ±0.02 pH, temp to 105°C. IP67, titanium probe.",
    "long": "Hanna HI991001 waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction that resists clogging.\n\nIdeal for\n• Field pH measurement\n• Strong acids and alkalis\n• Process and wastewater checks\n• Food and dairy processing\n\nKey features\n• Extended pH range\n• Titanium-body probe, cloth junction\n• Automatic 1 or 2 point calibration\n• Automatic temperature compensation\n• IP67 waterproof\n\nSpecifications\n• Brand: Hanna Instruments\n• pH: -2.00 to 16.00, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nSupplied with\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• 2 cleaning solution sachets\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
@@ -913,8 +915,7 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-069",
