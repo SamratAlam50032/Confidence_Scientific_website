@@ -196,7 +196,8 @@ window.SHOP={
     "sypo0sw",
     "ss4u9za",
     "s8ygcdr",
-    "sxxpmfc"
+    "sxxpmfc",
+    "snpcwri"
    ]
   },
   {
@@ -5771,7 +5772,6 @@ window.SHOP={
   {
    "code": "CS-22441",
    "name": "Filter Papers Grade-42 Whatman 12.5 cm (Copy)",
-   "variants": [],
    "sub": "sz7qw3t",
    "subs": [
     "sz7qw3t"
@@ -5786,7 +5786,8 @@ window.SHOP={
    "images": [
     "images/cs-22441-rubyfd9u.jpg",
     "images/cs-22441-9yjs86s8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-41521",
@@ -8620,7 +8621,6 @@ window.SHOP={
   {
    "code": "GW-002",
    "name": "Continous Digital Burette VITLAB Continous E (2500µl/V) 25ml",
-   "variants": [],
    "sub": "sp7hn9z",
    "subs": [
     "sp7hn9z"
@@ -8636,7 +8636,8 @@ window.SHOP={
     "images/gw-002-090xfou0.jpg",
     "images/gw-002-64i6flk1.jpg",
     "images/gw-002-uhgc2ndl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99742",
@@ -9029,7 +9030,6 @@ window.SHOP={
   {
    "code": "HN-065",
    "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -9041,7 +9041,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99753",
@@ -9074,7 +9075,6 @@ window.SHOP={
   {
    "code": "CS-99754",
    "name": "9V Battery",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9090,12 +9090,12 @@ window.SHOP={
     "images/cs-99754-0nwz3i84.jpg",
     "images/cs-99754-18judjke.jpg",
     "images/cs-99754-7lop7lkf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99755",
    "name": "LR44 Battery 1.5V Top Power",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9110,12 +9110,12 @@ window.SHOP={
    "images": [
     "images/cs-99755-8ozig4da.jpg",
     "images/cs-99755-ihahe628.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9132,12 +9132,12 @@ window.SHOP={
     "images/cs-99756-8v4iigtu.jpg",
     "images/cs-99756-kazr9evv.jpg",
     "images/cs-99756-qbb8md9x.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9153,7 +9153,8 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
@@ -9472,6 +9473,10 @@ window.SHOP={
   {
    "id": "sh8t2ih",
    "name": "Sound Level Meter"
+  },
+  {
+   "id": "snpcwri",
+   "name": "Soil pH Meter"
   }
  ]
 };
