@@ -77,7 +77,6 @@ window.SHOP={
     "sarg0tn",
     "sp7hn9z",
     "sqnvh0o",
-    "s1nowxi",
     "sdvmx8q"
    ]
   },
@@ -174,7 +173,6 @@ window.SHOP={
     "swurakr",
     "sp7hn9z",
     "sqnvh0o",
-    "s1nowxi",
     "shsdp0x",
     "s2psu6a",
     "sa3zbrq",
@@ -207,7 +205,6 @@ window.SHOP={
     "sqnvh0o",
     "siwv6py",
     "sf4zcsj",
-    "s1nowxi",
     "sx0h7dd",
     "susfg99",
     "seja7me",
@@ -1680,9 +1677,9 @@ window.SHOP={
   {
    "code": "CS-80513",
    "name": "Stop Watch Digital",
-   "sub": "s1nowxi",
+   "sub": "sbaxipc",
    "subs": [
-    "s1nowxi"
+    "sbaxipc"
    ],
    "short": "Digital stopwatch with LCD display. Battery operated, for lab timing, sports and daily use.",
    "long": "A digital stopwatch with an LCD display for accurate timing. Handy for lab experiments, sports and everyday use.\n\nIdeal for\n• Timing experiments in school and college labs\n• Sports and training\n• Reaction and process timing\n• Daily use\n\nKey features\n• Digital LCD display\n• Start, stop and reset operation\n• Compact and light\n• Battery operated\n\nSpecifications\n• Type: digital stopwatch\n• Display: digital LCD\n• Power: battery\n\nSupplied with\n• Stopwatch\n• Battery",
@@ -9367,10 +9364,6 @@ window.SHOP={
   {
    "id": "sqnvh0o",
    "name": "Thickness & Screw Gauge"
-  },
-  {
-   "id": "s1nowxi",
-   "name": "Stop Watch"
   },
   {
    "id": "sbaxipc",
