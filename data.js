@@ -679,6 +679,7 @@ window.SHOP={
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -688,12 +689,11 @@ window.SHOP={
    "price": 1300,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-054",
@@ -739,6 +739,7 @@ window.SHOP={
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -752,8 +753,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-127-4we6h37m.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-28177",
@@ -969,6 +969,7 @@ window.SHOP={
   {
    "code": "C-135",
    "name": "Potassium Pyroantimonate 99% 100gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -982,8 +983,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-135-o0jg845e.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-114",
@@ -1007,6 +1007,7 @@ window.SHOP={
   {
    "code": "CS-46692",
    "name": "Lutron DO Meter PDO-519 Dissolved Oxygen Meter",
+   "variants": [],
    "sub": "sycngbl",
    "subs": [
     "sycngbl"
@@ -1021,8 +1022,7 @@ window.SHOP={
    "images": [
     "images/cs-46692-43aaetdj.jpg",
     "images/cs-46692-2nopvv52.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-110",
@@ -1103,9 +1103,11 @@ window.SHOP={
   {
    "code": "CS-62962",
    "name": "Tripod Stand for Bunsen Burner",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
-    "s916j9x"
+    "s916j9x",
+    "c3s1"
    ],
    "short": "Metal tripod stand for holding beakers and flasks over a Bunsen burner.",
    "long": "A metal tripod stand for holding beakers and flasks above a Bunsen burner. Use it with a wire gauze for even heating.\n\nIdeal for\n• Heating beakers and flasks\n• School and college practicals\n• Bunsen burner set-ups\n• General laboratory heating\n\nKey features\n• Three-legged stable design\n• Metal construction\n• Works with wire gauze\n• Simple and durable\n\nSpecifications\n• Type: tripod stand\n• Material: metal\n• Use: supporting glassware over a burner\n• Legs: three\n\nSupplied with\n• Tripod stand",
@@ -1116,27 +1118,11 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62962-odw9u58w.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-75957",
    "name": "Lab Bottle China (100ml/250ml/500ml/1000ml/2000ml)",
-   "sub": "s4qm7uc",
-   "subs": [
-    "s4qm7uc"
-   ],
-   "short": "Lab bottle with cap, China. Sizes 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
-   "long": "A laboratory bottle with a cap for storing reagents, solutions and samples. It comes in five sizes from 100 ml to 2000 ml, so you can match the bottle to your batch size.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Water and food testing labs\n\nKey features\n• Screw cap for a tight closure\n• Five sizes to choose from\n• Graduated sizes for easy shelf organising\n• Practical for everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Origin: China\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-75957-cb6getzx.jpg",
-    "images/cs-75957-mri49vfw.jpg"
-   ],
    "variants": [
     {
      "name": "100ml",
@@ -1158,6 +1144,21 @@ window.SHOP={
      "price": 700,
      "images": []
     }
+   ],
+   "sub": "s4qm7uc",
+   "subs": [
+    "s4qm7uc"
+   ],
+   "short": "Lab bottle with cap, China. Sizes 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
+   "long": "A laboratory bottle with a cap for storing reagents, solutions and samples. It comes in five sizes from 100 ml to 2000 ml, so you can match the bottle to your batch size.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Water and food testing labs\n\nKey features\n• Screw cap for a tight closure\n• Five sizes to choose from\n• Graduated sizes for easy shelf organising\n• Practical for everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Origin: China\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-75957-cb6getzx.jpg",
+    "images/cs-75957-mri49vfw.jpg"
    ]
   },
   {
@@ -1241,9 +1242,11 @@ window.SHOP={
   {
    "code": "CS-16846",
    "name": "AND-GULF HL-600 Digital Balance",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
-    "susfg99"
+    "susfg99",
+    "sv479dm"
    ],
    "short": "AND-GULF HL-600 digital balance for routine laboratory weighing. Compact bench unit.",
    "long": "The AND-GULF HL-600 is a digital balance for weighing samples in the laboratory and in routine work. A simple bench balance for schools, labs and workshops.\n\nIdeal for\n• School and college laboratories\n• Quality control checks\n• Weighing samples and chemicals\n• Workshops and small production\n\nKey features\n• 0.01 g (2 digit) readability\n• 600 g capacity\n• Digital display for quick reading\n• Compact bench-top size\n• Easy to operate for daily use\n• Suitable for routine weighing\n\nSpecifications\n• Type: digital balance\n• Model: HL-600\n• Brand: AND-GULF\n• Display: digital\n• Use: laboratory and routine weighing\n\nSupplied with\n• HL-600 balance\n• Power adapter or battery\n• Instruction manual",
@@ -1254,8 +1257,7 @@ window.SHOP={
    "brand": "AND",
    "images": [
     "images/cs-16846-i7rv7xte.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-010",
@@ -1298,6 +1300,7 @@ window.SHOP={
   {
    "code": "HN-023",
    "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1311,12 +1314,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-023-7idl6wpf.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-4444",
    "name": "Zeal PH1000 Digital Thermometer Hygrometer Min / Max Ideal for Greenhouse",
+   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me",
@@ -1333,12 +1336,18 @@ window.SHOP={
    "images": [
     "images/cs-4444-7pdpn2s8.jpg",
     "images/cs-4444-ltpr04l2.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-42680",
    "name": "Heating Mantle 500ml",
+   "variants": [
+    {
+     "name": "500ml",
+     "price": 6500,
+     "images": []
+    }
+   ],
    "sub": "sryqr8c",
    "subs": [
     "sryqr8c"
@@ -1352,18 +1361,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-42680-hqpixyn6.jpg"
-   ],
-   "variants": [
-    {
-     "name": "500ml",
-     "price": 6500,
-     "images": []
-    }
    ]
   },
   {
    "code": "HN-030",
    "name": "Sulphate Test kit Hanna-HI38000(100 tests)",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1378,8 +1381,7 @@ window.SHOP={
    "images": [
     "images/hn-030-pbceydaa.jpg",
     "images/hn-030-qtladen0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-131",
@@ -1403,9 +1405,11 @@ window.SHOP={
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c1s1",
    "subs": [
-    "sn3e4hq"
+    "c1s1",
+    "c2s2"
    ],
    "short": "Hanna HI8734 TDS meter, 3 ranges: 0.0-199.9 mg/L, 0-1999 mg/L, 0.00-19.99 g/L. ±1% F.S.",
    "long": "Hanna HI8734 portable analog-dial TDS meter with three ranges for water of very different purity, from RO and distilled water up to brackish samples.\n\nIdeal for\n• RO and distilled water\n• Drinking and process water\n• Brackish water samples\n• Field and lab TDS checks\n\nKey features\n• Three TDS ranges\n• Four-ring conductivity probe\n• Manual temperature compensation\n• One-point calibration with TDS knob\n\nSpecifications\n• Brand: Hanna Instruments\n• TDS ranges: 0.0 to 199.9 mg/L, 0 to 1999 mg/L, 0.00 to 19.99 g/L\n• Resolution: 0.1 mg/L, 1 mg/L, 0.01 g/L\n• Accuracy: ±1% of full scale\n• Conversion factor: 0.5 (1 µS/cm = 0.5 mg/L)\n• Temperature compensation: manual, 0 to 50°C, 2%/°C\n• Power: 9V alkaline battery, about 100 hours\n• Size and weight: 145 x 80 x 36 mm, 230 g\n• Warranty: 2 years\n\nSupplied with\n• HI76301D four-ring probe, 1 m cable\n• HI70032 1382 mg/L calibration sachet\n• 9V battery\n• Instruction manual",
@@ -1419,8 +1423,7 @@ window.SHOP={
     "images/hn-055-8eptkicl.jpg",
     "images/hn-055-evr6vjrs.jpg",
     "images/hn-055-kh77ql83.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-058",
@@ -1492,6 +1495,7 @@ window.SHOP={
   {
    "code": "CS-99734",
    "name": "Spirit Lamp",
+   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -1507,15 +1511,16 @@ window.SHOP={
     "images/cs-99734-6if6d1rn.jpg",
     "images/cs-99734-9mjzyyxp.jpg",
     "images/cs-99734-lhlnn0hy.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-035",
    "name": "Safranine 85% 25g Powder Research Lab",
+   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
-    "s6dmdpe"
+    "s6dmdpe",
+    "c4s2"
    ],
    "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Counterstain for Gram staining.",
    "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Research Lab\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack",
@@ -1526,12 +1531,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-035-0kx9o2ij.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99739",
    "name": "Magnet North South (Bar Magnet)",
+   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -1547,8 +1552,7 @@ window.SHOP={
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
     "images/cs-99739-lkx6h7d8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-098",
@@ -1572,6 +1576,7 @@ window.SHOP={
   {
    "code": "CS-99737",
    "name": "Kett FG529 Grain Moisture Meter",
+   "variants": [],
    "sub": "sxdx86b",
    "subs": [
     "sxdx86b"
@@ -1585,8 +1590,7 @@ window.SHOP={
    "brand": "Kett",
    "images": [
     "images/cs-99737-qxk8nddp.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-034",
@@ -1629,6 +1633,7 @@ window.SHOP={
   {
    "code": "C-068",
    "name": "Ammonium Bicarbonate 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1642,15 +1647,16 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-068-gz9q5brc.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-117",
    "name": "Lead Nitrate 99% 500gm Research Lab",
+   "variants": [],
    "sub": "sczggb8",
    "subs": [
-    "sczggb8"
+    "sczggb8",
+    "c4s2"
    ],
    "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. 99%. Precipitation tests, lead standards, pyrotechnics and mineral processing.",
    "long": "Lead nitrate is a water-soluble lead salt used as an analytical reagent and as a source of lead ions.\n\nUses\n• Precipitation tests\n• Preparing lead standards\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead(II) nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Grade: 99% assay\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Research Lab\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead(II) nitrate, 500 g pack",
@@ -1661,8 +1667,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-117-pfifgjx6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-020",
@@ -1727,9 +1732,11 @@ window.SHOP={
   {
    "code": "CS-41170",
    "name": "Family PH Meter Hanna (Copy)",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "Pocket-size family pH meter with digital LCD.",
    "long": "A pocket pH meter for quick pH checks of water, aquariums and household samples. Easy to carry and simple to use.\n\nIdeal for\n• Drinking water\n• Aquariums\n• Household samples\n• Schools\n\nKey features\n• Pocket size\n• Digital LCD\n• Protective cap\n\nSpecifications\n• Parameter: pH\n• Type: pocket pH meter\n• Display: digital LCD\n\nSupplied with\n• pH meter\n• Protective cap\n• Battery",
@@ -1741,12 +1748,12 @@ window.SHOP={
    "images": [
     "images/cs-41170-46r8pv4a.jpg",
     "images/cs-41170-fajiawoy.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-61547",
    "name": "Paper Moisture Meter Model: DM200P",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev"
@@ -1763,15 +1770,16 @@ window.SHOP={
     "images/cs-61547-g87fjrdw.jpg",
     "images/cs-61547-kq3mpq03.jpg",
     "images/cs-61547-wpx45xag.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-023",
    "name": "Catechin Hydrate 1g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "c4s2"
    ],
    "short": "C15H14O6·xH2O, CAS 7295-85-4, M.W. 290.27 (anhydrous). Catechin hydrate standard. 1 g, Research Lab.",
    "long": "Catechin hydrate is a natural flavan-3-ol polyphenol with antioxidant properties, used as an analytical standard.\n\nUses\n• Analytical standard for tea and plant polyphenols\n• HPLC work\n• Antioxidant research\n\nSpecifications\n• Chemical name: Catechin Hydrate\n• Formula: C15H14O6·xH2O\n• CAS No.: 7295-85-4\n• Molecular weight: 290.27 (anhydrous)\n• Appearance: white to pale yellow powder\n• Brand: Research Lab\n• Pack size: 1 g\n\nSafety\nAvoid inhaling dust and contact with skin and eyes. Store tightly closed, cool and dry.\n\nSupplied with\n• 1 g pack",
@@ -1782,12 +1790,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-023-n845lu45.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-083",
    "name": "Barium Chloride 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1801,8 +1809,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-083-h8sjv5x4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-041",
@@ -1826,6 +1833,7 @@ window.SHOP={
   {
    "code": "HN-047",
    "name": "GSM Cutter Machine",
+   "variants": [],
    "sub": "szxirb6",
    "subs": [
     "szxirb6"
@@ -1839,8 +1847,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/hn-047-harajzj3.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-82219",
@@ -1864,9 +1871,9 @@ window.SHOP={
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
-   "sub": "s2shlbq",
+   "variants": [],
+   "sub": "c1s2",
    "subs": [
-    "s2shlbq",
     "c1s2"
    ],
    "short": "Hanna HI3844 hydrogen peroxide test kit: 0.00-2.00 and 0.0-10.0 mg/L (ppm), iodometric titration, about 100 tests.",
@@ -1879,8 +1886,7 @@ window.SHOP={
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-91727",
@@ -1940,9 +1946,12 @@ window.SHOP={
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "c2s2",
+    "c2s1"
    ],
    "short": "Hanna HI98129 combo tester: pH 0.00-14.00, EC 0-3999 µS/cm, TDS 0-2000 ppm, temp -5 to 60°C. Waterproof, floats.",
    "long": "The Hanna HI98129 is a waterproof pocket tester that measures pH, conductivity, TDS and temperature in one pen. It is the low-range model, with automatic temperature compensation and a replaceable pH electrode.\n\nIdeal for\n• Drinking water\n• Hydroponics\n• Aquariums\n• RO and water treatment systems\n• Schools and field checks\n\nKey features\n• Four measurements in one pen\n• Automatic temperature compensation\n• Automatic 1 or 2 point pH calibration\n• Replaceable pH electrode\n• Waterproof, floats\n• Auto-off after 8 minutes\n\nSpecifications\n• Model: HI98129 (low range)\n• pH: 0.00 to 14.00 pH, resolution 0.01, accuracy ±0.05 pH\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 1413 µS/cm\n• Power: 4 x 1.5 V batteries, about 100 hours\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Brand: Hanna Instruments\n• Origin: Romania\n\nSupplied with\n• HI98129 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 1413 µS/cm and 1382 ppm standard sachets\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5 V batteries\n• Instruction manual and quality certificate",
@@ -1957,15 +1966,15 @@ window.SHOP={
     "images/hn-051-1uvy5abf.jpg",
     "images/hn-051-tzox5chg.jpg",
     "images/hn-051-p3nsfdsa.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "sycngbl",
    "subs": [
-    "sn3e4hq"
+    "sycngbl"
    ],
    "short": "Hanna HI9147 portable DO meter, 0.0-50.0 mg/L (0-600%), ±1%, galvanic probe, no warm-up.",
    "long": "Hanna HI9147 rugged portable dissolved oxygen meter with a galvanic probe, so there is no polarization or warm-up wait. Automatic temperature compensation and manual salinity compensation.\n\nIdeal for\n• Ponds and aquaculture\n• Fish and hatchery water\n• Wastewater\n• River and lake sampling\n\nKey features\n• Galvanic probe, no warm-up period\n• Automatic temperature compensation\n• Salinity compensation\n• Rugged portable case\n\nSpecifications\n• Brand: Hanna Instruments\n• Dissolved oxygen: 0.0 to 50.0 mg/L O2 and 0 to 600% O2\n• Resolution: 0.1 mg/L or 1%\n• Accuracy: ±1% of reading\n• Temperature: -5.0 to 50.0°C, accuracy ±0.2°C\n• Salinity compensation: 0 to 51 g/L\n• Calibration: manual, in saturated air\n• Power: 3 x 1.5V AAA, about 1000 hours (backlight off)\n\nSupplied with\n• HI76409 galvanic DO probe\n• 2 spare HDPE membranes\n• HI7042S electrolyte solution, 30 mL\n• Batteries\n• Rugged carrying case\n• Instruction manual",
@@ -1978,12 +1987,12 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-6696",
    "name": "UNI-T UT306s Infrared Thermometer(-50~500°C) (-58~932°F)",
+   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me"
@@ -1998,8 +2007,7 @@ window.SHOP={
    "images": [
     "images/cs-6696-aqjpjcq9.jpg",
     "images/cs-6696-3whbce5q.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-43125",
@@ -2024,6 +2032,7 @@ window.SHOP={
   {
    "code": "CS-64136",
    "name": "Hanna HI839800 25 Vial COD Reactor",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -2039,8 +2048,7 @@ window.SHOP={
     "images/cs-64136-zo1k2avz.jpg",
     "images/cs-64136-1dn2b7np.jpg",
     "images/cs-64136-oqsh496b.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-143",
@@ -2176,6 +2184,7 @@ window.SHOP={
   {
    "code": "CS-23956",
    "name": "Screw Gauge or Micrometer 25 mm China",
+   "variants": [],
    "sub": "sqnvh0o",
    "subs": [
     "sqnvh0o",
@@ -2192,8 +2201,7 @@ window.SHOP={
    "images": [
     "images/cs-23956-pm0l9lbq.jpg",
     "images/cs-23956-dhkw6n7a.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-072",
@@ -2255,6 +2263,7 @@ window.SHOP={
   {
    "code": "CS-35064",
    "name": "Portable Refractometer for Juice, Chemicals 0-90% Brix",
+   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -2269,8 +2278,7 @@ window.SHOP={
    "images": [
     "images/cs-35064-4cwfn3c8.jpg",
     "images/cs-35064-ymrzs5bl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-077",
@@ -2332,6 +2340,7 @@ window.SHOP={
   {
    "code": "CS-53106",
    "name": "Digital Vernier Caliper 150 mm Plastic Slide Caliper 6 Inch",
+   "variants": [],
    "sub": "swurakr",
    "subs": [
     "swurakr",
@@ -2348,8 +2357,7 @@ window.SHOP={
    "images": [
     "images/cs-53106-c450wz5k.jpg",
     "images/cs-53106-hd17e0v3.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-17391",
@@ -2393,6 +2401,7 @@ window.SHOP={
   {
    "code": "CS-14345",
    "name": "Imported Grain Moisture Meter LDS 1G",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2409,8 +2418,7 @@ window.SHOP={
     "images/cs-14345-ahcm9cav.jpg",
     "images/cs-14345-vxft2dht.jpg",
     "images/cs-14345-8uwsjevh.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-25922",
@@ -2435,6 +2443,7 @@ window.SHOP={
   {
    "code": "CS-40419",
    "name": "Petri Dish China",
+   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -2450,8 +2459,7 @@ window.SHOP={
     "images/cs-40419-h8tpfv9x.jpg",
     "images/cs-40419-90xzowgc.jpg",
     "images/cs-40419-ygld6xlo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-075",
@@ -2494,6 +2502,7 @@ window.SHOP={
   {
    "code": "CS-85060",
    "name": "Test Tube Rack (Plastic) 6 Hole",
+   "variants": [],
    "sub": "suxv0es",
    "subs": [
     "suxv0es",
@@ -2510,12 +2519,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-85060-p1oqu7sk.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-35862",
    "name": "Iron Checker Reagent HI721-25 Hanna",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -2530,8 +2539,7 @@ window.SHOP={
    "images": [
     "images/cs-35862-6tb0y8d7.jpg",
     "images/cs-35862-uvrlh9vr.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-105",
@@ -2617,9 +2625,10 @@ window.SHOP={
   {
    "code": "CS-62873",
    "name": "Milk Butyrometer Glass 10.75ml for Milk Fat Test",
-   "sub": "sbtuofc",
+   "variants": [],
+   "sub": "s7cmald",
    "subs": [
-    "sbtuofc"
+    "s7cmald"
    ],
    "short": "Glass milk butyrometer, 10.75 ml, for the Gerber milk fat test. India.",
    "long": "A glass butyrometer for measuring the fat content of milk by the Gerber method. Milk, sulphuric acid and amyl alcohol are added, the butyrometer is centrifuged, and the fat percentage is read from the scale.\n\nIdeal for\n• Dairy and milk collection centres\n• Milk quality testing\n• Food laboratories\n• School and college practicals\n\nKey features\n• Graduated scale to read fat percentage\n• Glass construction\n• Used with a Gerber centrifuge\n• Made for the Gerber method\n\nSpecifications\n• Type: glass milk butyrometer\n• Milk volume: 10.75 ml\n• Method: Gerber milk fat test\n• Material: glass\n• Origin: India\n\nSupplied with\n• Butyrometer",
@@ -2630,8 +2639,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62873-rq1pjkp6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-015",
@@ -2656,21 +2664,22 @@ window.SHOP={
   {
    "code": "C-019",
    "name": "Sodium Bitartrate 500g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "c4s2"
    ],
    "short": "NaHC4H4O6·H2O, CAS 6131-98-2, M.W. 190.08. Acid-buffering salt and analytical reagent.",
    "long": "Sodium bitartrate is a mild acid salt of tartaric acid used as a buffering salt and reagent.\n\nUses\n• Acid-buffering salt\n• Analytical reagent\n• Food preparations\n• Pharmaceutical preparations\n\nSpecifications\n• Chemical name: Sodium hydrogen tartrate monohydrate (sodium bitartrate)\n• Formula: NaHC4H4O6·H2O\n• CAS No.: 6131-98-2\n• Molecular weight: 190.08\n• Appearance: White crystalline powder, soluble in water\n• Pack size: 500 g\n• Brand: Research Lab\n\nSafety\nLow hazard. May irritate eyes; avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen tartrate monohydrate, 500 g pack",
    "price": 4200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-019-1n7ptnxl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-9975",
