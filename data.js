@@ -638,6 +638,7 @@ window.SHOP={
   {
    "code": "CS-8367",
    "name": "Smart Sensor AR8211+ Digital TDS Meter",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -648,18 +649,18 @@ window.SHOP={
    "price": 3500,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "Taiwan",
    "brand": "Smart Sensor",
    "images": [
     "images/cs-8367-7dw9458v.jpg",
     "images/cs-8367-1kjkj73s.jpg",
     "images/cs-8367-5d5nq8ue.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-130",
    "name": "Methylene Blue 25gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -673,8 +674,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-130-h98dd5r0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-015",
@@ -718,6 +718,7 @@ window.SHOP={
   {
    "code": "CS-90128",
    "name": "Digital Pocket Scale MH-200 (0.01g–200g) Precision Balance",
+   "variants": [],
    "sub": "sxnmns4",
    "subs": [
     "sxnmns4"
@@ -733,8 +734,7 @@ window.SHOP={
     "images/cs-90128-ohwkmq55.jpg",
     "images/cs-90128-uvslyrk5.jpg",
     "images/cs-90128-5ywnote5.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-127",
