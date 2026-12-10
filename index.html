@@ -296,6 +296,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 .sug .sx{flex:1;min-width:0}.sug .sp{font-style:normal;font-weight:700;font-size:13px;white-space:nowrap;flex:none;margin-left:8px}
 </style>
 
+<style>.allhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.allhead h2{margin:0!important}.allhead .fclose{display:inline-flex;align-items:center;border:0;border-radius:99px;background:var(--ink);color:#fff;font:600 14px var(--f-body);padding:8px 16px;cursor:pointer;white-space:nowrap}.allhead .fclose[hidden]{display:none}.fsel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.fsel .fs{flex:1 1 150px;min-width:0}.fsel select{width:100%;font:600 13.5px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:10px 10px;cursor:pointer;text-overflow:ellipsis}.fsel select:focus-visible{outline:2px solid var(--accent)}.crumb .fs{margin-left:auto}.crumb .fs select{width:auto;font:600 13px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 10px;cursor:pointer}@media(max-width:600px){.fsel .fs{flex:1 1 calc(50% - 4px)}.fsel select{padding:9px 8px;font-size:13px}}</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap" id="tbInfo"></div></div>
@@ -324,7 +325,8 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 
   <section class="sec" id="featured"><h2>Featured products</h2><p class="sub">Our most requested instruments.</p><div class="grid" id="fgrid"></div></section>
 
-  <section class="sec" id="all"><h2>All products</h2>
+  <section class="sec" id="all"><div class="allhead"><h2>All products</h2><button type="button" class="fclose" id="fclr" hidden>Close ✕</button></div>
+    <div class="fsel" id="fsel"></div>
     <div class="subbar" id="subbar" hidden></div>
     <div class="subbar brandbar" id="brandbar" hidden></div>
     <div class="crumb" id="crumb"></div>
@@ -479,25 +481,21 @@ function drawCats(){const g=$("#cgrid");g.textContent="";
     d.querySelector("h3").textContent=c[0]; const n=P.filter(p=>inC(p,i)).length; d.querySelector("small").textContent=n+(n===1?" product":" products")+(c[1].length?" · "+c[1].length+(c[1].length===1?" type":" types"):"");
     d.onclick=()=>go(i,-1);
     g.appendChild(d)})}
-function drawSubs(){const b=$("#subbar");b.textContent="";b.hidden=cat<0||!C[cat][1].length;if(b.hidden)return;
-  const mk=(txt,n,on,fn)=>{const x=document.createElement("button");x.type="button";x.className="sc"+(on?" on":"");x.textContent=txt+" ("+n+")";x.onclick=fn;b.appendChild(x)};
-  mk("All "+C[cat][0],P.filter(p=>inC(p,cat)).length,sub<0,()=>{sub=-1;draw()});
-  C[cat][1].forEach((s,j)=>mk(s,P.filter(p=>inS(p,cat,j)).length,sub===j,()=>{sub=j;draw()}))}
-function drawBrands(base){const b=$("#brandbar");b.textContent="";const m={};base.forEach(p=>{if(p[13])m[p[13]]=(m[p[13]]||0)+1});const ks=Object.keys(m).sort((a,c)=>m[c]-m[a]||a.localeCompare(c));
-  b.hidden=cat<0||ks.length<1||(ks.length<2&&!br);if(b.hidden)return;if(br&&!m[br])br="";
-  const l=document.createElement("span");l.className="bl";l.textContent="Brand";b.appendChild(l);
-  const mk=(txt,n,on,fn)=>{const x=document.createElement("button");x.type="button";x.className="sc"+(on?" on":"");x.textContent=txt+" ("+n+")";x.onclick=fn;b.appendChild(x)};
-  mk("All brands",base.length,!br,()=>{br="";draw()});ks.forEach(k=>mk(k,m[k],br===k,()=>{br=br===k?"":k;draw()}))}
+function mkSel(label,opts,val,fn,host){const w=document.createElement("label");w.className="fs";const sl=document.createElement("select");sl.setAttribute("aria-label",label);opts.forEach(o=>{const e=document.createElement("option");e.value=o[0];e.textContent=o[1];if(String(o[0])===String(val))e.selected=true;sl.appendChild(e)});sl.onchange=()=>fn(sl.value);w.appendChild(sl);(host||$("#fsel")).appendChild(w)}
+function drawSubs(){$("#fsel").textContent="";if(cat<0||!C[cat][1].length)return;
+  const o=[["-1","All types ("+P.filter(p=>inC(p,cat)).length+")"]];C[cat][1].forEach((x,j)=>o.push([j,x+" ("+P.filter(p=>inS(p,cat,j)).length+")"]));
+  mkSel("Type",o,sub,v=>{sub=+v;draw()})}
+function drawBrands(base){const m={};base.forEach(p=>{if(p[13])m[p[13]]=(m[p[13]]||0)+1});const ks=Object.keys(m).sort((a,c)=>m[c]-m[a]||a.localeCompare(c));
+  if(br&&!m[br])br="";if(cat<0||ks.length<1)return;
+  const o=[["","All brands ("+base.length+")"]];ks.forEach(k=>o.push([k,k+" ("+m[k]+")"]));mkSel("Brand",o,br,v=>{br=v;draw()})}
 function draw(){
   const key=cat+"|"+sub;if(key!==lastKey){lastKey=key;br=""}
   const t=q.toLowerCase(), base=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||(p[0]+" "+p[13]+" "+p[6]+" "+p[3]+" "+p[10].map(x=>C[x[0]][0]+" "+C[x[0]][1][x[1]]).join(" ")).toLowerCase().includes(t)));let list=br?base.filter(p=>p[13]===br):base;
-  drawBrands(base);drawSubs();const cr=$("#crumb");cr.textContent="";
+  drawSubs();drawBrands(base);const cr=$("#crumb");cr.textContent="";
   const add=(txt,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.onclick=fn;cr.appendChild(b)};
   const sp=document.createElement("span");sp.textContent=list.length+(list.length===1?" item":" items");cr.appendChild(sp);
-  const clr=(txt,fn)=>{const w=document.createElement("span");w.className="fchip";const l=document.createElement("span");l.textContent=txt;const b=document.createElement("button");b.type="button";b.className="fclose";b.textContent="Close \u2715";b.setAttribute("aria-label","Clear this filter");b.onclick=fn;w.append(l,b);cr.appendChild(w)};
-  if(cat>=0)clr(C[cat][0]+(sub>=0?" / "+C[cat][1][sub]:""),()=>{cat=-1;sub=-1;draw()});
-  if(q)clr("Search: "+q,()=>{q="";$("#q").value="";draw()});
-  {const sl=document.createElement("select");sl.className="sortsel";sl.setAttribute("aria-label","Sort products");[["","Sort: Default"],["asc","Price: Low to High"],["desc","Price: High to Low"]].forEach(o=>{const e=document.createElement("option");e.value=o[0];e.textContent=o[1];if(o[0]===so)e.selected=true;sl.appendChild(e)});sl.onchange=()=>{so=sl.value;draw()};cr.appendChild(sl)}
+  {const fc=$("#fclr");fc.hidden=!(cat>=0||q||br);fc.onclick=()=>{cat=-1;sub=-1;br="";q="";$("#q").value="";draw()}}
+  mkSel("Sort products",[["","Sort: Default"],["asc","Price: Low to High"],["desc","Price: High to Low"]],so,v=>{so=v;draw()},$("#crumb"));
   if(so){const pr=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};list=list.slice().sort((a,b)=>{const x=pr(a),y=pr(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
   const g=$("#grid");g.textContent="";list.forEach(p=>g.appendChild(card(p)));
