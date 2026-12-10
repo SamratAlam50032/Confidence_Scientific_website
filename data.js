@@ -7169,9 +7169,10 @@ window.SHOP={
    "origin": "Taiwan",
    "brand": "EZDO",
    "images": [
-    "images/wt-004-z9pkdpuw.jpg",
-    "images/wt-004-rlflvr0p.jpg",
-    "images/wt-004-jlqa6sb1.jpg"
+    "images/wt-004-gli6djdb.jpg",
+    "images/wt-004-ooz77mns.jpg",
+    "images/wt-004-jlqa6sb1.jpg",
+    "images/wt-004-79fc3lez.jpg"
    ],
    "variants": []
   },
