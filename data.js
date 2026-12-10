@@ -8851,11 +8851,7 @@ window.SHOP={
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "",
-   "images": [
-    "images/cs-99744-uqm1wh6w.jpg",
-    "images/cs-99744-k4sqqioh.jpg",
-    "images/cs-99744-j8v2plnn.jpg"
-   ],
+   "images": [],
    "variants": []
   },
   {
@@ -9002,6 +8998,7 @@ window.SHOP={
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -9015,17 +9012,17 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-064-zq2kdpc5.jpg",
-    "images/hn-064-n7hz2o1b.jpg",
     "images/hn-064-u8p43mnr.jpg",
-    "images/hn-064-ntj3kqvw.jpg",
-    "images/hn-064-p6bc7sng.jpg"
-   ],
-   "variants": []
+    "images/hn-064-adr8vvhf.jpg",
+    "images/hn-064-d4ge5wwm.jpg",
+    "images/hn-064-v19z8y77.jpg",
+    "images/hn-064-02ox205u.jpg"
+   ]
   },
   {
    "code": "CS-99752",
    "name": "Smart Sensor AR814 Digital Sound Level Meter Noise Meter 30~130dB with Carry Box",
+   "variants": [],
    "sub": "s2psu6a",
    "subs": [
     "s2psu6a"
@@ -9041,8 +9038,7 @@ window.SHOP={
     "images/cs-99752-krd3h032.jpg",
     "images/cs-99752-5g1jv1r2.jpg",
     "images/cs-99752-wxnmcyly.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-012",
