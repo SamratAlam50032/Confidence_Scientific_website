@@ -86,7 +86,7 @@ textarea{resize:vertical}
 .chead{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
 .chead>input{flex:1 1 200px;font-weight:600}
 .pfl{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:2px}.pfl input{width:90px}
-.subrow{display:flex;gap:6px;margin-top:8px;align-items:center}.subrow input{flex:1;min-width:0}
+.numbox{width:58px!important;flex:none!important;text-align:center}.subpanel{margin:4px 0 12px 8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.prow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.prow .pc{font-size:12px;color:var(--muted);min-width:70px}.prow .pn{flex:1;min-width:0;overflow-wrap:anywhere}.subrow{display:flex;gap:6px;margin-top:8px;align-items:center}.subrow input{flex:1;min-width:0}
 .subs{margin:10px 0 0 14px;padding-left:12px;border-left:2px solid var(--line)}
 .hint{color:var(--muted);font-size:13.5px}
 .tgs{display:flex;flex-wrap:wrap;gap:6px}.tg{font:13px var(--f-body);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}.tg.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -110,7 +110,7 @@ body.editing .pmv{display:none}
 <header class="top"><div class="wrap">
   <div class="hbar">
     <h1>Shop admin <span style="font:500 11px var(--f-body);color:var(--muted)">v7</span><small id="shopname">Confidence Scientific</small></h1>
-    <span class="pill ok" id="status" role="status">Loading</span>
+    <span class="pill info" id="total" title="Total products">0 products</span><span class="pill ok" id="status" role="status">Loading</span>
     <button class="btn ghost" id="dlBtn" type="button">Download data.js</button>
     <button class="btn" id="pubBtn" type="button">Publish to website</button>
   </div>
@@ -239,7 +239,7 @@ function hideMsg(){$("#msg").hidden=true}
 /* ---------- status / tabs ---------- */
 function renderStatus(){var d=dirty(),s=$("#status");
   s.textContent=busy?"Publishing...":d?"Unpublished changes":"All changes published";
-  s.className="pill "+(busy?"info":d?"warn":"ok");$("#pubBtn").disabled=busy||!d;$("#shopname").textContent=D.settings.name||"Shop admin"}
+  s.className="pill "+(busy?"info":d?"warn":"ok");$("#pubBtn").disabled=busy||!d;$("#shopname").textContent=D.settings.name||"Shop admin";$("#total").textContent=D.products.length+" products"}
 function setTab(t){tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.tab===t)});
   ["products","categories","shop","github"].forEach(function(n){$("#p-"+n).hidden=n!==t})}
 document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){hideMsg();setTab(b.dataset.tab)}});
@@ -505,16 +505,37 @@ function delBtn(label,fn){var b=el("button",{class:"btn danger sm",type:"button"
   b.onclick=function(){if(!armed){armed=true;b.textContent="Click again";setTimeout(function(){armed=false;b.textContent=label},3500);return}fn()};return b}
 function mv(arr,i,after){var u=el("button",{class:"btn ghost sm",type:"button",text:"↑","aria-label":"Move up",disabled:i===0,onclick:function(){var t=arr[i];arr[i]=arr[i-1];arr[i-1]=t;after()}});
   var d=el("button",{class:"btn ghost sm",type:"button",text:"↓","aria-label":"Move down",disabled:i===arr.length-1,onclick:function(){var t=arr[i];arr[i]=arr[i+1];arr[i+1]=t;after()}});return [u,d]}
+function numBox(arr,i,after){var n=el("input",{type:"number",class:"numbox",min:"1",max:String(arr.length),"aria-label":"Position number",title:"Type a number to move this to that position"});n.value=i+1;
+  n.onchange=function(){var v=parseInt(n.value,10);if(!isFinite(v)){n.value=i+1;return}v=Math.max(1,Math.min(arr.length,v))-1;if(v===i){n.value=i+1;return}var t=arr.splice(i,1)[0];arr.splice(v,0,t);after()}
+  ;return n}
+var openSub=null;
+function subPanel(x){var box=el("div",{class:"subpanel"});
+  var list=D.products.map(function(p,i){return {p:p,i:i}}).filter(function(o){return o.p.subs.indexOf(x.id)>=0});
+  box.append(el("div",{class:"hint",text:list.length+" product(s) in \""+x.name+"\""}));
+  list.forEach(function(o){var p=o.p;
+    var rm=delBtn("Remove",function(){
+      if(p.subs.length<2){showMsg("\""+p.name+"\" has only this sub category. Edit the product and choose another one, or add it to another sub category first.","bad");return}
+      p.subs=p.subs.filter(function(y){return y!==x.id});if(p.sub===x.id)p.sub=p.subs[0];catsChanged()});
+    box.append(el("div",{class:"prow"},el("span",{class:"pc",text:p.code}),el("span",{class:"pn",text:p.name}),
+      el("button",{class:"btn ghost sm",type:"button",text:"Edit",onclick:function(){setTab("products");openEditor(o.i)}}),rm))});
+  var q=el("input",{type:"text",placeholder:"Add a product here: type name or code","aria-label":"Search product to add"}),res=el("div",{class:"hint"});
+  q.oninput=function(){res.textContent="";var t=q.value.trim().toLowerCase();if(t.length<2)return;
+    var m=D.products.filter(function(p){return p.subs.indexOf(x.id)<0&&(p.name+" "+p.code).toLowerCase().indexOf(t)>=0}).slice(0,8);
+    if(!m.length){res.textContent="No other product matches.";return}
+    m.forEach(function(p){res.append(el("div",{class:"prow"},el("span",{class:"pc",text:p.code}),el("span",{class:"pn",text:p.name}),
+      el("button",{class:"btn ghost sm",type:"button",text:"Add",onclick:function(){p.subs.push(x.id);if(!p.sub)p.sub=x.id;catsChanged()}})))})};
+  box.append(el("div",{class:"subrow"},q),res);return box}
 function catsChanged(){persist();renderCats();renderFilter();renderList()}
 function renderCats(){
   var sb=$("#slist");sb.textContent="";
-  var sc=el("div",{class:"card cat"},el("h2",{style:"font-size:17px",text:"Sub categories (product types)"}),el("div",{class:"hint",text:"Add your products here first, for example Meters, Test kits, Reagents. Then choose which categories show each one."}));
+  var sc=el("div",{class:"card cat"},el("h2",{style:"font-size:17px",text:"Sub categories (product types) · "+D.subs.length+" types · "+D.products.length+" products in total"}),el("div",{class:"hint",text:"Add your products here first, for example Meters, Test kits, Reagents. Then choose which categories show each one."}));
   D.subs.forEach(function(x,si){var used=D.products.filter(function(p){return p.subs.indexOf(x.id)>=0}).length;
     var nm=el("input",{type:"text","aria-label":"Sub category name"});nm.value=x.name;
     nm.onchange=function(){var v=nm.value.trim();if(!v){nm.value=x.name;return}x.name=v;catsChanged()};
-    sc.append(el("div",{class:"subrow"},nm,el("span",{class:"hint",text:used+" product(s)"}),mv(D.subs,si,catsChanged),
+    var vb=el("button",{class:"btn ghost sm",type:"button",text:openSub===x.id?"Hide":"View",onclick:function(){openSub=openSub===x.id?null:x.id;renderCats()}});
+    sc.append(el("div",{class:"subrow"},numBox(D.subs,si,catsChanged),nm,el("span",{class:"hint",text:used+" product(s)"}),vb,mv(D.subs,si,catsChanged),
       delBtn("✕",function(){if(used){showMsg("\""+x.name+"\" still has "+used+" product(s). Move or delete them first.","bad");return}
-        D.categories.forEach(function(c){c.subs=c.subs.filter(function(y){return y!==x.id})});D.subs.splice(si,1);catsChanged()})))});
+        D.categories.forEach(function(c){c.subs=c.subs.filter(function(y){return y!==x.id})});D.subs.splice(si,1);catsChanged()})));if(openSub===x.id)sc.append(subPanel(x))});
   var ns=el("input",{type:"text",placeholder:"New sub category","aria-label":"New sub category name"});
   var addS=function(){var v=ns.value.trim();if(!v)return;if(D.subs.some(function(x){return x.name.trim().toLowerCase()===v.toLowerCase()})){showMsg("\""+v+"\" already exists as a sub category.","bad");return}D.subs.push({id:uid("s"),name:v});catsChanged()};
   ns.onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();addS()}};
@@ -531,7 +552,7 @@ function renderCats(){
       try{var d=await fileToSquare(f,400),id=uid("i");pend[id]=d;c.image="pending:"+id;prunePend();catsChanged()}catch(e){showMsg(e.message,"bad")}};
     var cbox=el("div",{class:"cpicbox"},pic,el("button",{class:"btn ghost sm",type:"button",text:c.image?"Change picture":"Add picture",onclick:function(){cf.click()}}),
       c.image?el("button",{class:"btn ghost sm",type:"button",text:"Remove",onclick:function(){c.image="";prunePend();catsChanged()}}):null,cf);
-    var head=el("div",{class:"chead"},cbox,nm,mv(D.categories,ci,catsChanged),
+    var head=el("div",{class:"chead"},cbox,numBox(D.categories,ci,catsChanged),nm,mv(D.categories,ci,catsChanged),
       delBtn("Delete",function(){D.categories.splice(ci,1);catsChanged()}));
     var tg=el("div",{class:"tgs"});
     if(!D.subs.length)tg.append(el("span",{class:"hint",text:"Add sub categories above first."}));
