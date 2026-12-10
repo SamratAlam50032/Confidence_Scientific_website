@@ -5771,6 +5771,7 @@ window.SHOP={
   {
    "code": "CS-22441",
    "name": "Filter Papers Grade-42 Whatman 12.5 cm (Copy)",
+   "variants": [],
    "sub": "sz7qw3t",
    "subs": [
     "sz7qw3t"
@@ -5783,10 +5784,9 @@ window.SHOP={
    "origin": "",
    "brand": "Whatman",
    "images": [
-    "images/cs-22441-gd8i45el.jpg",
+    "images/cs-22441-rubyfd9u.jpg",
     "images/cs-22441-9yjs86s8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-41521",
@@ -8620,6 +8620,7 @@ window.SHOP={
   {
    "code": "GW-002",
    "name": "Continous Digital Burette VITLAB Continous E (2500µl/V) 25ml",
+   "variants": [],
    "sub": "sp7hn9z",
    "subs": [
     "sp7hn9z"
@@ -8634,10 +8635,8 @@ window.SHOP={
    "images": [
     "images/gw-002-090xfou0.jpg",
     "images/gw-002-64i6flk1.jpg",
-    "images/gw-002-4hf04jzi.jpg",
     "images/gw-002-uhgc2ndl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99742",
