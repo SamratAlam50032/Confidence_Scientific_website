@@ -4150,6 +4150,7 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -4163,11 +4164,10 @@ window.SHOP={
    "origin": "Taiwan",
    "brand": "EZDO",
    "images": [
+    "images/wt-002-60lfeli8.jpg",
     "images/wt-002-be7apikg.jpg",
-    "images/wt-002-il6ypk8m.jpg",
-    "images/wt-002-60lfeli8.jpg"
-   ],
-   "variants": []
+    "images/wt-002-il6ypk8m.jpg"
+   ]
   },
   {
    "code": "C-003",
