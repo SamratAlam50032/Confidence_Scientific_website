@@ -8194,7 +8194,6 @@ window.SHOP={
   {
    "code": "WT-006",
    "name": "Keen Iron Test Kit 200 Tests for water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8208,12 +8207,12 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-007",
    "name": "Keen Dissolved Oxygen Test Kit (100 Tests) – Water DO Test Kit",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8228,12 +8227,12 @@ window.SHOP={
    "images": [
     "images/wt-007-ejmqsro1.jpg",
     "images/wt-007-ih2vyzsx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-008",
    "name": "Keen Alkalinity Test Kit 200 Tests for Water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8248,12 +8247,12 @@ window.SHOP={
    "images": [
     "images/wt-008-bdb48t0w.jpg",
     "images/wt-008-xsvwlydi.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-009",
    "name": "Keen pH Test Kit 400 Tests pH 4.0-10.0",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8267,12 +8266,12 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-009-u22k3otr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-010",
    "name": "Total Hardness Test Kit 100 Test Keen",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8286,12 +8285,12 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-010-un27juq6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-011",
    "name": "Keen Ammonia Test Kit 250 Test",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8307,12 +8306,12 @@ window.SHOP={
     "images/wt-011-8hgqywfn.jpg",
     "images/wt-011-6sexin8p.jpg",
     "images/wt-011-akfh9q8n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-001",
    "name": "Calibration Weight Bar 1000g Weight Box (1g to 500g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
@@ -8327,12 +8326,12 @@ window.SHOP={
    "images": [
     "images/bl-001-2crf2xpp.jpg",
     "images/bl-001-4bzjnzvo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
@@ -8347,12 +8346,12 @@ window.SHOP={
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8366,12 +8365,12 @@ window.SHOP={
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8387,12 +8386,12 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-005",
    "name": "Mega 40 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8408,12 +8407,12 @@ window.SHOP={
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99"
@@ -8428,12 +8427,12 @@ window.SHOP={
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
-   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
@@ -8449,12 +8448,12 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99741",
    "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
-   "variants": [],
    "sub": "sbaxipc",
    "subs": [
     "sbaxipc"
@@ -8469,12 +8468,12 @@ window.SHOP={
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-152",
    "name": "Universal Indicator Solution 500ml PH 1-14  Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -8488,12 +8487,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-152-guktvea4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-153",
    "name": "Tris Buffer 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -8507,12 +8506,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-153-trjk1cue.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-154",
    "name": "Zinc Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -8526,12 +8525,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-154-qrpfqbcn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-155",
    "name": "Zinc Oxide 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -8545,12 +8544,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-155-ngml37s6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-156",
    "name": "Tween 80 500ml Research lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -8564,11 +8563,27 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-156-tdrc09jb.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "GW-001",
    "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": 45,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -8600,27 +8615,11 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
-   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": 45,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
    ]
   },
   {
    "code": "GW-002",
    "name": "Continous Digital Burette VITLAB Continous E (2500µl/V) 25ml",
-   "variants": [],
    "sub": "sp7hn9z",
    "subs": [
     "sp7hn9z"
@@ -8637,12 +8636,12 @@ window.SHOP={
     "images/gw-002-64i6flk1.jpg",
     "images/gw-002-4hf04jzi.jpg",
     "images/gw-002-uhgc2ndl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99742",
    "name": "Benetech GM760 pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1"
@@ -8660,12 +8659,12 @@ window.SHOP={
     "images/cs-99742-7jop16ut.jpg",
     "images/cs-99742-8lyg3580.jpg",
     "images/cs-99742-3q87z8c4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -8684,23 +8683,12 @@ window.SHOP={
     "images/hn-063-7ijapd2j.jpg",
     "images/hn-063-9lmbhekk.jpg",
     "images/hn-063-mjc97g9l.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "GW-003",
    "name": "Pipette Pump 10ml / 25ml",
-   "variants": [
-    {
-     "name": "10ml",
-     "price": 450,
-     "images": []
-    },
-    {
-     "name": "25ml",
-     "price": 600,
-     "images": []
-    }
-   ],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8715,12 +8703,23 @@ window.SHOP={
    "images": [
     "images/gw-003-qkl4dj9j.jpg",
     "images/gw-003-u31ouhse.jpg"
+   ],
+   "variants": [
+    {
+     "name": "10ml",
+     "price": 450,
+     "images": []
+    },
+    {
+     "name": "25ml",
+     "price": 600,
+     "images": []
+    }
    ]
   },
   {
    "code": "GW-004",
    "name": "Pipette Filler Germany",
-   "variants": [],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8736,12 +8735,12 @@ window.SHOP={
     "images/gw-004-iyp30r3q.jpg",
     "images/gw-004-tn8gdsio.jpg",
     "images/gw-004-dtn9ppo1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99743",
    "name": "Plastic Dropper 3ml",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8757,23 +8756,12 @@ window.SHOP={
     "images/cs-99743-bbd65kr0.jpg",
     "images/cs-99743-356gvm9h.jpg",
     "images/cs-99743-yxrxyo22.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-157",
    "name": "Distilled Water",
-   "variants": [
-    {
-     "name": "5000ml/5Litre",
-     "price": 200,
-     "images": []
-    },
-    {
-     "name": "30 Litre",
-     "price": 950,
-     "images": []
-    }
-   ],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -8788,12 +8776,23 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/c-157-ypmybbw6.jpg"
+   ],
+   "variants": [
+    {
+     "name": "5000ml/5Litre",
+     "price": 200,
+     "images": []
+    },
+    {
+     "name": "30 Litre",
+     "price": 950,
+     "images": []
+    }
    ]
   },
   {
    "code": "C-158",
    "name": "Carbolic Acid 30ml",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -8809,12 +8808,12 @@ window.SHOP={
     "images/c-158-kd6eld93.jpg",
     "images/c-158-n0vz7fbu.jpg",
     "images/c-158-x0o7tgt5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8830,12 +8829,12 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99745",
    "name": "Nebulizer",
-   "variants": [],
    "sub": "s700fib",
    "subs": [
     "s700fib"
@@ -8849,12 +8848,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99745-i2vta68y.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8872,7 +8871,8 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99747",
@@ -8945,7 +8945,6 @@ window.SHOP={
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
-   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me"
@@ -8957,7 +8956,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "HN-064",
@@ -9248,7 +9248,7 @@ window.SHOP={
   },
   {
    "id": "sv479dm",
-   "name": "Analytical Balance"
+   "name": "Digital Weight Scale"
   },
   {
    "id": "sxnmns4",
