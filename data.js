@@ -408,9 +408,11 @@ window.SHOP={
   {
    "code": "C-007",
    "name": "Isopropyl Alcohol (IPA) 2.5L (2 Propanol) LabScan",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "s7fmpz6"
    ],
    "short": "C3H8O, CAS 67-63-0, M.W. 60.10. Isopropyl alcohol (IPA, 2-propanol) solvent. 2.5 L, LabScan.",
    "long": "Isopropyl alcohol (IPA, 2-propanol) is a clear solvent used for cleaning, disinfecting and degreasing.\n\nUses\n• Cleaning, disinfecting and degreasing\n• Sample preparation\n• Extraction\n• General lab work\n\nSpecifications\n• Chemical name: Isopropyl Alcohol (2-propanol)\n• Formula: C3H8O ((CH3)2CHOH)\n• CAS No.: 67-63-0\n• Molecular weight: 60.10\n• Appearance: clear colourless liquid, miscible with water\n• Brand: LabScan\n• Pack size: 2.5 L\n\nSafety\nHighly flammable liquid and vapour. Keep away from heat and flames.\n\nSupplied with\n• 2.5 L bottle",
@@ -421,12 +423,12 @@ window.SHOP={
    "brand": "LabScan",
    "images": [
     "images/c-007-ycv1c6gj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-026",
    "name": "Hydroquinone Powder 100g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -436,12 +438,11 @@ window.SHOP={
    "price": 1500,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-026-2kbn4yim.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-032",
