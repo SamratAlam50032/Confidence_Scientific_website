@@ -4813,6 +4813,28 @@ window.SHOP={
   {
    "code": "CS-28319",
    "name": "Petri Dish Anam Bura Germany",
+   "variants": [
+    {
+     "name": "75mm",
+     "price": 180,
+     "images": []
+    },
+    {
+     "name": "90mm",
+     "price": 195,
+     "images": []
+    },
+    {
+     "name": "100mm",
+     "price": 220,
+     "images": []
+    },
+    {
+     "name": "120mm",
+     "price": 390,
+     "images": []
+    }
+   ],
    "sub": "sbtuofc",
    "subs": [
     "sbtuofc"
@@ -4828,8 +4850,7 @@ window.SHOP={
     "images/cs-28319-9di2t0iw.jpg",
     "images/cs-28319-gu9kk21e.jpg",
     "images/cs-28319-tsz5h3xd.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-6234",
