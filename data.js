@@ -4786,9 +4786,11 @@ window.SHOP={
   {
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "sjad3r2",
    "subs": [
-    "sn3e4hq"
+    "sjad3r2",
+    "c2s1"
    ],
    "short": "pH 0 to 14, 0.1 pH resolution, ±0.1 pH, ATC. Waterproof pen type. EZDO PH-6011, Taiwan.",
    "long": "EZDO PH-6011 pen-style pH meter with a large LCD and impact-resistant ABS housing. A screw-on storage bottle keeps the electrode wet.\n\nIdeal for\n• Hydroponics\n• Aquaculture\n• Swimming pools\n• Food production\n• Chemical work\n\nKey features\n• Waterproof pen type\n• Large LCD display\n• Automatic temperature compensation\n• Impact-resistant ABS housing\n• Screw-on storage bottle\n\nSpecifications\n• Origin: Taiwan\n• pH range: 0 to 14 pH\n• Resolution: 0.1 pH\n• Accuracy: ±0.1 pH\n• Display: large LCD, 21 x 18 mm\n• Size and weight: 33.5 x 179 mm, 90 g",
@@ -4800,8 +4802,7 @@ window.SHOP={
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-15677",
@@ -7520,9 +7521,11 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "pH 0 to 14.0, 0.1 pH resolution, ±0.2 pH. Pocket pH meter, 9V battery. EZDO PH-5011, Taiwan.",
    "long": "Compact EZDO PH-5011 pocket pH meter for quick checks of water, hydroponic solutions and aquariums.\n\nIdeal for\n• Drinking and tank water\n• Hydroponic nutrient solutions\n• Aquariums\n• Quick field checks\n\nKey features\n• Splash-proof membrane keypad\n• Extendable electrode, up to 80 mm\n• Pocket clip on the case\n• Easy to carry\n\nSpecifications\n• Origin: Taiwan\n• pH range: 0 to 14.0 pH\n• Resolution: 0.1 pH\n• Accuracy: ±0.2 pH\n• Operating temperature: 0 to 50°C\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 120 g\n\nSupplied with\n• Meter with electrode\n• 9V battery\n• Carrying case",
@@ -7536,8 +7539,7 @@ window.SHOP={
     "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-25375",
