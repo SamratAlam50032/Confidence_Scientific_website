@@ -9036,6 +9036,7 @@ window.SHOP={
   {
    "code": "HN-065",
    "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -9047,24 +9048,11 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
-   "sub": "sarg0tn",
-   "subs": [
-    "sarg0tn"
-   ],
-   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
-   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [],
    "variants": [
     {
      "name": "6\"",
@@ -9076,7 +9064,20 @@ window.SHOP={
      "price": null,
      "images": []
     }
-   ]
+   ],
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn",
+    "s916j9x"
+   ],
+   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
+   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": []
   },
   {
    "code": "CS-99754",
@@ -9144,9 +9145,10 @@ window.SHOP={
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "sub": "sarg0tn",
+   "variants": [],
+   "sub": "sg3b0w2",
    "subs": [
-    "sarg0tn"
+    "sg3b0w2"
    ],
    "short": "Gray scale for staining, SDL",
    "long": "Gray scale used in textile testing to assess colour fastness by comparing the contrast between tested and untested fabric.\n\nIdeal for:\n• Textile and garment testing labs\n• Colour fastness testing\n\nKey features:\n• Standard grey chips for rating\n• Rating from 1 to 5\n\nSpecifications:\n• Brand: SDL\n• Use: Staining\n\nSupplied with:\nGray scale",
@@ -9159,8 +9161,7 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
