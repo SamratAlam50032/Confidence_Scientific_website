@@ -8922,6 +8922,7 @@ window.SHOP={
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8933,12 +8934,15 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99748-k4wsp1yw.jpg",
+    "images/cs-99748-eysfh3t2.jpg"
+   ]
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8950,8 +8954,10 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99749-nh0le5b1.jpg",
+    "images/cs-99749-d44jm6qq.jpg"
+   ]
   },
   {
    "code": "CS-99750",
