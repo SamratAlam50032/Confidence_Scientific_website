@@ -6076,6 +6076,7 @@ window.SHOP={
   {
    "code": "CS-24750",
    "name": "Glass Burette 50ml Pyrex",
+   "variants": [],
    "sub": "sp7hn9z",
    "subs": [
     "sp7hn9z",
@@ -6090,10 +6091,8 @@ window.SHOP={
    "brand": "Pyrex",
    "images": [
     "images/cs-24750-1qtcwnhl.jpg",
-    "images/cs-24750-lfbaykvd.jpg",
-    "images/cs-24750-ve7h9mas.jpg"
-   ],
-   "variants": []
+    "images/cs-24750-lfbaykvd.jpg"
+   ]
   },
   {
    "code": "HN-061",
