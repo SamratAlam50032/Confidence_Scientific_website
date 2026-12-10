@@ -459,7 +459,7 @@ function renderImgs(){var box=$("#eimgs");if(!box)return;box.textContent="";
     box.append(el("div",{class:"tile"},pic,el("div",{class:"tb"},
       b("◀","Move earlier",function(){mvImg(i,-1)},i===0),b("▶","Move later",function(){mvImg(i,1)},i===ed.images.length-1),b("✕","Remove photo",function(){ed.images.splice(i,1);renderImgs();syncImgs()}))))})}
 function mvImg(i,d){var j=i+d;if(j<0||j>=ed.images.length)return;var t=ed.images[i];ed.images[i]=ed.images[j];ed.images[j]=t;renderImgs();syncImgs()}
-function fileToSquare(file,S){
+function fileToSquare(file,S){S=Math.max(S,800);
   return new Promise(function(res,rej){var url=URL.createObjectURL(file),im=new Image();
     im.onload=function(){try{var k=Math.min(1,S/im.naturalWidth,S/im.naturalHeight),w=Math.round(im.naturalWidth*k),h=Math.round(im.naturalHeight*k);
       var c=document.createElement("canvas");c.width=S;c.height=S;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,S,S);x.imageSmoothingQuality="high";x.drawImage(im,Math.round((S-w)/2),Math.round((S-h)/2),w,h);
@@ -467,9 +467,9 @@ function fileToSquare(file,S){
     im.onerror=function(){URL.revokeObjectURL(url);rej(new Error("Could not read "+file.name+". Use a JPG or PNG photo."))};im.src=url})}
 function fileToJpeg(file){
   return new Promise(function(res,rej){var url=URL.createObjectURL(file),im=new Image();
-    im.onload=function(){try{var MAX=1400,w=im.naturalWidth,h=im.naturalHeight,k=Math.min(1,MAX/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);
+    im.onload=function(){try{var MAX=2000,w=im.naturalWidth,h=im.naturalHeight,k=Math.min(1,MAX/Math.max(w,h));if(k===1&&file.type==="image/jpeg"&&file.size<1800000){var fr=new FileReader();fr.onload=function(){URL.revokeObjectURL(url);res(fr.result)};fr.onerror=function(){rej(new Error("Could not read the photo."))};fr.readAsDataURL(file);return}w=Math.round(w*k);h=Math.round(h*k);
       var c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,w,h);x.imageSmoothingQuality="high";x.drawImage(im,0,0,w,h);
-      URL.revokeObjectURL(url);res(c.toDataURL("image/jpeg",0.88))}catch(e){rej(e)}};
+      URL.revokeObjectURL(url);res(c.toDataURL("image/jpeg",0.95))}catch(e){rej(e)}};
     im.onerror=function(){URL.revokeObjectURL(url);rej(new Error("Could not read "+file.name+". Use a JPG or PNG photo."))};im.src=url})}
 async function addFiles(list){var skipped=0;
   var files=Array.prototype.slice.call(list||[]).filter(function(f){return /^image\//.test(f.type)});
