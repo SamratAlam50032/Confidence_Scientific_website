@@ -86,7 +86,7 @@ textarea{resize:vertical}
 .chead{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
 .chead>input{flex:1 1 200px;font-weight:600}
 .pfl{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:2px}.pfl input{width:90px}
-.numbox{width:58px!important;flex:none!important;text-align:center}.subpanel{margin:4px 0 12px 8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.prow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.prow .pc{font-size:12px;color:var(--muted);min-width:70px}.prow .pn{flex:1;min-width:0;overflow-wrap:anywhere}.subrow{display:flex;gap:6px;margin-top:8px;align-items:center}.subrow input{flex:1;min-width:0}
+.subsearch{width:100%;margin:2px 0 8px}.numbox{width:58px!important;flex:none!important;text-align:center}.subpanel{margin:4px 0 12px 8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.prow{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.prow .pc{font-size:12px;color:var(--muted);min-width:70px}.prow .pn{flex:1;min-width:0;overflow-wrap:anywhere}.subrow{display:flex;gap:6px;margin-top:8px;align-items:center}.subrow input{flex:1;min-width:0}
 .subs{margin:10px 0 0 14px;padding-left:12px;border-left:2px solid var(--line)}
 .hint{color:var(--muted);font-size:13.5px}
 .tgs{display:flex;flex-wrap:wrap;gap:6px}.tg{font:13px var(--f-body);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}.tg.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -242,7 +242,7 @@ function renderStatus(){var d=dirty(),s=$("#status");
   s.className="pill "+(busy?"info":d?"warn":"ok");$("#pubBtn").disabled=busy||!d;$("#shopname").textContent=D.settings.name||"Shop admin";$("#total").textContent=D.products.length+" products"}
 function setTab(t){tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.tab===t)});
   ["products","categories","shop","github"].forEach(function(n){$("#p-"+n).hidden=n!==t})}
-document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){hideMsg();setTab(b.dataset.tab)}});
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){hideMsg();retTab=null;setTab(b.dataset.tab)}});
 
 /* ---------- products list ---------- */
 function renderFilter(){var f=$("#pf"),cur=f.value;f.textContent="";f.append(el("option",{value:"",text:"All sub categories"}));f.append(el("option",{value:"__none",text:"No sub category yet"}));
@@ -359,11 +359,11 @@ function originBox(){var box=el("div",{class:"cbx"});
   document.addEventListener("click",function(e){if(!box.contains(e.target))panel.hidden=true});
   show();return box}
 function fld(id,label,ctrl,hint){return el("div",{class:"f"},el("label",{"for":id,text:label}),ctrl,hint?el("small",{text:hint}):null)}
-var listY=0,rowOff=null,restoreIdx=-1;
+var listY=0,rowOff=null,restoreIdx=-1,retTab=null;
 function restoreList(){var y=listY;
   if(restoreIdx>=0&&rowOff!=null){var r=document.querySelector('#plist .pwrap[data-i="'+restoreIdx+'"]');if(r)y=r.getBoundingClientRect().top+window.scrollY-rowOff}
   y=Math.max(0,y);window.scrollTo(0,y);requestAnimationFrame(function(){window.scrollTo(0,y)})}
-function openEditor(idx){
+function openEditor(idx,ret){retTab=ret||null;
   if(!D.subs.length){setTab("categories");showMsg("Add a sub category first (product types like Meters).","bad");return}
   edIdx=idx;codeTouched=false;
   if(idx>=0)ed=JSON.parse(JSON.stringify(D.products[idx]));
@@ -373,7 +373,7 @@ function openEditor(idx){
   document.body.classList.add("editing");renderEditor();renderList();
   if(window.matchMedia("(max-width:900px)").matches)$("#pedit").scrollIntoView({block:"start"});
 }
-function closeEditor(){var was=!!ed;ed=null;edIdx=-1;$("#pedit").hidden=true;document.body.classList.remove("editing");renderList();if(was)restoreList()}
+function closeEditor(){var was=!!ed;ed=null;edIdx=-1;$("#pedit").hidden=true;document.body.classList.remove("editing");renderList();if(was&&retTab){var r=retTab;retTab=null;setTab(r.tab);renderCats();setTimeout(function(){window.scrollTo(0,r.y)},0);return}if(was)restoreList()}
 function renderEditor(){
   var box=$("#pedit");box.textContent="";box.hidden=false;
   var top=el("div",{class:"bar",style:"margin:0 0 12px;justify-content:space-between"},el("h2",{style:"font-size:18px",text:edIdx>=0?"Edit product":"New product"}),el("button",{class:"btn ghost sm",type:"button",text:"Back to list",onclick:closeEditor}));
@@ -382,9 +382,10 @@ function renderEditor(){
   var sub=el("div",{class:"tgs",id:"esub"});
   var where=el("small",{id:"ewhere"});
   var upd=function(){var cs=catsOfP(ed.subs);where.textContent=!ed.subs.length?"Choose at least one sub category.":cs.length?"Shows in: "+cs.map(function(c){return c.name}).join(", "):"Not in any category yet. Add it to a category in the Categories tab, or customers will not see it."};
-  var drawSubs=function(){sub.textContent="";D.subs.forEach(function(x){var on=ed.subs.indexOf(x.id)>=0;
+  var sq=el("input",{type:"search",placeholder:"Search sub category","aria-label":"Search sub category",class:"subsearch"});sq.oninput=function(){drawSubs()};
+  var drawSubs=function(){sub.textContent="";var t=(sq.value||"").trim().toLowerCase();var shown=0;D.subs.forEach(function(x){var on=ed.subs.indexOf(x.id)>=0;if(t&&!on&&x.name.toLowerCase().indexOf(t)<0)return;shown++;
     sub.append(el("button",{type:"button",class:"tg"+(on?" on":""),"aria-pressed":on,text:(on?"✓ ":"+ ")+x.name,onclick:function(){
-      if(on)ed.subs=ed.subs.filter(function(y){return y!==x.id});else ed.subs.push(x.id);ed.sub=ed.subs[0]||"";drawSubs();upd()}}))});};
+      if(on)ed.subs=ed.subs.filter(function(y){return y!==x.id});else ed.subs.push(x.id);ed.sub=ed.subs[0]||"";drawSubs();upd()}}))});if(t&&!shown)sub.append(el("span",{class:"hint",text:"No sub category matches. Use the box below to add it."}))};
   drawSubs();upd();
   var nsIn=el("input",{type:"text",placeholder:"New sub category name",maxlength:"60","aria-label":"New sub category name"});
   var nsCat=el("select",{"aria-label":"Show the new sub category in"});
@@ -422,7 +423,7 @@ function renderEditor(){
       D.products.splice(edIdx,1);prunePend();persist();closeEditor();showMsg("Product deleted. Press Publish to remove it from the website.","ok")}}
   box.append(top,fld("ename","Product name",name),
     el("div",{class:"g2"},fld("ecode","Product code",code,"Your internal code. Search finds it."),fld("estock","Stock",sk)),fld("eorigin","Origin (country)",originBox(),"Shows on the product page, just above Buy now. Optional."),fld("ebrand","Brand",brandInput(),"Customers can filter by brand inside a category. Pick one or type a new brand. Optional."),
-    el("div",{class:"f"},el("label",{text:"Sub categories (tap one or more)"}),sub,where,nsRow),
+    el("div",{class:"f"},el("label",{text:"Sub categories (tap one or more)"}),sq,sub,where,nsRow),
     fld("eshort","Short description",sh,"One line shown on the product card."),
     fld("elong","Full description",lg,"Shown on the product page. Leave a blank line between parts. Start lines with • for bullet points."),
     el("div",{class:"g2"},fld("eprice","Price (BDT)",pr),el("div",{class:"f"},el("label",{text:"Show on homepage"}),el("label",{class:"chk",style:"margin-top:8px"},ft,"Featured product"))),
@@ -517,7 +518,7 @@ function subPanel(x){var box=el("div",{class:"subpanel"});
       if(p.subs.length<2){showMsg("\""+p.name+"\" has only this sub category. Edit the product and choose another one, or add it to another sub category first.","bad");return}
       p.subs=p.subs.filter(function(y){return y!==x.id});if(p.sub===x.id)p.sub=p.subs[0];catsChanged()});
     box.append(el("div",{class:"prow"},el("span",{class:"pc",text:p.code}),el("span",{class:"pn",text:p.name}),
-      el("button",{class:"btn ghost sm",type:"button",text:"Edit",onclick:function(){setTab("products");openEditor(o.i)}}),rm))});
+      el("button",{class:"btn ghost sm",type:"button",text:"Edit",onclick:function(){var y=window.scrollY;setTab("products");openEditor(o.i,{tab:"categories",y:y})}}),rm))});
   var q=el("input",{type:"text",placeholder:"Add a product here: type name or code","aria-label":"Search product to add"}),res=el("div",{class:"hint"});
   q.oninput=function(){res.textContent="";var t=q.value.trim().toLowerCase();if(t.length<2)return;
     var m=D.products.filter(function(p){return p.subs.indexOf(x.id)<0&&(p.name+" "+p.code).toLowerCase().indexOf(t)>=0}).slice(0,8);
