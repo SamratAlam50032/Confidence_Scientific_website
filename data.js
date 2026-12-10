@@ -5139,6 +5139,7 @@ window.SHOP={
   {
    "code": "HN-006",
    "name": "Hanna HI2211 Benchtop pH/mV Meter with 0.01 Resolution",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -5152,10 +5153,10 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-006-nmvmz6tx.jpg",
-    "images/hn-006-23r6a8ar.jpg"
-   ],
-   "variants": []
+    "images/hn-006-jxk1d1e6.jpg",
+    "images/hn-006-q06zv3ly.jpg",
+    "images/hn-006-0o12t53m.jpg"
+   ]
   },
   {
    "code": "CS-79025",
