@@ -118,13 +118,12 @@ window.SHOP={
     "sz7qw3t",
     "sarg0tn",
     "sp7hn9z",
-    "sf4zcsj",
-    "sg3b0w2"
+    "sf4zcsj"
    ]
   },
   {
    "id": "c6",
-   "name": "Hatchery item",
+   "name": "Broiler & Hatchery item",
    "prefix": "CS",
    "image": "images/cat-hatcheryitem-x5lkh3ne.jpg",
    "subs": [
@@ -147,8 +146,7 @@ window.SHOP={
     "sxnmns4",
     "s2kp0ox",
     "sx8mw8u",
-    "sv479dm",
-    "slagyt0"
+    "sv479dm"
    ]
   },
   {
@@ -8197,7 +8195,6 @@ window.SHOP={
   {
    "code": "WT-006",
    "name": "Keen Iron Test Kit 200 Tests for water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8211,7 +8208,8 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-007",
@@ -8335,7 +8333,6 @@ window.SHOP={
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
@@ -8350,12 +8347,12 @@ window.SHOP={
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8369,16 +8366,15 @@ window.SHOP={
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u",
-    "sv479dm"
+    "sx8mw8u"
    ],
    "short": "Digital weight scale, capacity 30 kg. Clear LCD display, rugged platform",
    "long": "Mega 30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
@@ -8391,16 +8387,15 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-005",
    "name": "Mega 40 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u",
-    "sv479dm"
+    "sx8mw8u"
    ],
    "short": "Digital weight scale, capacity 40 kg. Clear LCD display, rugged platform",
    "long": "Mega 40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
@@ -8413,16 +8408,15 @@ window.SHOP={
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
-    "susfg99",
-    "sxnmns4"
+    "susfg99"
    ],
    "short": "0.01g to 600g, pcs counting, model MH-999. Compact precision pocket scale",
    "long": "MH-999 is a compact precision digital scale with 0.01g readability and a piece-counting function.\n\nIdeal for:\n• Lab and school use\n• Jewellery, spices and herbs\n• Small parts counting\n\nKey features:\n• 0.01g readability\n• PCS counting function\n• Tare function\n• Backlit LCD\n• Compact and portable\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600g\n• Readability: 0.01g\n• Functions: Weighing, tare, pcs counting\n\nSupplied with:\nScale, weighing tray, batteries and manual",
@@ -8434,12 +8428,12 @@ window.SHOP={
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
-   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
@@ -8455,15 +8449,15 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99741",
-   "name": "Acrylic Tubular Spring Scale (Hanging Scale) – 50N/5kg Capacity with Zeroing Screw",
-   "variants": [],
-   "sub": "slagyt0",
+   "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
+   "sub": "sbaxipc",
    "subs": [
-    "slagyt0"
+    "sbaxipc"
    ],
    "short": "50N / 5kg capacity, zeroing screw. Acrylic tubular spring balance for physics lab",
    "long": "Acrylic tubular spring scale for measuring force and weight in physics experiments, with an adjustable zeroing screw.\n\nIdeal for:\n• School and college physics labs\n• Force and weight demonstrations\n\nKey features:\n• Transparent acrylic tube\n• Zeroing screw for accuracy\n• Dual scale N and kg\n• Hook at both ends\n\nSpecifications:\n• Capacity: 50N / 5kg\n• Material: Acrylic\n• Adjustment: Zeroing screw\n\nSupplied with:\nSpring scale with hook",
@@ -8475,7 +8469,8 @@ window.SHOP={
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-152",
@@ -8575,6 +8570,21 @@ window.SHOP={
   {
    "code": "GW-001",
    "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": 45,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -8606,21 +8616,6 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
-   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": 45,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
    ]
   },
   {
@@ -8746,11 +8741,9 @@ window.SHOP={
   {
    "code": "CS-99743",
    "name": "Plastic Dropper 3ml",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
-    "s916j9x",
-    "sarg0tn"
+    "s916j9x"
    ],
    "short": "3ml graduated plastic dropper",
    "long": "Plastic dropper with a graduated stem for transferring small volumes of liquid.\n\nIdeal for:\n• Labs and schools\n• Reagent handling\n\nKey features:\n• Graduated stem\n• Soft bulb\n• Low cost and disposable\n\nSpecifications:\n• Capacity: 3 ml\n• Material: Plastic\n\nSupplied with:\nDropper",
@@ -8763,23 +8756,12 @@ window.SHOP={
     "images/cs-99743-bbd65kr0.jpg",
     "images/cs-99743-356gvm9h.jpg",
     "images/cs-99743-yxrxyo22.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-157",
    "name": "Distilled Water",
-   "variants": [
-    {
-     "name": "5000ml/5Litre",
-     "price": 200,
-     "images": []
-    },
-    {
-     "name": "30 Litre",
-     "price": 950,
-     "images": []
-    }
-   ],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -8794,12 +8776,23 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/c-157-ypmybbw6.jpg"
+   ],
+   "variants": [
+    {
+     "name": "5000ml/5Litre",
+     "price": 200,
+     "images": []
+    },
+    {
+     "name": "30 Litre",
+     "price": 950,
+     "images": []
+    }
    ]
   },
   {
    "code": "C-158",
    "name": "Carbolic Acid 30ml",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -8815,12 +8808,12 @@ window.SHOP={
     "images/c-158-kd6eld93.jpg",
     "images/c-158-n0vz7fbu.jpg",
     "images/c-158-x0o7tgt5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8836,15 +8829,15 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99745",
    "name": "Nebulizer",
-   "variants": [],
-   "sub": "sbh5wuc",
+   "sub": "s700fib",
    "subs": [
-    "sbh5wuc"
+    "s700fib"
    ],
    "short": "Compact nebulizer for aerosol therapy",
    "long": "Compact nebulizer that turns liquid medicine into a fine mist for easy inhalation.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Compact and portable\n• Includes mask and tube\n\nSpecifications:\n• Type: Compressor nebulizer\n\nSupplied with:\nNebulizer unit, mask and tube",
@@ -8855,12 +8848,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99745-i2vta68y.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8878,12 +8871,12 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99747",
    "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
-   "variants": [],
    "sub": "sx7k1m7",
    "subs": [
     "sx7k1m7"
@@ -8895,12 +8888,12 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8912,12 +8905,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8929,12 +8922,12 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
-   "variants": [],
    "sub": "sehi909",
    "subs": [
     "sehi909"
@@ -8946,15 +8939,15 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "VivaCheck Bree",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
-   "variants": [],
-   "sub": "sbh5wuc",
+   "sub": "seja7me",
    "subs": [
-    "sbh5wuc"
+    "seja7me"
    ],
    "short": "Digital body temperature thermometer, quick reading",
    "long": "Digital thermometer for measuring human body temperature quickly and safely, a mercury-free alternative to glass thermometers.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Digital display\n• Fast reading\n• Beep alert\n• Mercury free\n\nSpecifications:\n• Type: Digital clinical thermometer\n• Use: Human body temperature\n\nSupplied with:\nThermometer and case",
@@ -8963,7 +8956,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "HN-064",
@@ -9002,7 +8996,6 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9014,12 +9007,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "WT-013",
    "name": "Aquasol Iron Test Kit AE313",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9031,12 +9024,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "HN-065",
    "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -9048,11 +9041,24 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn"
+   ],
+   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
+   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [],
    "variants": [
     {
      "name": "6\"",
@@ -9064,20 +9070,7 @@ window.SHOP={
      "price": null,
      "images": []
     }
-   ],
-   "sub": "sarg0tn",
-   "subs": [
-    "sarg0tn",
-    "s916j9x"
-   ],
-   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
-   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": []
+   ]
   },
   {
    "code": "CS-99754",
@@ -9123,6 +9116,7 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
+   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9137,18 +9131,16 @@ window.SHOP={
    "images": [
     "images/cs-99756-g66znbwz.jpg",
     "images/cs-99756-8v4iigtu.jpg",
-    "images/cs-99756-kazr9evv.jpg",
     "images/cs-99756-qbb8md9x.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
    "variants": [],
-   "sub": "sg3b0w2",
+   "sub": "sarg0tn",
    "subs": [
-    "sg3b0w2"
+    "sarg0tn"
    ],
    "short": "Gray scale for staining, SDL",
    "long": "Gray scale used in textile testing to assess colour fastness by comparing the contrast between tested and untested fabric.\n\nIdeal for:\n• Textile and garment testing labs\n• Colour fastness testing\n\nKey features:\n• Standard grey chips for rating\n• Rating from 1 to 5\n\nSpecifications:\n• Brand: SDL\n• Use: Staining\n\nSupplied with:\nGray scale",
@@ -9484,14 +9476,6 @@ window.SHOP={
   {
    "id": "snpcwri",
    "name": "Soil pH Meter"
-  },
-  {
-   "id": "slagyt0",
-   "name": "Hanging Scale"
-  },
-  {
-   "id": "sg3b0w2",
-   "name": "Gray Scale"
   }
  ]
 };
