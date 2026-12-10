@@ -840,6 +840,21 @@ window.SHOP={
   {
    "code": "CS-45049",
    "name": "Conical Flask China (50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-45049-dxejxcxp.jpg",
+    "images/cs-45049-394ntcre.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -866,21 +881,6 @@ window.SHOP={
      "price": 450,
      "images": []
     }
-   ],
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-45049-dxejxcxp.jpg",
-    "images/cs-45049-394ntcre.jpg"
    ]
   },
   {
@@ -1053,7 +1053,6 @@ window.SHOP={
   {
    "code": "CS-2951",
    "name": "Total Hardness Test Kit for Water. HI3812",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1068,7 +1067,8 @@ window.SHOP={
    "images": [
     "images/cs-2951-ltunh37j.jpg",
     "images/cs-2951-28i0mrls.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-092",
@@ -1438,6 +1438,20 @@ window.SHOP={
   {
    "code": "CS-10844",
    "name": "Volumetric Flask China (50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "ssqekpg",
+   "subs": [
+    "ssqekpg"
+   ],
+   "short": "Volumetric flask, made in China. Sizes 50, 100, 250, 500, 1000 ml.",
+   "long": "A volumetric flask with a single graduation mark and a stopper, used for preparing standard solutions and dilutions of an exact volume. Available in 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• Standard solutions\n• Dilutions\n• Analytical chemistry\n• Teaching labs\n\nKey features\n• Single graduation mark\n• Comes with stopper\n• Five sizes available\n\nSpecifications\n• Type: volumetric flask, single mark, with stopper\n• Sizes: 50ml/100ml/250ml/500ml/1000ml\n• Origin: China\n\nSupplied with\n• Volumetric flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-10844-bl96d6wk.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -1464,20 +1478,6 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "ssqekpg",
-   "subs": [
-    "ssqekpg"
-   ],
-   "short": "Volumetric flask, made in China. Sizes 50, 100, 250, 500, 1000 ml.",
-   "long": "A volumetric flask with a single graduation mark and a stopper, used for preparing standard solutions and dilutions of an exact volume. Available in 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• Standard solutions\n• Dilutions\n• Analytical chemistry\n• Teaching labs\n\nKey features\n• Single graduation mark\n• Comes with stopper\n• Five sizes available\n\nSpecifications\n• Type: volumetric flask, single mark, with stopper\n• Sizes: 50ml/100ml/250ml/500ml/1000ml\n• Origin: China\n\nSupplied with\n• Volumetric flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-10844-bl96d6wk.jpg"
    ]
   },
   {
@@ -2430,7 +2430,6 @@ window.SHOP={
   {
    "code": "CS-40419",
    "name": "Petri Dish China",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -2445,7 +2444,8 @@ window.SHOP={
    "images": [
     "images/cs-40419-r9rm2au1.jpg",
     "images/cs-40419-bpqlr89y.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-075",
@@ -3398,7 +3398,6 @@ window.SHOP={
   {
    "code": "CS-16801",
    "name": "Compass",
-   "variants": [],
    "sub": "sxxpmfc",
    "subs": [
     "sxxpmfc"
@@ -3412,7 +3411,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-16801-ykiysilw.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-60928",
@@ -3952,7 +3952,6 @@ window.SHOP={
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -3968,7 +3967,8 @@ window.SHOP={
    "images": [
     "images/wt-003-8ul1jg4z.jpg",
     "images/wt-003-rfsd6ckr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-141",
@@ -4150,7 +4150,6 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -4167,7 +4166,8 @@ window.SHOP={
     "images/wt-002-60lfeli8.jpg",
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-003",
@@ -4608,6 +4608,21 @@ window.SHOP={
   {
    "code": "CS-58974",
    "name": "Conical Flask Pyrex (50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "Pyrex conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (Pyrex) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n• Borosilicate glass for heat resistance\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex\n• Material: borosilicate glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-58974-3iprifbb.jpg",
+    "images/cs-58974-dlxsp64f.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -4634,21 +4649,6 @@ window.SHOP={
      "price": 450,
      "images": []
     }
-   ],
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "Pyrex conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (Pyrex) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n• Borosilicate glass for heat resistance\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex\n• Material: borosilicate glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-58974-3iprifbb.jpg",
-    "images/cs-58974-dlxsp64f.jpg"
    ]
   },
   {
@@ -4813,6 +4813,22 @@ window.SHOP={
   {
    "code": "CS-28319",
    "name": "Petri Dish Anam Bura Germany",
+   "sub": "c3s1",
+   "subs": [
+    "c3s1"
+   ],
+   "short": "Anam Bura petri dish, Germany. For culturing and holding samples.",
+   "long": "A petri dish with a lid for culturing microorganisms, holding samples and general laboratory use. Anam Bura brand, made in Germany.\n\nIdeal for\n• Microbiology culture work\n• Holding samples\n• Teaching laboratories\n• General laboratory use\n\nKey features\n• Lid protects the contents\n• Shallow, flat design\n• Easy to stack and store\n\nSpecifications\n• Type: petri dish\n• Brand: Anam Bura\n• Origin: Germany\n• Form: round dish with lid\n\nSupplied with\n• Petri dish",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Anam",
+   "images": [
+    "images/cs-28319-9di2t0iw.jpg",
+    "images/cs-28319-gu9kk21e.jpg",
+    "images/cs-28319-tsz5h3xd.jpg"
+   ],
    "variants": [
     {
      "name": "75mm",
@@ -4834,22 +4850,6 @@ window.SHOP={
      "price": 390,
      "images": []
     }
-   ],
-   "sub": "c3s1",
-   "subs": [
-    "c3s1"
-   ],
-   "short": "Anam Bura petri dish, Germany. For culturing and holding samples.",
-   "long": "A petri dish with a lid for culturing microorganisms, holding samples and general laboratory use. Anam Bura brand, made in Germany.\n\nIdeal for\n• Microbiology culture work\n• Holding samples\n• Teaching laboratories\n• General laboratory use\n\nKey features\n• Lid protects the contents\n• Shallow, flat design\n• Easy to stack and store\n\nSpecifications\n• Type: petri dish\n• Brand: Anam Bura\n• Origin: Germany\n• Form: round dish with lid\n\nSupplied with\n• Petri dish",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Anam",
-   "images": [
-    "images/cs-28319-9di2t0iw.jpg",
-    "images/cs-28319-gu9kk21e.jpg",
-    "images/cs-28319-tsz5h3xd.jpg"
    ]
   },
   {
@@ -5138,7 +5138,6 @@ window.SHOP={
   {
    "code": "HN-006",
    "name": "Hanna HI2211 Benchtop pH/mV Meter with 0.01 Resolution",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -5155,7 +5154,8 @@ window.SHOP={
     "images/hn-006-jxk1d1e6.jpg",
     "images/hn-006-q06zv3ly.jpg",
     "images/hn-006-0o12t53m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-79025",
@@ -5221,6 +5221,20 @@ window.SHOP={
   {
    "code": "CS-90449",
    "name": "Glass Beaker China (50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "smv50c9",
+   "subs": [
+    "smv50c9"
+   ],
+   "short": "China glass beaker with spout and graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Glass beaker (China) with a pouring spout and graduation marks, for mixing, heating and holding liquids in the laboratory. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Mixing and dissolving solutions\n• Holding and pouring liquids\n• Heating on a burner or hot plate with gauze\n• School and college practicals\n• Sample preparation\n\nKey features\n• Pouring spout for clean transfer\n• Graduation marks for approximate volume\n• Flat base for stable standing\n• Available in 5 sizes\n\nSpecifications\n• Type: beaker, low form with spout, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Marking: graduation marks\n• Use: mixing, heating and holding liquids\n\nSupplied with\n• Glass beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-90449-e3oz5x86.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -5247,20 +5261,6 @@ window.SHOP={
      "price": 280,
      "images": []
     }
-   ],
-   "sub": "smv50c9",
-   "subs": [
-    "smv50c9"
-   ],
-   "short": "China glass beaker with spout and graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Glass beaker (China) with a pouring spout and graduation marks, for mixing, heating and holding liquids in the laboratory. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Mixing and dissolving solutions\n• Holding and pouring liquids\n• Heating on a burner or hot plate with gauze\n• School and college practicals\n• Sample preparation\n\nKey features\n• Pouring spout for clean transfer\n• Graduation marks for approximate volume\n• Flat base for stable standing\n• Available in 5 sizes\n\nSpecifications\n• Type: beaker, low form with spout, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Marking: graduation marks\n• Use: mixing, heating and holding liquids\n\nSupplied with\n• Glass beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-90449-e3oz5x86.jpg"
    ]
   },
   {
@@ -5918,7 +5918,6 @@ window.SHOP={
   {
    "code": "CS-19421",
    "name": "Phenol Red Indicator 25g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -5932,7 +5931,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/cs-19421-106xig34.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-21503",
@@ -6943,7 +6943,6 @@ window.SHOP={
   {
    "code": "CS-80228",
    "name": "Petri Dish Pyrex",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -6960,7 +6959,8 @@ window.SHOP={
     "images/cs-80228-ftizrskl.jpg",
     "images/cs-80228-7zlphz23.jpg",
     "images/cs-80228-2lkqru2l.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-004",
@@ -7106,7 +7106,6 @@ window.SHOP={
   {
    "code": "CS-95148",
    "name": "Army Magnetic Compass",
-   "variants": [],
    "sub": "sbtuofc",
    "subs": [
     "sbtuofc",
@@ -7123,7 +7122,8 @@ window.SHOP={
     "images/cs-95148-x2vxm04c.jpg",
     "images/cs-95148-q75pv2dg.jpg",
     "images/cs-95148-osz8l4qx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-98767",
@@ -7531,7 +7531,6 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -7548,7 +7547,8 @@ window.SHOP={
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg",
     "images/wt-001-69jhtt2m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-25375",
@@ -8736,18 +8736,6 @@ window.SHOP={
   {
    "code": "GW-003",
    "name": "Pipette Pump 10ml / 25ml",
-   "variants": [
-    {
-     "name": "10ml",
-     "price": 450,
-     "images": []
-    },
-    {
-     "name": "25ml",
-     "price": 600,
-     "images": []
-    }
-   ],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8762,12 +8750,23 @@ window.SHOP={
    "images": [
     "images/gw-003-kcmtw4fl.jpg",
     "images/gw-003-cayd86g2.jpg"
+   ],
+   "variants": [
+    {
+     "name": "10ml",
+     "price": 450,
+     "images": []
+    },
+    {
+     "name": "25ml",
+     "price": 600,
+     "images": []
+    }
    ]
   },
   {
    "code": "GW-004",
    "name": "Pipette Filler Germany",
-   "variants": [],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8782,7 +8781,8 @@ window.SHOP={
    "images": [
     "images/gw-004-cljul2xf.jpg",
     "images/gw-004-2e7aj0og.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99743",
@@ -8942,7 +8942,6 @@ window.SHOP={
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8956,12 +8955,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99748-mlg5tmn4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8976,7 +8975,8 @@ window.SHOP={
    "images": [
     "images/cs-99749-d44jm6qq.jpg",
     "images/cs-99749-nh0le5b1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99750",
@@ -9021,7 +9021,6 @@ window.SHOP={
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -9038,7 +9037,8 @@ window.SHOP={
     "images/hn-064-lxzgykew.jpg",
     "images/hn-064-u8p43mnr.jpg",
     "images/hn-064-cstfhipx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99752",
@@ -9195,6 +9195,7 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
+   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9208,13 +9209,13 @@ window.SHOP={
    "brand": "SDC",
    "images": [
     "images/cs-99756-cow992gc.jpg",
-    "images/cs-99756-dqb2i4yi.jpg"
-   ],
-   "variants": []
+    "images/cs-99756-bxqexsmf.jpg"
+   ]
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
+   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9230,8 +9231,7 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
