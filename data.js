@@ -3411,8 +3411,7 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-16801-ykiysilw.jpg",
-    "images/cs-16801-5l8x4lhi.jpg"
+    "images/cs-16801-ykiysilw.jpg"
    ]
   },
   {
