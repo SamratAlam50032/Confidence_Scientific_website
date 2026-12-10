@@ -879,8 +879,8 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-45049-394ntcre.jpg",
-    "images/cs-45049-oov3ih3h.jpg"
+    "images/cs-45049-dxejxcxp.jpg",
+    "images/cs-45049-394ntcre.jpg"
    ]
   },
   {
@@ -2443,9 +2443,8 @@ window.SHOP={
    "origin": "China",
    "brand": "",
    "images": [
-    "images/cs-40419-om03afoa.jpg",
-    "images/cs-40419-dd6lvdr2.jpg",
-    "images/cs-40419-tedq5h5w.jpg"
+    "images/cs-40419-r9rm2au1.jpg",
+    "images/cs-40419-bpqlr89y.jpg"
    ]
   },
   {
@@ -4836,9 +4835,9 @@ window.SHOP={
      "images": []
     }
    ],
-   "sub": "sbtuofc",
+   "sub": "c3s1",
    "subs": [
-    "sbtuofc"
+    "c3s1"
    ],
    "short": "Anam Bura petri dish, Germany. For culturing and holding samples.",
    "long": "A petri dish with a lid for culturing microorganisms, holding samples and general laboratory use. Anam Bura brand, made in Germany.\n\nIdeal for\n• Microbiology culture work\n• Holding samples\n• Teaching laboratories\n• General laboratory use\n\nKey features\n• Lid protects the contents\n• Shallow, flat design\n• Easy to stack and store\n\nSpecifications\n• Type: petri dish\n• Brand: Anam Bura\n• Origin: Germany\n• Form: round dish with lid\n\nSupplied with\n• Petri dish",
@@ -6944,6 +6943,7 @@ window.SHOP={
   {
    "code": "CS-80228",
    "name": "Petri Dish Pyrex",
+   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -6960,8 +6960,7 @@ window.SHOP={
     "images/cs-80228-ftizrskl.jpg",
     "images/cs-80228-7zlphz23.jpg",
     "images/cs-80228-2lkqru2l.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-004",
@@ -8737,6 +8736,18 @@ window.SHOP={
   {
    "code": "GW-003",
    "name": "Pipette Pump 10ml / 25ml",
+   "variants": [
+    {
+     "name": "10ml",
+     "price": 450,
+     "images": []
+    },
+    {
+     "name": "25ml",
+     "price": 600,
+     "images": []
+    }
+   ],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8749,25 +8760,14 @@ window.SHOP={
    "origin": "India",
    "brand": "",
    "images": [
-    "images/gw-003-qkl4dj9j.jpg",
-    "images/gw-003-u31ouhse.jpg"
-   ],
-   "variants": [
-    {
-     "name": "10ml",
-     "price": 450,
-     "images": []
-    },
-    {
-     "name": "25ml",
-     "price": 600,
-     "images": []
-    }
+    "images/gw-003-kcmtw4fl.jpg",
+    "images/gw-003-cayd86g2.jpg"
    ]
   },
   {
    "code": "GW-004",
    "name": "Pipette Filler Germany",
+   "variants": [],
    "sub": "c16s2",
    "subs": [
     "c16s2"
@@ -8780,11 +8780,9 @@ window.SHOP={
    "origin": "Germany",
    "brand": "",
    "images": [
-    "images/gw-004-iyp30r3q.jpg",
-    "images/gw-004-tn8gdsio.jpg",
-    "images/gw-004-dtn9ppo1.jpg"
-   ],
-   "variants": []
+    "images/gw-004-cljul2xf.jpg",
+    "images/gw-004-2e7aj0og.jpg"
+   ]
   },
   {
    "code": "CS-99743",
