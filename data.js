@@ -118,7 +118,8 @@ window.SHOP={
     "sz7qw3t",
     "sarg0tn",
     "sp7hn9z",
-    "sf4zcsj"
+    "sf4zcsj",
+    "sg3b0w2"
    ]
   },
   {
@@ -8458,7 +8459,7 @@ window.SHOP={
   },
   {
    "code": "CS-99741",
-   "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
+   "name": "Acrylic Tubular Spring Scale (Hanging Scale) – 50N/5kg Capacity with Zeroing Screw",
    "variants": [],
    "sub": "slagyt0",
    "subs": [
@@ -8574,21 +8575,6 @@ window.SHOP={
   {
    "code": "GW-001",
    "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
-   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": 45,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
-   ],
    "variants": [
     {
      "name": "100ml",
@@ -8620,6 +8606,21 @@ window.SHOP={
      "price": 650,
      "images": []
     }
+   ],
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": 45,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
    ]
   },
   {
@@ -8745,9 +8746,11 @@ window.SHOP={
   {
    "code": "CS-99743",
    "name": "Plastic Dropper 3ml",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
-    "s916j9x"
+    "s916j9x",
+    "sarg0tn"
    ],
    "short": "3ml graduated plastic dropper",
    "long": "Plastic dropper with a graduated stem for transferring small volumes of liquid.\n\nIdeal for:\n• Labs and schools\n• Reagent handling\n\nKey features:\n• Graduated stem\n• Soft bulb\n• Low cost and disposable\n\nSpecifications:\n• Capacity: 3 ml\n• Material: Plastic\n\nSupplied with:\nDropper",
@@ -8760,12 +8763,23 @@ window.SHOP={
     "images/cs-99743-bbd65kr0.jpg",
     "images/cs-99743-356gvm9h.jpg",
     "images/cs-99743-yxrxyo22.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-157",
    "name": "Distilled Water",
+   "variants": [
+    {
+     "name": "5000ml/5Litre",
+     "price": 200,
+     "images": []
+    },
+    {
+     "name": "30 Litre",
+     "price": 950,
+     "images": []
+    }
+   ],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -8780,23 +8794,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/c-157-ypmybbw6.jpg"
-   ],
-   "variants": [
-    {
-     "name": "5000ml/5Litre",
-     "price": 200,
-     "images": []
-    },
-    {
-     "name": "30 Litre",
-     "price": 950,
-     "images": []
-    }
    ]
   },
   {
    "code": "C-158",
    "name": "Carbolic Acid 30ml",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -8812,12 +8815,12 @@ window.SHOP={
     "images/c-158-kd6eld93.jpg",
     "images/c-158-n0vz7fbu.jpg",
     "images/c-158-x0o7tgt5.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8833,15 +8836,15 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99745",
    "name": "Nebulizer",
-   "sub": "s700fib",
+   "variants": [],
+   "sub": "sbh5wuc",
    "subs": [
-    "s700fib"
+    "sbh5wuc"
    ],
    "short": "Compact nebulizer for aerosol therapy",
    "long": "Compact nebulizer that turns liquid medicine into a fine mist for easy inhalation.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Compact and portable\n• Includes mask and tube\n\nSpecifications:\n• Type: Compressor nebulizer\n\nSupplied with:\nNebulizer unit, mask and tube",
@@ -8852,12 +8855,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99745-i2vta68y.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
+   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8875,12 +8878,12 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99747",
    "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
+   "variants": [],
    "sub": "sx7k1m7",
    "subs": [
     "sx7k1m7"
@@ -8892,12 +8895,12 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8909,12 +8912,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8926,12 +8929,12 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
+   "variants": [],
    "sub": "sehi909",
    "subs": [
     "sehi909"
@@ -8943,15 +8946,15 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "VivaCheck Bree",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
-   "sub": "seja7me",
+   "variants": [],
+   "sub": "sbh5wuc",
    "subs": [
-    "seja7me"
+    "sbh5wuc"
    ],
    "short": "Digital body temperature thermometer, quick reading",
    "long": "Digital thermometer for measuring human body temperature quickly and safely, a mercury-free alternative to glass thermometers.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Digital display\n• Fast reading\n• Beep alert\n• Mercury free\n\nSpecifications:\n• Type: Digital clinical thermometer\n• Use: Human body temperature\n\nSupplied with:\nThermometer and case",
@@ -8960,8 +8963,7 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "HN-064",
@@ -9000,6 +9002,7 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9011,12 +9014,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "WT-013",
    "name": "Aquasol Iron Test Kit AE313",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9028,8 +9031,7 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "HN-065",
@@ -9485,6 +9487,10 @@ window.SHOP={
   {
    "id": "slagyt0",
    "name": "Hanging Scale"
+  },
+  {
+   "id": "sg3b0w2",
+   "name": "Gray Scale"
   }
  ]
 };
