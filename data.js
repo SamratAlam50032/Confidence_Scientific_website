@@ -308,6 +308,7 @@ window.SHOP={
   {
    "code": "HN-009",
    "name": "Hanna Total Chlorine Test Kit Replacement Reagents (50 tests) HI3831T",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -323,8 +324,7 @@ window.SHOP={
     "images/hn-009-xdtmuymu.jpg",
     "images/hn-009-pnd9jzz8.jpg",
     "images/hn-009-hwpro1g0.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-004",
@@ -369,6 +369,7 @@ window.SHOP={
   {
    "code": "CS-79988",
    "name": "EDTA Disodium Salt 99% AR 500g (Ethylenediamine Tetra acetic Acid) RL",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -382,8 +383,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/cs-79988-1f864t7k.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-138",
