@@ -26,7 +26,11 @@ window.SHOP={
     "c1s1",
     "c1s2",
     "c1s3",
-    "c1s6"
+    "c1s6",
+    "s1ev2ev",
+    "sn3e4hq",
+    "s2shlbq",
+    "ssskcnd"
    ]
   },
   {
@@ -77,9 +81,7 @@ window.SHOP={
     "sqnvh0o",
     "s1nowxi",
     "sdvmx8q",
-    "swzogqr",
-    "c4s1",
-    "sc0xb4g"
+    "swzogqr"
    ]
   },
   {
@@ -267,8 +269,7 @@ window.SHOP={
    "name": "Pocket pH Meter Range 0-14",
    "sub": "c2s1",
    "subs": [
-    "c2s1",
-    "sjad3r2"
+    "c2s1"
    ],
    "short": "Pocket pH meter, 0 to 14 pH, made in China.",
    "long": "A pocket pH meter for quick pH checks of water and solutions in the laboratory, school and field.\n\nIdeal for\n• Water testing\n• School labs\n• Field checks\n• Aquariums\n\nKey features\n• Pocket size\n• Full 0 to 14 pH range\n• Protective cap\n\nSpecifications\n• Parameter: pH\n• Range: 0 to 14 pH\n• Type: pocket pH meter\n• Origin: China\n\nSupplied with\n• pH meter\n• Protective cap\n• Battery",
@@ -595,8 +596,7 @@ window.SHOP={
    "name": "Thiourea Extra Pure 500g Research Lab",
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b",
-    "c4s2"
+    "smg0c8b"
    ],
    "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
    "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Research Lab\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
@@ -676,15 +676,14 @@ window.SHOP={
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b",
-    "c4s2"
+    "smg0c8b"
    ],
    "short": "C6H8O6, CAS 50-81-7, M.W. 176.12. L-Ascorbic acid (Vitamin C) 99%. 100 g, Research Lab.",
    "long": "L-Ascorbic acid (Vitamin C) is a white crystalline powder, soluble in water, used as an antioxidant and reducing agent.\n\nUses\n• Antioxidant and reducing agent\n• Food and pharmaceutical preparations\n• Titration with iodine or DCPIP\n\nSpecifications\n• Chemical name: L-Ascorbic Acid (Vitamin C)\n• Formula: C6H8O6\n• CAS No.: 50-81-7\n• Molecular weight: 176.12\n• Assay: 99%\n• Appearance: white to pale yellow crystalline powder\n• Brand: Research Lab\n• Pack size: 100 g\n\nSafety\nMay cause eye irritation. Avoid dust. Store tightly closed, away from light and moisture.\n\nSupplied with\n• 100 g pack",
    "price": 1300,
    "stock": "in",
    "featured": 0,
-   "origin": "India",
+   "origin": "",
    "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
@@ -696,8 +695,7 @@ window.SHOP={
    "name": "Amyl Alcohol 500mL Loba India",
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b",
-    "s1vde7z"
+    "smg0c8b"
    ],
    "short": "C5H12O, CAS 71-41-0 (1-pentanol), M.W. 88.15. Amyl alcohol for Gerber milk fat test. 500 mL, LOBA, India.",
    "long": "Amyl alcohol is a solvent used for extraction and in the Gerber method for fat in milk.\n\nUses\n• Gerber method for fat in milk\n• Solvent for extraction\n• Paints and lacquers\n• Organic synthesis\n\nSpecifications\n• Chemical name: Amyl Alcohol (pentanol)\n• Formula: C5H12O (C5H11OH)\n• CAS No.: 71-41-0 (1-pentanol)\n• Molecular weight: 88.15\n• Appearance: clear colourless liquid\n• Brand: LOBA\n• Origin: India\n• Pack size: 500 mL\n• Note: check the label for the isomer supplied\n\nSafety\nFlammable and harmful if inhaled. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle",
@@ -819,7 +817,7 @@ window.SHOP={
    "price": 1400,
    "stock": "in",
    "featured": 0,
-   "origin": "India",
+   "origin": "",
    "brand": "Research Lab",
    "images": [
     "images/cs-20610-78j72buo.jpg"
@@ -857,7 +855,7 @@ window.SHOP={
    "price": null,
    "stock": "in",
    "featured": 0,
-   "origin": "China",
+   "origin": "",
    "brand": "",
    "images": [
     "images/cs-45049-394ntcre.jpg",
@@ -894,10 +892,9 @@ window.SHOP={
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "sub": "c2s1",
+   "sub": "sn3e4hq",
    "subs": [
-    "c2s1",
-    "c1s1"
+    "sn3e4hq"
    ],
    "short": "Hanna HI991001 portable pH meter, pH -2.00 to 16.00, ±0.02 pH, temp to 105°C. IP67, titanium probe.",
    "long": "Hanna HI991001 waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction that resists clogging.\n\nIdeal for\n• Field pH measurement\n• Strong acids and alkalis\n• Process and wastewater checks\n• Food and dairy processing\n\nKey features\n• Extended pH range\n• Titanium-body probe, cloth junction\n• Automatic 1 or 2 point calibration\n• Automatic temperature compensation\n• IP67 waterproof\n\nSpecifications\n• Brand: Hanna Instruments\n• pH: -2.00 to 16.00, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nSupplied with\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• 2 cleaning solution sachets\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
@@ -8886,6 +8883,7 @@ window.SHOP={
   {
    "code": "CS-99747",
    "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
+   "variants": [],
    "sub": "sx7k1m7",
    "subs": [
     "sx7k1m7"
@@ -8899,12 +8897,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99747-8wlq1e1n.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8916,16 +8914,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "",
-   "images": [
-    "images/cs-99748-ns6kefj2.jpg",
-    "images/cs-99748-knq8fgta.jpg",
-    "images/cs-99748-yvz7uicm.jpg"
-   ],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
+   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8937,11 +8931,7 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [
-    "images/cs-99749-901r5bbk.jpg",
-    "images/cs-99749-rxmcycpz.jpg"
-   ],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99750",
@@ -9021,10 +9011,9 @@ window.SHOP={
    "origin": "",
    "brand": "Smart Sensor",
    "images": [
-    "images/cs-99752-te36cxe8.jpg",
-    "images/cs-99752-wxnmcyly.jpg",
     "images/cs-99752-krd3h032.jpg",
-    "images/cs-99752-5g1jv1r2.jpg"
+    "images/cs-99752-5g1jv1r2.jpg",
+    "images/cs-99752-wxnmcyly.jpg"
    ],
    "variants": []
   },
@@ -9062,8 +9051,7 @@ window.SHOP={
    "origin": "India",
    "brand": "Aquasol",
    "images": [
-    "images/wt-013-vrrm467q.jpg",
-    "images/wt-013-oxet07mk.jpg"
+    "images/wt-013-vrrm467q.jpg"
    ],
    "variants": []
   },
