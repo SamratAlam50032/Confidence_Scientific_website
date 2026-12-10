@@ -9186,10 +9186,8 @@ window.SHOP={
    "origin": "",
    "brand": "SDC",
    "images": [
-    "images/cs-99756-g66znbwz.jpg",
-    "images/cs-99756-8v4iigtu.jpg",
-    "images/cs-99756-kazr9evv.jpg",
-    "images/cs-99756-qbb8md9x.jpg"
+    "images/cs-99756-cow992gc.jpg",
+    "images/cs-99756-dqb2i4yi.jpg"
    ],
    "variants": []
   },
