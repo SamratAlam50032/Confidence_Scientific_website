@@ -525,9 +525,10 @@ window.SHOP={
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
-   "sub": "s2shlbq",
+   "variants": [],
+   "sub": "c1s2",
    "subs": [
-    "s2shlbq"
+    "c1s2"
    ],
    "short": "Hanna HI3815 chloride test kit: 0-100 and 0-1000 mg/L (ppm), mercuric nitrate titration, about 110 tests.",
    "long": "The Hanna HI3815 is a manual titration test kit for chloride (Cl⁻) in water. It uses mercuric nitrate with a diphenylcarbazone indicator and has two ranges for low and high chloride samples.\n\nIdeal for\n• Drinking water checks\n• Boiler and cooling water\n• Aquaculture water\n• Food process checks\n\nKey features\n• Two measuring ranges in one kit\n• Simple drop-by-drop titration with syringe\n• Suitable for field and lab use\n• About 110 tests per kit\n\nSpecifications\n• Brand: Hanna Instruments\n• Origin: Romania\n• Analyte: chloride (Cl⁻)\n• Ranges: 0 to 100 mg/L (ppm) and 0 to 1000 mg/L (ppm)\n• Smallest increment: 1 mg/L (low range), 10 mg/L (high range)\n• Method: titration with mercuric nitrate, Hg(NO3)2\n• Tests per kit: about 110\n\nSupplied with\n• Diphenylcarbazone indicator, 15 mL\n• Nitric acid solution, 30 mL\n• Mercuric nitrate solution, 120 mL\n• Titration syringe, beaker and accessories",
@@ -540,8 +541,7 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-27922",
@@ -598,9 +598,11 @@ window.SHOP={
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "c4s2"
    ],
    "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
    "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Research Lab\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
@@ -611,12 +613,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-008",
    "name": "Hanna Free Chlorine Test Kit Replacement Reagents (50 tests) HI3831F",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -631,8 +633,7 @@ window.SHOP={
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-8367",
@@ -697,9 +698,11 @@ window.SHOP={
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
-    "smg0c8b"
+    "smg0c8b",
+    "s1vde7z"
    ],
    "short": "C5H12O, CAS 71-41-0 (1-pentanol), M.W. 88.15. Amyl alcohol for Gerber milk fat test. 500 mL, LOBA, India.",
    "long": "Amyl alcohol is a solvent used for extraction and in the Gerber method for fat in milk.\n\nUses\n• Gerber method for fat in milk\n• Solvent for extraction\n• Paints and lacquers\n• Organic synthesis\n\nSpecifications\n• Chemical name: Amyl Alcohol (pentanol)\n• Formula: C5H12O (C5H11OH)\n• CAS No.: 71-41-0 (1-pentanol)\n• Molecular weight: 88.15\n• Appearance: clear colourless liquid\n• Brand: LOBA\n• Origin: India\n• Pack size: 500 mL\n• Note: check the label for the isomer supplied\n\nSafety\nFlammable and harmful if inhaled. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle",
@@ -710,8 +713,7 @@ window.SHOP={
    "brand": "Loba",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-90128",
