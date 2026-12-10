@@ -2544,6 +2544,7 @@ window.SHOP={
   {
    "code": "C-105",
    "name": "Cupric Sulphate 500gm Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -2557,8 +2558,7 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-105-tqozz0ij.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-68749",
@@ -2684,6 +2684,7 @@ window.SHOP={
   {
    "code": "CS-9975",
    "name": "Calcium carbonate 500gm Merck Germany",
+   "variants": [],
    "sub": "c4s1",
    "subs": [
     "c4s1"
@@ -2697,8 +2698,7 @@ window.SHOP={
    "brand": "Merck Germany",
    "images": [
     "images/cs-9975-bljfbmdj.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-23086",
@@ -2901,6 +2901,7 @@ window.SHOP={
   {
    "code": "CS-52137",
    "name": "Mini Magnetic Stirrer C1 Adjustable Stirrer 3L",
+   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -2915,8 +2916,7 @@ window.SHOP={
    "images": [
     "images/cs-52137-ieb2hgtq.jpg",
     "images/cs-52137-j73vpiku.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-36866",
@@ -3155,10 +3155,12 @@ window.SHOP={
   {
    "code": "CS-79540",
    "name": "Magnifying Glass with Light Including Battery 75mm",
+   "variants": [],
    "sub": "s8ygcdr",
    "subs": [
     "s8ygcdr",
-    "sarg0tn"
+    "sarg0tn",
+    "c3s1"
    ],
    "short": "75 mm bifocal magnifying glass, 3X and 8X, with 2 LED lights. Model MG2B-5, button cells included.",
    "long": "Hand magnifying glass with built-in LED light for clearer viewing of small text, specimens and parts. Two lenses give 3X and 8X magnification.\n\nIdeal for\n• Reading small print\n• Checking specimens and small parts\n• Hobby, jewellery and repair work\n• Lab and field inspection\n\nKey features\n• Bifocal lens: 3X and 8X\n• 2 LED lights for bright, clear viewing\n• Push switch for ON/OFF\n• Battery included\n\nSpecifications\n• Model: MG2B-5\n• Lens size: 75 mm (main), 19 mm (small)\n• Magnification: 3X and 8X\n• Light: 2 LED\n• Battery: 3 x LR1130 button cells (included)\n\nSupplied with\n• Magnifying glass with light\n• 3 x LR1130 button cells",
@@ -3169,8 +3171,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-79540-pn35fvyg.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-149",
@@ -3901,9 +3902,14 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "svytbvs",
+    "c2s2",
+    "c2s1",
+    "sycngbl"
    ],
    "short": "Hanna HI98194 multiparameter meter: pH, ORP, EC, DO, temp. IP67, 45,000 sample memory, USB.",
    "long": "The Hanna HI98194 is a professional waterproof multiparameter meter. One multi-sensor probe measures pH, ORP, conductivity, TDS, resistivity, salinity, dissolved oxygen, barometric pressure and temperature, with up to 12 parameters shown at once.\n\nIdeal for\n• Rivers, lakes and ponds\n• Wastewater and effluent\n• Aquaculture and fish farms\n• Drinking water\n• Field sampling and environmental studies\n\nKey features\n• One multi-sensor probe for many parameters\n• IP67 meter and IP68 probe\n• GLP data and USB transfer to a PC\n• Memory for up to 45,000 samples\n• Rugged carrying case for field use\n\nSpecifications\n• Model: HI98194\n• pH: -2.00 to 16.00 pH, accuracy ±0.02 pH, 1 to 3 point automatic calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: 0 to 400 mS/cm (auto-ranging), accuracy ±1% of reading or ±1 µS/cm\n• TDS: 0 to 400 ppt (g/L), auto-ranging\n• Dissolved oxygen: 0.0 to 500.0 % saturation, 0.00 to 50.00 mg/L, accuracy ±1.5% of reading\n• Salinity: practical salinity / seawater scale, accuracy ±2% of reading\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• Memory: up to 45,000 samples, logging interval 1 second to 3 hours\n• Protection: meter IP67, probe IP68\n• Power: 4 x 1.5 V AA batteries, about 360 hours without backlight\n• Size: 185 x 93 x 35.2 mm\n• Brand: Hanna Instruments\n• Origin: Romania\n\nSupplied with\n• HI98194 meter\n• Multi-sensor probe with pH/ORP, EC and DO sensors\n• Probe maintenance kit (DO electrolyte, DO membrane caps, O-rings)\n• Micro USB cable\n• Rugged carrying case\n• Instruction manual and quality certificate",
@@ -3916,8 +3922,7 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-57042",
@@ -3961,9 +3966,11 @@ window.SHOP={
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2",
+    "sjad3r2"
    ],
    "short": "Conductivity 0 to 19,990 µS/cm, ±1% F.S., ATC. Pocket meter stores 200 readings. EZDO COND-5021, Taiwan.",
    "long": "EZDO COND-5021 pocket conductivity meter with one-button calibration and automatic temperature compensation. Stores up to 200 readings.\n\nIdeal for\n• Water quality checks\n• Fertiliser and nutrient solutions\n• Hydroponics and aquariums\n• General lab checks\n\nKey features\n• One-button calibration\n• Automatic temperature compensation (ATC)\n• Memory for 200 readings\n• Extendable electrode, up to 80 mm\n• Pocket size\n\nSpecifications\n• Origin: Taiwan\n• Conductivity range: 0 to 19,990 µS/cm\n• Accuracy: ±1% of full scale\n• Calibration: one point, push-button\n• Data storage: 200 readings\n• Power: 9V battery\n• Size and weight: 158 x 40 x 34 mm, 85 g without battery\n\nSupplied with\n• Meter with electrode\n• Calibration solution\n• 9V battery\n• Carrying case",
@@ -3975,8 +3982,7 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-141",
@@ -4158,9 +4164,11 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2",
+    "sjad3r2"
    ],
    "short": "TDS 0 to 9990 ppm, 10 ppm resolution, ±1% F.S., ATC. Pocket meter. EZDO TDS-5031, Taiwan.",
    "long": "EZDO TDS-5031 pocket TDS meter for checking dissolved solids in water. Simple to use and easy to carry.\n\nIdeal for\n• Drinking water\n• RO plants\n• Aquariums\n• Hydroponics\n\nKey features\n• Automatic temperature compensation\n• Splash-proof keypad\n• Extendable electrode, up to 80 mm\n• Pocket clip\n\nSpecifications\n• Origin: Taiwan\n• TDS range: 0 to 9990 ppm\n• Resolution: 10 ppm\n• Accuracy: ±1% F.S.\n• Power: 9V battery (included)\n• Warranty: 6 months\n\nSupplied with\n• Meter with electrode\n• Standard calibration solution\n• 9V battery\n• Carrying case",
@@ -4173,8 +4181,7 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-003",
@@ -4338,6 +4345,7 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -4357,8 +4365,7 @@ window.SHOP={
     "images/cs-11611-3143b8h4.jpg",
     "images/cs-11611-zcbclbgo.jpg",
     "images/cs-11611-p79tvdn9.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-36049",
@@ -4758,6 +4765,7 @@ window.SHOP={
   {
    "code": "CS-1188",
    "name": "Smart Sensor Digital Lux Meter AS813",
+   "variants": [],
    "sub": "s2psu6a",
    "subs": [
     "s2psu6a"
@@ -4773,8 +4781,7 @@ window.SHOP={
     "images/cs-1188-mz82aai5.jpg",
     "images/cs-1188-9ddfkbzw.jpg",
     "images/cs-1188-1ut0vdhx.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-005",
@@ -4958,6 +4965,7 @@ window.SHOP={
   {
    "code": "CS-96654",
    "name": "5 in 1 Water Quality Tester for TDS, EC, pH, Salinity, Temp.",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -4974,8 +4982,7 @@ window.SHOP={
    "images": [
     "images/cs-96654-1pxpu5ut.jpg",
     "images/cs-96654-8elbp7ra.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-029",
@@ -5080,9 +5087,11 @@ window.SHOP={
   {
    "code": "HN-052",
    "name": "Hanna HI98130 Combo pH/EC/TDS Tester (High Range)",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2",
+    "c2s1"
    ],
    "short": "Hanna HI98130 pH/EC/TDS/temp tester, EC 0-20 mS/cm, pH ±0.05. Waterproof, floats.",
    "long": "Hanna HI98130 waterproof pocket tester for pH, conductivity, TDS and temperature, with the high EC range needed for fertiliser solutions and saline samples.\n\nIdeal for\n• Fertiliser and nutrient tanks\n• Hydroponics and greenhouses\n• Brackish and saline water\n• Water quality checks\n\nKey features\n• Waterproof, floating design\n• Automatic temperature compensation\n• Automatic pH calibration\n• Replaceable pH electrode\n• Auto-off after 8 minutes\n\nSpecifications\n• Brand: Hanna Instruments\n• pH: 0.00 to 14.00, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L, resolution 0.01, accuracy ±2% F.S., factor 0.45 to 1.00\n• Temperature: -5.0 to 60.0°C, accuracy ±0.5°C\n• Calibration: pH automatic 1 or 2 point; EC/TDS 1 point at 12.88 mS/cm\n• Power: 4 x 1.5V batteries, about 100 hours\n• Size and weight: 163 x 40 x 26 mm, 100 g\n• Warranty: 1 year\n\nSupplied with\n• HI98130 tester with HI73127 pH electrode\n• pH 4.01 and 7.01 buffer sachets\n• 12,880 µS/cm and 6.44 ppt standards\n• Storage and cleaning solution sachets\n• Electrode removal tool\n• 4 x 1.5V batteries\n• Instruction manual and quality certificate",
@@ -5097,8 +5106,7 @@ window.SHOP={
     "images/hn-052-s48vghmq.jpg",
     "images/hn-052-y1424gdb.jpg",
     "images/hn-052-x4ijsiyl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-139",
@@ -5249,9 +5257,11 @@ window.SHOP={
   {
    "code": "CS-2606",
    "name": "SMART SENSOR PH828+ Digital pH Meter Waterproof",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "Smart Sensor PH828+ waterproof digital pH meter.",
    "long": "The Smart Sensor PH828+ is a handheld waterproof digital pH meter for quick pH checks.\n\nIdeal for\n• Water\n• Aquariums\n• Food\n• Soil solutions\n• Laboratory samples\n\nKey features\n• Waterproof body\n• Digital display\n• Handheld\n\nSpecifications\n• Brand: Smart Sensor\n• Model: PH828+\n• Parameter: pH\n\nSupplied with\n• PH828+ pH meter\n• Battery\n• Instruction manual",
@@ -5264,8 +5274,7 @@ window.SHOP={
     "images/cs-2606-45fkn0dm.jpg",
     "images/cs-2606-nmzk226b.jpg",
     "images/cs-2606-dk8qw3ty.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-44125",
@@ -5348,6 +5357,7 @@ window.SHOP={
   {
    "code": "CS-71903",
    "name": "Glass Prism 50 x 50 mm Indian",
+   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1",
@@ -5363,8 +5373,7 @@ window.SHOP={
    "images": [
     "images/cs-71903-pr9dzi95.jpg",
     "images/cs-71903-pa2i2jrd.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-034",
@@ -5939,6 +5948,7 @@ window.SHOP={
   {
    "code": "CS-86351",
    "name": "Wire Net with Asbestos for Laboratory Use",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -5952,8 +5962,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-86351-1stoy6wu.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-150",
@@ -5977,9 +5986,10 @@ window.SHOP={
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
-   "sub": "ssskcnd",
+   "variants": [],
+   "sub": "siwv6py",
    "subs": [
-    "ssskcnd"
+    "siwv6py"
    ],
    "short": "Sugar 0 to 85% Brix, ±0.2% Brix, temp 0 to 80°C. Digital, 100 µL sample, 1.5 s reading, IP65.",
    "long": "The Hanna HI96801 is a digital refractometer for measuring sugar content (sucrose) in % Brix. It reads in about 1.5 seconds from only 100 µL of sample.\n\nIdeal for\n• Juice and soft drinks\n• Syrup, honey and jam\n• Dairy products\n• Food and beverage quality control\n\nKey features\n• Result in about 1.5 seconds from 100 µL\n• Automatic temperature compensation, 10 to 40°C\n• Stainless steel ring and flint glass prism\n• IP65 protection\n• Auto shut-off after 3 minutes\n\nSpecifications\n• Brand: Hanna Instruments\n• Model: HI96801\n• Brix range: 0 to 85% Brix, resolution 0.1% Brix\n• Brix accuracy: ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, measurement about 1.5 seconds\n• Sample cell: stainless steel ring and flint glass prism\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n\nSupplied with\n• HI96801 refractometer\n• Battery\n• Instruction manual",
@@ -5990,8 +6000,7 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-060-m17u52in.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71614",
@@ -6080,9 +6089,10 @@ window.SHOP={
   {
    "code": "HN-061",
    "name": "Hanna HI96800 Digital Refractometer (Refractive Index and Brix)",
-   "sub": "ssskcnd",
+   "variants": [],
+   "sub": "siwv6py",
    "subs": [
-    "ssskcnd"
+    "siwv6py"
    ],
    "short": "Refractive index nD 1.3300 to 1.5080 (±0.0005), Brix 0 to 85% (±0.2). Digital, 100 µL sample, IP65.",
    "long": "The Hanna HI96800 is a digital refractometer that reads refractive index (nD) and % Brix. It suits edible oils and fats, syrups, juices and other liquids where refractive index is needed.\n\nIdeal for\n• Edible oils and fats\n• Syrups and juices\n• Food and beverage quality control\n• Chemical and pharmaceutical labs\n\nKey features\n• Reads refractive index and Brix in one meter\n• Result in about 1.5 seconds from 100 µL\n• Automatic temperature compensation, 10 to 40°C\n• IP65 protection\n• Auto shut-off after 3 minutes\n\nSpecifications\n• Brand: Hanna Instruments\n• Model: HI96800\n• Refractive index: nD 1.3300 to 1.5080, nD20 1.3330 to 1.5040\n• RI resolution / accuracy: 0.0001 / ±0.0005\n• Brix: 0.0 to 85.0%, resolution 0.1, accuracy ±0.2% Brix\n• Temperature: 0.0 to 80.0°C, accuracy ±0.3°C\n• Temperature compensation: automatic, 10 to 40°C\n• Minimum sample: 100 µL, about 1.5 seconds\n• Protection: IP65, auto shut-off after 3 minutes\n• Size and weight: 192 x 102 x 67 mm, 420 g\n\nSupplied with\n• HI96800 refractometer\n• Battery\n• Instruction manual",
@@ -6093,12 +6103,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-061-lzmntzol.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-024",
    "name": "Benzoyl Peroxide 75% 500g Research Lab",
+   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6108,12 +6118,11 @@ window.SHOP={
    "price": 1600,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/c-024-3frkhviq.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-8226",
@@ -7065,9 +7074,10 @@ window.SHOP={
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2"
    ],
    "short": "Hanna HI98192 EC/TDS/resistivity/salinity meter, EC 0-400 mS/cm, 5-point calibration, IP67. Romania.",
    "long": "Hanna HI98192 professional waterproof meter for conductivity, TDS, resistivity and salinity with a four-ring stainless steel probe. Made in Romania.\n\nIdeal for\n• Lab and field water analysis\n• Brine and process liquids\n• Water treatment checks\n• Salinity measurement\n\nKey features\n• Up to 5-point automatic calibration\n• Adjustable cell constant\n• Choice of temperature compensation modes\n• IP67 waterproof\n• Data logging with USB connection\n\nSpecifications\n• Brand: Hanna Instruments\n• Origin: Romania\n• EC: 0 to 400 mS/cm (temperature compensated), up to 1000 mS/cm actual; accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, factor 0.40 to 1.00\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0°C, accuracy ±0.2°C\n• Logging: 400 samples on demand, up to 1000 at intervals\n• Protection: IP67\n• Power: 4 x 1.5V AA, about 100 hours without backlight\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n• Warranty: 2 years\n\nSupplied with\n• HI98192 meter with HI763133 four-ring probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm solutions (230 mL each)\n• Two 100 mL beakers\n• Micro USB cable and PC software\n• 4 x AA batteries\n• Rugged carrying case\n• Instruction manual, quick start guide, quality certificate",
@@ -7082,8 +7092,7 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-95148",
@@ -8667,9 +8676,11 @@ window.SHOP={
   {
    "code": "CS-99742",
    "name": "Benetech GM760 pH Meter",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "Model GM760. Digital pH meter, Benetech",
    "long": "Benetech GM760 is a handheld digital pH meter for quick and accurate pH measurement of water and solutions.\n\nIdeal for:\n• Water and aquaculture testing\n• School and college labs\n• Quick field checks\n\nKey features:\n• Clear LCD display\n• Easy calibration\n• Handheld and portable\n\nSpecifications:\n• Brand: Benetech\n• Model: GM760\n• Parameter: pH\n• Display: LCD\n\nSupplied with:\nMeter, electrode and manual",
@@ -8684,12 +8695,12 @@ window.SHOP={
     "images/cs-99742-7jop16ut.jpg",
     "images/cs-99742-8lyg3580.jpg",
     "images/cs-99742-3q87z8c4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -8708,8 +8719,7 @@ window.SHOP={
     "images/hn-063-7ijapd2j.jpg",
     "images/hn-063-9lmbhekk.jpg",
     "images/hn-063-mjc97g9l.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "GW-003",
@@ -8840,6 +8850,7 @@ window.SHOP={
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8855,8 +8866,7 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99745",
@@ -8976,6 +8986,7 @@ window.SHOP={
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
+   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8990,15 +9001,16 @@ window.SHOP={
    "images": [
     "images/cs-99751-lpan3uhl.jpg",
     "images/cs-99751-8rzbqvyk.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "c1s4"
    ],
    "short": "GroLine, soil pH tester. Direct soil pH testing, Hanna",
    "long": "Hanna HI981030 GroLine is a soil pH tester for direct measurement in soil, designed for growers and farms.\n\nIdeal for:\n• Agriculture and farms\n• Greenhouses and nurseries\n• Soil testing\n\nKey features:\n• Direct soil pH measurement\n• Portable tester\n\nSpecifications:\n• Brand: Hanna Instruments\n• Model: HI981030 GroLine\n• Parameter: Soil pH\n\nSupplied with:\nTester and manual",
@@ -9013,8 +9025,7 @@ window.SHOP={
     "images/hn-064-u8p43mnr.jpg",
     "images/hn-064-ntj3kqvw.jpg",
     "images/hn-064-p6bc7sng.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99752",
@@ -9040,6 +9051,7 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9053,8 +9065,7 @@ window.SHOP={
    "brand": "Aquasol",
    "images": [
     "images/wt-012-lcf1g4r1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-013",
@@ -9097,22 +9108,6 @@ window.SHOP={
   {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
-   "sub": "sarg0tn",
-   "subs": [
-    "sarg0tn",
-    "s916j9x"
-   ],
-   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
-   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-99753-1gf5r9bu.jpg",
-    "images/cs-99753-khr4fb8m.jpg"
-   ],
    "variants": [
     {
      "name": "6\"",
@@ -9124,6 +9119,23 @@ window.SHOP={
      "price": null,
      "images": []
     }
+   ],
+   "sub": "sarg0tn",
+   "subs": [
+    "sarg0tn",
+    "s916j9x",
+    "c3s1"
+   ],
+   "short": "Stainless steel lab spatula, 6 inch and 8 inch",
+   "long": "Stainless steel spatula for scooping and transferring powders and chemicals in the lab.\n\nIdeal for:\n• Chemistry labs\n• Pharmacy and schools\n\nKey features:\n• Stainless steel\n• Easy to clean\n\nSpecifications:\n• Sizes: 6\" and 8\"\n• Material: Stainless steel\n\nSupplied with:\nSpatula",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-99753-1gf5r9bu.jpg",
+    "images/cs-99753-khr4fb8m.jpg"
    ]
   },
   {
