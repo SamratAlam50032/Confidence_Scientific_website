@@ -9028,7 +9028,8 @@ window.SHOP={
   },
   {
    "code": "HN-065",
-   "name": "Hanna HI70300 Storage Solution for pH and ORP Electrodes 30ml",
+   "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
+   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -9040,8 +9041,7 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": [],
-   "variants": []
+   "images": []
   },
   {
    "code": "CS-99753",
@@ -9074,6 +9074,7 @@ window.SHOP={
   {
    "code": "CS-99754",
    "name": "9V Battery",
+   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9085,12 +9086,16 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99754-0nwz3i84.jpg",
+    "images/cs-99754-18judjke.jpg",
+    "images/cs-99754-7lop7lkf.jpg"
+   ]
   },
   {
    "code": "CS-99755",
    "name": "LR44 Battery 1.5V Top Power",
+   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9102,12 +9107,15 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Top Power",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99755-8ozig4da.jpg",
+    "images/cs-99755-ihahe628.jpg"
+   ]
   },
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
+   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9119,12 +9127,17 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "SDC",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99756-g66znbwz.jpg",
+    "images/cs-99756-8v4iigtu.jpg",
+    "images/cs-99756-kazr9evv.jpg",
+    "images/cs-99756-qbb8md9x.jpg"
+   ]
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
+   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9136,8 +9149,11 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "SDL",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99757-zx9xz7g3.jpg",
+    "images/cs-99757-vg08q8yc.jpg",
+    "images/cs-99757-0dkzlail.jpg"
+   ]
   }
  ],
  "subs": [
