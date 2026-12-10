@@ -3398,6 +3398,7 @@ window.SHOP={
   {
    "code": "CS-16801",
    "name": "Compass",
+   "variants": [],
    "sub": "sxxpmfc",
    "subs": [
     "sxxpmfc"
@@ -3410,9 +3411,9 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-16801-5fq4w7tt.jpg"
-   ],
-   "variants": []
+    "images/cs-16801-ykiysilw.jpg",
+    "images/cs-16801-5l8x4lhi.jpg"
+   ]
   },
   {
    "code": "CS-60928",
@@ -7084,6 +7085,7 @@ window.SHOP={
   {
    "code": "CS-95148",
    "name": "Army Magnetic Compass",
+   "variants": [],
    "sub": "sbtuofc",
    "subs": [
     "sbtuofc",
@@ -7100,8 +7102,7 @@ window.SHOP={
     "images/cs-95148-x2vxm04c.jpg",
     "images/cs-95148-q75pv2dg.jpg",
     "images/cs-95148-osz8l4qx.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-98767",
