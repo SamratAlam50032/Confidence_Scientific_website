@@ -158,7 +158,8 @@ window.SHOP={
     "swxfygo",
     "seja7me",
     "sjad3r2",
-    "sx0h7dd"
+    "sx0h7dd",
+    "svytbvs"
    ]
   },
   {
@@ -216,7 +217,9 @@ window.SHOP={
     "s1csp0j",
     "sxdx86b",
     "sx7k1m7",
-    "sigf44a"
+    "sigf44a",
+    "sdvmx8q",
+    "sc0xb4g"
    ]
   },
   {
@@ -225,8 +228,7 @@ window.SHOP={
    "prefix": "CS",
    "image": "images/cat-medicalitem-dpzcnehq.jpg",
    "subs": [
-    "sbh5wuc",
-    "seja7me"
+    "sbh5wuc"
    ]
   }
  ],
