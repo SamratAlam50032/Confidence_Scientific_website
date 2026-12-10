@@ -445,6 +445,7 @@ window.SHOP={
   {
    "code": "HN-032",
    "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
+   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -459,12 +460,12 @@ window.SHOP={
    "images": [
     "images/hn-032-cp784j5y.jpg",
     "images/hn-032-p6o2lkno.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-21427",
    "name": "Digital Magnetic stirrer with hotplate 85-2",
+   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -478,8 +479,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-21427-7ighluwn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-20000",
