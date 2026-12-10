@@ -29,8 +29,6 @@ window.SHOP={
     "c1s6",
     "s1ev2ev",
     "sn3e4hq",
-    "s2shlbq",
-    "ssskcnd",
     "svytbvs"
    ]
   },
@@ -81,8 +79,7 @@ window.SHOP={
     "sp7hn9z",
     "sqnvh0o",
     "s1nowxi",
-    "sdvmx8q",
-    "swzogqr"
+    "sdvmx8q"
    ]
   },
   {
@@ -176,7 +173,6 @@ window.SHOP={
    "subs": [
     "sx0h7dd",
     "sarg0tn",
-    "s7cmald",
     "swurakr",
     "sp7hn9z",
     "sqnvh0o",
@@ -197,7 +193,6 @@ window.SHOP={
     "siwv6py",
     "sf4zcsj",
     "sypo0sw",
-    "ss4u9za",
     "s8ygcdr",
     "sxxpmfc"
    ]
@@ -227,8 +222,7 @@ window.SHOP={
     "s1csp0j",
     "sxdx86b",
     "sx7k1m7",
-    "sigf44a",
-    "sh8t2ih"
+    "sigf44a"
    ]
   },
   {
@@ -238,7 +232,6 @@ window.SHOP={
    "image": "images/cat-medicalitem-dpzcnehq.jpg",
    "subs": [
     "sbh5wuc",
-    "sehi909",
     "seja7me"
    ]
   }
@@ -1427,9 +1420,8 @@ window.SHOP={
   {
    "code": "HN-058",
    "name": "Hanna HI3838 Formaldehyde Test Kit",
-   "sub": "s2shlbq",
+   "sub": "c1s2",
    "subs": [
-    "s2shlbq",
     "c1s2"
    ],
    "short": "Hanna HI3838 formaldehyde test kit: 0.0-1.0% and 0-10% HCHO, titration, about 110 tests.",
@@ -2582,22 +2574,6 @@ window.SHOP={
   {
    "code": "CS-99740",
    "name": "Magnetic Stirrer Bar (PTFE Coated)",
-   "sub": "swzogqr",
-   "subs": [
-    "swzogqr",
-    "sdvmx8q"
-   ],
-   "short": "PTFE-coated magnetic stirring bar, 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
-   "long": "A PTFE-coated magnetic stirring bar for magnetic stirrers and hot plate stirrers, used in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample.\n\nIdeal for\n• Stirring in beakers and flasks\n• Hot plate stirrer work\n• Test tubes and vials (0.5 inch)\n• 100 to 250 mL beakers (1 inch)\n• Larger flasks and beakers (1.5 and 2 inch)\n\nKey features\n• Magnetic core with PTFE (Teflon) coating\n• Resists most acids, alkalis and organic solvents\n• Does not contaminate the sample\n• Four sizes to choose from\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Available sizes: 0.5, 1, 1.5 and 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer\n• Origin: Romania\n\nSupplied with\n• Stirring bar, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "brand": "",
-   "images": [
-    "images/cs-99740-ce1jxqhs.jpg",
-    "images/cs-99740-4bko5s5n.jpg"
-   ],
    "variants": [
     {
      "name": "0.5 inch",
@@ -2619,15 +2595,31 @@ window.SHOP={
      "price": 580,
      "images": []
     }
+   ],
+   "sub": "sdvmx8q",
+   "subs": [
+    "sdvmx8q",
+    "sf4zcsj"
+   ],
+   "short": "PTFE-coated magnetic stirring bar, 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
+   "long": "A PTFE-coated magnetic stirring bar for magnetic stirrers and hot plate stirrers, used in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample.\n\nIdeal for\n• Stirring in beakers and flasks\n• Hot plate stirrer work\n• Test tubes and vials (0.5 inch)\n• 100 to 250 mL beakers (1 inch)\n• Larger flasks and beakers (1.5 and 2 inch)\n\nKey features\n• Magnetic core with PTFE (Teflon) coating\n• Resists most acids, alkalis and organic solvents\n• Does not contaminate the sample\n• Four sizes to choose from\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Available sizes: 0.5, 1, 1.5 and 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer\n• Origin: Romania\n\nSupplied with\n• Stirring bar, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "brand": "",
+   "images": [
+    "images/cs-99740-ce1jxqhs.jpg",
+    "images/cs-99740-4bko5s5n.jpg"
    ]
   },
   {
    "code": "CS-62873",
    "name": "Milk Butyrometer Glass 10.75ml for Milk Fat Test",
    "variants": [],
-   "sub": "s7cmald",
+   "sub": "s1csp0j",
    "subs": [
-    "s7cmald"
+    "s1csp0j"
    ],
    "short": "Glass milk butyrometer, 10.75 ml, for the Gerber milk fat test. India.",
    "long": "A glass butyrometer for measuring the fat content of milk by the Gerber method. Milk, sulphuric acid and amyl alcohol are added, the butyrometer is centrifuged, and the fat percentage is read from the scale.\n\nIdeal for\n• Dairy and milk collection centres\n• Milk quality testing\n• Food laboratories\n• School and college practicals\n\nKey features\n• Graduated scale to read fat percentage\n• Glass construction\n• Used with a Gerber centrifuge\n• Made for the Gerber method\n\nSpecifications\n• Type: glass milk butyrometer\n• Milk volume: 10.75 ml\n• Method: Gerber milk fat test\n• Material: glass\n• Origin: India\n\nSupplied with\n• Butyrometer",
@@ -5027,9 +5019,9 @@ window.SHOP={
   {
    "code": "CS-53448",
    "name": "Cowbell Lactometer for Milk Purity Test",
-   "sub": "s7cmald",
+   "sub": "s1csp0j",
    "subs": [
-    "s7cmald"
+    "s1csp0j"
    ],
    "short": "Cowbell lactometer. Floats in milk to read its density and help spot added water.",
    "long": "The Cowbell lactometer measures the density of milk, helping you spot adulteration such as added water. Float it in a milk sample and read the scale at the surface.\n\nIdeal for\n• Dairy farms and milk collection points\n• Milk shops and sweet makers\n• School and college science demonstrations\n• Quick home checks of milk\n\nKey features\n• Simple float-and-read use\n• No power or batteries needed\n• Quick screening of milk quality\n• Handy and low maintenance\n\nSpecifications\n• Type: milk lactometer\n• Brand: Cowbell\n• Principle: density by flotation\n• Use: milk purity test\n\nSupplied with\n• Lactometer",
@@ -7169,9 +7161,10 @@ window.SHOP={
   {
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s2",
    "subs": [
-    "sn3e4hq"
+    "c2s2"
    ],
    "short": "TDS 0 to 19,990 ppm. Waterproof ABS pen type, large LCD, replaceable electrode module. EZDO TDS-6031, Taiwan.",
    "long": "EZDO TDS-6031 pen-style TDS meter with a large LCD and an impact-resistant waterproof ABS case. The electrode module can be replaced by the user.\n\nIdeal for\n• Drinking water\n• Aquaculture\n• Hydroponics\n\nKey features\n• Waterproof ABS housing\n• Large LCD display\n• Replaceable electrode module\n• Manual calibration with screw trim pot\n\nSpecifications\n• Origin: Taiwan\n• TDS range: 0 to 19,990 ppm\n• Display: large LCD, 21 x 18 mm\n• Calibration: manual, screw trim pot",
@@ -7184,8 +7177,7 @@ window.SHOP={
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
     "images/wt-004-jlqa6sb1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71088",
@@ -8189,7 +8181,8 @@ window.SHOP={
    "name": "Milk Pipette 10.75 ml for Milk Test",
    "sub": "sbtuofc",
    "subs": [
-    "sbtuofc"
+    "sbtuofc",
+    "s1csp0j"
    ],
    "short": "Glass milk pipette, 10.75 ml, for the Gerber milk fat test. India.",
    "long": "A glass pipette that delivers 10.75 ml of milk, for the Gerber milk fat test. Use it with a milk butyrometer.\n\nIdeal for\n• Dairy and milk collection centres\n• Milk fat testing\n• Food laboratories\n• School and college practicals\n\nKey features\n• Delivers 10.75 ml of milk\n• Glass construction\n• Made for the Gerber method\n• Easy to clean\n\nSpecifications\n• Type: glass milk pipette\n• Volume: 10.75 ml\n• Method: Gerber milk fat test\n• Material: glass\n• Origin: India\n\nSupplied with\n• Milk pipette",
@@ -8967,9 +8960,9 @@ window.SHOP={
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
-   "sub": "sehi909",
+   "sub": "sbh5wuc",
    "subs": [
-    "sehi909"
+    "sbh5wuc"
    ],
    "short": "Blood glucose meter with test strips, VivaCheck Bree",
    "long": "VivaCheck Bree is a blood glucose meter for quick home and clinic testing of blood sugar.\n\nIdeal for:\n• Home blood sugar monitoring\n• Clinics and pharmacies\n\nKey features:\n• Small blood sample\n• Fast result\n• Easy to read display\n\nSpecifications:\n• Brand: VivaCheck\n• Model: Bree\n• Test: Blood glucose\n\nSupplied with:\nMeter, lancing device and manual",
@@ -9031,9 +9024,9 @@ window.SHOP={
   {
    "code": "CS-99752",
    "name": "Smart Sensor AR814 Digital Sound Level Meter Noise Meter 30~130dB with Carry Box",
-   "sub": "sh8t2ih",
+   "sub": "s2psu6a",
    "subs": [
-    "sh8t2ih"
+    "s2psu6a"
    ],
    "short": "30 to 130 dB, 31.5 Hz to 8.5 kHz. Digital noise (decibel) meter with carry box",
    "long": "Smart Sensor AR814 is a digital sound level meter for measuring noise in workplaces, schools, factories and homes.\n\nIdeal for:\n• Factory and workplace noise checks\n• Schools and labs\n• Environmental noise measurement\n\nKey features:\n• Wide range of 30 to 130 dB\n• Frequency range 31.5 Hz to 8.5 kHz\n• Digital display\n• Comes in a carry box\n\nSpecifications:\n• Brand: Smart Sensor\n• Model: AR814\n• Range: 30 ~ 130 dB\n• Frequency range: 31.5 Hz ~ 8.5 kHz\n• Type: Digital sound level meter\n\nSupplied with:\nMeter and carry box",
@@ -9262,6 +9255,10 @@ window.SHOP={
    "name": "Turbidity Meters"
   },
   {
+   "id": "svytbvs",
+   "name": "ORP Meter"
+  },
+  {
    "id": "c4s1",
    "name": "MERCK (Germany)"
   },
@@ -9286,8 +9283,16 @@ window.SHOP={
    "name": "HIMEDIA(India)"
   },
   {
+   "id": "s7fmpz6",
+   "name": "LabScan"
+  },
+  {
    "id": "s2n9u18",
    "name": "Multifiber & Fabrics"
+  },
+  {
+   "id": "sg3b0w2",
+   "name": "Gray Scale"
   },
   {
    "id": "sllqrmv",
@@ -9311,7 +9316,7 @@ window.SHOP={
   },
   {
    "id": "s2psu6a",
-   "name": "Lux/Light meters"
+   "name": "Lux & Sound Level meters"
   },
   {
    "id": "shsdp0x",
@@ -9336,6 +9341,10 @@ window.SHOP={
   {
    "id": "sxnmns4",
    "name": "Pocket Scale"
+  },
+  {
+   "id": "slagyt0",
+   "name": "Hanging Scale"
   },
   {
    "id": "sx0h7dd",
@@ -9364,10 +9373,6 @@ window.SHOP={
   {
    "id": "s1nowxi",
    "name": "Stop Watch"
-  },
-  {
-   "id": "ss4u9za",
-   "name": "Soil Test products"
   },
   {
    "id": "sbaxipc",
@@ -9408,10 +9413,6 @@ window.SHOP={
   {
    "id": "sp7hn9z",
    "name": "Burette"
-  },
-  {
-   "id": "s7cmald",
-   "name": "Lactometer"
   },
   {
    "id": "sbtuofc",
@@ -9486,18 +9487,6 @@ window.SHOP={
    "name": "Magnets"
   },
   {
-   "id": "swzogqr",
-   "name": "Magnetic Stirrers"
-  },
-  {
-   "id": "s2shlbq",
-   "name": "Test Kits"
-  },
-  {
-   "id": "ssskcnd",
-   "name": "Refractometers"
-  },
-  {
    "id": "sczggb8",
    "name": "Inorganic Chemicals"
   },
@@ -9508,10 +9497,6 @@ window.SHOP={
   {
    "id": "s6dmdpe",
    "name": "Indicators & Dyes"
-  },
-  {
-   "id": "s7fmpz6",
-   "name": "LabScan"
   },
   {
    "id": "s2kp0ox",
@@ -9532,26 +9517,6 @@ window.SHOP={
   {
    "id": "sigf44a",
    "name": "Distillation Unit"
-  },
-  {
-   "id": "sehi909",
-   "name": "Glucometer"
-  },
-  {
-   "id": "sh8t2ih",
-   "name": "Sound Level Meter"
-  },
-  {
-   "id": "slagyt0",
-   "name": "Hanging Scale"
-  },
-  {
-   "id": "sg3b0w2",
-   "name": "Gray Scale"
-  },
-  {
-   "id": "svytbvs",
-   "name": "ORP Meter"
   }
  ]
 };
