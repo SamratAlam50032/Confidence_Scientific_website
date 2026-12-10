@@ -267,9 +267,11 @@ window.SHOP={
   {
    "code": "CS-22219",
    "name": "Pocket pH Meter Range 0-14",
+   "variants": [],
    "sub": "c2s1",
    "subs": [
-    "c2s1"
+    "c2s1",
+    "sjad3r2"
    ],
    "short": "Pocket pH meter, 0 to 14 pH, made in China.",
    "long": "A pocket pH meter for quick pH checks of water and solutions in the laboratory, school and field.\n\nIdeal for\n• Water testing\n• School labs\n• Field checks\n• Aquariums\n\nKey features\n• Pocket size\n• Full 0 to 14 pH range\n• Protective cap\n\nSpecifications\n• Parameter: pH\n• Range: 0 to 14 pH\n• Type: pocket pH meter\n• Origin: China\n\nSupplied with\n• pH meter\n• Protective cap\n• Battery",
@@ -281,12 +283,12 @@ window.SHOP={
    "images": [
     "images/cs-22219-c2cex2td.jpg",
     "images/cs-22219-fnzsx49b.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-62775",
    "name": "DC Analog Ammeter",
+   "variants": [],
    "sub": "sbaxipc",
    "subs": [
     "sbaxipc",
@@ -301,8 +303,7 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62775-ewol99hb.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-009",
@@ -8197,7 +8198,6 @@ window.SHOP={
   {
    "code": "WT-006",
    "name": "Keen Iron Test Kit 200 Tests for water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8211,7 +8211,8 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-007",
@@ -8335,7 +8336,6 @@ window.SHOP={
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
-   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
@@ -8350,12 +8350,12 @@ window.SHOP={
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8369,12 +8369,12 @@ window.SHOP={
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -8391,12 +8391,12 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-005",
    "name": "Mega 40 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -8413,12 +8413,12 @@ window.SHOP={
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99",
@@ -8434,12 +8434,12 @@ window.SHOP={
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
-   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
@@ -8455,12 +8455,12 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99741",
    "name": "Acrylic Tubular Spring Scale (Hanging Scale) – 50N/5kg Capacity with Zeroing Screw",
-   "variants": [],
    "sub": "slagyt0",
    "subs": [
     "slagyt0"
@@ -8475,7 +8475,8 @@ window.SHOP={
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-152",
@@ -8575,6 +8576,21 @@ window.SHOP={
   {
    "code": "GW-001",
    "name": "Plastic Measuring Jug Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
+   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
+   "price": 45,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/gw-001-dtzwbt6n.jpg",
+    "images/gw-001-kjx67qzv.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -8606,21 +8622,6 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "100ml to 5000ml, graduated plastic jug with spout. Polylab India",
-   "long": "Polylab graduated plastic measuring jug with a pouring spout and handle, light and break-resistant for everyday lab and industrial use.\n\nIdeal for:\n• Labs and schools\n• Industrial and food units\n• Water and chemical dosing\n\nKey features:\n• Clear graduations\n• Pouring spout and handle\n• Break-resistant plastic\n• Available in 6 sizes\n\nSpecifications:\n• Sizes: 100ml, 250ml, 500ml, 1000ml, 2000ml, 5000ml\n• Material: Plastic\n• Type: Graduated jug with handle\n\nSupplied with:\nMeasuring jug",
-   "price": 45,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
    ]
   },
   {
@@ -8746,7 +8747,6 @@ window.SHOP={
   {
    "code": "CS-99743",
    "name": "Plastic Dropper 3ml",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x",
@@ -8763,23 +8763,12 @@ window.SHOP={
     "images/cs-99743-bbd65kr0.jpg",
     "images/cs-99743-356gvm9h.jpg",
     "images/cs-99743-yxrxyo22.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-157",
    "name": "Distilled Water",
-   "variants": [
-    {
-     "name": "5000ml/5Litre",
-     "price": 200,
-     "images": []
-    },
-    {
-     "name": "30 Litre",
-     "price": 950,
-     "images": []
-    }
-   ],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -8794,12 +8783,23 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/c-157-ypmybbw6.jpg"
+   ],
+   "variants": [
+    {
+     "name": "5000ml/5Litre",
+     "price": 200,
+     "images": []
+    },
+    {
+     "name": "30 Litre",
+     "price": 950,
+     "images": []
+    }
    ]
   },
   {
    "code": "C-158",
    "name": "Carbolic Acid 30ml",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -8815,12 +8815,12 @@ window.SHOP={
     "images/c-158-kd6eld93.jpg",
     "images/c-158-n0vz7fbu.jpg",
     "images/c-158-x0o7tgt5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8836,12 +8836,12 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99745",
    "name": "Nebulizer",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8855,12 +8855,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99745-i2vta68y.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8878,12 +8878,12 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99747",
    "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
-   "variants": [],
    "sub": "sx7k1m7",
    "subs": [
     "sx7k1m7"
@@ -8897,12 +8897,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99747-8wlq1e1n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8918,12 +8918,12 @@ window.SHOP={
     "images/cs-99748-ns6kefj2.jpg",
     "images/cs-99748-knq8fgta.jpg",
     "images/cs-99748-yvz7uicm.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8938,12 +8938,12 @@ window.SHOP={
    "images": [
     "images/cs-99749-901r5bbk.jpg",
     "images/cs-99749-rxmcycpz.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
-   "variants": [],
    "sub": "sehi909",
    "subs": [
     "sehi909"
@@ -8958,12 +8958,12 @@ window.SHOP={
    "images": [
     "images/cs-99750-ool0mjsb.jpg",
     "images/cs-99750-t5r82l7p.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8978,12 +8978,12 @@ window.SHOP={
    "images": [
     "images/cs-99751-lpan3uhl.jpg",
     "images/cs-99751-8rzbqvyk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -9001,12 +9001,12 @@ window.SHOP={
     "images/hn-064-u8p43mnr.jpg",
     "images/hn-064-ntj3kqvw.jpg",
     "images/hn-064-p6bc7sng.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99752",
    "name": "Smart Sensor AR814 Digital Sound Level Meter Noise Meter 30~130dB with Carry Box",
-   "variants": [],
    "sub": "sh8t2ih",
    "subs": [
     "sh8t2ih"
@@ -9023,12 +9023,12 @@ window.SHOP={
     "images/cs-99752-wxnmcyly.jpg",
     "images/cs-99752-krd3h032.jpg",
     "images/cs-99752-5g1jv1r2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9042,12 +9042,12 @@ window.SHOP={
    "brand": "Aquasol",
    "images": [
     "images/wt-012-lcf1g4r1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-013",
    "name": "Aquasol Iron Test Kit AE313",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9062,12 +9062,12 @@ window.SHOP={
    "images": [
     "images/wt-013-vrrm467q.jpg",
     "images/wt-013-oxet07mk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-065",
    "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -9081,23 +9081,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-065-euyhj3bu.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
-   "variants": [
-    {
-     "name": "6\"",
-     "price": null,
-     "images": []
-    },
-    {
-     "name": "8\"",
-     "price": null,
-     "images": []
-    }
-   ],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn",
@@ -9113,6 +9102,18 @@ window.SHOP={
    "images": [
     "images/cs-99753-1gf5r9bu.jpg",
     "images/cs-99753-khr4fb8m.jpg"
+   ],
+   "variants": [
+    {
+     "name": "6\"",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "8\"",
+     "price": null,
+     "images": []
+    }
    ]
   },
   {
@@ -9181,7 +9182,6 @@ window.SHOP={
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9197,7 +9197,8 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
