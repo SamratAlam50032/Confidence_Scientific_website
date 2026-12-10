@@ -194,10 +194,8 @@ window.SHOP={
     "siwv6py",
     "sf4zcsj",
     "sypo0sw",
-    "ss4u9za",
     "s8ygcdr",
-    "sxxpmfc",
-    "snpcwri"
+    "sxxpmfc"
    ]
   },
   {
@@ -4316,11 +4314,10 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
-   "sub": "s1ev2ev",
+   "sub": "c1s4",
    "subs": [
-    "s1ev2ev",
     "c1s4",
-    "c2s1"
+    "s1ev2ev"
    ],
    "short": "Takemura DM-15 soil pH and moisture meter, probe type, Japan.",
    "long": "Soil pH and moisture meter from Takemura, Japan. Push the probe into the soil to check the moisture level, helping with watering and soil testing.\n\nIdeal for\n• Farming\n• Gardening and nurseries\n• Soil testing\n• Plant care\n\nKey features\n• Probe-type, push into soil\n• Quick on-the-spot reading\n• Compact\n\nSpecifications\n• Parameter: soil moisture and pH\n• Model: DM-15\n• Brand: Takemura\n• Type: probe-type meter\n• Origin: Japan\n\nSupplied with\n• Meter\n• Battery\n• Instruction manual",
@@ -5976,8 +5973,7 @@ window.SHOP={
    "name": "Soil pH Meter Takemura DM-13",
    "sub": "c1s4",
    "subs": [
-    "c1s4",
-    "c2s1"
+    "c1s4"
    ],
    "short": "Takemura DM-13 soil pH meter (Japan): probe-type, push into soil, also shows moisture level. Battery operated.",
    "long": "The Takemura DM-13 is a probe-type soil meter from Japan. Push the probe into the soil to read pH and check moisture level, which helps with watering and soil care.\n\nIdeal for\n• Farming and agriculture\n• Home gardening and nurseries\n• Soil testing in schools and labs\n• Checking watering needs of plants\n\nKey features\n• Probe pushes directly into soil\n• No chemicals needed for quick checks\n• Battery operated\n• Simple handheld use\n\nSpecifications\n• Model: DM-13\n• Brand: Takemura\n• Origin: Japan\n• Parameter: soil pH (also indicates moisture level)\n• Type: probe-type meter\n• Power: battery\n\nSupplied with\n• Meter\n• Battery\n• Instruction manual",
@@ -8964,7 +8960,8 @@ window.SHOP={
    "name": "Hanna HI981030 GroLine Soil pH Tester",
    "sub": "c1s1",
    "subs": [
-    "c1s1"
+    "c1s1",
+    "c1s4"
    ],
    "short": "GroLine, soil pH tester. Direct soil pH testing, Hanna",
    "long": "Hanna HI981030 GroLine is a soil pH tester for direct measurement in soil, designed for growers and farms.\n\nIdeal for:\n• Agriculture and farms\n• Greenhouses and nurseries\n• Soil testing\n\nKey features:\n• Direct soil pH measurement\n• Portable tester\n\nSpecifications:\n• Brand: Hanna Instruments\n• Model: HI981030 GroLine\n• Parameter: Soil pH\n\nSupplied with:\nTester and manual",
@@ -9116,7 +9113,6 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9132,12 +9128,12 @@ window.SHOP={
     "images/cs-99756-g66znbwz.jpg",
     "images/cs-99756-8v4iigtu.jpg",
     "images/cs-99756-qbb8md9x.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn"
@@ -9153,7 +9149,8 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
@@ -9216,6 +9213,10 @@ window.SHOP={
   {
    "id": "sf8t0p4",
    "name": "HIMEDIA(India)"
+  },
+  {
+   "id": "s7fmpz6",
+   "name": "LabScan"
   },
   {
    "id": "s2n9u18",
@@ -9296,10 +9297,6 @@ window.SHOP={
   {
    "id": "s1nowxi",
    "name": "Stop Watch"
-  },
-  {
-   "id": "ss4u9za",
-   "name": "Soil Test products"
   },
   {
    "id": "sbaxipc",
@@ -9442,10 +9439,6 @@ window.SHOP={
    "name": "Indicators & Dyes"
   },
   {
-   "id": "s7fmpz6",
-   "name": "LabScan"
-  },
-  {
    "id": "s2kp0ox",
    "name": "Calibration Weights"
   },
@@ -9472,10 +9465,6 @@ window.SHOP={
   {
    "id": "sh8t2ih",
    "name": "Sound Level Meter"
-  },
-  {
-   "id": "snpcwri",
-   "name": "Soil pH Meter"
   }
  ]
 };
