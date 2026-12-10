@@ -3967,9 +3967,7 @@ window.SHOP={
    "brand": "EZDO",
    "images": [
     "images/wt-003-8ul1jg4z.jpg",
-    "images/wt-003-rfsd6ckr.jpg",
-    "images/wt-003-4m329hrg.jpg",
-    "images/wt-003-cdb77elo.jpg"
+    "images/wt-003-rfsd6ckr.jpg"
    ]
   },
   {
