@@ -27,7 +27,6 @@ window.SHOP={
     "c1s2",
     "c1s3",
     "c1s6",
-    "s1ev2ev",
     "svytbvs"
    ]
   },
@@ -255,7 +254,6 @@ window.SHOP={
   {
    "code": "CS-22219",
    "name": "Pocket pH Meter Range 0-14",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -271,7 +269,8 @@ window.SHOP={
    "images": [
     "images/cs-22219-c2cex2td.jpg",
     "images/cs-22219-fnzsx49b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-62775",
@@ -336,7 +335,6 @@ window.SHOP={
   {
    "code": "HN-007",
    "name": "Hanna Checktemp Digital Thermometer HI98501",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -353,12 +351,12 @@ window.SHOP={
     "images/hn-007-uh6nbrh6.jpg",
     "images/hn-007-to0trsv4.jpg",
     "images/hn-007-1ci8wujn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-79988",
    "name": "EDTA Disodium Salt 99% AR 500g (Ethylenediamine Tetra acetic Acid) RL",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -372,7 +370,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/cs-79988-1f864t7k.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-138",
@@ -396,7 +395,6 @@ window.SHOP={
   {
    "code": "C-007",
    "name": "Isopropyl Alcohol (IPA) 2.5L (2 Propanol) LabScan",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -411,12 +409,12 @@ window.SHOP={
    "brand": "LabScan",
    "images": [
     "images/c-007-ycv1c6gj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-026",
    "name": "Hydroquinone Powder 100g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -430,7 +428,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-026-2kbn4yim.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-032",
@@ -455,7 +454,6 @@ window.SHOP={
   {
    "code": "CS-21427",
    "name": "Digital Magnetic stirrer with hotplate 85-2",
-   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -469,7 +467,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-21427-7ighluwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-20000",
@@ -493,7 +492,6 @@ window.SHOP={
   {
    "code": "C-120",
    "name": "Magnesium Acetate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -507,12 +505,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-120-rr69xi0v.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-057",
    "name": "Hanna HI3815 Chloride Test Kit",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -528,11 +526,28 @@ window.SHOP={
     "images/hn-057-sdagl20c.jpg",
     "images/hn-057-yrjlf3m9.jpg",
     "images/hn-057-y2jnc5ii.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-27922",
    "name": "Plastic Beaker Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
+   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/cs-27922-chevdr32.jpg",
+    "images/cs-27922-ouw44zy7.jpg",
+    "images/cs-27922-azc1z18b.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -564,28 +579,11 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
-   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/cs-27922-chevdr32.jpg",
-    "images/cs-27922-ouw44zy7.jpg",
-    "images/cs-27922-azc1z18b.jpg"
    ]
   },
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -600,12 +598,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-008",
    "name": "Hanna Free Chlorine Test Kit Replacement Reagents (50 tests) HI3831F",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -620,12 +618,12 @@ window.SHOP={
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-8367",
    "name": "Smart Sensor AR8211+ Digital TDS Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -642,12 +640,12 @@ window.SHOP={
     "images/cs-8367-7dw9458v.jpg",
     "images/cs-8367-1kjkj73s.jpg",
     "images/cs-8367-5d5nq8ue.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-130",
    "name": "Methylene Blue 25gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -661,12 +659,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-130-h98dd5r0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -680,12 +678,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -700,12 +698,12 @@ window.SHOP={
    "brand": "Loba",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-90128",
    "name": "Digital Pocket Scale MH-200 (0.01g–200g) Precision Balance",
-   "variants": [],
    "sub": "sxnmns4",
    "subs": [
     "sxnmns4"
@@ -721,12 +719,12 @@ window.SHOP={
     "images/cs-90128-ohwkmq55.jpg",
     "images/cs-90128-uvslyrk5.jpg",
     "images/cs-90128-5ywnote5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -740,7 +738,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-127-4we6h37m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-28177",
@@ -885,7 +884,6 @@ window.SHOP={
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -904,7 +902,8 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-069",
@@ -928,7 +927,6 @@ window.SHOP={
   {
    "code": "HN-062",
    "name": "Hanna HI9829 Multiparameter Meter with GPS Option",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -951,12 +949,12 @@ window.SHOP={
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
     "images/hn-062-9gwtx626.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-135",
    "name": "Potassium Pyroantimonate 99% 100gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -970,7 +968,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-135-o0jg845e.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-114",
@@ -994,7 +993,6 @@ window.SHOP={
   {
    "code": "CS-46692",
    "name": "Lutron DO Meter PDO-519 Dissolved Oxygen Meter",
-   "variants": [],
    "sub": "sycngbl",
    "subs": [
     "sycngbl"
@@ -1009,12 +1007,12 @@ window.SHOP={
    "images": [
     "images/cs-46692-43aaetdj.jpg",
     "images/cs-46692-2nopvv52.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-110",
    "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1028,7 +1026,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-110-6bcyv96l.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-091",
@@ -1090,7 +1089,6 @@ window.SHOP={
   {
    "code": "CS-62962",
    "name": "Tripod Stand for Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x",
@@ -1105,11 +1103,27 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62962-odw9u58w.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-75957",
    "name": "Lab Bottle China (100ml/250ml/500ml/1000ml/2000ml)",
+   "sub": "s4qm7uc",
+   "subs": [
+    "s4qm7uc"
+   ],
+   "short": "Lab bottle with cap, China. Sizes 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
+   "long": "A laboratory bottle with a cap for storing reagents, solutions and samples. It comes in five sizes from 100 ml to 2000 ml, so you can match the bottle to your batch size.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Water and food testing labs\n\nKey features\n• Screw cap for a tight closure\n• Five sizes to choose from\n• Graduated sizes for easy shelf organising\n• Practical for everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Origin: China\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "",
+   "images": [
+    "images/cs-75957-cb6getzx.jpg",
+    "images/cs-75957-mri49vfw.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -1131,21 +1145,6 @@ window.SHOP={
      "price": 700,
      "images": []
     }
-   ],
-   "sub": "s4qm7uc",
-   "subs": [
-    "s4qm7uc"
-   ],
-   "short": "Lab bottle with cap, China. Sizes 100, 250, 500, 1000 and 2000 ml. For reagents, solutions and samples.",
-   "long": "A laboratory bottle with a cap for storing reagents, solutions and samples. It comes in five sizes from 100 ml to 2000 ml, so you can match the bottle to your batch size.\n\nIdeal for\n• Storing reagents and prepared solutions\n• Collecting and keeping samples\n• School, college and research laboratories\n• Water and food testing labs\n\nKey features\n• Screw cap for a tight closure\n• Five sizes to choose from\n• Graduated sizes for easy shelf organising\n• Practical for everyday lab storage\n\nSpecifications\n• Type: laboratory bottle with cap\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml\n• Origin: China\n• Use: reagent, solution and sample storage\n\nSupplied with\n• Lab bottle with cap, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-75957-cb6getzx.jpg",
-    "images/cs-75957-mri49vfw.jpg"
    ]
   },
   {
@@ -1229,7 +1228,6 @@ window.SHOP={
   {
    "code": "CS-16846",
    "name": "AND-GULF HL-600 Digital Balance",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99",
@@ -1244,7 +1242,8 @@ window.SHOP={
    "brand": "AND",
    "images": [
     "images/cs-16846-i7rv7xte.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-010",
@@ -1287,7 +1286,6 @@ window.SHOP={
   {
    "code": "HN-023",
    "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -1301,12 +1299,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-023-7idl6wpf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-4444",
    "name": "Zeal PH1000 Digital Thermometer Hygrometer Min / Max Ideal for Greenhouse",
-   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me",
@@ -1323,18 +1321,12 @@ window.SHOP={
    "images": [
     "images/cs-4444-7pdpn2s8.jpg",
     "images/cs-4444-ltpr04l2.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-42680",
    "name": "Heating Mantle 500ml",
-   "variants": [
-    {
-     "name": "500ml",
-     "price": 6500,
-     "images": []
-    }
-   ],
    "sub": "sryqr8c",
    "subs": [
     "sryqr8c"
@@ -1348,12 +1340,18 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-42680-hqpixyn6.jpg"
+   ],
+   "variants": [
+    {
+     "name": "500ml",
+     "price": 6500,
+     "images": []
+    }
    ]
   },
   {
    "code": "HN-030",
    "name": "Sulphate Test kit Hanna-HI38000(100 tests)",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1368,7 +1366,8 @@ window.SHOP={
    "images": [
     "images/hn-030-pbceydaa.jpg",
     "images/hn-030-qtladen0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-131",
@@ -1392,7 +1391,6 @@ window.SHOP={
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -1410,7 +1408,8 @@ window.SHOP={
     "images/hn-055-8eptkicl.jpg",
     "images/hn-055-evr6vjrs.jpg",
     "images/hn-055-kh77ql83.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-058",
@@ -1481,7 +1480,6 @@ window.SHOP={
   {
    "code": "CS-99734",
    "name": "Spirit Lamp",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -1497,12 +1495,12 @@ window.SHOP={
     "images/cs-99734-6if6d1rn.jpg",
     "images/cs-99734-9mjzyyxp.jpg",
     "images/cs-99734-lhlnn0hy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-035",
    "name": "Safranine 85% 25g Powder Research Lab",
-   "variants": [],
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe",
@@ -1517,12 +1515,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-035-0kx9o2ij.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99739",
    "name": "Magnet North South (Bar Magnet)",
-   "variants": [],
    "sub": "sdvmx8q",
    "subs": [
     "sdvmx8q"
@@ -1538,7 +1536,8 @@ window.SHOP={
     "images/cs-99739-889x84mo.jpg",
     "images/cs-99739-cuiu05x9.jpg",
     "images/cs-99739-lkx6h7d8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-098",
@@ -1562,7 +1561,6 @@ window.SHOP={
   {
    "code": "CS-99737",
    "name": "Kett FG529 Grain Moisture Meter",
-   "variants": [],
    "sub": "sxdx86b",
    "subs": [
     "sxdx86b"
@@ -1576,7 +1574,8 @@ window.SHOP={
    "brand": "Kett",
    "images": [
     "images/cs-99737-qxk8nddp.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-034",
@@ -1619,7 +1618,6 @@ window.SHOP={
   {
    "code": "C-068",
    "name": "Ammonium Bicarbonate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1633,12 +1631,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-068-gz9q5brc.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-117",
    "name": "Lead Nitrate 99% 500gm Research Lab",
-   "variants": [],
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -1653,7 +1651,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-117-pfifgjx6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-020",
@@ -1718,7 +1717,6 @@ window.SHOP={
   {
    "code": "CS-41170",
    "name": "Family PH Meter Hanna (Copy)",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -1734,12 +1732,12 @@ window.SHOP={
    "images": [
     "images/cs-41170-46r8pv4a.jpg",
     "images/cs-41170-fajiawoy.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-61547",
    "name": "Paper Moisture Meter Model: DM200P",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev"
@@ -1756,12 +1754,12 @@ window.SHOP={
     "images/cs-61547-g87fjrdw.jpg",
     "images/cs-61547-kq3mpq03.jpg",
     "images/cs-61547-wpx45xag.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-023",
    "name": "Catechin Hydrate 1g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -1776,12 +1774,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-023-n845lu45.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-083",
    "name": "Barium Chloride 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -1795,7 +1793,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-083-h8sjv5x4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-041",
@@ -1819,7 +1818,6 @@ window.SHOP={
   {
    "code": "HN-047",
    "name": "GSM Cutter Machine",
-   "variants": [],
    "sub": "szxirb6",
    "subs": [
     "szxirb6"
@@ -1833,7 +1831,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/hn-047-harajzj3.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-82219",
@@ -1857,7 +1856,6 @@ window.SHOP={
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -1872,7 +1870,8 @@ window.SHOP={
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-91727",
@@ -1932,7 +1931,6 @@ window.SHOP={
   {
    "code": "HN-051",
    "name": "Hanna HI98129 Combo pH/EC/TDS Tester (Low Range)",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -1952,12 +1950,12 @@ window.SHOP={
     "images/hn-051-1uvy5abf.jpg",
     "images/hn-051-tzox5chg.jpg",
     "images/hn-051-p3nsfdsa.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-054",
    "name": "Hanna HI9147 Portable Dissolved Oxygen Meter",
-   "variants": [],
    "sub": "sycngbl",
    "subs": [
     "sycngbl"
@@ -1973,12 +1971,12 @@ window.SHOP={
     "images/hn-054-kfgtvd7i.jpg",
     "images/hn-054-j2t2sef6.jpg",
     "images/hn-054-u0ssgfot.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-6696",
    "name": "UNI-T UT306s Infrared Thermometer(-50~500°C) (-58~932°F)",
-   "variants": [],
    "sub": "seja7me",
    "subs": [
     "seja7me"
@@ -1993,7 +1991,8 @@ window.SHOP={
    "images": [
     "images/cs-6696-aqjpjcq9.jpg",
     "images/cs-6696-3whbce5q.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-43125",
@@ -2018,7 +2017,6 @@ window.SHOP={
   {
    "code": "CS-64136",
    "name": "Hanna HI839800 25 Vial COD Reactor",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1"
@@ -2034,7 +2032,8 @@ window.SHOP={
     "images/cs-64136-zo1k2avz.jpg",
     "images/cs-64136-1dn2b7np.jpg",
     "images/cs-64136-oqsh496b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-143",
@@ -2169,7 +2168,6 @@ window.SHOP={
   {
    "code": "CS-23956",
    "name": "Screw Gauge or Micrometer 25 mm China",
-   "variants": [],
    "sub": "sqnvh0o",
    "subs": [
     "sqnvh0o",
@@ -2186,7 +2184,8 @@ window.SHOP={
    "images": [
     "images/cs-23956-pm0l9lbq.jpg",
     "images/cs-23956-dhkw6n7a.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-072",
@@ -2248,7 +2247,6 @@ window.SHOP={
   {
    "code": "CS-35064",
    "name": "Portable Refractometer for Juice, Chemicals 0-90% Brix",
-   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -2263,7 +2261,8 @@ window.SHOP={
    "images": [
     "images/cs-35064-4cwfn3c8.jpg",
     "images/cs-35064-ymrzs5bl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-077",
@@ -2325,7 +2324,6 @@ window.SHOP={
   {
    "code": "CS-53106",
    "name": "Digital Vernier Caliper 150 mm Plastic Slide Caliper 6 Inch",
-   "variants": [],
    "sub": "swurakr",
    "subs": [
     "swurakr",
@@ -2342,7 +2340,8 @@ window.SHOP={
    "images": [
     "images/cs-53106-c450wz5k.jpg",
     "images/cs-53106-hd17e0v3.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-17391",
@@ -2386,7 +2385,6 @@ window.SHOP={
   {
    "code": "CS-14345",
    "name": "Imported Grain Moisture Meter LDS 1G",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2403,7 +2401,8 @@ window.SHOP={
     "images/cs-14345-ahcm9cav.jpg",
     "images/cs-14345-vxft2dht.jpg",
     "images/cs-14345-8uwsjevh.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-25922",
@@ -2428,7 +2427,6 @@ window.SHOP={
   {
    "code": "CS-40419",
    "name": "Petri Dish China",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -2444,7 +2442,8 @@ window.SHOP={
     "images/cs-40419-h8tpfv9x.jpg",
     "images/cs-40419-90xzowgc.jpg",
     "images/cs-40419-ygld6xlo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-075",
@@ -2487,7 +2486,6 @@ window.SHOP={
   {
    "code": "CS-85060",
    "name": "Test Tube Rack (Plastic) 6 Hole",
-   "variants": [],
    "sub": "suxv0es",
    "subs": [
     "suxv0es",
@@ -2504,12 +2502,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-85060-p1oqu7sk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-35862",
    "name": "Iron Checker Reagent HI721-25 Hanna",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -2524,12 +2522,12 @@ window.SHOP={
    "images": [
     "images/cs-35862-6tb0y8d7.jpg",
     "images/cs-35862-uvrlh9vr.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-105",
    "name": "Cupric Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -2543,7 +2541,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-105-tqozz0ij.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-68749",
@@ -2568,6 +2567,22 @@ window.SHOP={
   {
    "code": "CS-99740",
    "name": "Magnetic Stirrer Bar (PTFE Coated)",
+   "sub": "sdvmx8q",
+   "subs": [
+    "sdvmx8q",
+    "sf4zcsj"
+   ],
+   "short": "PTFE-coated magnetic stirring bar, 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
+   "long": "A PTFE-coated magnetic stirring bar for magnetic stirrers and hot plate stirrers, used in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample.\n\nIdeal for\n• Stirring in beakers and flasks\n• Hot plate stirrer work\n• Test tubes and vials (0.5 inch)\n• 100 to 250 mL beakers (1 inch)\n• Larger flasks and beakers (1.5 and 2 inch)\n\nKey features\n• Magnetic core with PTFE (Teflon) coating\n• Resists most acids, alkalis and organic solvents\n• Does not contaminate the sample\n• Four sizes to choose from\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Available sizes: 0.5, 1, 1.5 and 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer\n• Origin: Romania\n\nSupplied with\n• Stirring bar, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Romania",
+   "brand": "",
+   "images": [
+    "images/cs-99740-ce1jxqhs.jpg",
+    "images/cs-99740-4bko5s5n.jpg"
+   ],
    "variants": [
     {
      "name": "0.5 inch",
@@ -2589,28 +2604,11 @@ window.SHOP={
      "price": 580,
      "images": []
     }
-   ],
-   "sub": "sdvmx8q",
-   "subs": [
-    "sdvmx8q",
-    "sf4zcsj"
-   ],
-   "short": "PTFE-coated magnetic stirring bar, 0.5, 1, 1.5 and 2 inch. Chemical resistant, for hot plate stirrers.",
-   "long": "A PTFE-coated magnetic stirring bar for magnetic stirrers and hot plate stirrers, used in beakers and flasks. The coating resists most acids, alkalis and solvents and does not contaminate the sample.\n\nIdeal for\n• Stirring in beakers and flasks\n• Hot plate stirrer work\n• Test tubes and vials (0.5 inch)\n• 100 to 250 mL beakers (1 inch)\n• Larger flasks and beakers (1.5 and 2 inch)\n\nKey features\n• Magnetic core with PTFE (Teflon) coating\n• Resists most acids, alkalis and organic solvents\n• Does not contaminate the sample\n• Four sizes to choose from\n\nSpecifications\n• Construction: magnetic core with PTFE (Teflon) coating\n• Available sizes: 0.5, 1, 1.5 and 2 inch\n• Chemical resistance: most acids, alkalis and organic solvents\n• Use with: any magnetic stirrer or hot plate stirrer\n• Origin: Romania\n\nSupplied with\n• Stirring bar, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Romania",
-   "brand": "",
-   "images": [
-    "images/cs-99740-ce1jxqhs.jpg",
-    "images/cs-99740-4bko5s5n.jpg"
    ]
   },
   {
    "code": "CS-62873",
    "name": "Milk Butyrometer Glass 10.75ml for Milk Fat Test",
-   "variants": [],
    "sub": "s1csp0j",
    "subs": [
     "s1csp0j"
@@ -2624,7 +2622,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62873-rq1pjkp6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-015",
@@ -2649,7 +2648,6 @@ window.SHOP={
   {
    "code": "C-019",
    "name": "Sodium Bitartrate 500g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -2664,12 +2662,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-019-1n7ptnxl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-9975",
    "name": "Calcium carbonate 500gm Merck Germany",
-   "variants": [],
    "sub": "c4s1",
    "subs": [
     "c4s1"
@@ -2683,7 +2681,8 @@ window.SHOP={
    "brand": "Merck Germany",
    "images": [
     "images/cs-9975-bljfbmdj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-23086",
@@ -2886,7 +2885,6 @@ window.SHOP={
   {
    "code": "CS-52137",
    "name": "Mini Magnetic Stirrer C1 Adjustable Stirrer 3L",
-   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -2901,7 +2899,8 @@ window.SHOP={
    "images": [
     "images/cs-52137-ieb2hgtq.jpg",
     "images/cs-52137-j73vpiku.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-36866",
@@ -3140,7 +3139,6 @@ window.SHOP={
   {
    "code": "CS-79540",
    "name": "Magnifying Glass with Light Including Battery 75mm",
-   "variants": [],
    "sub": "s8ygcdr",
    "subs": [
     "s8ygcdr",
@@ -3156,7 +3154,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-79540-pn35fvyg.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-149",
@@ -3887,7 +3886,6 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -3907,7 +3905,8 @@ window.SHOP={
     "images/hn-049-dby0exnv.jpg",
     "images/hn-049-45phlz4o.jpg",
     "images/hn-049-ob6wi0id.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-57042",
@@ -3951,7 +3950,6 @@ window.SHOP={
   {
    "code": "WT-003",
    "name": "EZDO COND-5021 Conductivity Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -3967,7 +3965,8 @@ window.SHOP={
    "images": [
     "images/wt-003-888kimya.jpg",
     "images/wt-003-7bifio6r.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-141",
@@ -4149,7 +4148,6 @@ window.SHOP={
   {
    "code": "WT-002",
    "name": "EZDO TDS-5031 TDS Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -4166,7 +4164,8 @@ window.SHOP={
     "images/wt-002-be7apikg.jpg",
     "images/wt-002-il6ypk8m.jpg",
     "images/wt-002-60lfeli8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-003",
@@ -4330,7 +4329,6 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -4350,7 +4348,8 @@ window.SHOP={
     "images/cs-11611-3143b8h4.jpg",
     "images/cs-11611-zcbclbgo.jpg",
     "images/cs-11611-p79tvdn9.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-36049",
@@ -4750,7 +4749,6 @@ window.SHOP={
   {
    "code": "CS-1188",
    "name": "Smart Sensor Digital Lux Meter AS813",
-   "variants": [],
    "sub": "s2psu6a",
    "subs": [
     "s2psu6a"
@@ -4766,12 +4764,12 @@ window.SHOP={
     "images/cs-1188-mz82aai5.jpg",
     "images/cs-1188-9ddfkbzw.jpg",
     "images/cs-1188-1ut0vdhx.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-005",
    "name": "EZDO PH-6011 pH Meter",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2",
@@ -4787,7 +4785,8 @@ window.SHOP={
    "images": [
     "images/wt-005-5d15707l.jpg",
     "images/wt-005-sy4ys1pj.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-15677",
@@ -4951,7 +4950,6 @@ window.SHOP={
   {
    "code": "CS-96654",
    "name": "5 in 1 Water Quality Tester for TDS, EC, pH, Salinity, Temp.",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -4968,7 +4966,8 @@ window.SHOP={
    "images": [
     "images/cs-96654-1pxpu5ut.jpg",
     "images/cs-96654-8elbp7ra.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-029",
@@ -5073,7 +5072,6 @@ window.SHOP={
   {
    "code": "HN-052",
    "name": "Hanna HI98130 Combo pH/EC/TDS Tester (High Range)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -5092,7 +5090,8 @@ window.SHOP={
     "images/hn-052-s48vghmq.jpg",
     "images/hn-052-y1424gdb.jpg",
     "images/hn-052-x4ijsiyl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-139",
@@ -5243,7 +5242,6 @@ window.SHOP={
   {
    "code": "CS-2606",
    "name": "SMART SENSOR PH828+ Digital pH Meter Waterproof",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -5260,7 +5258,8 @@ window.SHOP={
     "images/cs-2606-45fkn0dm.jpg",
     "images/cs-2606-nmzk226b.jpg",
     "images/cs-2606-dk8qw3ty.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-44125",
@@ -5343,7 +5342,6 @@ window.SHOP={
   {
    "code": "CS-71903",
    "name": "Glass Prism 50 x 50 mm Indian",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1",
@@ -5359,7 +5357,8 @@ window.SHOP={
    "images": [
     "images/cs-71903-pr9dzi95.jpg",
     "images/cs-71903-pa2i2jrd.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-034",
@@ -5934,7 +5933,6 @@ window.SHOP={
   {
    "code": "CS-86351",
    "name": "Wire Net with Asbestos for Laboratory Use",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -5948,7 +5946,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-86351-1stoy6wu.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-150",
@@ -5972,7 +5971,6 @@ window.SHOP={
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
-   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -5986,7 +5984,8 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-060-m17u52in.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71614",
@@ -6075,7 +6074,6 @@ window.SHOP={
   {
    "code": "HN-061",
    "name": "Hanna HI96800 Digital Refractometer (Refractive Index and Brix)",
-   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -6089,12 +6087,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-061-lzmntzol.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-024",
    "name": "Benzoyl Peroxide 75% 500g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b"
@@ -6108,7 +6106,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-024-3frkhviq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-8226",
@@ -7060,7 +7059,6 @@ window.SHOP={
   {
    "code": "HN-050",
    "name": "Hanna HI98192 Portable EC/TDS/Resistivity/Salinity Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2"
@@ -7078,7 +7076,8 @@ window.SHOP={
     "images/hn-050-4xegc2qk.jpg",
     "images/hn-050-45z5t4ca.jpg",
     "images/hn-050-1v9cj5p4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-95148",
@@ -7156,7 +7155,6 @@ window.SHOP={
   {
    "code": "WT-004",
    "name": "EZDO TDS-6031 TDS Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2"
@@ -7172,7 +7170,8 @@ window.SHOP={
     "images/wt-004-z9pkdpuw.jpg",
     "images/wt-004-rlflvr0p.jpg",
     "images/wt-004-jlqa6sb1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71088",
@@ -7507,7 +7506,6 @@ window.SHOP={
   {
    "code": "WT-001",
    "name": "EZDO PH-5011 pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -7525,7 +7523,8 @@ window.SHOP={
     "images/wt-001-69jhtt2m.jpg",
     "images/wt-001-fsj76wcj.jpg",
     "images/wt-001-xd35zxks.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-25375",
@@ -8665,7 +8664,6 @@ window.SHOP={
   {
    "code": "CS-99742",
    "name": "Benetech GM760 pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -8684,12 +8682,12 @@ window.SHOP={
     "images/cs-99742-7jop16ut.jpg",
     "images/cs-99742-8lyg3580.jpg",
     "images/cs-99742-3q87z8c4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -8708,7 +8706,8 @@ window.SHOP={
     "images/hn-063-7ijapd2j.jpg",
     "images/hn-063-9lmbhekk.jpg",
     "images/hn-063-mjc97g9l.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "GW-003",
@@ -8839,7 +8838,6 @@ window.SHOP={
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8855,7 +8853,8 @@ window.SHOP={
     "images/cs-99744-uqm1wh6w.jpg",
     "images/cs-99744-k4sqqioh.jpg",
     "images/cs-99744-j8v2plnn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99745",
@@ -8975,7 +8974,6 @@ window.SHOP={
   {
    "code": "CS-99751",
    "name": "Human Body Digital Thermometer",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8990,12 +8988,12 @@ window.SHOP={
    "images": [
     "images/cs-99751-lpan3uhl.jpg",
     "images/cs-99751-8rzbqvyk.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -9014,7 +9012,8 @@ window.SHOP={
     "images/hn-064-u8p43mnr.jpg",
     "images/hn-064-ntj3kqvw.jpg",
     "images/hn-064-p6bc7sng.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99752",
@@ -9040,7 +9039,6 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -9054,7 +9052,8 @@ window.SHOP={
    "brand": "Aquasol",
    "images": [
     "images/wt-012-lcf1g4r1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-013",
@@ -9097,18 +9096,6 @@ window.SHOP={
   {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
-   "variants": [
-    {
-     "name": "6\"",
-     "price": null,
-     "images": []
-    },
-    {
-     "name": "8\"",
-     "price": null,
-     "images": []
-    }
-   ],
    "sub": "sarg0tn",
    "subs": [
     "sarg0tn",
@@ -9125,6 +9112,18 @@ window.SHOP={
    "images": [
     "images/cs-99753-1gf5r9bu.jpg",
     "images/cs-99753-khr4fb8m.jpg"
+   ],
+   "variants": [
+    {
+     "name": "6\"",
+     "price": null,
+     "images": []
+    },
+    {
+     "name": "8\"",
+     "price": null,
+     "images": []
+    }
    ]
   },
   {
@@ -9171,7 +9170,6 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9188,12 +9186,12 @@ window.SHOP={
     "images/cs-99756-8v4iigtu.jpg",
     "images/cs-99756-kazr9evv.jpg",
     "images/cs-99756-qbb8md9x.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9209,7 +9207,8 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
