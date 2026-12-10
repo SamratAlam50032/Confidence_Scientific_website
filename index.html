@@ -344,6 +344,12 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 .dd button{border-bottom:1px solid var(--line);border-radius:0}
 .dd button:last-child{border-bottom:0}
 </style>
+<style>@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#grid .card,#cgrid .ccard{animation:cardIn .42s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*40ms)}
+#grid .card,#cgrid .ccard{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+@media(hover:hover){#grid .card:hover,#cgrid .ccard:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(42,17,25,.12)}}
+#grid .card:active,#cgrid .ccard:active{transform:scale(.975)}
+@media(prefers-reduced-motion:reduce){#grid .card,#cgrid .ccard{animation:none;transition:none}}</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap" id="tbInfo"></div></div>
@@ -537,7 +543,7 @@ function drawCats(){const g=$("#cgrid");g.textContent="";
     if(c[2]){const ic=document.createElement("span");ic.className="ic";const im=document.createElement("img");im.src=c[2];im.alt="";im.loading="lazy";ic.appendChild(im);d.classList.add("has");d.prepend(ic)}
     d.querySelector("h3").textContent=c[0]; const n=P.filter(p=>inC(p,i)).length; d.querySelector("small").textContent=n+(n===1?" product":" products")+(c[1].length?" · "+c[1].length+(c[1].length===1?" type":" types"):"");
     d.onclick=()=>go(i,-1);
-    g.appendChild(d)})}
+    d.style.setProperty("--i",Math.min(i,10));g.appendChild(d)})}
 let dpop=null,dbtn=null;
 function closePop(){if(dpop){dpop.remove();dpop=null;dbtn.setAttribute("aria-expanded","false");dbtn=null}}
 function mkSel(label,opts,val,fn,host){const w=document.createElement("div");w.className="fs";const bt=document.createElement("button");bt.type="button";bt.className="dsel";bt.setAttribute("aria-haspopup","listbox");bt.setAttribute("aria-expanded","false");bt.setAttribute("aria-label",label);
@@ -572,7 +578,7 @@ function draw(){
   mkSel("Sort products",[["","Sort: Default"],["asc","Price: Low to High"],["desc","Price: High to Low"]],so,v=>{so=v;draw()},$("#crumb"));
   if(so){const pr=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};list=list.slice().sort((a,b)=>{const x=pr(a),y=pr(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
-  const g=$("#grid");g.textContent="";list.forEach(p=>g.appendChild(card(p)));
+  const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});
 }
 $("#q").addEventListener("input",e=>{q=e.target.value;if(q){showHome(false);cat=sub=-1}draw()});
