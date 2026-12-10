@@ -199,8 +199,7 @@ window.SHOP={
     "sypo0sw",
     "ss4u9za",
     "s8ygcdr",
-    "sxxpmfc",
-    "snpcwri"
+    "sxxpmfc"
    ]
   },
   {
@@ -9184,9 +9183,10 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "sub": "sarg0tn",
+   "variants": [],
+   "sub": "sg3b0w2",
    "subs": [
-    "sarg0tn"
+    "sg3b0w2"
    ],
    "short": "Gray scale for staining and change in colour, SDC",
    "long": "Gray scale used in textile testing to assess colour fastness by comparing the contrast between tested and untested fabric.\n\nIdeal for:\n• Textile and garment testing labs\n• Colour fastness testing\n\nKey features:\n• Standard grey chips for rating\n• Rating from 1 to 5\n\nSpecifications:\n• Brand: SDC\n• Use: Staining and change in colour\n\nSupplied with:\nGray scale",
@@ -9200,12 +9200,12 @@ window.SHOP={
     "images/cs-99756-8v4iigtu.jpg",
     "images/cs-99756-kazr9evv.jpg",
     "images/cs-99756-qbb8md9x.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
+   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9221,8 +9221,7 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ],
-   "variants": []
+   ]
   }
  ],
  "subs": [
@@ -9541,10 +9540,6 @@ window.SHOP={
   {
    "id": "sh8t2ih",
    "name": "Sound Level Meter"
-  },
-  {
-   "id": "snpcwri",
-   "name": "Soil pH Meter"
   },
   {
    "id": "slagyt0",
