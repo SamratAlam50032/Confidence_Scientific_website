@@ -1066,7 +1066,8 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/cs-2951-ltunh37j.jpg"
+    "images/cs-2951-ltunh37j.jpg",
+    "images/cs-2951-28i0mrls.jpg"
    ]
   },
   {
