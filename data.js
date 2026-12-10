@@ -26,11 +26,7 @@ window.SHOP={
     "c1s1",
     "c1s2",
     "c1s3",
-    "c1s6",
-    "s1ev2ev",
-    "sn3e4hq",
-    "s2shlbq",
-    "ssskcnd"
+    "c1s6"
    ]
   },
   {
@@ -81,7 +77,9 @@ window.SHOP={
     "sqnvh0o",
     "s1nowxi",
     "sdvmx8q",
-    "swzogqr"
+    "swzogqr",
+    "c4s1",
+    "sc0xb4g"
    ]
   },
   {
@@ -267,7 +265,6 @@ window.SHOP={
   {
    "code": "CS-22219",
    "name": "Pocket pH Meter Range 0-14",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -283,12 +280,12 @@ window.SHOP={
    "images": [
     "images/cs-22219-c2cex2td.jpg",
     "images/cs-22219-fnzsx49b.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-62775",
    "name": "DC Analog Ammeter",
-   "variants": [],
    "sub": "sbaxipc",
    "subs": [
     "sbaxipc",
@@ -303,12 +300,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-62775-ewol99hb.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-009",
    "name": "Hanna Total Chlorine Test Kit Replacement Reagents (50 tests) HI3831T",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -324,7 +321,8 @@ window.SHOP={
     "images/hn-009-xdtmuymu.jpg",
     "images/hn-009-pnd9jzz8.jpg",
     "images/hn-009-hwpro1g0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-004",
@@ -369,7 +367,6 @@ window.SHOP={
   {
    "code": "CS-79988",
    "name": "EDTA Disodium Salt 99% AR 500g (Ethylenediamine Tetra acetic Acid) RL",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -383,12 +380,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/cs-79988-1f864t7k.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-138",
    "name": "Silica Gel Blue 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -402,7 +399,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-138-ebgzfgph.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-007",
@@ -445,7 +443,6 @@ window.SHOP={
   {
    "code": "HN-032",
    "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
-   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -460,12 +457,12 @@ window.SHOP={
    "images": [
     "images/hn-032-cp784j5y.jpg",
     "images/hn-032-p6o2lkno.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-21427",
    "name": "Digital Magnetic stirrer with hotplate 85-2",
-   "variants": [],
    "sub": "sf4zcsj",
    "subs": [
     "sf4zcsj"
@@ -479,7 +476,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-21427-7ighluwn.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-20000",
@@ -543,6 +541,22 @@ window.SHOP={
   {
    "code": "CS-27922",
    "name": "Plastic Beaker Polylab India (100ml/250ml/500ml/1000ml/2000ml/5000ml)",
+   "sub": "slsps97",
+   "subs": [
+    "slsps97"
+   ],
+   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
+   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Polylab",
+   "images": [
+    "images/cs-27922-chevdr32.jpg",
+    "images/cs-27922-ouw44zy7.jpg",
+    "images/cs-27922-azc1z18b.jpg"
+   ],
    "variants": [
     {
      "name": "100ml",
@@ -574,28 +588,11 @@ window.SHOP={
      "price": 650,
      "images": []
     }
-   ],
-   "sub": "slsps97",
-   "subs": [
-    "slsps97"
-   ],
-   "short": "Polylab plastic beaker, graduated, 100 to 5000 ml. Made in India.",
-   "long": "A graduated plastic beaker that is light and break-resistant, for mixing and holding liquids. Available in six sizes from 100 ml to 5000 ml.\n\nIdeal for\n• Mixing and holding solutions\n• School and college labs\n• Water testing and sampling\n• Industrial and field use\n• Places where glass may break\n\nKey features\n• Graduated for approximate volume reading\n• Light and break-resistant\n• Six sizes from 100 ml to 5000 ml\n• Easy to clean and reuse\n\nSpecifications\n• Type: plastic beaker, graduated\n• Available sizes: 100 ml, 250 ml, 500 ml, 1000 ml, 2000 ml, 5000 ml\n• Brand: Polylab\n• Origin: India\n• Material: plastic\n\nSupplied with\n• Beaker, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Polylab",
-   "images": [
-    "images/cs-27922-chevdr32.jpg",
-    "images/cs-27922-ouw44zy7.jpg",
-    "images/cs-27922-azc1z18b.jpg"
    ]
   },
   {
    "code": "C-030",
    "name": "Thiourea Extra Pure 500g Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -610,12 +607,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-030-a3miob8p.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-008",
    "name": "Hanna Free Chlorine Test Kit Replacement Reagents (50 tests) HI3831F",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -630,12 +627,12 @@ window.SHOP={
    "images": [
     "images/hn-008-sz44cvv5.jpg",
     "images/hn-008-qsoxexf9.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-8367",
    "name": "Smart Sensor AR8211+ Digital TDS Meter",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -652,7 +649,8 @@ window.SHOP={
     "images/cs-8367-7dw9458v.jpg",
     "images/cs-8367-1kjkj73s.jpg",
     "images/cs-8367-5d5nq8ue.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-130",
@@ -676,7 +674,6 @@ window.SHOP={
   {
    "code": "C-015",
    "name": "L-Ascorbic Acid 100g 99% (Vitamin C) Research Lab",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -691,12 +688,12 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-015-mnjdniav.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-054",
    "name": "Amyl Alcohol 500mL Loba India",
-   "variants": [],
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -711,7 +708,8 @@ window.SHOP={
    "brand": "Loba",
    "images": [
     "images/c-054-l8i0lt42.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-90128",
@@ -737,7 +735,6 @@ window.SHOP={
   {
    "code": "C-127",
    "name": "Manganese Sulphate 500gm Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -751,11 +748,27 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/c-127-4we6h37m.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-28177",
    "name": "Measuring Cylinder Pyrex (10ml/25ml/50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "szjdhbt",
+   "subs": [
+    "szjdhbt"
+   ],
+   "short": "Graduated measuring cylinder, 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml. Pyrex borosilicate glass.",
+   "long": "Graduated measuring cylinder for measuring liquid volumes in the laboratory. Available in 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• School and college labs\n• Preparing solutions and reagents\n• Measuring liquid volumes quickly\n• Quality control and research labs\n\nKey features\n• Graduated scale for easy reading\n• Tall, narrow shape for good accuracy\n• Pouring spout\n• Wide sizes range to choose from\n\nSpecifications\n• Type: graduated measuring cylinder\n• Available sizes: 10ml/25ml/50ml/100ml/250ml/500ml/1000ml\n• Brand: Pyrex\n• Material: borosilicate glass\n\nSupplied with\n• Measuring cylinder, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Pyrex",
+   "images": [
+    "images/cs-28177-fnfl8o3p.jpg",
+    "images/cs-28177-clpeepgz.jpg"
+   ],
    "variants": [
     {
      "name": "10ml",
@@ -792,27 +805,11 @@ window.SHOP={
      "price": 800,
      "images": []
     }
-   ],
-   "sub": "szjdhbt",
-   "subs": [
-    "szjdhbt"
-   ],
-   "short": "Graduated measuring cylinder, 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml. Pyrex borosilicate glass.",
-   "long": "Graduated measuring cylinder for measuring liquid volumes in the laboratory. Available in 10ml, 25ml, 50ml, 100ml, 250ml, 500ml, 1000ml.\n\nIdeal for\n• School and college labs\n• Preparing solutions and reagents\n• Measuring liquid volumes quickly\n• Quality control and research labs\n\nKey features\n• Graduated scale for easy reading\n• Tall, narrow shape for good accuracy\n• Pouring spout\n• Wide sizes range to choose from\n\nSpecifications\n• Type: graduated measuring cylinder\n• Available sizes: 10ml/25ml/50ml/100ml/250ml/500ml/1000ml\n• Brand: Pyrex\n• Material: borosilicate glass\n\nSupplied with\n• Measuring cylinder, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Pyrex",
-   "images": [
-    "images/cs-28177-fnfl8o3p.jpg",
-    "images/cs-28177-clpeepgz.jpg"
    ]
   },
   {
    "code": "CS-20610",
    "name": "Titanium Dioxide AR 500g Research Lab",
-   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -826,7 +823,8 @@ window.SHOP={
    "brand": "Research Lab",
    "images": [
     "images/cs-20610-78j72buo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-88029",
@@ -850,6 +848,21 @@ window.SHOP={
   {
    "code": "CS-45049",
    "name": "Conical Flask China (50ml/100ml/250ml/500ml/1000ml)",
+   "sub": "s2d9p1q",
+   "subs": [
+    "s2d9p1q"
+   ],
+   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
+   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "China",
+   "brand": "",
+   "images": [
+    "images/cs-45049-394ntcre.jpg",
+    "images/cs-45049-wnxmubb4.jpg"
+   ],
    "variants": [
     {
      "name": "50ml",
@@ -876,27 +889,11 @@ window.SHOP={
      "price": 450,
      "images": []
     }
-   ],
-   "sub": "s2d9p1q",
-   "subs": [
-    "s2d9p1q"
-   ],
-   "short": "China conical flask with graduation marks. Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.",
-   "long": "Conical (Erlenmeyer) flask (China) with a narrow neck and graduation marks, used for titrations, mixing, heating and storing solutions. Available in 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml.\n\nIdeal for\n• Titrations\n• Mixing and swirling solutions\n• Heating solutions\n• Storing and preparing reagents\n• School and college practicals\n\nKey features\n• Narrow neck reduces splashing and loss\n• Conical shape suits swirling\n• Graduation marks for approximate volume\n• Flat base\n• Available in 5 sizes\n\nSpecifications\n• Type: conical (Erlenmeyer) flask, graduated\n• Sizes: 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Origin: China\n• Material: glass\n• Neck: narrow\n• Marking: graduation marks\n\nSupplied with\n• Conical flask, in the size you order",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "China",
-   "brand": "",
-   "images": [
-    "images/cs-45049-394ntcre.jpg",
-    "images/cs-45049-wnxmubb4.jpg"
    ]
   },
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "variants": [],
    "sub": "c2s1",
    "subs": [
     "c2s1",
@@ -915,7 +912,8 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-069",
