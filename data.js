@@ -30,7 +30,8 @@ window.SHOP={
     "s1ev2ev",
     "sn3e4hq",
     "s2shlbq",
-    "ssskcnd"
+    "ssskcnd",
+    "svytbvs"
    ]
   },
   {
@@ -892,9 +893,11 @@ window.SHOP={
   {
    "code": "HN-056",
    "name": "Hanna HI991001 Waterproof Portable pH Meter",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1",
+    "c1s1"
    ],
    "short": "Hanna HI991001 portable pH meter, pH -2.00 to 16.00, ±0.02 pH, temp to 105°C. IP67, titanium probe.",
    "long": "Hanna HI991001 waterproof portable pH and temperature meter with an extended pH range for strong acids and alkalis. Uses the HI12963 preamplified titanium-body probe with a cloth junction that resists clogging.\n\nIdeal for\n• Field pH measurement\n• Strong acids and alkalis\n• Process and wastewater checks\n• Food and dairy processing\n\nKey features\n• Extended pH range\n• Titanium-body probe, cloth junction\n• Automatic 1 or 2 point calibration\n• Automatic temperature compensation\n• IP67 waterproof\n\nSpecifications\n• Brand: Hanna Instruments\n• pH: -2.00 to 16.00, resolution 0.01, accuracy ±0.02 pH\n• mV: ±825 mV\n• Temperature: -5.0 to 105.0°C, accuracy ±0.5°C up to 60°C\n• Calibration: automatic, 1 or 2 points, buffers 4.01 / 7.01 / 10.01 or NIST\n• Probe: HI12963, titanium body, 1 m cable\n• Protection: IP67\n• Power: 3 x 1.5V AAA, about 1400 hours\n• Warranty: 2 years\n\nSupplied with\n• HI991001 meter with HI12963 probe\n• pH 4.01 and 7.01 buffer sachets\n• 2 cleaning solution sachets\n• 100 mL beaker\n• 3 x AAA batteries\n• Rugged carrying case\n• Meter and probe calibration certificates\n• Instruction manual",
@@ -909,8 +912,7 @@ window.SHOP={
     "images/hn-056-cpzgdbc7.jpg",
     "images/hn-056-x8qnyd0d.jpg",
     "images/hn-056-wrwezeb6.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-069",
@@ -934,9 +936,14 @@ window.SHOP={
   {
    "code": "HN-062",
    "name": "Hanna HI9829 Multiparameter Meter with GPS Option",
-   "sub": "sn3e4hq",
+   "variants": [],
+   "sub": "c2s1",
    "subs": [
-    "sn3e4hq"
+    "c2s1",
+    "c2s2",
+    "svytbvs",
+    "c2s3",
+    "sycngbl"
    ],
    "short": "Hanna HI9829 multiparameter meter: pH, ORP, EC/TDS, DO, turbidity, ISE, temp. IP67, 44,000 samples, GPS option.",
    "long": "Hanna HI9829 rugged portable multiparameter meter for water quality surveys. One multisensor probe can measure pH, ORP, conductivity, TDS, dissolved oxygen, turbidity and ion selective electrodes, with optional GPS to record sampling position.\n\nIdeal for\n• Water quality surveys\n• Rivers, lakes and groundwater\n• Wastewater and environmental monitoring\n• Aquaculture\n\nKey features\n• Multisensor probe for many parameters\n• Ammonium, chloride and nitrate ISE sensors\n• Optional GPS\n• Large data memory\n• Autonomous logging probe available\n\nSpecifications\n• Brand: Hanna Instruments\n• pH accuracy: ±0.02 pH, 1 to 3 point calibration\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• DO: 0.0 to 500.0% saturation, 0.00 to 50.00 ppm\n• EC accuracy: ±1% of reading or ±1 µS/cm\n• Temperature: -5.00 to 55.00°C, accuracy ±0.15°C\n• Memory: 44,000 samples; logging probe up to 140,000 readings\n• Protection: meter IP67, probe IP68\n• Power: 4 x C NiMH rechargeable, about 140 hours without GPS/turbidity\n• GPS (optional): 12 channel receiver\n• Probe cable: 4, 10 or 20 m\n\nSupplied with\n• Meter and multiparameter probe\n• Carrying case\n• USB adapter and PC software (see kit option)",
@@ -952,8 +959,7 @@ window.SHOP={
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
     "images/hn-062-9gwtx626.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-135",
@@ -8883,7 +8889,6 @@ window.SHOP={
   {
    "code": "CS-99747",
    "name": "Autoclave Portable 9\"x9\" Single Drum Electric 30L Steam Sterilizer",
-   "variants": [],
    "sub": "sx7k1m7",
    "subs": [
     "sx7k1m7"
@@ -8897,12 +8902,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99747-8wlq1e1n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99748",
    "name": "Water Distillation Unit Distilled Water Plant P21001 (4 Liter/H) India",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8914,12 +8919,12 @@ window.SHOP={
    "featured": 0,
    "origin": "India",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99749",
    "name": "SS Distillation Unit Distilled Water Plant (5 Liter/H)",
-   "variants": [],
    "sub": "sigf44a",
    "subs": [
     "sigf44a"
@@ -8931,7 +8936,8 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "",
-   "images": []
+   "images": [],
+   "variants": []
   },
   {
    "code": "CS-99750",
@@ -9519,6 +9525,10 @@ window.SHOP={
   {
    "id": "sg3b0w2",
    "name": "Gray Scale"
+  },
+  {
+   "id": "svytbvs",
+   "name": "ORP Meter"
   }
  ]
 };
