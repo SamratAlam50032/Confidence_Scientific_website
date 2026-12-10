@@ -8831,9 +8831,10 @@ window.SHOP={
   {
    "code": "CS-99745",
    "name": "Nebulizer",
-   "sub": "s700fib",
+   "variants": [],
+   "sub": "sbh5wuc",
    "subs": [
-    "s700fib"
+    "sbh5wuc"
    ],
    "short": "Compact nebulizer for aerosol therapy",
    "long": "Compact nebulizer that turns liquid medicine into a fine mist for easy inhalation.\n\nIdeal for:\n• Home and clinic use\n\nKey features:\n• Compact and portable\n• Includes mask and tube\n\nSpecifications:\n• Type: Compressor nebulizer\n\nSupplied with:\nNebulizer unit, mask and tube",
@@ -8844,12 +8845,12 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99745-i2vta68y.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99746",
    "name": "ALPK2 B.P Machine with Stethoscope",
+   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8867,8 +8868,7 @@ window.SHOP={
     "images/cs-99746-ko172um1.jpg",
     "images/cs-99746-gndc2y5y.jpg",
     "images/cs-99746-lxo4kzkl.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99747",
