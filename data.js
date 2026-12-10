@@ -5896,6 +5896,7 @@ window.SHOP={
   {
    "code": "CS-19421",
    "name": "Phenol Red Indicator 25g Research Lab",
+   "variants": [],
    "sub": "c4s2",
    "subs": [
     "c4s2"
@@ -5908,9 +5909,8 @@ window.SHOP={
    "origin": "",
    "brand": "Research Lab",
    "images": [
-    "images/cs-19421-f532mthd.jpg"
-   ],
-   "variants": []
+    "images/cs-19421-106xig34.jpg"
+   ]
   },
   {
    "code": "CS-21503",
