@@ -8934,7 +8934,7 @@ window.SHOP={
    "origin": "India",
    "brand": "",
    "images": [
-    "images/cs-99748-ifpm30fu.jpg"
+    "images/cs-99748-mlg5tmn4.jpg"
    ]
   },
   {
