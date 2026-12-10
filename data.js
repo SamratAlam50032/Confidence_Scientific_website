@@ -9001,6 +9001,7 @@ window.SHOP={
   {
    "code": "HN-064",
    "name": "Hanna HI981030 GroLine Soil pH Tester",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -9014,13 +9015,10 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
+    "images/hn-064-lxzgykew.jpg",
     "images/hn-064-u8p43mnr.jpg",
-    "images/hn-064-adr8vvhf.jpg",
-    "images/hn-064-d4ge5wwm.jpg",
-    "images/hn-064-v19z8y77.jpg",
-    "images/hn-064-02ox205u.jpg"
-   ],
-   "variants": []
+    "images/hn-064-cstfhipx.jpg"
+   ]
   },
   {
    "code": "CS-99752",
