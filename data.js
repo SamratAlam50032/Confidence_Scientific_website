@@ -146,7 +146,8 @@ window.SHOP={
     "sxnmns4",
     "s2kp0ox",
     "sx8mw8u",
-    "sv479dm"
+    "sv479dm",
+    "slagyt0"
    ]
   },
   {
@@ -8195,6 +8196,7 @@ window.SHOP={
   {
    "code": "WT-006",
    "name": "Keen Iron Test Kit 200 Tests for water",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -8208,8 +8210,7 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-006-qqqzyzwn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "WT-007",
@@ -8333,6 +8334,7 @@ window.SHOP={
   {
    "code": "BL-002",
    "name": "Calibration Weight Bar 200g Weight Box (5g to 100g)",
+   "variants": [],
    "sub": "s2kp0ox",
    "subs": [
     "s2kp0ox"
@@ -8347,12 +8349,12 @@ window.SHOP={
    "images": [
     "images/bl-002-cy5tl1en.jpg",
     "images/bl-002-1rb6z2wn.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-003",
    "name": "Mega 100 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u"
@@ -8366,15 +8368,16 @@ window.SHOP={
    "brand": "Mega",
    "images": [
     "images/bl-003-m1ij6sil.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 30 kg. Clear LCD display, rugged platform",
    "long": "Mega 30 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 30 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
@@ -8387,15 +8390,16 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-005",
    "name": "Mega 40 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
-    "sx8mw8u"
+    "sx8mw8u",
+    "sv479dm"
    ],
    "short": "Digital weight scale, capacity 40 kg. Clear LCD display, rugged platform",
    "long": "Mega 40 Kg Digital Weight Scale is a rugged electronic platform scale for accurate weighing in shops, stores and workshops.\n\nIdeal for:\n• Shops and warehouses\n• Packing and parcel weighing\n• Kitchen and farm use\n\nKey features:\n• Clear LCD display\n• Tare function\n• Strong steel platform\n• Rechargeable battery operation\n\nSpecifications:\n• Capacity: 40 kg\n• Type: Digital platform scale\n• Display: LCD\n• Power: Rechargeable battery\n\nSupplied with:\nScale and user manual",
@@ -8408,15 +8412,16 @@ window.SHOP={
     "images/bl-005-cbigaa5j.jpg",
     "images/bl-005-xposebnk.jpg",
     "images/bl-005-4hemgd9u.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
-    "susfg99"
+    "susfg99",
+    "sxnmns4"
    ],
    "short": "0.01g to 600g, pcs counting, model MH-999. Compact precision pocket scale",
    "long": "MH-999 is a compact precision digital scale with 0.01g readability and a piece-counting function.\n\nIdeal for:\n• Lab and school use\n• Jewellery, spices and herbs\n• Small parts counting\n\nKey features:\n• 0.01g readability\n• PCS counting function\n• Tare function\n• Backlit LCD\n• Compact and portable\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600g\n• Readability: 0.01g\n• Functions: Weighing, tare, pcs counting\n\nSupplied with:\nScale, weighing tray, batteries and manual",
@@ -8428,12 +8433,12 @@ window.SHOP={
    "images": [
     "images/bl-006-ekdky78w.jpg",
     "images/bl-006-ljjok8pt.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "BL-007",
    "name": "US Solution Digital Analytical Balance 310g × 0.001g Machine",
+   "variants": [],
    "sub": "sv479dm",
    "subs": [
     "sv479dm"
@@ -8449,15 +8454,15 @@ window.SHOP={
     "images/bl-007-tsxe25se.jpg",
     "images/bl-007-yio3p2gs.jpg",
     "images/bl-007-yjn8o41e.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99741",
    "name": "Acrylic Tubular Spring Scale – 50N/5kg Capacity with Zeroing Screw",
-   "sub": "sbaxipc",
+   "variants": [],
+   "sub": "slagyt0",
    "subs": [
-    "sbaxipc"
+    "slagyt0"
    ],
    "short": "50N / 5kg capacity, zeroing screw. Acrylic tubular spring balance for physics lab",
    "long": "Acrylic tubular spring scale for measuring force and weight in physics experiments, with an adjustable zeroing screw.\n\nIdeal for:\n• School and college physics labs\n• Force and weight demonstrations\n\nKey features:\n• Transparent acrylic tube\n• Zeroing screw for accuracy\n• Dual scale N and kg\n• Hook at both ends\n\nSpecifications:\n• Capacity: 50N / 5kg\n• Material: Acrylic\n• Adjustment: Zeroing screw\n\nSupplied with:\nSpring scale with hook",
@@ -8469,8 +8474,7 @@ window.SHOP={
    "images": [
     "images/cs-99741-63lplgxk.jpg",
     "images/cs-99741-f9bfejvr.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-152",
@@ -9477,6 +9481,10 @@ window.SHOP={
   {
    "id": "snpcwri",
    "name": "Soil pH Meter"
+  },
+  {
+   "id": "slagyt0",
+   "name": "Hanging Scale"
   }
  ]
 };
