@@ -8840,6 +8840,7 @@ window.SHOP={
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
+   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8851,8 +8852,10 @@ window.SHOP={
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/cs-99744-el6naqi8.jpg",
+    "images/cs-99744-nhh51s0v.jpg"
+   ]
   },
   {
    "code": "CS-99745",
