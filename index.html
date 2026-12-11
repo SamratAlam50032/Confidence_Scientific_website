@@ -767,14 +767,14 @@ if(!location.hash){let moved=false;const stop=()=>{moved=true};
 
 <style>
 /* premium portrait photos (4:5), photo fills the frame */
-html body .thumb,html body .thumb.has{aspect-ratio:4/5}
-html body .thumb.has .ctrack img,html body .thumb.has .ctrack:not(:only-child) img{padding:0;object-fit:cover;object-position:center}
+html body .thumb,html body .thumb.has{aspect-ratio:1/1}
+html body .thumb.has .ctrack img{padding:2px;object-fit:contain}html body .thumb.has .ctrack:not(:only-child) img{padding:2px 2px 18px;object-fit:contain}
 html body .gmain{aspect-ratio:3/4;max-height:72vh;border-radius:0;border:0;background:#fff}
 html body .gmain img{object-fit:cover;object-position:center;padding:0}
 html body .gthumbs button{width:48px;height:62px;padding:0;overflow:hidden;border-radius:0}
 html body .gthumbs img{object-fit:cover}
 html body img.wide{object-fit:contain!important;padding:6px!important;background:#fff}
-html body .thumb.has,html body .card{border-radius:0}
+html body .thumb.has,html body .card,html body .pvbox,html body .gmain,html body .gmain .track,html body .gmain img,html body .gthumbs button{border-radius:0!important}html body .gmain{border:0}
 html body .garr{background:none;border:0;width:44px;height:64px;border-radius:0;font-size:0;padding:0;display:grid;place-items:center;filter:drop-shadow(0 0 3px rgba(255,255,255,.95))}
 html body .garr::before{content:"";width:16px;height:16px;border-left:1.5px solid #1b1b1b;border-bottom:1.5px solid #1b1b1b;transform:rotate(45deg);margin-left:6px}
 html body .gnext::before{transform:rotate(-135deg);margin-left:0;margin-right:6px}
