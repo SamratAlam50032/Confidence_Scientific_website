@@ -346,6 +346,7 @@ window.SHOP={
   {
    "code": "HN-007",
    "name": "Hanna Checktemp Digital Thermometer HI98501",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -359,11 +360,10 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-007-uh6nbrh6.jpg",
-    "images/hn-007-to0trsv4.jpg",
-    "images/hn-007-1ci8wujn.jpg"
-   ],
-   "variants": []
+    "images/hn-007-ipoknpcb.jpg",
+    "images/hn-007-hy9c0ndl.jpg",
+    "images/hn-007-yaiidqyd.jpg"
+   ]
   },
   {
    "code": "CS-79988",
