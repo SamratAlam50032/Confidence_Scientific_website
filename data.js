@@ -243,6 +243,45 @@ window.SHOP={
  ],
  "products": [
   {
+   "code": "HN-065",
+   "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
+   "sub": "c1s3",
+   "subs": [
+    "c1s3"
+   ],
+   "short": "30ml, HI70300. Storage solution for pH and ORP electrodes",
+   "long": "Hanna HI70300 storage solution keeps pH and ORP electrodes hydrated and ready, extending electrode life.\n\nIdeal for:\n• pH and ORP electrode storage\n\nKey features:\n• Prolongs electrode life\n• 30 ml bottle\n\nSpecifications:\n• Model: HI70300\n• Pack: 30 ml\n• Use: pH and ORP electrodes\n\nSupplied with:\n30ml bottle",
+   "price": 650,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Hanna",
+   "images": [
+    "images/hn-065-euyhj3bu.jpg"
+   ],
+   "variants": []
+  },
+  {
+   "code": "HN-032",
+   "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
+   "sub": "c1s6",
+   "subs": [
+    "c1s6"
+   ],
+   "short": "Hanna HI1131B refillable glass pH electrode, pH 0-13, 0-100°C, BNC connector.",
+   "long": "The Hanna HI1131B is a refillable glass-body pH electrode with a BNC connector, suitable for general purpose laboratory pH measurement with standard benchtop pH meters. Regular cleaning, correct storage and fresh electrolyte keep the response fast and stable.\n\nIdeal for\n• Routine laboratory pH measurement\n• Benchtop pH meters with BNC input\n• Teaching laboratories\n• Quality control\n\nKey features\n• Refillable electrolyte for long life\n• Double junction, double Ag/AgCl reference\n• High-temperature glass spherical tip\n• 1 m coaxial cable with BNC connector\n\nSpecifications\n• Model: HI1131B\n• pH range: 0 to 13\n• Temperature range: 0 to 100°C\n• Body: glass\n• Reference: double Ag/AgCl, double junction\n• Electrolyte: 3.5 M KCl (refillable)\n• Tip: spherical, 9.5 mm diameter\n• Cable: 1 m coaxial\n• Connector: BNC\n• Storage: in electrode storage solution, never in distilled water\n\nSupplied with\n• HI1131B pH electrode\n• Protective cap\n• Instruction sheet",
+   "price": 20500,
+   "stock": "in",
+   "featured": 0,
+   "origin": "",
+   "brand": "Hanna",
+   "images": [
+    "images/hn-032-cp784j5y.jpg",
+    "images/hn-032-p6o2lkno.jpg"
+   ],
+   "variants": []
+  },
+  {
    "code": "CS-92660",
    "name": "TDS Meter (China)",
    "sub": "c2s2",
@@ -346,7 +385,6 @@ window.SHOP={
   {
    "code": "HN-007",
    "name": "Hanna Checktemp Digital Thermometer HI98501",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -363,7 +401,8 @@ window.SHOP={
     "images/hn-007-ipoknpcb.jpg",
     "images/hn-007-hy9c0ndl.jpg",
     "images/hn-007-yaiidqyd.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-79988",
@@ -443,22 +482,21 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "HN-032",
-   "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
-   "sub": "c1s6",
+   "code": "HN-023",
+   "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
+   "sub": "c1s3",
    "subs": [
-    "c1s6"
+    "c1s3"
    ],
-   "short": "Hanna HI1131B refillable glass pH electrode, pH 0-13, 0-100°C, BNC connector.",
-   "long": "The Hanna HI1131B is a refillable glass-body pH electrode with a BNC connector, suitable for general purpose laboratory pH measurement with standard benchtop pH meters. Regular cleaning, correct storage and fresh electrolyte keep the response fast and stable.\n\nIdeal for\n• Routine laboratory pH measurement\n• Benchtop pH meters with BNC input\n• Teaching laboratories\n• Quality control\n\nKey features\n• Refillable electrolyte for long life\n• Double junction, double Ag/AgCl reference\n• High-temperature glass spherical tip\n• 1 m coaxial cable with BNC connector\n\nSpecifications\n• Model: HI1131B\n• pH range: 0 to 13\n• Temperature range: 0 to 100°C\n• Body: glass\n• Reference: double Ag/AgCl, double junction\n• Electrolyte: 3.5 M KCl (refillable)\n• Tip: spherical, 9.5 mm diameter\n• Cable: 1 m coaxial\n• Connector: BNC\n• Storage: in electrode storage solution, never in distilled water\n\nSupplied with\n• HI1131B pH electrode\n• Protective cap\n• Instruction sheet",
-   "price": 20500,
+   "short": "Hanna 3.5M KCl refilling electrolyte, 30 ml, for double junction electrodes.",
+   "long": "3.5M potassium chloride electrolyte for refillable double junction pH and ORP electrodes. Topping up the reference chamber with fresh electrolyte keeps readings dependable over the life of the electrode.\n\nIdeal for\n• Refilling double junction pH electrodes\n• Refilling ORP electrodes\n• Electrode maintenance\n• Laboratory pH work\n\nKey features\n• Keeps the reference potential stable\n• Ready to use\n• Handy 30 ml bottle\n\nSpecifications\n• Type: KCl reference electrolyte\n• Concentration: 3.5 M KCl\n• Volume: 30 ml\n• Use: refilling the reference chamber of refillable double junction electrodes\n• Brand: Hanna Instruments\n\nSupplied with\n• 3.5M KCl electrolyte solution, 30 ml bottle",
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-032-cp784j5y.jpg",
-    "images/hn-032-p6o2lkno.jpg"
+    "images/hn-023-7idl6wpf.jpg"
    ],
    "variants": []
   },
@@ -1295,25 +1333,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "HN-023",
-   "name": "Hanna 3.5M KCl Electrolyte Solution 30ml for Double Junction Electrodes (30ml)",
-   "sub": "c1s3",
-   "subs": [
-    "c1s3"
-   ],
-   "short": "Hanna 3.5M KCl refilling electrolyte, 30 ml, for double junction electrodes.",
-   "long": "3.5M potassium chloride electrolyte for refillable double junction pH and ORP electrodes. Topping up the reference chamber with fresh electrolyte keeps readings dependable over the life of the electrode.\n\nIdeal for\n• Refilling double junction pH electrodes\n• Refilling ORP electrodes\n• Electrode maintenance\n• Laboratory pH work\n\nKey features\n• Keeps the reference potential stable\n• Ready to use\n• Handy 30 ml bottle\n\nSpecifications\n• Type: KCl reference electrolyte\n• Concentration: 3.5 M KCl\n• Volume: 30 ml\n• Use: refilling the reference chamber of refillable double junction electrodes\n• Brand: Hanna Instruments\n\nSupplied with\n• 3.5M KCl electrolyte solution, 30 ml bottle",
-   "price": 2500,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Hanna",
-   "images": [
-    "images/hn-023-7idl6wpf.jpg"
-   ],
-   "variants": []
-  },
-  {
    "code": "CS-4444",
    "name": "Zeal PH1000 Digital Thermometer Hygrometer Min / Max Ideal for Greenhouse",
    "sub": "seja7me",
@@ -1338,18 +1357,6 @@ window.SHOP={
   {
    "code": "CS-42680",
    "name": "Heating Mantle",
-   "variants": [
-    {
-     "name": "500ml",
-     "price": 6500,
-     "images": []
-    },
-    {
-     "name": "250ml",
-     "price": 5500,
-     "images": []
-    }
-   ],
    "sub": "sryqr8c",
    "subs": [
     "sryqr8c"
@@ -1363,6 +1370,18 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-42680-y1w0do9p.jpg"
+   ],
+   "variants": [
+    {
+     "name": "500ml",
+     "price": 6500,
+     "images": []
+    },
+    {
+     "name": "250ml",
+     "price": 5500,
+     "images": []
+    }
    ]
   },
   {
@@ -2403,7 +2422,6 @@ window.SHOP={
   {
    "code": "CS-14345",
    "name": "Imported Grain Moisture Meter LDS 1G",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2421,7 +2439,8 @@ window.SHOP={
     "images/cs-14345-ymp3gb4c.jpg",
     "images/cs-14345-ovqd89e3.jpg",
     "images/cs-14345-ufkmwd8w.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-25922",
@@ -2946,7 +2965,6 @@ window.SHOP={
   {
    "code": "CS-24756",
    "name": "Grain Moisture Meter GMK-303RS Portable Grain Moisture Meter",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2962,7 +2980,8 @@ window.SHOP={
    "images": [
     "images/cs-24756-biteo2oi.jpg",
     "images/cs-24756-1jjqk4t0.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-123",
@@ -3062,7 +3081,6 @@ window.SHOP={
   {
    "code": "HN-040",
    "name": "Multifibre James Heal DW 10 Meter. Roll",
-   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -3077,7 +3095,8 @@ window.SHOP={
    "images": [
     "images/hn-040-p795ntf3.jpg",
     "images/hn-040-5ukjnj66.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-140",
@@ -3906,7 +3925,6 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -3930,7 +3948,8 @@ window.SHOP={
     "images/hn-049-0y0k9rt6.jpg",
     "images/hn-049-p7128tor.jpg",
     "images/hn-049-elo6gv4p.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-57042",
@@ -4353,7 +4372,6 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -4371,7 +4389,8 @@ window.SHOP={
     "images/cs-11611-ty11isjw.jpg",
     "images/cs-11611-5tbgaugm.jpg",
     "images/cs-11611-yvf85wsl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-36049",
@@ -5717,7 +5736,6 @@ window.SHOP={
   {
    "code": "CS-28201",
    "name": "Digital Grain Moisture Meter Model-AR991 China",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev"
@@ -5734,7 +5752,8 @@ window.SHOP={
     "images/cs-28201-4ihxqimy.jpg",
     "images/cs-28201-wocolmj5.jpg",
     "images/cs-28201-sy7gwkdo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-121",
@@ -6017,7 +6036,6 @@ window.SHOP={
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
-   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -6031,12 +6049,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-060-zdmkayge.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71614",
    "name": "Soil pH Meter Takemura DM-13",
-   "variants": [],
    "sub": "c1s4",
    "subs": [
     "c1s4",
@@ -6053,7 +6071,8 @@ window.SHOP={
     "images/cs-71614-i2cjkmaa.jpg",
     "images/cs-71614-ccemeod9.jpg",
     "images/cs-71614-qrjv5qen.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-084",
@@ -6964,7 +6983,6 @@ window.SHOP={
   {
    "code": "CS-80228",
    "name": "Petri Dish Pyrex",
-   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -6980,12 +6998,12 @@ window.SHOP={
     "images/cs-80228-ftizrskl.jpg",
     "images/cs-80228-rhdszr7g.jpg",
     "images/cs-80228-7zlphz23.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-004",
    "name": "Hanna HI98303 Pocket Conductivity Tester (0 to 2000 µS/cm)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -7003,7 +7021,8 @@ window.SHOP={
     "images/hn-004-yw3m23ob.jpg",
     "images/hn-004-okhg35dh.jpg",
     "images/hn-004-hhs7j73t.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-037",
@@ -7614,22 +7633,21 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "CS-74987",
-   "name": "Digital Weighing Scale 6000gm (0.1gm) DIGI Scale – High Precision Electronic Balance",
-   "sub": "s8fyg6m",
+   "code": "HN-021",
+   "name": "Hanna HI70300 pH Electrode Storage Solution, 500mL",
+   "sub": "c1s3",
    "subs": [
-    "s8fyg6m"
+    "c1s3"
    ],
-   "short": "DIGI digital scale, 6000 g x 0.1 g. High precision electronic balance.",
-   "long": "The DIGI digital weighing scale is a high precision electronic balance with 6000 g capacity and 0.1 g readability. Used in the laboratory, packing and production for weighing and counting.\n\nIdeal for\n• Laboratory weighing\n• Packing and dispatch\n• Production checks\n• Stores and workshops\n\nKey features\n• 6000 g capacity\n• 0.1 g readability\n• Digital electronic display\n• Suitable for weighing and counting work\n\nSpecifications\n• Brand: DIGI\n• Type: digital electronic balance\n• Capacity: 6000 g (6 kg)\n• Readability: 0.1 g\n• Display: digital\n\nSupplied with\n• Balance\n• Power adapter or battery\n• Instruction manual",
-   "price": 6000,
+   "short": "Hanna HI70300 pH electrode storage solution, 500 mL bottle.",
+   "long": "Ready-to-use storage solution for pH electrodes. Keeping the glass bulb and junction in this solution between measurements keeps the electrode hydrated and responsive.\n\nIdeal for\n• Storing pH electrodes between measurements\n• Transporting electrodes\n• Extending electrode life\n• Laboratory and field use\n\nKey features\n• Ready to use\n• Keeps the electrode hydrated\n• Suitable for Hanna and other standard pH electrodes\n• Never store electrodes in distilled or deionized water\n\nSpecifications\n• Type: pH electrode storage solution\n• Model: HI70300\n• Volume: 500 mL bottle\n• Use: storage between measurements and during transport\n• Brand: Hanna Instruments\n\nSupplied with\n• HI70300 storage solution, 500 mL bottle",
+   "price": 2500,
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "DIGI",
+   "brand": "Hanna",
    "images": [
-    "images/cs-74987-dgb3sj7p.jpg",
-    "images/cs-74987-awfxvkvu.jpg"
+    "images/hn-021-1xg6xtmp.jpg"
    ],
    "variants": []
   },
@@ -7922,21 +7940,22 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "HN-021",
-   "name": "Hanna HI70300 pH Electrode Storage Solution, 500mL",
-   "sub": "c1s3",
+   "code": "CS-74987",
+   "name": "Digital Weighing Scale 6000gm (0.1gm) DIGI Scale – High Precision Electronic Balance",
+   "sub": "s8fyg6m",
    "subs": [
-    "c1s3"
+    "s8fyg6m"
    ],
-   "short": "Hanna HI70300 pH electrode storage solution, 500 mL bottle.",
-   "long": "Ready-to-use storage solution for pH electrodes. Keeping the glass bulb and junction in this solution between measurements keeps the electrode hydrated and responsive.\n\nIdeal for\n• Storing pH electrodes between measurements\n• Transporting electrodes\n• Extending electrode life\n• Laboratory and field use\n\nKey features\n• Ready to use\n• Keeps the electrode hydrated\n• Suitable for Hanna and other standard pH electrodes\n• Never store electrodes in distilled or deionized water\n\nSpecifications\n• Type: pH electrode storage solution\n• Model: HI70300\n• Volume: 500 mL bottle\n• Use: storage between measurements and during transport\n• Brand: Hanna Instruments\n\nSupplied with\n• HI70300 storage solution, 500 mL bottle",
-   "price": 2500,
+   "short": "DIGI digital scale, 6000 g x 0.1 g. High precision electronic balance.",
+   "long": "The DIGI digital weighing scale is a high precision electronic balance with 6000 g capacity and 0.1 g readability. Used in the laboratory, packing and production for weighing and counting.\n\nIdeal for\n• Laboratory weighing\n• Packing and dispatch\n• Production checks\n• Stores and workshops\n\nKey features\n• 6000 g capacity\n• 0.1 g readability\n• Digital electronic display\n• Suitable for weighing and counting work\n\nSpecifications\n• Brand: DIGI\n• Type: digital electronic balance\n• Capacity: 6000 g (6 kg)\n• Readability: 0.1 g\n• Display: digital\n\nSupplied with\n• Balance\n• Power adapter or battery\n• Instruction manual",
+   "price": 6000,
    "stock": "in",
    "featured": 0,
    "origin": "",
-   "brand": "Hanna",
+   "brand": "DIGI",
    "images": [
-    "images/hn-021-1xg6xtmp.jpg"
+    "images/cs-74987-dgb3sj7p.jpg",
+    "images/cs-74987-awfxvkvu.jpg"
    ],
    "variants": []
   },
@@ -8716,7 +8735,6 @@ window.SHOP={
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -8735,7 +8753,8 @@ window.SHOP={
     "images/hn-063-3f2ez0a1.jpg",
     "images/hn-063-xvwmw1wq.jpg",
     "images/hn-063-j7p7o3nv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "GW-003",
@@ -8865,7 +8884,6 @@ window.SHOP={
   {
    "code": "CS-99744",
    "name": "Bunsen Burner",
-   "variants": [],
    "sub": "s916j9x",
    "subs": [
     "s916j9x"
@@ -8879,7 +8897,8 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-99744-poibxyaz.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99745",
@@ -8981,7 +9000,6 @@ window.SHOP={
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
-   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8996,7 +9014,8 @@ window.SHOP={
    "images": [
     "images/cs-99750-bcgtsdws.jpg",
     "pending:izhy27y"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99751",
@@ -9100,25 +9119,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "HN-065",
-   "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
-   "sub": "c1s3",
-   "subs": [
-    "c1s3"
-   ],
-   "short": "30ml, HI70300. Storage solution for pH and ORP electrodes",
-   "long": "Hanna HI70300 storage solution keeps pH and ORP electrodes hydrated and ready, extending electrode life.\n\nIdeal for:\n• pH and ORP electrode storage\n\nKey features:\n• Prolongs electrode life\n• 30 ml bottle\n\nSpecifications:\n• Model: HI70300\n• Pack: 30 ml\n• Use: pH and ORP electrodes\n\nSupplied with:\n30ml bottle",
-   "price": 650,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Hanna",
-   "images": [
-    "images/hn-065-euyhj3bu.jpg"
-   ],
-   "variants": []
-  },
-  {
    "code": "CS-99753",
    "name": "Laboratory SS Spatula 6\" / 8\"",
    "sub": "sarg0tn",
@@ -9194,7 +9194,6 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9209,7 +9208,8 @@ window.SHOP={
    "images": [
     "images/cs-99756-cow992gc.jpg",
     "images/cs-99756-bxqexsmf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99757",
