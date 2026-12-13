@@ -954,7 +954,7 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-062-0bugry4c.jpg",
+    "images/hn-062-1bqsmxed.jpg",
     "images/hn-062-k1y1szkm.jpg",
     "images/hn-062-cztis0w0.jpg",
     "images/hn-062-3wjcm2y7.jpg",
@@ -3896,6 +3896,7 @@ window.SHOP={
   {
    "code": "HN-049",
    "name": "Hanna HI98194 Multiparameter Waterproof Meter",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -3912,11 +3913,14 @@ window.SHOP={
    "origin": "Romania",
    "brand": "Hanna",
    "images": [
-    "images/hn-049-dby0exnv.jpg",
-    "images/hn-049-45phlz4o.jpg",
-    "images/hn-049-ob6wi0id.jpg"
-   ],
-   "variants": []
+    "images/hn-049-fj7xcj1h.jpg",
+    "images/hn-049-8k306lih.jpg",
+    "images/hn-049-6yhsinfh.jpg",
+    "images/hn-049-1jm1yptr.jpg",
+    "images/hn-049-0y0k9rt6.jpg",
+    "images/hn-049-p7128tor.jpg",
+    "images/hn-049-elo6gv4p.jpg"
+   ]
   },
   {
    "code": "CS-57042",
