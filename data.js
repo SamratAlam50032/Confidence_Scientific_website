@@ -4366,9 +4366,10 @@ window.SHOP={
    "origin": "China",
    "brand": "",
    "images": [
-    "images/cs-36049-8xa4kogl.jpg",
-    "images/cs-36049-c5d2upqo.jpg",
-    "images/cs-36049-gcjeon6y.jpg"
+    "images/cs-36049-4gekyfv6.jpg",
+    "images/cs-36049-2vz82iti.jpg",
+    "images/cs-36049-rlt3chai.jpg",
+    "images/cs-36049-3r6l9knp.jpg"
    ],
    "variants": []
   },
