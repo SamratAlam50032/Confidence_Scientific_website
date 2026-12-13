@@ -1458,7 +1458,7 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-10844-bl96d6wk.jpg"
+    "images/cs-10844-79162tyd.jpg"
    ],
    "variants": [
     {
