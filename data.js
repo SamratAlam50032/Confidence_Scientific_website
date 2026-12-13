@@ -8632,8 +8632,8 @@ window.SHOP={
    "origin": "India",
    "brand": "Polylab",
    "images": [
-    "images/gw-001-dtzwbt6n.jpg",
-    "images/gw-001-kjx67qzv.jpg"
+    "images/gw-001-kjx67qzv.jpg",
+    "images/gw-001-dtzwbt6n.jpg"
    ],
    "variants": [
     {
