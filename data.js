@@ -7111,11 +7111,11 @@ window.SHOP={
    "origin": "Romania",
    "brand": "Hanna",
    "images": [
-    "images/hn-050-154yg01a.jpg",
-    "images/hn-050-ka0es1fr.jpg",
+    "images/hn-050-tv97r2do.jpg",
+    "images/hn-050-t862e42r.jpg",
+    "images/hn-050-751zv5wt.jpg",
     "images/hn-050-4xegc2qk.jpg",
-    "images/hn-050-45z5t4ca.jpg",
-    "images/hn-050-1v9cj5p4.jpg"
+    "images/hn-050-4sdp1816.jpg"
    ],
    "variants": []
   },
