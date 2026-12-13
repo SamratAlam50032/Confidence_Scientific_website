@@ -2398,6 +2398,7 @@ window.SHOP={
   {
    "code": "CS-14345",
    "name": "Imported Grain Moisture Meter LDS 1G",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2411,11 +2412,12 @@ window.SHOP={
    "origin": "China",
    "brand": "",
    "images": [
-    "images/cs-14345-ahcm9cav.jpg",
-    "images/cs-14345-vxft2dht.jpg",
-    "images/cs-14345-8uwsjevh.jpg"
-   ],
-   "variants": []
+    "images/cs-14345-abeqf7kd.jpg",
+    "images/cs-14345-tdmlfezl.jpg",
+    "images/cs-14345-ymp3gb4c.jpg",
+    "images/cs-14345-ovqd89e3.jpg",
+    "images/cs-14345-ufkmwd8w.jpg"
+   ]
   },
   {
    "code": "CS-25922",
