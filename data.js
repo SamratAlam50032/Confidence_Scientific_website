@@ -229,6 +229,16 @@ window.SHOP={
    "subs": [
     "sbh5wuc"
    ]
+  },
+  {
+   "id": "cod7nw3",
+   "name": "Moisture Meters",
+   "prefix": "CS",
+   "image": "",
+   "subs": [
+    "sypo0sw",
+    "s1ev2ev"
+   ]
   }
  ],
  "products": [
