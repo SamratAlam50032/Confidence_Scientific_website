@@ -6004,6 +6004,7 @@ window.SHOP={
   {
    "code": "HN-060",
    "name": "Hanna HI96801 Digital Refractometer (Brix)",
+   "variants": [],
    "sub": "siwv6py",
    "subs": [
     "siwv6py"
@@ -6017,8 +6018,7 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-060-m17u52in.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71614",
@@ -8718,6 +8718,7 @@ window.SHOP={
   {
    "code": "HN-063",
    "name": "HANNA DO and BOD Meter HI98193",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -8731,13 +8732,12 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-063-989cda8a.jpg",
-    "images/hn-063-3tqskbr8.jpg",
-    "images/hn-063-7ijapd2j.jpg",
-    "images/hn-063-9lmbhekk.jpg",
-    "images/hn-063-mjc97g9l.jpg"
-   ],
-   "variants": []
+    "images/hn-063-gkxs5w81.jpg",
+    "images/hn-063-vuiqyyp1.jpg",
+    "images/hn-063-3f2ez0a1.jpg",
+    "images/hn-063-xvwmw1wq.jpg",
+    "images/hn-063-j7p7o3nv.jpg"
+   ]
   },
   {
    "code": "GW-003",
