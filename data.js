@@ -2593,8 +2593,11 @@ window.SHOP={
    "origin": "Romania",
    "brand": "",
    "images": [
-    "images/cs-99740-ce1jxqhs.jpg",
-    "images/cs-99740-4bko5s5n.jpg"
+    "images/cs-99740-ny6x9uq2.jpg",
+    "images/cs-99740-kpliuwh7.jpg",
+    "images/cs-99740-5t81hsz7.jpg",
+    "images/cs-99740-lp9z9y5l.jpg",
+    "images/cs-99740-ce1jxqhs.jpg"
    ],
    "variants": [
     {
