@@ -6947,6 +6947,7 @@ window.SHOP={
   {
    "code": "CS-80228",
    "name": "Petri Dish Pyrex",
+   "variants": [],
    "sub": "c3s1",
    "subs": [
     "c3s1"
@@ -6961,10 +6962,8 @@ window.SHOP={
    "images": [
     "images/cs-80228-rhdszr7g.jpg",
     "images/cs-80228-ftizrskl.jpg",
-    "images/cs-80228-7zlphz23.jpg",
-    "images/cs-80228-2lkqru2l.jpg"
-   ],
-   "variants": []
+    "images/cs-80228-7zlphz23.jpg"
+   ]
   },
   {
    "code": "HN-004",
