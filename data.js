@@ -215,7 +215,6 @@ window.SHOP={
     "c16s2",
     "sryqr8c",
     "s1csp0j",
-    "sxdx86b",
     "sx7k1m7",
     "sigf44a",
     "sdvmx8q",
@@ -1564,9 +1563,8 @@ window.SHOP={
   {
    "code": "CS-99737",
    "name": "Kett FG529 Grain Moisture Meter",
-   "sub": "sxdx86b",
+   "sub": "s1ev2ev",
    "subs": [
-    "sxdx86b",
     "s1ev2ev"
    ],
    "short": "Kett FG529 grain moisture meter: grain 9-20% (±0.5%), seeds 5-20% (±1.5%). Electric resistance. Japan.",
@@ -3240,9 +3238,8 @@ window.SHOP={
   {
    "code": "CS-99736",
    "name": "Kett HX-400 Jute Moisture Meter",
-   "sub": "sxdx86b",
+   "sub": "s1ev2ev",
    "subs": [
-    "sxdx86b",
     "s1ev2ev"
    ],
    "short": "Kett HX-400 jute moisture meter, 6-100% (dry basis), electrical resistance, digital LCD. Japan.",
@@ -5697,9 +5694,8 @@ window.SHOP={
    "code": "CS-28201",
    "name": "Digital Grain Moisture Meter Model-AR991 China",
    "variants": [],
-   "sub": "sxdx86b",
+   "sub": "s1ev2ev",
    "subs": [
-    "sxdx86b",
     "s1ev2ev"
    ],
    "short": "AR991 digital grain moisture meter for rice, wheat, maize. Made in China.",
@@ -9485,10 +9481,6 @@ window.SHOP={
   {
    "id": "s1csp0j",
    "name": "Milk Testing Item"
-  },
-  {
-   "id": "sxdx86b",
-   "name": "Moisture Meters"
   },
   {
    "id": "sdvmx8q",
