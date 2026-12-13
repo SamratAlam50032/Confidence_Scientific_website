@@ -9194,6 +9194,7 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
+   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9208,8 +9209,7 @@ window.SHOP={
    "images": [
     "images/cs-99756-cow992gc.jpg",
     "images/cs-99756-bxqexsmf.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-99757",
