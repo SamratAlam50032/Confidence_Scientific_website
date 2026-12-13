@@ -6972,8 +6972,8 @@ window.SHOP={
    "origin": "India",
    "brand": "Pyrex",
    "images": [
-    "images/cs-80228-rhdszr7g.jpg",
     "images/cs-80228-ftizrskl.jpg",
+    "images/cs-80228-rhdszr7g.jpg",
     "images/cs-80228-7zlphz23.jpg"
    ]
   },
