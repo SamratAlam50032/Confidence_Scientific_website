@@ -8981,6 +8981,7 @@ window.SHOP={
   {
    "code": "CS-99750",
    "name": "Glucose Meter VivaCheck Bree",
+   "variants": [],
    "sub": "sbh5wuc",
    "subs": [
     "sbh5wuc"
@@ -8994,9 +8995,8 @@ window.SHOP={
    "brand": "VivaCheck Bree",
    "images": [
     "images/cs-99750-bcgtsdws.jpg",
-    "images/cs-99750-hy27yfle.jpg"
-   ],
-   "variants": []
+    "pending:izhy27y"
+   ]
   },
   {
    "code": "CS-99751",
@@ -9166,9 +9166,8 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-99754-0nwz3i84.jpg",
-    "images/cs-99754-18judjke.jpg",
-    "images/cs-99754-7lop7lkf.jpg"
+    "images/cs-99754-1ctoirf9.jpg",
+    "images/cs-99754-okm84pbh.jpg"
    ],
    "variants": []
   },
