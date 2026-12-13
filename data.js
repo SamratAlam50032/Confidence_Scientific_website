@@ -4331,6 +4331,7 @@ window.SHOP={
   {
    "code": "CS-11611",
    "name": "Soil pH & Moisture Meter Takemura DM-15",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -4345,13 +4346,10 @@ window.SHOP={
    "origin": "Japan",
    "brand": "Takemura",
    "images": [
-    "images/cs-11611-79k4u9ul.jpg",
-    "images/cs-11611-frqnwwub.jpg",
-    "images/cs-11611-3143b8h4.jpg",
-    "images/cs-11611-zcbclbgo.jpg",
-    "images/cs-11611-p79tvdn9.jpg"
-   ],
-   "variants": []
+    "images/cs-11611-ty11isjw.jpg",
+    "images/cs-11611-5tbgaugm.jpg",
+    "images/cs-11611-yvf85wsl.jpg"
+   ]
   },
   {
    "code": "CS-36049",
@@ -6014,6 +6012,7 @@ window.SHOP={
   {
    "code": "CS-71614",
    "name": "Soil pH Meter Takemura DM-13",
+   "variants": [],
    "sub": "c1s4",
    "subs": [
     "c1s4",
@@ -6027,12 +6026,10 @@ window.SHOP={
    "origin": "Japan",
    "brand": "Takemura",
    "images": [
-    "images/cs-71614-mglepgwz.jpg",
-    "images/cs-71614-ib5wpfm5.jpg",
-    "images/cs-71614-fas6ii97.jpg",
-    "images/cs-71614-i41jnjoj.jpg"
-   ],
-   "variants": []
+    "images/cs-71614-i2cjkmaa.jpg",
+    "images/cs-71614-ccemeod9.jpg",
+    "images/cs-71614-qrjv5qen.jpg"
+   ]
   },
   {
    "code": "C-084",
@@ -6076,7 +6073,6 @@ window.SHOP={
   {
    "code": "CS-24750",
    "name": "Glass Burette 50ml Pyrex",
-   "variants": [],
    "sub": "sp7hn9z",
    "subs": [
     "sp7hn9z",
@@ -6092,7 +6088,8 @@ window.SHOP={
    "images": [
     "images/cs-24750-1qtcwnhl.jpg",
     "images/cs-24750-lfbaykvd.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-061",
@@ -9194,7 +9191,6 @@ window.SHOP={
   {
    "code": "CS-99756",
    "name": "Gray Scale (Staining & Change In Colour) SDC",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9209,12 +9205,12 @@ window.SHOP={
    "images": [
     "images/cs-99756-cow992gc.jpg",
     "images/cs-99756-bxqexsmf.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -9230,7 +9226,8 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   }
  ],
  "subs": [
