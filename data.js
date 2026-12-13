@@ -8993,8 +8993,8 @@ window.SHOP={
    "origin": "",
    "brand": "VivaCheck Bree",
    "images": [
-    "images/cs-99750-ool0mjsb.jpg",
-    "images/cs-99750-t5r82l7p.jpg"
+    "images/cs-99750-bcgtsdws.jpg",
+    "images/cs-99750-hy27yfle.jpg"
    ],
    "variants": []
   },
