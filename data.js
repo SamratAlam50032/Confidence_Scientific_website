@@ -6977,6 +6977,7 @@ window.SHOP={
   {
    "code": "HN-004",
    "name": "Hanna HI98303 Pocket Conductivity Tester (0 to 2000 µS/cm)",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -6990,11 +6991,11 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-004-et7qb3y1.jpg",
-    "images/hn-004-nyk8d5cu.jpg",
-    "images/hn-004-sc41l6ri.jpg"
-   ],
-   "variants": []
+    "images/hn-004-c6nqa24h.jpg",
+    "images/hn-004-yw3m23ob.jpg",
+    "images/hn-004-okhg35dh.jpg",
+    "images/hn-004-hhs7j73t.jpg"
+   ]
   },
   {
    "code": "HN-037",
