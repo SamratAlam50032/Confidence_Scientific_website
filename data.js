@@ -955,7 +955,6 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-062-1bqsmxed.jpg",
-    "images/hn-062-k1y1szkm.jpg",
     "images/hn-062-cztis0w0.jpg",
     "images/hn-062-3wjcm2y7.jpg",
     "images/hn-062-vmsqy4ba.jpg",
