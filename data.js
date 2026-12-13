@@ -8516,8 +8516,9 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-99741-63lplgxk.jpg",
-    "images/cs-99741-f9bfejvr.jpg"
+    "images/cs-99741-7wlvxp11.jpg",
+    "images/cs-99741-pwhq3qj2.jpg",
+    "images/cs-99741-80il0sfx.jpg"
    ],
    "variants": []
   },
