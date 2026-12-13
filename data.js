@@ -2100,11 +2100,11 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-053-me9t36a0.jpg",
-    "images/hn-053-s6bexamv.jpg",
-    "images/hn-053-r4571bwr.jpg",
-    "images/hn-053-xoiso95p.jpg",
-    "images/hn-053-uullp7se.jpg"
+    "images/hn-053-1g85ob5k.jpg",
+    "images/hn-053-i84hucse.jpg",
+    "images/hn-053-9vmeqi1i.jpg",
+    "images/hn-053-5mwzjes1.jpg",
+    "images/hn-053-uoyq3ggy.jpg"
    ],
    "variants": []
   },
