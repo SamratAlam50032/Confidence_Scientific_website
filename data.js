@@ -3852,9 +3852,9 @@ window.SHOP={
    "origin": "China",
    "brand": "",
    "images": [
-    "images/cs-28485-a1esiud5.jpg",
+    "images/cs-28485-o5ubid70.jpg",
     "images/cs-28485-yoywasqf.jpg",
-    "images/cs-28485-m7fukvnw.jpg"
+    "images/cs-28485-2uummeta.jpg"
    ],
    "variants": []
   },
