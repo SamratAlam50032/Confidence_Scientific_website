@@ -2759,10 +2759,11 @@ window.SHOP={
    "origin": "Poland",
    "brand": "Draminski",
    "images": [
-    "images/cs-29344-kn6hk5qo.jpg",
-    "images/cs-29344-6tna97jp.jpg",
-    "images/cs-29344-sf6bb8vt.jpg",
-    "images/cs-29344-jcqqqaj6.jpg"
+    "images/cs-29344-k6mjck5s.jpg",
+    "images/cs-29344-4mtqpmdv.jpg",
+    "images/cs-29344-g7lijoah.jpg",
+    "images/cs-29344-6mhvaqnl.jpg",
+    "images/cs-29344-bm4nssrb.jpg"
    ],
    "variants": []
   },
