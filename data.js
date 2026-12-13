@@ -6025,7 +6025,7 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-060-m17u52in.jpg"
+    "images/hn-060-zdmkayge.jpg"
    ]
   },
   {
