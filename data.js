@@ -119,7 +119,7 @@ window.SHOP={
   },
   {
    "id": "c6",
-   "name": "Hatchery item",
+   "name": "Broiler & Hatchery item",
    "prefix": "CS",
    "image": "images/cat-hatcheryitem-x5lkh3ne.jpg",
    "subs": [
