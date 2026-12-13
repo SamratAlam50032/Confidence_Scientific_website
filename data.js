@@ -1337,7 +1337,19 @@ window.SHOP={
   },
   {
    "code": "CS-42680",
-   "name": "Heating Mantle 500ml",
+   "name": "Heating Mantle",
+   "variants": [
+    {
+     "name": "500ml",
+     "price": 6500,
+     "images": []
+    },
+    {
+     "name": "250ml",
+     "price": 5500,
+     "images": []
+    }
+   ],
    "sub": "sryqr8c",
    "subs": [
     "sryqr8c"
@@ -1351,13 +1363,6 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-42680-hqpixyn6.jpg"
-   ],
-   "variants": [
-    {
-     "name": "500ml",
-     "price": 6500,
-     "images": []
-    }
    ]
   },
   {
@@ -7212,25 +7217,6 @@ window.SHOP={
     "images/wt-004-ooz77mns.jpg",
     "images/wt-004-jlqa6sb1.jpg",
     "images/wt-004-79fc3lez.jpg"
-   ],
-   "variants": []
-  },
-  {
-   "code": "CS-71088",
-   "name": "Heating Mantle 250ml",
-   "sub": "sryqr8c",
-   "subs": [
-    "sryqr8c"
-   ],
-   "short": "Heating mantle for 250 ml round-bottom flask. Even heating for distillation, reflux and extraction.",
-   "long": "A laboratory heating mantle for gentle, even heating of a 250 ml round-bottom flask. It suits distillation, reflux and extraction work.\n\nIdeal for\n• Distillation\n• Reflux\n• Extraction\n• Heating round-bottom flasks\n\nKey features\n• Even heat around the flask\n• Gentle heating, less risk than a naked flame\n• Made for round-bottom flasks\n\nSpecifications\n• Type: heating mantle\n• Flask size: 250 ml\n• Use: round-bottom flasks\n\nSupplied with\n• Heating mantle\n• Power cord",
-   "price": 5500,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "",
-   "images": [
-    "images/cs-71088-oyuyux8i.jpg"
    ],
    "variants": []
   },
