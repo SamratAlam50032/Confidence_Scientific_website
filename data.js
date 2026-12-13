@@ -2413,7 +2413,6 @@ window.SHOP={
    "brand": "",
    "images": [
     "images/cs-14345-abeqf7kd.jpg",
-    "images/cs-14345-tdmlfezl.jpg",
     "images/cs-14345-ymp3gb4c.jpg",
     "images/cs-14345-ovqd89e3.jpg",
     "images/cs-14345-ufkmwd8w.jpg"
