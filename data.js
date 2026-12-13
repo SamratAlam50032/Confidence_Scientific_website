@@ -2927,6 +2927,7 @@ window.SHOP={
   {
    "code": "CS-24756",
    "name": "Grain Moisture Meter GMK-303RS Portable Grain Moisture Meter",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev",
@@ -2940,12 +2941,9 @@ window.SHOP={
    "origin": "South Korea",
    "brand": "",
    "images": [
-    "images/cs-24756-dlfl8l30.jpg",
-    "images/cs-24756-nnb0imts.jpg",
-    "images/cs-24756-lsk4to9d.jpg",
-    "images/cs-24756-cfaxfpn2.jpg"
-   ],
-   "variants": []
+    "images/cs-24756-biteo2oi.jpg",
+    "images/cs-24756-1jjqk4t0.jpg"
+   ]
   },
   {
    "code": "C-123",
