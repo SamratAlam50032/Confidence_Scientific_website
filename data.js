@@ -5368,8 +5368,8 @@ window.SHOP={
    "origin": "",
    "brand": "SDL",
    "images": [
-    "images/cs-30580-01vjw9rv.jpg",
-    "images/cs-30580-8k65lbjc.jpg"
+    "images/cs-30580-xomr2gpy.jpg",
+    "images/cs-30580-c8ciliud.jpg"
    ],
    "variants": []
   },
