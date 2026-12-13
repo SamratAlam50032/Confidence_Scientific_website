@@ -1566,7 +1566,8 @@ window.SHOP={
    "name": "Kett FG529 Grain Moisture Meter",
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b"
+    "sxdx86b",
+    "s1ev2ev"
    ],
    "short": "Kett FG529 grain moisture meter: grain 9-20% (±0.5%), seeds 5-20% (±1.5%). Electric resistance. Japan.",
    "long": "Kett Riceter FG529 compact grain moisture meter. Gives a quick moisture reading of a grain sample by electrical resistance.\n\nIdeal for\n• Rice mills\n• Godowns and stores\n• Farms\n• Grain traders\n\nKey features\n• Compact design\n• Electric resistance method\n• Separate ranges for grain and seeds\n\nSpecifications\n• Brand: Kett\n• Origin: Japan\n• Measuring range: 9 to 20% for grain; 5 to 20% for seeds and other samples\n• Accuracy: 0.5% (SEC) for grain; 1.5% (SEC) for seeds and other samples\n• Method: electric resistance\n• Power: 4 x 1.5V AA batteries\n• Size and weight: 164 x 94 x 65 mm, about 0.45 kg",
@@ -3241,7 +3242,8 @@ window.SHOP={
    "name": "Kett HX-400 Jute Moisture Meter",
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b"
+    "sxdx86b",
+    "s1ev2ev"
    ],
    "short": "Kett HX-400 jute moisture meter, 6-100% (dry basis), electrical resistance, digital LCD. Japan.",
    "long": "Kett HX-400 hand-held jute moisture tester for quick moisture checks on domestic and imported jute, including Bangladesh and Indian jute. Measures by electrical resistance and shows the result on a digital LCD.\n\nIdeal for\n• Jute mills and balers\n• Jute traders and godowns\n• Quality control of raw jute\n\nKey features\n• Hand-held\n• Digital LCD\n• Electrical resistance method\n• Works on Bangladesh and Indian jute\n\nSpecifications\n• Brand: Kett\n• Origin: Japan\n• Measuring range: 6 to 100% moisture (dry basis)\n• Method: electrical resistance\n• Accuracy: standard error 0.9% for moisture of 20% or lower\n• Display: digital LCD\n• Power: 6 x 1.5V AA alkaline batteries\n• Size and weight: 110 x 210 x 50 mm, about 0.5 kg",
@@ -5697,7 +5699,8 @@ window.SHOP={
    "variants": [],
    "sub": "sxdx86b",
    "subs": [
-    "sxdx86b"
+    "sxdx86b",
+    "s1ev2ev"
    ],
    "short": "AR991 digital grain moisture meter for rice, wheat, maize. Made in China.",
    "long": "Digital moisture meter for grains such as rice, wheat and maize. A quick moisture check helps with harvesting, drying, storage and trading.\n\nIdeal for\n• Rice mills and godowns\n• Farms at harvest\n• Grain traders\n• Drying and storage checks\n\nKey features\n• Digital display\n• Quick reading\n• Easy to use\n\nSpecifications\n• Parameter: grain moisture content\n• Model: AR991\n• Display: digital\n• Origin: China\n\nSupplied with\n• Meter\n• Battery\n• Instruction manual",
