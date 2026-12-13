@@ -1362,7 +1362,7 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-42680-hqpixyn6.jpg"
+    "images/cs-42680-y1w0do9p.jpg"
    ]
   },
   {
