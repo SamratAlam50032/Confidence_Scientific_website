@@ -7147,7 +7147,8 @@ window.SHOP={
    "brand": "Pyrex",
    "images": [
     "images/cs-98767-7os9i41l.jpg",
-    "images/cs-98767-tcn401yu.jpg"
+    "images/cs-98767-tcn401yu.jpg",
+    "images/cs-98767-gkg7ewrx.jpg"
    ],
    "variants": [
     {
