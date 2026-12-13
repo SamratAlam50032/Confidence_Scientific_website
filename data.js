@@ -5694,9 +5694,10 @@ window.SHOP={
   {
    "code": "CS-28201",
    "name": "Digital Grain Moisture Meter Model-AR991 China",
-   "sub": "s1ev2ev",
+   "variants": [],
+   "sub": "sxdx86b",
    "subs": [
-    "s1ev2ev"
+    "sxdx86b"
    ],
    "short": "AR991 digital grain moisture meter for rice, wheat, maize. Made in China.",
    "long": "Digital moisture meter for grains such as rice, wheat and maize. A quick moisture check helps with harvesting, drying, storage and trading.\n\nIdeal for\n• Rice mills and godowns\n• Farms at harvest\n• Grain traders\n• Drying and storage checks\n\nKey features\n• Digital display\n• Quick reading\n• Easy to use\n\nSpecifications\n• Parameter: grain moisture content\n• Model: AR991\n• Display: digital\n• Origin: China\n\nSupplied with\n• Meter\n• Battery\n• Instruction manual",
@@ -5709,8 +5710,7 @@ window.SHOP={
     "images/cs-28201-tiflc7ck.jpg",
     "images/cs-28201-ye3xxh6b.jpg",
     "images/cs-28201-bon8ljhy.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-121",
