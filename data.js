@@ -9135,8 +9135,8 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-99753-1gf5r9bu.jpg",
-    "images/cs-99753-khr4fb8m.jpg"
+    "images/cs-99753-khr4fb8m.jpg",
+    "images/cs-99753-1gf5r9bu.jpg"
    ],
    "variants": [
     {
