@@ -3044,6 +3044,7 @@ window.SHOP={
   {
    "code": "HN-040",
    "name": "Multifibre James Heal DW 10 Meter. Roll",
+   "variants": [],
    "sub": "s2n9u18",
    "subs": [
     "s2n9u18"
@@ -3056,10 +3057,9 @@ window.SHOP={
    "origin": "",
    "brand": "James Heal",
    "images": [
-    "images/hn-040-8pngjhrj.jpg",
+    "images/hn-040-p795ntf3.jpg",
     "images/hn-040-5ukjnj66.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-140",
