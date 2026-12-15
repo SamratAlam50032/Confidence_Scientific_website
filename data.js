@@ -2232,7 +2232,8 @@ window.SHOP={
     "images/hn-032-or25yj0b.jpg",
     "images/hn-032-da377fn2.jpg",
     "images/hn-032-ggbmxh5m.jpg",
-    "images/hn-032-de82zmba.jpg"
+    "images/hn-032-de82zmba.jpg",
+    "images/hn-032-50i4ehso.jpg"
    ]
   },
   {
@@ -5596,6 +5597,7 @@ window.SHOP={
   {
    "code": "HN-034",
    "name": "Hanna pH Electrode HI11310 for edge pH Meter",
+   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -5609,9 +5611,9 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-034-qunfa8qv.jpg",
-    "images/hn-034-vij23afu.jpg"
-   ],
-   "variants": []
+    "images/hn-034-xaqe5cjk.jpg",
+    "images/hn-034-svfvqe3d.jpg"
+   ]
   },
   {
    "code": "CS-53106",
@@ -7508,6 +7510,7 @@ window.SHOP={
   {
    "code": "CS-37792",
    "name": "Hanna pH Electrode HI1333B for Benchtop pH Meter",
+   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -7520,10 +7523,8 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/cs-37792-qwchyw7i.jpg",
-    "images/cs-37792-gj75ivjp.jpg"
-   ],
-   "variants": []
+    "images/cs-37792-pcpwdfw3.jpg"
+   ]
   },
   {
    "code": "C-127",
