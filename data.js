@@ -7523,7 +7523,10 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/cs-37792-pcpwdfw3.jpg"
+    "pending:i7pcpwd",
+    "images/cs-37792-sm0lmtyq.jpg",
+    "images/cs-37792-ssl0xvdv.jpg",
+    "images/cs-37792-ee6uxrvl.jpg"
    ]
   },
   {
