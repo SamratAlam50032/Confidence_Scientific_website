@@ -3995,7 +3995,8 @@ window.SHOP={
     "images/hn-033-3wbx3npj.jpg",
     "images/hn-033-n5soeqpe.jpg",
     "images/hn-033-pfbuws87.jpg",
-    "images/hn-033-eyreqpck.jpg"
+    "images/hn-033-eyreqpck.jpg",
+    "images/hn-033-oicoyb0t.jpg"
    ]
   },
   {
@@ -5612,7 +5613,8 @@ window.SHOP={
    "images": [
     "images/hn-034-qunfa8qv.jpg",
     "images/hn-034-xaqe5cjk.jpg",
-    "images/hn-034-svfvqe3d.jpg"
+    "images/hn-034-svfvqe3d.jpg",
+    "images/hn-034-cnhezd3q.jpg"
    ]
   },
   {
