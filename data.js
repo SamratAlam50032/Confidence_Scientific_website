@@ -866,8 +866,9 @@ window.SHOP={
    "origin": "",
    "brand": "Cowbell",
    "images": [
-    "images/cs-53448-9a6qg4ei.jpg",
-    "images/cs-53448-lncl75pu.jpg"
+    "images/cs-53448-6ppgyca3.jpg",
+    "images/cs-53448-4s9iyf62.jpg",
+    "images/cs-53448-u4t4zdqp.jpg"
    ],
    "variants": []
   },
@@ -1138,6 +1139,7 @@ window.SHOP={
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -1154,8 +1156,7 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-082",
