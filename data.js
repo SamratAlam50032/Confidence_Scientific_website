@@ -5141,9 +5141,9 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/bl-006-teynote8.jpg",
+    "images/bl-006-2y6iurb6.jpg",
     "images/bl-006-ox8ieptt.jpg",
-    "images/bl-006-2y6iurb6.jpg"
+    "images/bl-006-teynote8.jpg"
    ]
   },
   {
