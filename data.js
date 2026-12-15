@@ -6002,7 +6002,7 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-79595-3rwfbr8u.jpg"
+    "images/cs-79595-c6gejwra.jpg"
    ],
    "variants": []
   },
