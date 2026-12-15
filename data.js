@@ -3037,6 +3037,7 @@ window.SHOP={
   {
    "code": "HN-026",
    "name": "Hanna Alkalinity Test Kit HI-3811 (100 Tests)",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3051,8 +3052,7 @@ window.SHOP={
    "images": [
     "images/hn-026-o0reo0ua.jpg",
     "images/hn-026-zh2je2e4.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-62775",
@@ -3128,9 +3128,7 @@ window.SHOP={
    "origin": "",
    "brand": "US Solution",
    "images": [
-    "images/bl-007-tsxe25se.jpg",
-    "images/bl-007-yio3p2gs.jpg",
-    "images/bl-007-yjn8o41e.jpg"
+    "images/bl-007-bmxaflju.jpg"
    ],
    "variants": []
   },
