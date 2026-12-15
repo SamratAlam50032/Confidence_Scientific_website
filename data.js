@@ -1139,7 +1139,6 @@ window.SHOP={
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -1156,7 +1155,8 @@ window.SHOP={
     "images/bl-004-ripjl4el.jpg",
     "images/bl-004-3qtlp0yc.jpg",
     "images/bl-004-0cfpb2rv.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-082",
@@ -2216,7 +2216,6 @@ window.SHOP={
   {
    "code": "HN-032",
    "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
-   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -2235,7 +2234,8 @@ window.SHOP={
     "images/hn-032-ggbmxh5m.jpg",
     "images/hn-032-de82zmba.jpg",
     "images/hn-032-50i4ehso.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-045",
@@ -2998,7 +2998,6 @@ window.SHOP={
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3013,7 +3012,8 @@ window.SHOP={
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-051",
@@ -3037,7 +3037,6 @@ window.SHOP={
   {
    "code": "HN-026",
    "name": "Hanna Alkalinity Test Kit HI-3811 (100 Tests)",
-   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3052,7 +3051,8 @@ window.SHOP={
    "images": [
     "images/hn-026-o0reo0ua.jpg",
     "images/hn-026-zh2je2e4.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-62775",
@@ -3978,7 +3978,6 @@ window.SHOP={
   {
    "code": "HN-033",
    "name": "Hanna PEI Body pH Electrode-HI1230B with BNC Connector",
-   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -3996,7 +3995,8 @@ window.SHOP={
     "images/hn-033-pfbuws87.jpg",
     "images/hn-033-eyreqpck.jpg",
     "images/hn-033-oicoyb0t.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-7508",
@@ -5133,7 +5133,6 @@ window.SHOP={
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
-   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99",
@@ -5150,7 +5149,8 @@ window.SHOP={
     "images/bl-006-2y6iurb6.jpg",
     "images/bl-006-ox8ieptt.jpg",
     "images/bl-006-teynote8.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "WT-010",
@@ -5597,7 +5597,6 @@ window.SHOP={
   {
    "code": "HN-034",
    "name": "Hanna pH Electrode HI11310 for edge pH Meter",
-   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -5614,7 +5613,8 @@ window.SHOP={
     "images/hn-034-xaqe5cjk.jpg",
     "images/hn-034-svfvqe3d.jpg",
     "images/hn-034-cnhezd3q.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-53106",
@@ -7492,7 +7492,6 @@ window.SHOP={
   {
    "code": "HN-065",
    "name": "Hanna 30 ml Storage Solution for pH and ORP Electrodes HI70300",
-   "variants": [],
    "sub": "c1s3",
    "subs": [
     "c1s3"
@@ -7506,12 +7505,12 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-065-1yt36p0i.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-37792",
    "name": "Hanna pH Electrode HI1333B for Benchtop pH Meter",
-   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -7528,7 +7527,8 @@ window.SHOP={
     "images/cs-37792-sm0lmtyq.jpg",
     "images/cs-37792-ssl0xvdv.jpg",
     "images/cs-37792-ee6uxrvl.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-127",
@@ -9215,7 +9215,8 @@ window.SHOP={
    "name": "Sodium Chloride Extra Pure 500g Research Lab",
    "sub": "sczggb8",
    "subs": [
-    "sczggb8"
+    "sczggb8",
+    "ssqekpg"
    ],
    "short": "NaCl, CAS 7647-14-5, M.W. 58.44. Extra pure laboratory salt for solutions, buffers, titrations, media, 500 g",
    "long": "Sodium Chloride Extra Pure is a general laboratory salt for preparing solutions, buffers and culture media and for titrations. Research Lab (India), 500 g pack.\n\nIdeal for:\n• Solutions, buffers and media preparation\n• Titrations and general analysis\n\nSpecifications:\n• Formula: NaCl\n• CAS: 7647-14-5\n• Molecular weight: 58.44\n• Grade: Extra Pure\n• Pack size: 500 g\n\nSafety:\nLow hazard. Standard laboratory hygiene applies.",
@@ -9367,6 +9368,3154 @@ window.SHOP={
    "images": [
     "images/c-137-7tqehssj.jpg"
    ],
+   "variants": []
+  },
+  {
+   "code": "C-159",
+   "name": "EDTA Disodium Salt 99% AR Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C10H14N2Na2O8, CAS 139-33-3, M.W. 336.21. AR grade, 99%, complexometric titration reagent.",
+   "long": "EDTA disodium salt is a chelating agent used in complexometric titrations.\n\nUses\n• Water hardness titration\n• Metal analysis\n• Chelating agent and buffers\n\nSpecifications\n• Chemical name: EDTA disodium salt (ethylenediamine tetra-acetic acid disodium salt)\n• Formula: C10H14N2Na2O8 (commonly supplied as dihydrate C10H14N2Na2O8·2H2O)\n• CAS No.: 139-33-3 (anhydrous), 6381-92-6 (dihydrate)\n• Molecular weight: 336.21 (anhydrous), 372.24 (dihydrate)\n• Grade / assay: 99%, AR grade\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• EDTA disodium salt, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-160",
+   "name": "Silica Gel Blue Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Blue silica gel (cobalt chloride indicator), CAS 7631-86-9. Desiccant: blue when dry, pink when saturated, reusable. 500 g.",
+   "long": "Blue silica gel is a desiccant with a colour indicator. It turns from blue to pink as it absorbs moisture, and can be reactivated by heating.\n\nUses\n• Desiccators\n• Protecting instruments from moisture\n• Storage of samples and chemicals\n• Packaging\n\nSpecifications\n• Chemical name: Silica gel, blue (with cobalt chloride indicator)\n• Formula: SiO2 (silica gel with cobalt chloride indicator)\n• CAS No.: 7631-86-9 (silica gel)\n• Molecular weight: 60.08\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nContains a cobalt compound. Do not eat, and keep out of reach of children. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Silica gel, blue (with cobalt chloride indicator), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-161",
+   "name": "Hydroquinone Powder Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H6O2, CAS 123-31-9, M.W. 110.11. Hydroquinone powder, photographic developer and inhibitor. 100 g, Merck.",
+   "long": "Hydroquinone (benzene-1,4-diol) is a white crystalline powder used as a photographic developer and antioxidant.\n\nUses\n• Photographic developer\n• Polymerisation inhibitor\n• Antioxidant\n• Analytical and organic synthesis\n\nSpecifications\n• Chemical name: Hydroquinone (benzene-1,4-diol)\n• Formula: C6H6O2\n• CAS No.: 123-31-9\n• Molecular weight: 110.11\n• Appearance: white to light grey crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nHarmful if swallowed and may cause skin irritation. Avoid dust.\n\nSupplied with\n• 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-162",
+   "name": "Potassium Hydroxide Pellets Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
+   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-163",
+   "name": "Potassium Hydroxide Pellets Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
+   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-164",
+   "name": "Magnesium Acetate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Mg(CH3COO)2, CAS 142-72-3, M.W. 142.39. Buffer component and magnesium source for biochemistry.",
+   "long": "Magnesium acetate is a water-soluble magnesium salt used in biochemistry.\n\nUses\n• Buffer component\n• Magnesium source in biochemistry and molecular biology\n• Textile and catalyst use\n\nSpecifications\n• Chemical name: Magnesium acetate\n• Formula: Mg(CH3COO)2 (commonly supplied as tetrahydrate Mg(CH3COO)2·4H2O)\n• CAS No.: 142-72-3 (anhydrous), 16674-78-5 (tetrahydrate)\n• Molecular weight: 142.39 (anhydrous), 214.45 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium acetate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-165",
+   "name": "Thiourea Extra Pure Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
+   "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-166",
+   "name": "Methylene Blue Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85. Biological stain, redox indicator, aquarium and water tests. 25 g.",
+   "long": "Methylene blue is a dye used as a biological stain and a redox indicator. It is common in microbiology, teaching labs and aquarium care.\n\nUses\n• Staining bacteria and cells\n• Redox indicator\n• Dye applications\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes, so wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methylene blue, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-167",
+   "name": "L-Ascorbic Acid Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H8O6, CAS 50-81-7, M.W. 176.12. L-Ascorbic acid (Vitamin C) 99%. 100 g, Merck.",
+   "long": "L-Ascorbic acid (Vitamin C) is a white crystalline powder, soluble in water, used as an antioxidant and reducing agent.\n\nUses\n• Antioxidant and reducing agent\n• Food and pharmaceutical preparations\n• Titration with iodine or DCPIP\n\nSpecifications\n• Chemical name: L-Ascorbic Acid (Vitamin C)\n• Formula: C6H8O6\n• CAS No.: 50-81-7\n• Molecular weight: 176.12\n• Assay: 99%\n• Appearance: white to pale yellow crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nMay cause eye irritation. Avoid dust. Store tightly closed, away from light and moisture.\n\nSupplied with\n• 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-168",
+   "name": "Manganese Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MnSO4 (commonly MnSO4·H2O), CAS 7785-87-7 / 10034-96-5, M.W. 151.00 / 169.02. Micronutrient, Winkler DO test, ceramics, dyes.",
+   "long": "Manganese sulphate is a water-soluble manganese salt, commonly supplied as the monohydrate. It is used as a micronutrient and in laboratory analysis.\n\nUses\n• Micronutrient fertiliser\n• Winkler dissolved oxygen test\n• Ceramics and dyes\n• Analytical reagent\n\nSpecifications\n• Chemical name: Manganese sulphate\n• Formula: MnSO4 (commonly supplied as monohydrate MnSO4·H2O)\n• CAS No.: 7785-87-7 (anhydrous), 10034-96-5 (monohydrate)\n• Molecular weight: 151.00 (anhydrous), 169.02 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful to aquatic life. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Manganese sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-169",
+   "name": "Manganese Sulphate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "MnSO4 (commonly MnSO4·H2O), CAS 7785-87-7 / 10034-96-5, M.W. 151.00 / 169.02. Micronutrient, Winkler DO test, ceramics, dyes.",
+   "long": "Manganese sulphate is a water-soluble manganese salt, commonly supplied as the monohydrate. It is used as a micronutrient and in laboratory analysis.\n\nUses\n• Micronutrient fertiliser\n• Winkler dissolved oxygen test\n• Ceramics and dyes\n• Analytical reagent\n\nSpecifications\n• Chemical name: Manganese sulphate\n• Formula: MnSO4 (commonly supplied as monohydrate MnSO4·H2O)\n• CAS No.: 7785-87-7 (anhydrous), 10034-96-5 (monohydrate)\n• Molecular weight: 151.00 (anhydrous), 169.02 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful to aquatic life. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Manganese sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-170",
+   "name": "Titanium Dioxide AR Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Titanium dioxide (TiO2), AR grade, 500 g. Research, catalysis and general analysis.",
+   "long": "Titanium dioxide of AR grade for laboratory research, catalysis and general analysis.\n\nUses\n• Research and catalysis\n• General analysis\n• Laboratory preparations\n\nSpecifications\n• Chemical name: Titanium dioxide\n• Formula: TiO2\n• Grade: AR\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid breathing fine dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Titanium dioxide (TiO2), 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-171",
+   "name": "Titanium Dioxide AR Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Titanium dioxide (TiO2), AR grade, 500 g. Research, catalysis and general analysis.",
+   "long": "Titanium dioxide of AR grade for laboratory research, catalysis and general analysis.\n\nUses\n• Research and catalysis\n• General analysis\n• Laboratory preparations\n\nSpecifications\n• Chemical name: Titanium dioxide\n• Formula: TiO2\n• Grade: AR\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid breathing fine dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Titanium dioxide (TiO2), 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-172",
+   "name": "Ammonium Carbonate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)2CO3, CAS 506-87-6, M.W. 96.09. Buffer and precipitant for Ca, Ba, Sr carbonates.",
+   "long": "Ammonium carbonate is a white salt that slowly gives off ammonia, used in analysis and as a raising agent.\n\nUses\n• Smelling salt\n• Raising agent\n• Buffer\n• Precipitation of Ca, Ba and Sr carbonates\n\nSpecifications\n• Chemical name: Ammonium carbonate\n• Formula: (NH4)2CO3\n• CAS No.: 506-87-6\n• Molecular weight: 96.09\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nReleases ammonia on standing, so keep tightly closed. Irritating to eyes and airways. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-173",
+   "name": "Potassium Pyroantimonate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KSb(OH)6, CAS 12208-13-8, M.W. 262.90, 99%. Reagent for sodium detection, analytical chemistry, histochemistry. 100 g.",
+   "long": "Potassium pyroantimonate is a reagent that gives a white precipitate with sodium. It is used in analysis and histochemistry.\n\nUses\n• Detection of sodium (white precipitate)\n• Analytical chemistry\n• Histochemistry\n\nSpecifications\n• Chemical name: Potassium pyroantimonate\n• Formula: KSb(OH)6 (also written K2H2Sb2O7·4H2O)\n• CAS No.: 12208-13-8\n• Molecular weight: 262.90\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or inhaled. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium pyroantimonate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-174",
+   "name": "Ferrous Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "FeSO4, CAS 7720-78-7, M.W. 151.91. Reducing agent, iron source, brown-ring nitrate test.",
+   "long": "Ferrous sulphate is a green iron(II) salt used as a reducing agent and iron source.\n\nUses\n• Iron supplement and fertiliser\n• Reducing agent\n• Water treatment and ink\n• Nitrate test (brown ring)\n\nSpecifications\n• Chemical name: Ferrous sulphate\n• Formula: FeSO4 (commonly supplied as heptahydrate FeSO4·7H2O)\n• CAS No.: 7720-78-7 (anhydrous), 7782-63-0 (heptahydrate)\n• Molecular weight: 151.91 (anhydrous), 278.01 (heptahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Oxidises in air, so keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ferrous sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-175",
+   "name": "Dimethyl Formamide 99.5% 2.5 Lit ResearchLab Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C3H7NO (HCON(CH3)2, DMF), CAS 68-12-2, M.W. 73.09. Polar aprotic solvent for synthesis, polymers and peptides.",
+   "long": "Dimethyl formamide (DMF) is a polar aprotic solvent used in synthesis and chromatography.\n\nUses\n• Organic synthesis\n• Polymers and dyes\n• Peptide chemistry\n• Chromatography\n\nSpecifications\n• Chemical name: Dimethyl formamide (DMF)\n• Formula: C3H7NO (HCON(CH3)2, DMF)\n• CAS No.: 68-12-2\n• Molecular weight: 73.09\n• Assay / purity: 99.5%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nFlammable. Harmful in contact with skin and by inhalation, may damage the unborn child. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Dimethyl formamide, 2.5 L pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-176",
+   "name": "Calcium Carbonate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CaCO3, CAS 471-34-1, M.W. 100.09. Acid neutraliser, filler, calcium and CO2 source.",
+   "long": "Calcium carbonate is a common white powder used as a reagent, filler and calcium source.\n\nUses\n• Antacid base and acid neutraliser\n• Filler\n• Source of calcium and CO2\n• Titration standards and culture media\n\nSpecifications\n• Chemical name: Calcium carbonate\n• Formula: CaCO3\n• CAS No.: 471-34-1\n• Molecular weight: 100.09\n• Assay / purity: 99%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-177",
+   "name": "Ammonium Sulfate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)2SO4, CAS 7783-20-2, M.W. 132.14. Salting-out of proteins, Kjeldahl digestion and fertiliser.",
+   "long": "Ammonium sulphate is a highly soluble salt used in the lab and in agriculture.\n\nUses\n• Fertiliser\n• Protein salting-out\n• Kjeldahl digestion\n• General reagent\n\nSpecifications\n• Chemical name: Ammonium sulphate\n• Formula: (NH4)2SO4\n• CAS No.: 7783-20-2\n• Molecular weight: 132.14\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. May irritate eyes; avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-178",
+   "name": "Ammonium Sulfate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "(NH4)2SO4, CAS 7783-20-2, M.W. 132.14. Salting-out of proteins, Kjeldahl digestion and fertiliser.",
+   "long": "Ammonium sulphate is a highly soluble salt used in the lab and in agriculture.\n\nUses\n• Fertiliser\n• Protein salting-out\n• Kjeldahl digestion\n• General reagent\n\nSpecifications\n• Chemical name: Ammonium sulphate\n• Formula: (NH4)2SO4\n• CAS No.: 7783-20-2\n• Molecular weight: 132.14\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. May irritate eyes; avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-179",
+   "name": "Potassium Antimony Tartrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "C8H4K2O12Sb2·3H2O (tartar emetic), CAS 28300-74-5, M.W. 667.87. Mordant, analytical chemistry, antimony compounds. 250 g.",
+   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-180",
+   "name": "Potassium Antimony Tartrate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "C8H4K2O12Sb2·3H2O (tartar emetic), CAS 28300-74-5, M.W. 667.87. Mordant, analytical chemistry, antimony compounds. 250 g.",
+   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-181",
+   "name": "Starch Soluble AR Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "(C6H10O5)n, CAS 9005-84-9, M.W. Varies (polymer). Starch indicator for iodometric titrations, AR.",
+   "long": "Soluble potato starch is the standard indicator that turns blue with iodine in titrations.\n\nUses\n• Indicator in iodometric titrations\n• Culture media\n• General analytical work\n\nSpecifications\n• Chemical name: Starch, soluble (potato)\n• Formula: (C6H10O5)n\n• CAS No.: 9005-84-9\n• Molecular weight: Varies (polymer)\n• Grade: AR\n• Appearance: White powder\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nLow hazard. Fine dust can irritate; avoid creating dust clouds. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Starch, soluble, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-182",
+   "name": "Starch Soluble AR Merck India",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "se65abx"
+   ],
+   "short": "(C6H10O5)n, CAS 9005-84-9, M.W. Varies (polymer). Starch indicator for iodometric titrations, AR.",
+   "long": "Soluble potato starch is the standard indicator that turns blue with iodine in titrations.\n\nUses\n• Indicator in iodometric titrations\n• Culture media\n• General analytical work\n\nSpecifications\n• Chemical name: Starch, soluble (potato)\n• Formula: (C6H10O5)n\n• CAS No.: 9005-84-9\n• Molecular weight: Varies (polymer)\n• Grade: AR\n• Appearance: White powder\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nLow hazard. Fine dust can irritate; avoid creating dust clouds. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Starch, soluble, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-183",
+   "name": "Ammonium Ferrous Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)2Fe(SO4)2·6H2O, CAS 7783-85-9, M.W. 392.14. Stable iron(II) standard for KMnO4 and K2Cr2O7 titrations.",
+   "long": "Mohr's salt is a stable double salt that resists oxidation better than simple iron(II) salts.\n\nUses\n• Standard for iron(II) solutions\n• Titrations with KMnO4 and K2Cr2O7\n• Dosimetry\n\nSpecifications\n• Chemical name: Ammonium iron(II) sulphate hexahydrate (Mohr's salt)\n• Formula: (NH4)2Fe(SO4)2·6H2O\n• CAS No.: 7783-85-9\n• Molecular weight: 392.14\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nMay irritate skin and eyes. Keep the bottle tightly closed and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium iron(II) sulphate hexahydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-184",
+   "name": "Potassium Bromate 99.8% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KBrO3, CAS 7758-01-2, M.W. 167.00, 99.8%. Strong oxidiser for bromometric titrations, primary standard. 500 g.",
+   "long": "Potassium bromate is a strong oxidising agent of high purity. It serves as a primary standard in bromometric analysis.\n\nUses\n• Bromometric titrations\n• Primary standard\n• Brominating reagents\n• Dough conditioner research\n\nSpecifications\n• Chemical name: Potassium bromate\n• Formula: KBrO3\n• CAS No.: 7758-01-2\n• Molecular weight: 167.00\n• Grade / purity: 99.8%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and possible carcinogen. Keep away from combustible material. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium bromate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-185",
+   "name": "Safranine 85% Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Counterstain for Gram staining.",
+   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-186",
+   "name": "Safranine 85% Merck India",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "se65abx"
+   ],
+   "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Counterstain for Gram staining.",
+   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-187",
+   "name": "Sodium Arsenate Heptahydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2HAsO4·7H2O, CAS 10048-95-0, M.W. 312.01. Analytical reagent and arsenic standard for research.",
+   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-188",
+   "name": "Sodium Arsenate Heptahydrate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Na2HAsO4·7H2O, CAS 10048-95-0, M.W. 312.01. Analytical reagent and arsenic standard for research.",
+   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-189",
+   "name": "Ammonium Bicarbonate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4HCO3, CAS 1066-33-7, M.W. 79.06. Volatile buffer for protein digestion and LC-MS preparation.",
+   "long": "Ammonium bicarbonate is a volatile salt that decomposes cleanly, making it useful as a buffer and raising agent.\n\nUses\n• Volatile buffer\n• Protein digestion\n• LC-MS sample preparation\n• Baking raising agent\n• Fertiliser\n\nSpecifications\n• Chemical name: Ammonium bicarbonate\n• Formula: NH4HCO3\n• CAS No.: 1066-33-7\n• Molecular weight: 79.06\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Releases ammonia as it decomposes, so keep tightly closed in a cool place. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium bicarbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-190",
+   "name": "Lead Nitrate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. 99%. Precipitation tests, lead standards, pyrotechnics and mineral processing.",
+   "long": "Lead nitrate is a water-soluble lead salt used as an analytical reagent and as a source of lead ions.\n\nUses\n• Precipitation tests\n• Preparing lead standards\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead(II) nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Grade: 99% assay\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead(II) nitrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-191",
+   "name": "Phloroglucinol Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H6O3, CAS 108-73-6, M.W. 126.11. Reagent for pentose and lignin (Wiesner) tests, 99% AR.",
+   "long": "Phloroglucinol is a trihydroxybenzene reagent used for the classic lignin and pentose colour tests.\n\nUses\n• Pentose test\n• Wiesner test for lignin\n• Histology\n• Synthesis and analytical work\n\nSpecifications\n• Chemical name: Phloroglucinol (1,3,5-trihydroxybenzene)\n• Formula: C6H6O3\n• CAS No.: 108-73-6\n• Molecular weight: 126.11\n• Grade: AR, assay 99%\n• Appearance: White to off-white crystalline powder\n• Pack size: 25 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and irritating to skin and eyes. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Phloroglucinol, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-192",
+   "name": "Catechin Hydrate Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C15H14O6·xH2O, CAS 7295-85-4, M.W. 290.27 (anhydrous). Catechin hydrate standard. 1 g, Merck.",
+   "long": "Catechin hydrate is a natural flavan-3-ol polyphenol with antioxidant properties, used as an analytical standard.\n\nUses\n• Analytical standard for tea and plant polyphenols\n• HPLC work\n• Antioxidant research\n\nSpecifications\n• Chemical name: Catechin Hydrate\n• Formula: C15H14O6·xH2O\n• CAS No.: 7295-85-4\n• Molecular weight: 290.27 (anhydrous)\n• Appearance: white to pale yellow powder\n• Brand: Merck\n• Pack size: 1 g\n\nSafety\nAvoid inhaling dust and contact with skin and eyes. Store tightly closed, cool and dry.\n\nSupplied with\n• 1 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-193",
+   "name": "Barium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "BaCl2 (commonly supplied as BaCl2·2H2O), CAS 10361-37-2, M.W. 208.23. Sulfate test and gravimetric analysis reagent.",
+   "long": "Barium chloride is a water-soluble barium salt used as a classic laboratory reagent for sulfate detection.\n\nUses\n• Sulfate testing and gravimetric analysis\n• Water analysis\n• Heat treatment salts\n\nSpecifications\n• Chemical name: Barium chloride\n• Formula: BaCl2 (commonly supplied as BaCl2·2H2O)\n• CAS No.: 10361-37-2 (anhydrous), 10326-27-9 (dihydrate)\n• Molecular weight: 208.23 (anhydrous), 244.26 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-194",
+   "name": "Phenolphthalein Indicator Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator, colourless below pH 8.2, pink-red above 10.0.",
+   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-195",
+   "name": "Phenolphthalein Indicator Merck India",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "se65abx"
+   ],
+   "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator, colourless below pH 8.2, pink-red above 10.0.",
+   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-196",
+   "name": "Sodium dihydrogen Phosphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaH2PO4, CAS 7558-80-7, M.W. 119.98 (anhydrous). Buffer salt for phosphate buffers, culture media, biochemistry. 500 g.",
+   "long": "Sodium dihydrogen phosphate is the acidic phosphate salt used with Na2HPO4 to make phosphate buffers. It may be supplied as monohydrate or dihydrate.\n\nUses\n• Phosphate buffers (with Na2HPO4)\n• Culture media\n• Food use\n• Biochemistry\n\nSpecifications\n• Chemical name: Sodium dihydrogen phosphate\n• Formula: NaH2PO4 (also supplied as monohydrate or dihydrate)\n• CAS No.: 7558-80-7 (anhydrous), 10049-21-5 (monohydrate), 13472-35-0 (dihydrate)\n• Molecular weight: 119.98 (anhydrous), 137.99 (monohydrate), 156.01 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust. Keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium dihydrogen phosphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-197",
+   "name": "Magnesium Sulphate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MgSO4, CAS 7487-88-9, M.W. 120.37. Drying agent, fertiliser, Epsom salt and culture media.",
+   "long": "Magnesium sulphate is a common salt, known as Epsom salt in its heptahydrate form.\n\nUses\n• Drying agent for organic solvents (anhydrous)\n• Fertiliser\n• Epsom salt\n• Culture media and analytical use\n\nSpecifications\n• Chemical name: Magnesium sulphate\n• Formula: MgSO4 (commonly supplied as heptahydrate MgSO4·7H2O, Epsom salt)\n• CAS No.: 7487-88-9 (anhydrous), 10034-99-8 (heptahydrate)\n• Molecular weight: 120.37 (anhydrous), 246.47 (heptahydrate)\n• Assay / purity: 99%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-198",
+   "name": "Ammonium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4Cl, CAS 12125-02-9, M.W. 53.49. Ammonia buffer component, flux and analytical salt.",
+   "long": "Ammonium chloride is a common, water-soluble salt used in buffers and many industrial applications.\n\nUses\n• Ammonia buffer\n• Soldering flux\n• Dry cell electrolyte\n• Fertiliser\n• Analytical work\n\nSpecifications\n• Chemical name: Ammonium chloride\n• Formula: NH4Cl\n• CAS No.: 12125-02-9\n• Molecular weight: 53.49\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed and irritating to eyes. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-199",
+   "name": "Potassium Iodide AR Grade Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KI, CAS 7681-11-0, M.W. 166.00, AR grade. Iodometric titrations, iodine solutions, reagent preparation. 250 g / 500 g.",
+   "long": "Potassium iodide is a white crystalline salt of AR grade. It is a standard reagent for iodometric work and iodine solutions.\n\nUses\n• Iodometric titrations\n• Iodine solution preparation\n• Analytical reagent preparation\n• Iodine source\n\nSpecifications\n• Chemical name: Potassium iodide\n• Formula: KI\n• CAS No.: 7681-11-0\n• Molecular weight: 166.00\n• Grade / purity: AR (analytical reagent)\n• Appearance: white crystalline solid, soluble in water\n• Pack size: 250 g / 500 g (both sizes available)\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust. Light and moisture sensitive, so keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium iodide, 250 g / 500 g (both sizes available) pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-200",
+   "name": "Sodium Thiosulfate Extra Pure Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Sodium thiosulfate, extra pure, 500 g. Iodometric titrations and dechlorination.",
+   "long": "Sodium thiosulfate, extra pure, is the standard titrant for iodometric analysis and a dechlorinating agent.\n\nUses\n• Iodometric titrations\n• Dechlorination\n• General laboratory use\n\nSpecifications\n• Chemical name: Sodium thiosulfate\n• Grade: extra pure\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium thiosulfate, 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-201",
+   "name": "Ammonium dihydrogen Phosphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4H2PO4, CAS 7722-76-1, M.W. 115.03. Phosphate buffer, fertiliser and flame retardant salt.",
+   "long": "Ammonium dihydrogen phosphate is a water-soluble phosphate salt used as a buffer component and nutrient.\n\nUses\n• Phosphate buffer\n• Fertiliser\n• Flame retardant\n• Analytical and plant nutrition work\n\nSpecifications\n• Chemical name: Ammonium dihydrogen phosphate\n• Formula: NH4H2PO4\n• CAS No.: 7722-76-1\n• Molecular weight: 115.03\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nMay irritate eyes. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium dihydrogen phosphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-202",
+   "name": "L-Histidine Monohydrochloride Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H9N3O2·HCl·H2O, CAS 5934-29-2, M.W. 209.63. Essential amino acid salt for cell culture and biochemistry.",
+   "long": "L-Histidine monohydrochloride is an essential amino acid salt used in cell culture and biochemistry work.\n\nUses\n• Cell culture media\n• Buffers\n• Protein and enzyme research\n• Biochemistry\n\nSpecifications\n• Chemical name: L-Histidine monohydrochloride monohydrate\n• Formula: C6H9N3O2·HCl·H2O\n• CAS No.: 5934-29-2\n• Molecular weight: 209.63\n• Grade: For biochemistry\n• Appearance: White crystalline powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing dust and wash hands after use. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• L-Histidine monohydrochloride monohydrate, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-203",
+   "name": "Ammonium Oxalate Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "(NH4)2C2O4·H2O, CAS 6009-70-7 (monohydrate), M.W. 142.11 (monohydrate). Calcium precipitant and anticoagulant reagent.",
+   "long": "Ammonium oxalate is a water-soluble salt used for calcium precipitation and as an anticoagulant.\n\nUses\n• Calcium precipitation (calcium oxalate)\n• Anticoagulant in blood tests\n• Analytical reagent\n\nSpecifications\n• Chemical name: Ammonium oxalate monohydrate\n• Formula: (NH4)2C2O4·H2O\n• CAS No.: 6009-70-7 (monohydrate)\n• Molecular weight: 142.11 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or in contact with skin. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium oxalate monohydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-204",
+   "name": "Copper Acetate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Cu(CH3COO)2 (often the monohydrate), CAS 142-71-2 / 6046-93-1, M.W. 181.63 / 199.65. Catalyst, pigment and reagent.",
+   "long": "Copper acetate is a blue-green copper salt used in organic synthesis, electroplating and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment and fungicide base\n• Electroplating\n• Analytical reagent\n\nSpecifications\n• Chemical name: Copper(II) acetate\n• Formula: Cu(CH3COO)2 (commonly supplied as the monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Appearance: Blue-green crystals or powder, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and irritating to eyes and skin. Very toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Copper(II) acetate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-205",
+   "name": "Ammonium Molybdate 99%AR Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)6Mo7O24·4H2O, CAS 12054-85-2, M.W. 1235.86. Phosphate and silicate reagent (molybdenum blue), 99% AR.",
+   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-206",
+   "name": "Ammonium Molybdate 99%AR Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "(NH4)6Mo7O24·4H2O, CAS 12054-85-2, M.W. 1235.86. Phosphate and silicate reagent (molybdenum blue), 99% AR.",
+   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-207",
+   "name": "Lactose 98% Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C12H22O11, CAS 63-42-3, M.W. 342.30. Milk sugar for MacConkey agar, lactose broth, excipient.",
+   "long": "Lactose is milk sugar, used in microbiology and pharmaceutical work.\n\nUses\n• Culture media (MacConkey agar, lactose broth)\n• Pharmaceutical excipient\n• Carbohydrate tests\n\nSpecifications\n• Chemical name: Lactose\n• Formula: C12H22O11 (commonly supplied as monohydrate C12H22O11·H2O)\n• CAS No.: 63-42-3 (anhydrous), 64044-51-5 (monohydrate)\n• Molecular weight: 342.30 (anhydrous), 360.31 (monohydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lactose, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-208",
+   "name": "Lactose 98% Merck India",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "se65abx"
+   ],
+   "short": "C12H22O11, CAS 63-42-3, M.W. 342.30. Milk sugar for MacConkey agar, lactose broth, excipient.",
+   "long": "Lactose is milk sugar, used in microbiology and pharmaceutical work.\n\nUses\n• Culture media (MacConkey agar, lactose broth)\n• Pharmaceutical excipient\n• Carbohydrate tests\n\nSpecifications\n• Chemical name: Lactose\n• Formula: C12H22O11 (commonly supplied as monohydrate C12H22O11·H2O)\n• CAS No.: 63-42-3 (anhydrous), 64044-51-5 (monohydrate)\n• Molecular weight: 342.30 (anhydrous), 360.31 (monohydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lactose, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-209",
+   "name": "Cupric Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CuSO4, CAS 7758-98-7, M.W. 159.61. Fehling's/Benedict's reagent, fungicide, plating.",
+   "long": "Cupric sulphate is the familiar blue copper salt used in school and industrial labs.\n\nUses\n• Fehling's and Benedict's reagent (sugar test)\n• Fungicide\n• Copper plating\n• Algae control\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric sulphate (copper(II) sulphate)\n• Formula: CuSO4 (commonly supplied as pentahydrate CuSO4·5H2O)\n• CAS No.: 7758-98-7 (anhydrous), 7758-99-8 (pentahydrate)\n• Molecular weight: 159.61 (anhydrous), 249.69 (pentahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-210",
+   "name": "Sodium Bitartrate Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "NaHC4H4O6·H2O, CAS 6131-98-2, M.W. 190.08. Acid-buffering salt and analytical reagent.",
+   "long": "Sodium bitartrate is a mild acid salt of tartaric acid used as a buffering salt and reagent.\n\nUses\n• Acid-buffering salt\n• Analytical reagent\n• Food preparations\n• Pharmaceutical preparations\n\nSpecifications\n• Chemical name: Sodium hydrogen tartrate monohydrate (sodium bitartrate)\n• Formula: NaHC4H4O6·H2O\n• CAS No.: 6131-98-2\n• Molecular weight: 190.08\n• Appearance: White crystalline powder, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nLow hazard. May irritate eyes; avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen tartrate monohydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-211",
+   "name": "Potassium Chromate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
+   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-212",
+   "name": "Potassium Chromate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
+   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-213",
+   "name": "Potassium Chromate 99.5% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
+   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-214",
+   "name": "Potassium Chromate 99.5% Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
+   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-215",
+   "name": "Barium Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Ba(NO3)2, CAS 10022-31-8, M.W. 261.34. Pyrotechnics, glass, ceramics and analytical reagent.",
+   "long": "Barium nitrate is a white crystalline barium salt known for giving a green flame colour.\n\nUses\n• Pyrotechnics (green flame)\n• Glass and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium nitrate\n• Formula: Ba(NO3)2\n• CAS No.: 10022-31-8\n• Molecular weight: 261.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser and toxic if swallowed. Keep away from combustible materials and food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium nitrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-216",
+   "name": "Ammonium Persulfate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)2S2O8, CAS 7727-54-0, M.W. 228.20. Oxidiser and initiator for PAGE gels and polymerisation.",
+   "long": "Ammonium persulfate is a strong oxidiser and a standard radical initiator for gel preparation.\n\nUses\n• Radical initiator for polymerisation\n• Polyacrylamide gel electrophoresis (PAGE)\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Ammonium persulfate\n• Formula: (NH4)2S2O8\n• CAS No.: 7727-54-0\n• Molecular weight: 228.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions; avoid dust and keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium persulfate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-217",
+   "name": "Sodium Molybdate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2MoO4 (commonly dihydrate), CAS 7631-95-0 / 10102-40-6, M.W. 205.92 / 241.95, 99%. Phosphate reagent, micronutrient. 100 g.",
+   "long": "Sodium molybdate is a water-soluble molybdenum salt used in analysis, agriculture and culture media.\n\nUses\n• Reagent for phosphate and phenol testing\n• Corrosion inhibitor\n• Micronutrient in fertiliser\n• Culture media\n\nSpecifications\n• Chemical name: Sodium molybdate\n• Formula: Na2MoO4 (commonly supplied as dihydrate Na2MoO4·2H2O)\n• CAS No.: 7631-95-0 (anhydrous), 10102-40-6 (dihydrate)\n• Molecular weight: 205.92 (anhydrous), 241.95 (dihydrate)\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium molybdate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-218",
+   "name": "Potassium Sulphate 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "K2SO4, CAS 7778-80-5, M.W. 174.26. 99%. Potassium and sulfur source for fertiliser, analysis and glass.",
+   "long": "Potassium sulfate is a white crystalline salt used as a source of potassium and sulfur and as a general reagent.\n\nUses\n• Fertiliser\n• Analytical chemistry\n• Glass making\n• General reagent\n\nSpecifications\n• Chemical name: Potassium sulfate\n• Formula: K2SO4\n• CAS No.: 7778-80-5\n• Molecular weight: 174.26\n• Grade: 99% assay\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and keep the container closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium sulfate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-219",
+   "name": "Cupric Acetate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Cu(CH3COO)2, CAS 142-71-2, M.W. 181.63. Catalyst, oxidiser, pigment and analytical reagent.",
+   "long": "Cupric acetate is a blue-green copper salt used in synthesis and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment\n• Fungicide base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric acetate (copper(II) acetate)\n• Formula: Cu(CH3COO)2 (commonly supplied as monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric acetate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-220",
+   "name": "Magnesium Hydroxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Mg(OH)2, CAS 1309-42-8, M.W. 58.32. Antacid base, flame retardant, wastewater pH adjustment.",
+   "long": "Magnesium hydroxide is a mild alkali, a white powder that is only slightly soluble in water.\n\nUses\n• Antacid and laxative base\n• Flame retardant\n• Wastewater pH adjustment\n• Reagent\n\nSpecifications\n• Chemical name: Magnesium hydroxide\n• Formula: Mg(OH)2\n• CAS No.: 1309-42-8\n• Molecular weight: 58.32\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-221",
+   "name": "Sodium Metabisulphite Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2S2O5, CAS 7681-57-4, M.W. 190.11. Reducing agent and preservative for dechlorination, food, wine and photography.",
+   "long": "Sodium metabisulfite is a white powder used as a reducing agent, antioxidant and preservative.\n\nUses\n• Antioxidant and preservative for food and wine\n• Dechlorination\n• Photographic use\n• Analytical use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Appearance: White crystalline powder, soluble in water, releases sulfur dioxide with acids\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-222",
+   "name": "Barium Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "BaSO4, CAS 7727-43-7, M.W. 233.39. Insoluble white salt: filler, pigment, gravimetric analysis.",
+   "long": "Barium sulphate is a fine white powder that is practically insoluble in water.\n\nUses\n• Filler and pigment\n• X-ray contrast meals\n• Gravimetric analysis\n• Paints and paper\n\nSpecifications\n• Chemical name: Barium sulphate\n• Formula: BaSO4\n• CAS No.: 7727-43-7\n• Molecular weight: 233.39\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nInsoluble and low in toxicity, but avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-223",
+   "name": "Ammonium Ferric Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4Fe(SO4)2·12H2O, CAS 7783-83-7, M.W. 482.19. Ferric alum indicator for Volhard titration.",
+   "long": "Ferric ammonium sulphate (ferric alum) is a pale violet crystalline salt used as a titration indicator.\n\nUses\n• Indicator in Volhard titration\n• Mordant\n• Analytical reagent\n\nSpecifications\n• Chemical name: Ammonium iron(III) sulphate dodecahydrate (ferric alum)\n• Formula: NH4Fe(SO4)2·12H2O\n• CAS No.: 7783-83-7\n• Molecular weight: 482.19\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to skin and eyes. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium iron(III) sulphate dodecahydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-224",
+   "name": "Sodium Azide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaN3, CAS 26628-22-8, M.W. 65.01. Preservative for lab reagents and buffers, organic synthesis. 100 g.",
+   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-225",
+   "name": "Sodium Azide Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "NaN3, CAS 26628-22-8, M.W. 65.01. Preservative for lab reagents and buffers, organic synthesis. 100 g.",
+   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-226",
+   "name": "Lead Acetate 99.5% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Pb(CH3COO)2, CAS 301-04-2, M.W. 325.29. Sulfide test (lead acetate paper) and analytical reagent.",
+   "long": "Lead acetate is a lead salt used for sulfide detection and in analytical chemistry.\n\nUses\n• Sulfide testing (lead acetate paper)\n• Analytical chemistry\n• Dyes and hair dye base\n\nSpecifications\n• Chemical name: Lead acetate\n• Formula: Pb(CH3COO)2 (commonly supplied as trihydrate Pb(CH3COO)2·3H2O)\n• CAS No.: 301-04-2 (anhydrous), 6080-56-4 (trihydrate)\n• Molecular weight: 325.29 (anhydrous), 379.33 (trihydrate)\n• Assay / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, harmful to the unborn child and a suspected carcinogen. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead acetate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-227",
+   "name": "Sodium Oxalate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2C2O4, CAS 62-76-0, M.W. 134.00. Primary standard for standardising KMnO4; calcium precipitation. 500 g.",
+   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-228",
+   "name": "Sodium Oxalate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Na2C2O4, CAS 62-76-0, M.W. 134.00. Primary standard for standardising KMnO4; calcium precipitation. 500 g.",
+   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-229",
+   "name": "Sodium Metasilicate Powder 98% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2SiO3, CAS 6834-92-0 / 10213-79-3, M.W. 122.06 / 212.14, 98%. Detergent builder, corrosion inhibitor, adhesives. 500 g.",
+   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-230",
+   "name": "Sodium Metasilicate Powder 98% Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Na2SiO3, CAS 6834-92-0 / 10213-79-3, M.W. 122.06 / 212.14, 98%. Detergent builder, corrosion inhibitor, adhesives. 500 g.",
+   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-231",
+   "name": "Sodium Nitroprusside 98% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2[Fe(CN)5NO]·2H2O, CAS 13755-38-9, M.W. 297.95, 98%. Ketone (Rothera's), sulfide and cysteine tests. 100 g.",
+   "long": "Sodium nitroprusside is a reagent used for ketone and sulfide tests. It is light sensitive.\n\nUses\n• Rothera's test for ketones\n• Sulfide detection\n• Cysteine detection\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Sodium nitroprusside (dihydrate)\n• Formula: Na2[Fe(CN)5NO]·2H2O\n• CAS No.: 13755-38-9 (dihydrate)\n• Molecular weight: 297.95 (dihydrate)\n• Grade / purity: 98%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Light-sensitive, so store in the dark. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium nitroprusside (dihydrate), 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-232",
+   "name": "Salicylic Acid 99% Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C7H6O3 (2-hydroxybenzoic acid), CAS 69-72-7, M.W. 138.12, 99%. Aspirin synthesis, preservative, iron test. 500 g.",
+   "long": "Salicylic acid is a white organic acid used in synthesis, skin products and analysis.\n\nUses\n• Aspirin synthesis\n• Keratolytic and preservative in skin products\n• Analytical reagent (iron test)\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Salicylic acid (2-hydroxybenzoic acid)\n• Formula: C7H6O3\n• CAS No.: 69-72-7\n• Molecular weight: 138.12\n• Grade / purity: 99%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Eye irritant, so wear eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Salicylic acid (2-hydroxybenzoic acid), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-233",
+   "name": "2,4-Dinitrophenylhydrazine Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H6N4O4, CAS 119-26-6, M.W. 198.14. Brady's reagent for aldehydes and ketones. 25 g, Merck, India.",
+   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-234",
+   "name": "2,4-Dinitrophenylhydrazine Merck India",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "se65abx"
+   ],
+   "short": "C6H6N4O4, CAS 119-26-6, M.W. 198.14. Brady's reagent for aldehydes and ketones. 25 g, Merck, India.",
+   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-235",
+   "name": "Chitosan Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "(C6H11NO4)n (poly-D-glucosamine), CAS 9012-76-4, M.W. varies. Natural biopolymer for water treatment, drug delivery and research.",
+   "long": "Chitosan is a natural biopolymer made from chitin, with many uses in research and industry.\n\nUses\n• Water treatment\n• Wound dressings\n• Drug delivery\n• Food coatings\n• Research\n\nSpecifications\n• Chemical name: Chitosan\n• Formula: (C6H11NO4)n (poly-D-glucosamine)\n• CAS No.: 9012-76-4\n• Molecular weight: varies (polymer)\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Chitosan, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-236",
+   "name": "Bismuth(III) Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Bi(NO3)3·5H2O, CAS 10035-06-0, M.W. 485.07. Bismuth source, Dragendorff reagent and catalyst.",
+   "long": "Bismuth(III) nitrate is a bismuth salt used as a starting material and analytical reagent.\n\nUses\n• Source of bismuth compounds\n• Analytical chemistry (Dragendorff reagent)\n• Catalysis\n\nSpecifications\n• Chemical name: Bismuth(III) nitrate pentahydrate\n• Formula: Bi(NO3)3·5H2O\n• CAS No.: 10035-06-0 (pentahydrate)\n• Molecular weight: 485.07 (pentahydrate)\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Irritant to skin and eyes. Keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bismuth(III) nitrate pentahydrate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-237",
+   "name": "Magnesium Carbonate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MgCO3 (often basic magnesium carbonate), CAS 546-93-0, M.W. 84.31. Drying and anti-caking agent, filler, climbing chalk.",
+   "long": "Magnesium carbonate is a light white powder, often supplied as the basic carbonate, used as a drying agent and filler.\n\nUses\n• Drying and anti-caking agent\n• Refractory and rubber work\n• Filler\n• Climbing chalk\n\nSpecifications\n• Chemical name: Magnesium carbonate\n• Formula: MgCO3 (often supplied as basic magnesium carbonate, 4MgCO3·Mg(OH)2·5H2O)\n• CAS No.: 546-93-0\n• Molecular weight: 84.31\n• Appearance: White light powder, almost insoluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing dust and keep the container closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-238",
+   "name": "Magnesium Carbonate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "MgCO3 (often basic magnesium carbonate), CAS 546-93-0, M.W. 84.31. Drying and anti-caking agent, filler, climbing chalk.",
+   "long": "Magnesium carbonate is a light white powder, often supplied as the basic carbonate, used as a drying agent and filler.\n\nUses\n• Drying and anti-caking agent\n• Refractory and rubber work\n• Filler\n• Climbing chalk\n\nSpecifications\n• Chemical name: Magnesium carbonate\n• Formula: MgCO3 (often supplied as basic magnesium carbonate, 4MgCO3·Mg(OH)2·5H2O)\n• CAS No.: 546-93-0\n• Molecular weight: 84.31\n• Appearance: White light powder, almost insoluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing dust and keep the container closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-239",
+   "name": "Citric Acid Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H8O7, CAS 77-92-9, M.W. 192.12. Acidulant, buffer, chelating agent, descaler.",
+   "long": "Citric acid is a white crystalline organic acid used widely in labs, food and cleaning.\n\nUses\n• Acidulant and buffer\n• Chelating agent\n• Preservative\n• Descaling\n• Culture media and cosmetics\n\nSpecifications\n• Chemical name: Citric acid\n• Formula: C6H8O7 (anhydrous; also monohydrate C6H8O7·H2O)\n• CAS No.: 77-92-9 (anhydrous), 5949-29-1 (monohydrate)\n• Molecular weight: 192.12 (anhydrous), 210.14 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant, especially to eyes. Avoid dust and wear eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Citric acid, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-240",
+   "name": "Hydroxy Propyl Methyl Cellulose Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "HPMC, CAS 9004-65-3, polymer. Hydroxypropyl methylcellulose thickener, binder, film former. 500 g, Merck, India.",
+   "long": "Hydroxypropyl methylcellulose (HPMC) is a white cellulose ether powder that dissolves in cold water.\n\nUses\n• Thickener, binder and stabiliser\n• Pharmaceutical tablets and coatings\n• Construction materials\n• Food and cosmetics\n• Research\n\nSpecifications\n• Chemical name: Hydroxypropyl Methylcellulose (HPMC)\n• Formula: cellulose ether polymer (R = H, CH3, CH2CH(OH)CH3)\n• CAS No.: 9004-65-3\n• Molecular weight: varies (polymer)\n• Appearance: white to off-white powder\n• Brand: Merck\n• Origin: India\n• Pack size: 500 g\n\nSafety\nFine dust may irritate eyes and airways. Avoid dust and keep dry.\n\nSupplied with\n• 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-241",
+   "name": "Methyl Orange pH Indicator Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C14H14N3NaO3S, CAS 547-58-0, M.W. 327.33. Acid-base indicator, red below pH 3.1, yellow-orange above 4.4.",
+   "long": "Methyl orange is an acid-base indicator used for titrations of strong acids with weak bases.\n\nUses\n• Acid-base titrations\n• Alkalinity determination\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• pH transition range: 3.1 (red) to 4.4 (yellow)\n• Appearance: orange-yellow powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Wear gloves and wash hands after use. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-242",
+   "name": "Aluminium Ammonium Sulfate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "AlNH4(SO4)2·12H2O (ammonium alum), CAS 7784-26-1, M.W. 453.33. Coagulant, dyeing mordant and crystal-growing salt.",
+   "long": "Aluminium ammonium sulfate dodecahydrate (ammonium alum) is a water-soluble double salt that forms clear octahedral crystals.\n\nUses\n• Water purification as a coagulant\n• Mordant in dyeing\n• Crystal growing experiments\n• Pickling and deodorant preparations\n\nSpecifications\n• Chemical name: Aluminium ammonium sulfate dodecahydrate\n• Formula: AlNH4(SO4)2·12H2O (ammonium alum)\n• CAS No.: 7784-26-1\n• Molecular weight: 453.33\n• Appearance: Colourless crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nIrritating to eyes. Wear safety glasses and gloves, and keep the container closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium ammonium sulfate dodecahydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-243",
+   "name": "Cobalt(II) Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CoCl2, CAS 7646-79-9, M.W. 129.84. Humidity indicator (blue dry, pink wet) and reagent.",
+   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-244",
+   "name": "Cobalt(II) Chloride Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "CoCl2, CAS 7646-79-9, M.W. 129.84. Humidity indicator (blue dry, pink wet) and reagent.",
+   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-245",
+   "name": "Potassium Persulfate 98% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "K2S2O8, CAS 7727-21-1, M.W. 270.32, 98%. Strong oxidiser, radical initiator, COD and nitrogen digestion. 500 g.",
+   "long": "Potassium persulfate is a strong oxidiser and a source of free radicals. It is used in water analysis and polymer work.\n\nUses\n• Radical initiator for polymerisation\n• COD and total nitrogen digestion\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Potassium persulfate\n• Formula: K2S2O8\n• CAS No.: 7727-21-1\n• Molecular weight: 270.32\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions, so avoid dust and keep away from combustibles. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium persulfate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-246",
+   "name": "Lead Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. Lead standards, precipitation tests, pyrotechnics.",
+   "long": "Lead nitrate is a white, water-soluble lead salt used as an analytical reagent.\n\nUses\n• Analytical reagent (lead standards, precipitation tests)\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Appearance: white crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead nitrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-247",
+   "name": "Diphenyl Carbazide 98.5% Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C13H14N4O (1,5-diphenylcarbohydrazide), CAS 140-22-7, M.W. 242.28. Colorimetric reagent for chromium(VI), violet colour.",
+   "long": "Diphenyl carbazide is a colorimetric reagent best known for detecting chromium(VI).\n\nUses\n• Chromium(VI) test (violet colour)\n• Redox indicator\n• Reagent for mercury and other metals\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O (1,5-diphenylcarbohydrazide)\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay / purity: 98.5%\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-248",
+   "name": "Magnesium Oxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MgO, CAS 1309-48-4, M.W. 40.30. Refractory, antacid base, adsorbent and desiccant.",
+   "long": "Magnesium oxide is a white, heat-resistant powder with many industrial and lab uses.\n\nUses\n• Refractory material\n• Antacid base\n• Insulation\n• Fertiliser\n• Adsorbent and desiccant\n\nSpecifications\n• Chemical name: Magnesium oxide\n• Formula: MgO\n• CAS No.: 1309-48-4\n• Molecular weight: 40.30\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium oxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-249",
+   "name": "Sodium Benzoate 99.5% Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C7H5NaO2, CAS 532-32-1, M.W. 144.10, 99.5%. Food and beverage preservative, corrosion inhibitor, pharma. 500 g.",
+   "long": "Sodium benzoate is the sodium salt of benzoic acid and a widely used preservative.\n\nUses\n• Food and beverage preservative\n• Corrosion inhibitor\n• Pharmaceuticals\n• Laboratory reagent\n\nSpecifications\n• Chemical name: Sodium benzoate\n• Formula: C7H5NaO2 (C6H5COONa)\n• CAS No.: 532-32-1\n• Molecular weight: 144.10\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nMay irritate eyes. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium benzoate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-250",
+   "name": "Nickel Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Ni(NO3)2 (commonly hexahydrate), CAS 13138-45-9 / 13478-00-7, M.W. 182.70 / 290.79. Nickel source for catalysts, plating, ceramics. 250 g.",
+   "long": "Nickel nitrate is a green, water-soluble nickel salt, commonly supplied as the hexahydrate. It is a convenient source of nickel for research and industry.\n\nUses\n• Catalyst preparation\n• Electroplating\n• Ceramics and glass colouring\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Nickel nitrate\n• Formula: Ni(NO3)2 (commonly supplied as hexahydrate Ni(NO3)2·6H2O)\n• CAS No.: 13138-45-9 (anhydrous), 13478-00-7 (hexahydrate)\n• Molecular weight: 182.70 (anhydrous), 290.79 (hexahydrate)\n• Appearance: green crystals, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Nickel nitrate, 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-251",
+   "name": "Ammonium Ferric Sulphate Dodecahydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4Fe(SO4)2·12H2O (ferric alum), CAS 7783-83-7, M.W. 482.19. Indicator for Volhard titration of chloride and silver.",
+   "long": "Ammonium ferric sulfate dodecahydrate (ferric alum) is the classic indicator used in the Volhard method, and also serves as a mordant and analytical reagent.\n\nUses\n• Indicator in Volhard titration of chloride and silver\n• Mordant\n• General analytical reagent\n\nSpecifications\n• Chemical name: Ammonium iron(III) sulfate dodecahydrate\n• Formula: NH4Fe(SO4)2·12H2O (ferric alum)\n• CAS No.: 7783-83-7\n• Molecular weight: 482.19\n• Appearance: Pale violet crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes and skin. Wear gloves and safety glasses. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium iron(III) sulfate dodecahydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-252",
+   "name": "Di-Potassium Hydrogen Phosphate Anhydrous Merck Germany",
+   "sub": "c4s1",
+   "subs": [
+    "c4s1"
+   ],
+   "short": "K2HPO4, CAS 7758-11-4, M.W. 174.18. Buffer salt for phosphate buffers, media and biochemistry.",
+   "long": "Di-Potassium Hydrogen Phosphate Anhydrous is a buffer salt used in many laboratory preparations. Merck brand, 500 g pack.\n\nUses\n• Phosphate buffer preparation\n• Culture media\n• Biochemistry work\n• Fertiliser studies\n\nSpecifications\n• Chemical name: Di-Potassium Hydrogen Phosphate, anhydrous\n• Formula: K2HPO4\n• CAS No.: 7758-11-4\n• Molecular weight: 174.18\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nFor laboratory and research use. Avoid dust inhalation and contact with eyes. Keep container tightly closed in a dry place. Check the pack label for exact grade and purity.\n\nSupplied with\n• Di-Potassium Hydrogen Phosphate Anhydrous, 500 g",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-253",
+   "name": "Di-Potassium Hydrogen Phosphate Anhydrous Merck India",
+   "sub": "se65abx",
+   "subs": [
+    "se65abx"
+   ],
+   "short": "K2HPO4, CAS 7758-11-4, M.W. 174.18. Buffer salt for phosphate buffers, media and biochemistry.",
+   "long": "Di-Potassium Hydrogen Phosphate Anhydrous is a buffer salt used in many laboratory preparations. Merck brand, 500 g pack.\n\nUses\n• Phosphate buffer preparation\n• Culture media\n• Biochemistry work\n• Fertiliser studies\n\nSpecifications\n• Chemical name: Di-Potassium Hydrogen Phosphate, anhydrous\n• Formula: K2HPO4\n• CAS No.: 7758-11-4\n• Molecular weight: 174.18\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nFor laboratory and research use. Avoid dust inhalation and contact with eyes. Keep container tightly closed in a dry place. Check the pack label for exact grade and purity.\n\nSupplied with\n• Di-Potassium Hydrogen Phosphate Anhydrous, 500 g",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-254",
+   "name": "Silicon Dioxide 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "SiO2, CAS 7631-86-9, M.W. 60.08. 99%. Silica powder for filler, abrasive, chromatography supports and ceramics.",
+   "long": "Silicon dioxide (silica) powder is an inert, insoluble material used in many industrial and research applications.\n\nUses\n• Filler and anti-caking agent\n• Abrasive\n• Chromatography supports\n• Ceramics and glass research\n\nSpecifications\n• Chemical name: Silicon dioxide (silica)\n• Formula: SiO2\n• CAS No.: 7631-86-9\n• Molecular weight: 60.08\n• Grade: 99% assay\n• Appearance: White powder, insoluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nFine dust can irritate the lungs. Avoid breathing dust and use a dust mask. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Silicon dioxide (silica), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-255",
+   "name": "Barium Chloride Dihydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "BaCl2·2H2O, CAS 10326-27-9, M.W. 244.26. AR 99%. Sulfate test and gravimetric analysis reagent.",
+   "long": "Barium chloride dihydrate is a water-soluble barium salt used as the standard reagent for detecting and weighing sulfate.\n\nUses\n• Sulfate testing\n• Gravimetric analysis of sulfate (white BaSO4 precipitate)\n• Water analysis\n\nSpecifications\n• Chemical name: Barium chloride dihydrate\n• Formula: BaCl2·2H2O\n• CAS No.: 10326-27-9\n• Molecular weight: 244.26\n• Grade: AR, assay 99%\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride dihydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-256",
+   "name": "Diethyl Ether 99% 2.5 Lit Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C4H10O ((C2H5)2O), CAS 60-29-7, M.W. 74.12. Solvent for extraction, synthesis and Grignard reactions.",
+   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-257",
+   "name": "Diethyl Ether 99% 2.5 Lit Merck India",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "se65abx"
+   ],
+   "short": "C4H10O ((C2H5)2O), CAS 60-29-7, M.W. 74.12. Solvent for extraction, synthesis and Grignard reactions.",
+   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-258",
+   "name": "Pepsin Merck Germany",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "c4s1"
+   ],
+   "short": "Enzyme (aspartic protease, EC 3.4.23.1), CAS 9001-75-6, M.W. about 35,000 g/mol. Hog stomach protease, activity 1:3000, for protein digestion.",
+   "long": "Pepsin is a digestive enzyme from hog stomach that breaks down proteins in acidic conditions.\n\nUses\n• Protein digestion\n• Food and pharmaceutical work\n• Peptide mapping\n• Biochemistry\n\nSpecifications\n• Chemical name: Pepsin (from hog stomach)\n• Formula: Enzyme (aspartic protease, EC 3.4.23.1)\n• CAS No.: 9001-75-6\n• Molecular weight: About 35,000 g/mol\n• Grade: Activity 1:3000\n• Appearance: Light yellow to white powder\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nEnzyme dust may irritate the airways and can cause sensitisation. Avoid breathing dust. Store cool in a tightly closed container. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Pepsin, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-259",
+   "name": "Sodium Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2SO4, CAS 7757-82-6 / 7727-73-3, M.W. 142.04 / 322.20. Drying agent for solvents, detergent filler, glass, dyeing. 500 g.",
+   "long": "Sodium sulphate is a neutral salt, mainly supplied anhydrous. It is a common drying agent in organic work.\n\nUses\n• Drying organic solvents\n• Detergent filler\n• Glass making and dyeing\n• General reagent\n\nSpecifications\n• Chemical name: Sodium sulphate\n• Formula: Na2SO4 (anhydrous; also decahydrate Na2SO4·10H2O)\n• CAS No.: 7757-82-6 (anhydrous), 7727-73-3 (decahydrate)\n• Molecular weight: 142.04 (anhydrous), 322.20 (decahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-260",
+   "name": "Diphenyl Carbazide Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C13H14N4O, CAS 140-22-7, M.W. 242.28. Colorimetric reagent for chromium (VI) and other metals.",
+   "long": "Diphenyl carbazide (1,5-diphenylcarbohydrazide) is a colorimetric reagent that gives a violet colour with chromium (VI).\n\nUses\n• Chromium (VI) detection\n• Redox indicator\n• Mercury and other metal tests\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay: 98.5%\n• Appearance: white to pale pink crystalline powder\n• Pack size: 25 g\n• Brand: Merck\n\nSafety\nAvoid contact with skin and eyes; wear gloves and handle with care. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-261",
+   "name": "Aluminium Hydroxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Al(OH)3, CAS 21645-51-2, M.W. 78.00. Antacid base, flame retardant filler and alumina source.",
+   "long": "Aluminium hydroxide is a white inorganic powder used as an antacid base, filler and alumina source.\n\nUses\n• Antacid base\n• Flame retardant filler\n• Source of alumina\n• Water treatment\n• Chemical synthesis\n\nSpecifications\n• Chemical name: Aluminium hydroxide\n• Formula: Al(OH)3\n• CAS No.: 21645-51-2\n• Molecular weight: 78.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-262",
+   "name": "Aluminium Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Al2(SO4)3 (also 18H2O), CAS 10043-01-3 / 7784-31-8, M.W. 342.15 / 666.43. Alum for water coagulation, paper sizing, mordant.",
+   "long": "Aluminium sulphate (alum) is a water-soluble salt widely used as a coagulant.\n\nUses\n• Water and wastewater coagulation\n• Paper sizing\n• Dyeing mordant\n• Fire-fighting foam\n• Analytical reagent\n\nSpecifications\n• Chemical name: Aluminium sulphate\n• Formula: Al2(SO4)3 (also supplied as Al2(SO4)3·18H2O)\n• CAS No.: 10043-01-3 (anhydrous), 7784-31-8 (octadecahydrate)\n• Molecular weight: 342.15 (anhydrous), 666.43 (hydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes and skin; can cause serious eye damage. Wear eye protection and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-263",
+   "name": "Eosin Yellow Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C20H6Br4Na2O5 (eosin Y, disodium salt), CAS 17372-87-1, M.W. 691.85. Red-pink acidic dye for H&E counterstaining.",
+   "long": "Eosin yellow is a red-pink acidic dye used as a counterstain in microscopy.\n\nUses\n• Counterstain in histology (H&E stain)\n• Cytoplasm staining\n• Haematology\n\nSpecifications\n• Chemical name: Eosin yellow (eosin Y, disodium salt)\n• Formula: C20H6Br4Na2O5 (eosin Y, disodium salt)\n• CAS No.: 17372-87-1\n• Molecular weight: 691.85\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eosin yellow, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-264",
+   "name": "Bromocresol Green Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C21H14Br4O5S, CAS 76-60-8, M.W. 698.01. pH indicator, yellow at pH 3.8 to blue at pH 5.4.",
+   "long": "Bromocresol green is a pH indicator dye that changes colour in the mildly acidic range.\n\nUses\n• Acid-base titration indicator\n• Albumin assay\n• TLC (thin layer chromatography)\n\nSpecifications\n• Chemical name: Bromocresol green\n• Formula: C21H14Br4O5S\n• CAS No.: 76-60-8\n• Molecular weight: 698.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromocresol green, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-265",
+   "name": "Aluminium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "AlCl3 / AlCl3·6H2O, CAS 7446-70-0 / 7784-13-6, M.W. 133.34 / 241.43. Lewis acid catalyst and water treatment coagulant.",
+   "long": "Aluminium chloride is a Lewis acid used as a catalyst and coagulant.\n\nUses\n• Friedel-Crafts catalyst\n• Water treatment coagulant\n• Antiperspirant base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Aluminium chloride\n• Formula: AlCl3 (anhydrous) or AlCl3·6H2O (hexahydrate)\n• CAS No.: 7446-70-0 (anhydrous), 7784-13-6 (hexahydrate)\n• Molecular weight: 133.34 (anhydrous), 241.43 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. The anhydrous form reacts with moisture and releases HCl fumes, so keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-266",
+   "name": "Calcium Oxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CaO (quicklime), CAS 1305-78-8, M.W. 56.08. Drying agent, flux, soda-lime and cement.",
+   "long": "Calcium oxide, or quicklime, is a strongly basic white solid that reacts with water to make calcium hydroxide.\n\nUses\n• Drying agent (for example to dry alcohol)\n• Flux\n• Soda-lime and lime production\n• Cement\n\nSpecifications\n• Chemical name: Calcium oxide (quicklime)\n• Formula: CaO (quicklime)\n• CAS No.: 1305-78-8\n• Molecular weight: 56.08\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Reacts violently with water, generating heat. Protect eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium oxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-267",
+   "name": "Sodium Carbonate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2CO3 (soda ash), CAS 497-19-8, M.W. 105.99. Primary standard for acid titration, water softening, pH adjustment. 500 g.",
+   "long": "Sodium carbonate (soda ash) is a common alkali and a primary standard for standardising acids.\n\nUses\n• Primary standard for acid titration\n• Water softening\n• pH adjustment\n• Glass making and general reagent\n\nSpecifications\n• Chemical name: Sodium carbonate (soda ash)\n• Formula: Na2CO3\n• CAS No.: 497-19-8\n• Molecular weight: 105.99\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium carbonate (soda ash), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-268",
+   "name": "Sodium Carbonate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Na2CO3 (soda ash), CAS 497-19-8, M.W. 105.99. Primary standard for acid titration, water softening, pH adjustment. 500 g.",
+   "long": "Sodium carbonate (soda ash) is a common alkali and a primary standard for standardising acids.\n\nUses\n• Primary standard for acid titration\n• Water softening\n• pH adjustment\n• Glass making and general reagent\n\nSpecifications\n• Chemical name: Sodium carbonate (soda ash)\n• Formula: Na2CO3\n• CAS No.: 497-19-8\n• Molecular weight: 105.99\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium carbonate (soda ash), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-269",
+   "name": "Magnesium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MgCl2, CAS 7786-30-3, M.W. 95.21. Magnesium source for biology and PCR buffers.",
+   "long": "Magnesium chloride is a water-soluble magnesium salt used in biology and industry.\n\nUses\n• Magnesium source in biology and PCR buffers\n• De-icing and dust control\n• Coagulant\n• Analytical reagent\n\nSpecifications\n• Chemical name: Magnesium chloride\n• Formula: MgCl2 (commonly supplied as hexahydrate MgCl2·6H2O)\n• CAS No.: 7786-30-3 (anhydrous), 7791-18-6 (hexahydrate)\n• Molecular weight: 95.21 (anhydrous), 203.30 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHygroscopic, keep tightly closed. Avoid contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-270",
+   "name": "Sodium Alginate Merck Germany",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "c4s1"
+   ],
+   "short": "(C6H7NaO6)n, CAS 9005-38-3, polymer. Thickener, gelling agent, stabiliser, cell and enzyme immobilisation beads. 500 g.",
+   "long": "Sodium alginate is a natural polymer salt that forms gels with calcium. It is used in food, pharma and biotechnology.\n\nUses\n• Thickener, gelling agent and stabiliser in food\n• Cell and enzyme immobilisation (beads with calcium)\n• Pharmaceuticals\n• Dental impressions\n\nSpecifications\n• Chemical name: Sodium alginate\n• Formula: (C6H7NaO6)n\n• CAS No.: 9005-38-3\n• Molecular weight: varies (polymer)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid breathing dust. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium alginate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-271",
+   "name": "Methylene Blue AR Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85. Biological stain, redox indicator and dye.",
+   "long": "Methylene blue AR is a biological stain used for bacteria and cells in microscopy. It is also a redox indicator and dye.\n\nUses\n• Microscopy staining of bacteria and cells\n• Redox indicator\n• Dye use\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Grade: AR\n• Appearance: dark green crystals or powder, blue in solution\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes; wear gloves. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methylene blue AR, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-272",
+   "name": "Trichloroacetic Acid Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "CCl3COOH (C2HCl3O2), CAS 76-03-9, M.W. 163.39. Precipitates proteins and nucleic acids; sample preparation.",
+   "long": "Trichloroacetic acid is a strong organic acid widely used to precipitate proteins and nucleic acids.\n\nUses\n• Protein and nucleic acid precipitation\n• Sample preparation\n• Dermatology peels\n• Organic synthesis\n\nSpecifications\n• Chemical name: Trichloroacetic acid\n• Formula: CCl3COOH (C2HCl3O2)\n• CAS No.: 76-03-9\n• Molecular weight: 163.39\n• Appearance: White crystalline solid, very soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Trichloroacetic acid, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-273",
+   "name": "Antimony potassium tartrate Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C8H4K2O12Sb2·3H2O, CAS 28300-74-5, M.W. 667.87. Mordant and analytical reagent, antimony source.",
+   "long": "Antimony potassium tartrate is a water-soluble antimony salt used as a mordant and reagent.\n\nUses\n• Dyeing mordant\n• Analytical chemistry\n• Preparation of antimony compounds\n\nSpecifications\n• Chemical name: Antimony potassium tartrate trihydrate\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Antimony potassium tartrate trihydrate, 250 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-274",
+   "name": "Ammonia Buffer Solution Merck Germany",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "c4s1"
+   ],
+   "short": "Ammonia buffer solution, 500 mL. Used in complexometric (EDTA) titrations such as water hardness.",
+   "long": "Ammonia buffer solution for complexometric (EDTA) titrations such as water hardness determination.\n\nUses\n• EDTA titration of calcium and magnesium\n• Water hardness testing\n• Complexometric analysis\n\nSpecifications\n• Chemical name: Ammonia buffer solution\n• Pack size: 500 mL\n• Brand: Merck\n• Origin: India\n\nSafety\nContains ammonia: irritating vapour. Use in a ventilated area with gloves and eye protection, and keep tightly closed. For laboratory use only. Check the pack label for exact composition.\n\nSupplied with\n• Ammonia buffer solution, 500 mL bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-275",
+   "name": "Ammonium Monovanadate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH4VO3, CAS 7803-55-6, M.W. 116.98. Vanadium source for catalysts and analytical tests.",
+   "long": "Ammonium metavanadate is a vanadium(V) salt used as a vanadium source and analytical reagent.\n\nUses\n• Vanadium source for catalysts\n• Analytical reagent (Gutzeit, phosphate test)\n• Ceramics\n\nSpecifications\n• Chemical name: Ammonium metavanadate (ammonium monovanadate)\n• Formula: NH4VO3\n• CAS No.: 7803-55-6\n• Molecular weight: 116.98\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or inhaled. Use in a fume hood and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium metavanadate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-276",
+   "name": "Calcium Sulfate Dihydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CaSO4·2H2O (gypsum), CAS 10101-41-4, M.W. 172.17. Plaster and cement additive, drying agent, water hardness work.",
+   "long": "Calcium sulfate dihydrate (gypsum) is a white powder used in building materials, water work and as a source of anhydrous drying agent.\n\nUses\n• Plaster and cement additives\n• Drying agent (when heated to anhydrous)\n• Water hardness work\n• Food and medicine uses (suitable grade)\n\nSpecifications\n• Chemical name: Calcium sulfate dihydrate\n• Formula: CaSO4·2H2O (gypsum)\n• CAS No.: 10101-41-4\n• Molecular weight: 172.17\n• Appearance: White powder, slightly soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing dust and keep the container closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium sulfate dihydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-277",
+   "name": "Thymolphthalein Indicator Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C28H30O4, CAS 125-20-2, M.W. 430.54. Acid-base indicator for titrations, colourless below pH 9.3 and blue above pH 10.5.",
+   "long": "Thymolphthalein is an acid-base indicator that changes from colourless to blue in the alkaline range, useful for titrations of weak acids with strong bases.\n\nUses\n• Acid-base titrations with an alkaline end point\n• Weak acid and strong base titrations\n• Teaching and Merckoratory work\n\nSpecifications\n• Chemical name: Thymolphthalein\n• Formula: C28H30O4\n• CAS No.: 125-20-2\n• Molecular weight: 430.54\n• Appearance: White to pale yellow powder, dissolve in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Use gloves and keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thymolphthalein, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-278",
+   "name": "Ammonia Solution 25% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NH3(aq) / NH4OH, CAS 1336-21-6 (7664-41-7 for NH3), M.W. 35.05 (NH4OH), 17.03 (NH3). 25% alkali for neutralisation, buffers and qualitative analysis.",
+   "long": "Ammonia solution 25% is a strong-smelling alkaline reagent used throughout the laboratory.\n\nUses\n• Neutralisation\n• Buffers (with NH4Cl)\n• Qualitative analysis\n• Cleaning\n• Kjeldahl nitrogen work\n\nSpecifications\n• Chemical name: Ammonia solution 25% (ammonium hydroxide)\n• Formula: NH3(aq) / NH4OH\n• CAS No.: 1336-21-6 (7664-41-7 for NH3)\n• Molecular weight: 35.05 (NH4OH), 17.03 (NH3)\n• Grade: 25% solution\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and a respiratory irritant. Use in a fume hood and keep the bottle cool and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonia solution 25%, 2.5 L pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-279",
+   "name": "Magnesium Nitrate 98% Hexahydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Mg(NO3)2·6H2O, CAS 13446-18-9, M.W. 256.41. Fertiliser, pyrotechnic oxidiser and analytical reagent.",
+   "long": "Magnesium nitrate hexahydrate is a water-soluble magnesium and nitrate salt.\n\nUses\n• Fertiliser and nutrient solutions\n• Oxidiser in pyrotechnics\n• Dehydrating agent for nitric acid\n• Analytical reagent\n\nSpecifications\n• Chemical name: Magnesium nitrate hexahydrate\n• Formula: Mg(NO3)2·6H2O\n• CAS No.: 13446-18-9\n• Molecular weight: 256.41\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium nitrate hexahydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-280",
+   "name": "Methyl Orange Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C14H14N3NaO3S, CAS 547-58-0, M.W. 327.33. Acid-base indicator, red below pH 3.1, yellow-orange above pH 4.4. 25 g.",
+   "long": "Methyl orange is a common acid-base indicator that is red in strong acid and yellow-orange in weaker acidity. It suits teaching and routine titration work.\n\nUses\n• Titration of strong acids with weak bases\n• Alkalinity determination\n• Student and teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-281",
+   "name": "Sodium Lauryl Sulphate Extra Pure Merck India",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "se65abx"
+   ],
+   "short": "C12H25NaO4S (SDS), CAS 151-21-3, M.W. 288.38. Anionic surfactant for SDS-PAGE, DNA extraction, detergents. 500 g, extra pure.",
+   "long": "Sodium lauryl sulphate (SDS), extra pure, is an anionic surfactant used in detergents and molecular biology.\n\nUses\n• Protein denaturation in SDS-PAGE\n• DNA extraction\n• Detergents and cosmetics\n• Cleaning\n\nSpecifications\n• Chemical name: Sodium lauryl sulphate (sodium dodecyl sulfate, SDS)\n• Formula: C12H25NaO4S (CH3(CH2)11OSO3Na)\n• CAS No.: 151-21-3\n• Molecular weight: 288.38\n• Grade / purity: extra pure\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant to eyes and skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium lauryl sulphate (sodium dodecyl sulfate, SDS), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-282",
+   "name": "Phenol Red Indicator Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "Phenol red indicator, 25 g pack. pH indicator for solutions and culture media.",
+   "long": "Phenol red is a pH indicator that changes colour with acidity and alkalinity. It is used in laboratory solutions and for general pH indication.\n\nUses\n• pH indication in laboratory solutions\n• Indicator solution preparation\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Phenol red indicator\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStore tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Phenol red indicator, 25 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-283",
+   "name": "Sodium Perborate 97% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaBO3·4H2O, CAS 10486-00-7, M.W. 153.86, 97%. Oxygen-releasing bleach, disinfectant, oxidising agent. 1 kg.",
+   "long": "Sodium perborate tetrahydrate is a solid oxygen-releasing oxidiser used in cleaning and chemical work.\n\nUses\n• Detergent bleach\n• Disinfectant\n• Oxidising agent in cleaning and chemical work\n\nSpecifications\n• Chemical name: Sodium perborate tetrahydrate\n• Formula: NaBO3·4H2O\n• CAS No.: 10486-00-7 (tetrahydrate)\n• Molecular weight: 153.86 (tetrahydrate)\n• Grade / purity: 97%\n• Pack size: 1 kg\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Harmful if swallowed and damages eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium perborate tetrahydrate, 1 kg pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-284",
+   "name": "Barium Hydroxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Ba(OH)2, CAS 17194-00-2, M.W. 171.34. Strong base for carbonate-free titrations.",
+   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-285",
+   "name": "Barium Hydroxide Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Ba(OH)2, CAS 17194-00-2, M.W. 171.34. Strong base for carbonate-free titrations.",
+   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-286",
+   "name": "Benzoyl Peroxide 75% Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "(C6H5CO)2O2, CAS 94-36-0, M.W. 242.23. Benzoyl peroxide 75%, polymerisation initiator. 500 g, Merck.",
+   "long": "Benzoyl peroxide 75% (wetted with water) is used as a polymerisation initiator and bleaching agent.\n\nUses\n• Polymerisation initiator\n• Curing of resins and polyester\n• Bleaching agent\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoyl Peroxide\n• Formula: (C6H5CO)2O2\n• CAS No.: 94-36-0\n• Molecular weight: 242.23\n• Assay: 75% (wetted with water)\n• Appearance: white granular solid\n• Brand: Merck\n• Pack size: 500 g\n\nSafety\nStrong oxidiser. Can explode when dry or heated. Keep moist, cool and away from flames, acids and combustible material.\n\nSupplied with\n• 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-287",
+   "name": "Barium Sulphate AR Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "BaSO4, CAS 7727-43-7, M.W. 233.39. AR grade. Insoluble white salt for filler, gravimetric sulfate analysis, paints and paper.",
+   "long": "Barium sulfate is a very insoluble white salt used as a filler and pigment and as the weighing form in sulfate analysis.\n\nUses\n• Filler and pigment in paints and paper\n• Gravimetric sulfate analysis\n• Barium meal for X-ray imaging (medical grade only)\n\nSpecifications\n• Chemical name: Barium sulfate\n• Formula: BaSO4\n• CAS No.: 7727-43-7\n• Molecular weight: 233.39\n• Grade: AR\n• Appearance: Fine white powder, insoluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nLow toxicity because it is insoluble, but avoid breathing dust. This laboratory AR grade is not for medical use. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium sulfate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-288",
+   "name": "Eriochrome Black-T AR Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C20H12N3NaO7S, CAS 1787-61-7, M.W. 461.38. AR grade metal indicator for EDTA water hardness titration.",
+   "long": "Eriochrome Black-T is a metal indicator that turns from wine red to blue at the end point of EDTA titrations.\n\nUses\n• Water hardness titration with EDTA\n• Complexometric titration of metal ions\n• Calcium and magnesium determination\n\nSpecifications\n• Chemical name: Eriochrome Black-T\n• Formula: C20H12N3NaO7S\n• CAS No.: 1787-61-7\n• Molecular weight: 461.38\n• Grade / assay: AR grade\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eriochrome Black-T, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-289",
+   "name": "Malachite Green Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "Malachite green chloride, C23H25ClN2, CAS 569-64-2, M.W. 364.91. Biological stain and indicator.",
+   "long": "Malachite green is a triarylmethane dye used as a biological and histological stain. Check the label for the salt form supplied (chloride or oxalate).\n\nUses\n• Staining bacterial spores\n• Biological and histological staining\n• Dye and indicator use\n\nSpecifications\n• Chemical name: Malachite green\n• Formula: C23H25ClN2 (chloride salt)\n• CAS No.: 569-64-2 (chloride)\n• Molecular weight: 364.91 (chloride salt)\n• Appearance: green crystalline powder, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and an irritant. Not for use in food or aquaculture. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Malachite green, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-290",
+   "name": "Sodium Bromide (NaBr) Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaBr, CAS 7647-15-6, M.W. 102.89. Bromide source for synthesis, photography, drilling fluids and water treatment.",
+   "long": "Sodium bromide is a water-soluble salt used as a convenient source of bromide ions.\n\nUses\n• Bromide source for chemical synthesis\n• Photography\n• Drilling fluids\n• Water treatment\n\nSpecifications\n• Chemical name: Sodium bromide\n• Formula: NaBr\n• CAS No.: 7647-15-6\n• Molecular weight: 102.89\n• Appearance: White crystalline powder, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes. Keep tightly closed as it absorbs moisture, and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium bromide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-291",
+   "name": "Chromium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CrCl3, CAS 10025-73-7, M.W. 158.36. Chromium(III) source for catalysts, dyes, plating.",
+   "long": "Chromium(III) chloride is a chromium salt used as a chromium source in chemistry and industry.\n\nUses\n• Catalysts\n• Dyes and mordant\n• Plating\n• Analytical use\n\nSpecifications\n• Chemical name: Chromium(III) chloride\n• Formula: CrCl3 (commonly supplied as hexahydrate CrCl3·6H2O)\n• CAS No.: 10025-73-7 (anhydrous), 10060-12-5 (hexahydrate)\n• Molecular weight: 158.36 (anhydrous), 266.45 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Irritant. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Chromium(III) chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-292",
+   "name": "Ethylene Glycol 2.5 Lit Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C2H6O2 (HOCH2CH2OH, 1,2-ethanediol), CAS 107-21-1, M.W. 62.07. Coolant/antifreeze base, solvent and reagent.",
+   "long": "Ethylene glycol is a colourless, viscous liquid used as a coolant base and chemical intermediate.\n\nUses\n• Coolant and antifreeze base\n• Solvent\n• Polyester synthesis\n• Laboratory reagent\n\nSpecifications\n• Chemical name: Ethylene glycol (1,2-ethanediol)\n• Formula: C2H6O2 (HOCH2CH2OH, 1,2-ethanediol)\n• CAS No.: 107-21-1\n• Molecular weight: 62.07\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Keep out of reach of children. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ethylene glycol, 2.5 L pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-293",
+   "name": "Calcium Sulphate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CaSO4, CAS 7778-18-9, M.W. 136.14. Drying agent (anhydrous), plaster, cement additive.",
+   "long": "Calcium sulphate is a white mineral salt; the anhydrous form is a popular drying agent.\n\nUses\n• Drying agent (anhydrous)\n• Plaster\n• Cement additive\n• General reagent\n\nSpecifications\n• Chemical name: Calcium sulphate\n• Formula: CaSO4 (anhydrous; also dihydrate CaSO4·2H2O)\n• CAS No.: 7778-18-9 (anhydrous), 10101-41-4 (dihydrate)\n• Molecular weight: 136.14 (anhydrous), 172.17 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing the dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium sulphate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-294",
+   "name": "Ethylene Glycol Mono Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "Glycol ether solvent (ethylene glycol monoalkyl ether). 500 mL, Merck, India. Check label for exact ether.",
+   "long": "Ethylene glycol mono ether is a glycol ether solvent. The exact ether supplied (methyl, ethyl or butyl) is shown on the pack label.\n\nUses\n• Solvent in paints, inks and resins\n• Cleaners\n• Extraction\n\nSpecifications\n• Chemical name: Ethylene Glycol Monoalkyl Ether (see pack label)\n• Formula: HOCH2CH2OR (monomethyl C3H8O2, monoethyl C4H10O2, monobutyl C6H14O2)\n• CAS No.: 109-86-4 (mono methyl), 110-80-5 (mono ethyl), 111-76-2 (mono butyl)\n• Molecular weight: 76.09 / 90.12 / 118.17\n• Appearance: clear colourless liquid\n• Brand: Merck\n• Origin: India\n• Pack size: 500 mL\n\nSafety\nFlammable, harmful if inhaled or swallowed, and may affect fertility. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-295",
+   "name": "Aniline Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H7N (C6H5NH2), CAS 62-53-3, M.W. 93.13. Aromatic amine for dyes, polymers and organic synthesis.",
+   "long": "Aniline is the simplest aromatic amine and a key starting material for dyes and polymers.\n\nUses\n• Dyes\n• Rubber chemicals\n• Polymers\n• Pharmaceuticals\n• Organic synthesis\n\nSpecifications\n• Chemical name: Aniline\n• Formula: C6H7N (C6H5NH2)\n• CAS No.: 62-53-3\n• Molecular weight: 93.13\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic by skin contact, inhalation and swallowing. Suspected carcinogen. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aniline, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-296",
+   "name": "Methyl Red Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C15H15N3O2, CAS 493-52-7, M.W. 269.30. Acid-base indicator, red below pH 4.4, yellow above pH 6.2. 25 g.",
+   "long": "Methyl red is an acid-base indicator that changes from red to yellow between pH 4.4 and 6.2. It is used in titrations and in microbiology.\n\nUses\n• Acid-base titrations\n• IMViC (methyl red) bacterial test\n• Teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl red\n• Formula: C15H15N3O2\n• CAS No.: 493-52-7\n• Molecular weight: 269.30\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl red, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-297",
+   "name": "Calcium Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Ca(NO3)2, CAS 10124-37-5, M.W. 164.09. Fertiliser, nutrient solutions, concrete additive and reagent.",
+   "long": "Calcium nitrate is a water-soluble calcium and nitrogen source used in plant nutrition and chemistry.\n\nUses\n• Fertiliser and nutrient solutions\n• Concrete additive\n• Reagent\n• Chemical synthesis\n\nSpecifications\n• Chemical name: Calcium nitrate\n• Formula: Ca(NO3)2 (commonly supplied as tetrahydrate Ca(NO3)2·4H2O)\n• CAS No.: 10124-37-5 (anhydrous), 13477-34-4 (tetrahydrate)\n• Molecular weight: 164.09 (anhydrous), 236.15 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium nitrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-298",
+   "name": "Cadmium Nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Cd(NO3)2, CAS 10325-94-7, M.W. 236.42. Cadmium source for standards, glass colouring and research.",
+   "long": "Cadmium nitrate is a white, water-soluble cadmium salt for analytical and research work.\n\nUses\n• Analytical standards\n• Glass and ceramic colouring\n• Research use\n\nSpecifications\n• Chemical name: Cadmium nitrate\n• Formula: Cd(NO3)2 (commonly supplied as tetrahydrate Cd(NO3)2·4H2O)\n• CAS No.: 10325-94-7 (anhydrous), 10022-68-1 (tetrahydrate)\n• Molecular weight: 236.42 (anhydrous), 308.48 (tetrahydrate)\n• Appearance: white crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (cadmium compound). Use only with proper protection in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cadmium nitrate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-299",
+   "name": "Aluminium oxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Al2O3, CAS 1344-28-1, M.W. 101.96. Adsorbent, catalyst support, abrasive and desiccant.",
+   "long": "Aluminium oxide (alumina) is a hard, stable white powder used as an adsorbent and ceramic raw material.\n\nUses\n• Adsorbent for chromatography\n• Catalyst support\n• Abrasive\n• Refractory ceramics\n• Desiccant\n\nSpecifications\n• Chemical name: Aluminium oxide\n• Formula: Al2O3\n• CAS No.: 1344-28-1\n• Molecular weight: 101.96\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid breathing fine dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium oxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-300",
+   "name": "Sodium Phosphate Dibasic Anhydrous Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Disodium hydrogen phosphate, anhydrous (Na2HPO4), 500 g. Buffer preparation and general lab use.",
+   "long": "Anhydrous sodium phosphate dibasic (disodium hydrogen phosphate) is a basic buffer salt for laboratory solutions.\n\nUses\n• Phosphate buffer preparation\n• Biochemistry and culture work\n• General laboratory use\n\nSpecifications\n• Chemical name: Sodium phosphate dibasic, anhydrous\n• Formula: Na2HPO4\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium phosphate dibasic, anhydrous, 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-301",
+   "name": "Sodium Phosphate Dibasic Anhydrous Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "Disodium hydrogen phosphate, anhydrous (Na2HPO4), 500 g. Buffer preparation and general lab use.",
+   "long": "Anhydrous sodium phosphate dibasic (disodium hydrogen phosphate) is a basic buffer salt for laboratory solutions.\n\nUses\n• Phosphate buffer preparation\n• Biochemistry and culture work\n• General laboratory use\n\nSpecifications\n• Chemical name: Sodium phosphate dibasic, anhydrous\n• Formula: Na2HPO4\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium phosphate dibasic, anhydrous, 500 g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-302",
+   "name": "Sodium Chloride Extra Pure Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaCl, CAS 7647-14-5, M.W. 58.44. Extra pure. General laboratory salt for solutions, buffers, titrations and media.",
+   "long": "Sodium chloride in extra pure grade is the everyday laboratory salt for making solutions and media.\n\nUses\n• Preparing solutions and buffers\n• Titrations\n• Culture media\n• General reagent\n\nSpecifications\n• Chemical name: Sodium chloride\n• Formula: NaCl\n• CAS No.: 7647-14-5\n• Molecular weight: 58.44\n• Grade: Extra Pure\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-303",
+   "name": "Sodium Chloride Extra Pure Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "NaCl, CAS 7647-14-5, M.W. 58.44. Extra pure. General laboratory salt for solutions, buffers, titrations and media.",
+   "long": "Sodium chloride in extra pure grade is the everyday laboratory salt for making solutions and media.\n\nUses\n• Preparing solutions and buffers\n• Titrations\n• Culture media\n• General reagent\n\nSpecifications\n• Chemical name: Sodium chloride\n• Formula: NaCl\n• CAS No.: 7647-14-5\n• Molecular weight: 58.44\n• Grade: Extra Pure\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-304",
+   "name": "Cupric Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CuCl2, CAS 7447-39-4, M.W. 134.45. Catalyst, circuit-board etchant, mordant and reagent.",
+   "long": "Cupric chloride is a green-blue copper salt used as a catalyst and etchant.\n\nUses\n• Catalyst\n• Etchant for circuit boards\n• Mordant and pigments\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric chloride (copper(II) chloride)\n• Formula: CuCl2 (commonly supplied as dihydrate CuCl2·2H2O)\n• CAS No.: 7447-39-4 (anhydrous), 10125-13-0 (dihydrate)\n• Molecular weight: 134.45 (anhydrous), 170.48 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-305",
+   "name": "Benzoic Acid Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C7H6O2 (C6H5COOH), CAS 65-85-0, M.W. 122.12. Primary standard for acid-base titration and calorimetry.",
+   "long": "Benzoic acid is a white crystalline organic acid widely used as a primary standard in the lab.\n\nUses\n• Primary standard for acid-base titration\n• Calorimetry\n• Food preservative base\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoic acid\n• Formula: C7H6O2 (C6H5COOH)\n• CAS No.: 65-85-0\n• Molecular weight: 122.12\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant and can cause serious eye damage. Avoid dust, wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Benzoic acid, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-306",
+   "name": "Ammonium Acetate Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "CH3COONH4, CAS 631-61-8, M.W. 77.08. Volatile buffer salt for HPLC, LC-MS and precipitation.",
+   "long": "Ammonium acetate is a volatile salt widely used as a buffer in chromatography and biochemistry.\n\nUses\n• Volatile buffer for HPLC and LC-MS\n• Protein and DNA precipitation\n• Analytical chemistry\n• Biochemistry\n\nSpecifications\n• Chemical name: Ammonium acetate\n• Formula: CH3COONH4\n• CAS No.: 631-61-8\n• Molecular weight: 77.08\n• Appearance: White crystals, very soluble in water, hygroscopic\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard but hygroscopic. Keep tightly closed and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium acetate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-307",
+   "name": "Leishman Stain Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "Eosin and methylene blue powder (Romanowsky stain). Romanowsky stain for blood smears and malaria detection. 25 g.",
+   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-308",
+   "name": "Leishman Stain Merck India",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "se65abx"
+   ],
+   "short": "Eosin and methylene blue powder (Romanowsky stain). Romanowsky stain for blood smears and malaria detection. 25 g.",
+   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-309",
+   "name": "Manganese Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "MnCl2 (commonly MnCl2·4H2O), CAS 7773-01-5 / 13446-34-9, M.W. 125.84 / 197.91. Winkler dissolved oxygen method, catalyst, micronutrient.",
+   "long": "Manganese chloride is a water-soluble manganese salt, commonly supplied as the tetrahydrate. It is widely used in the Winkler test for dissolved oxygen.\n\nUses\n• Winkler method for dissolved oxygen\n• Catalyst and chemical synthesis\n• Dry cell batteries\n• Micronutrient source\n\nSpecifications\n• Chemical name: Manganese chloride\n• Formula: MnCl2 (commonly supplied as tetrahydrate MnCl2·4H2O)\n• CAS No.: 7773-01-5 (anhydrous), 13446-34-9 (tetrahydrate)\n• Molecular weight: 125.84 (anhydrous), 197.91 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Avoid dust and wash hands after use. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Manganese chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-310",
+   "name": "Potassium Iodide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KI, CAS 7681-11-0, M.W. 166.00. For chromatography. Iodine source for TLC spray, iodometric titration and analysis.",
+   "long": "Potassium iodide is a water-soluble iodide salt, supplied here in a grade for chromatography.\n\nUses\n• Reagent in chromatography (TLC spray, mobile phase additive)\n• Iodometric titration\n• Iodine source\n• Analytical work\n\nSpecifications\n• Chemical name: Potassium iodide\n• Formula: KI\n• CAS No.: 7681-11-0\n• Molecular weight: 166.00\n• Grade: For chromatography\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nProtect from light and moisture. Avoid prolonged skin contact and keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium iodide, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-311",
+   "name": "Ferric Oxide Red Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Fe2O3 (iron(III) oxide), CAS 1309-37-1, M.W. 159.69. Extra pure red pigment, polishing compound and catalyst.",
+   "long": "Ferric oxide red is a fine red-brown iron(III) oxide powder used as a pigment and polishing material.\n\nUses\n• Red pigment for paints, ceramics, cement and glass\n• Polishing compound\n• Catalyst\n\nSpecifications\n• Chemical name: Iron(III) oxide (ferric oxide)\n• Formula: Fe2O3\n• CAS No.: 1309-37-1\n• Molecular weight: 159.69\n• Grade: Extra Pure\n• Appearance: Red-brown powder, insoluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nAvoid breathing dust. Stains skin and clothes, so wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Iron(III) oxide (ferric oxide), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-312",
+   "name": "Potassium Hydroxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "KOH, CAS 1310-58-3, M.W. 56.11. Strong base for titration, saponification, soap, CO2 absorption and synthesis. 500 g.",
+   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-313",
+   "name": "Potassium Hydroxide Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "KOH, CAS 1310-58-3, M.W. 56.11. Strong base for titration, saponification, soap, CO2 absorption and synthesis. 500 g.",
+   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-314",
+   "name": "Barium Carbonate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "BaCO3, CAS 513-77-9, M.W. 197.34. Glass, ceramics and sulfate removal from brine.",
+   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-315",
+   "name": "Barium Carbonate Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "BaCO3, CAS 513-77-9, M.W. 197.34. Glass, ceramics and sulfate removal from brine.",
+   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-316",
+   "name": "Ferric Chloride Anhydrous Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "FeCl3, CAS 7705-08-0, M.W. 162.20. Anhydrous FeCl3 reagent and coagulant.",
+   "long": "Anhydrous ferric chloride is an iron(III) salt used as a reagent and coagulant in lab experiments.\n\nUses\n• Laboratory reagent\n• Coagulant in experiments\n• Etching and test solutions\n\nSpecifications\n• Chemical name: Ferric chloride, anhydrous\n• Formula: FeCl3\n• CAS No.: 7705-08-0\n• Molecular weight: 162.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and harmful if swallowed. Moisture-sensitive. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ferric chloride, anhydrous, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-317",
+   "name": "Ammonium Ceric nitrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "(NH4)2Ce(NO3)6, CAS 16774-21-3, M.W. 548.22. Strong oxidant for cerimetric titration and synthesis.",
+   "long": "Ceric ammonium nitrate is a strong one-electron oxidising agent with a bright orange colour.\n\nUses\n• Cerimetric titration\n• Oxidant in organic synthesis\n• Chromium etchant\n\nSpecifications\n• Chemical name: Ammonium cerium(IV) nitrate (ceric ammonium nitrate, CAN)\n• Formula: (NH4)2Ce(NO3)6\n• CAS No.: 16774-21-3\n• Molecular weight: 548.22\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials and avoid skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium cerium(IV) nitrate, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-318",
+   "name": "Sodium Metabisulfite Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2S2O5, CAS 7681-57-4, M.W. 190.11. Reducing agent, antioxidant and preservative for food and wine, dechlorination. 500 g.",
+   "long": "Sodium metabisulfite is a reducing agent and antioxidant used in food, wine and water treatment.\n\nUses\n• Preservative for food and wine\n• Dechlorination\n• Reducing agent and antioxidant\n• Photographic use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, as it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-319",
+   "name": "Calcium Hydroxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Ca(OH)2 (slaked lime), CAS 1305-62-0, M.W. 74.09. Limewater (CO2 test), pH adjustment, water softening.",
+   "long": "Calcium hydroxide, also called slaked lime, is a mild alkali that forms limewater in water.\n\nUses\n• Limewater (CO2 test)\n• pH adjustment\n• Water softening\n• Mortar, tanning and agriculture\n\nSpecifications\n• Chemical name: Calcium hydroxide (slaked lime)\n• Formula: Ca(OH)2 (slaked lime)\n• CAS No.: 1305-62-0\n• Molecular weight: 74.09\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant. Avoid dust and contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium hydroxide, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-320",
+   "name": "Sulphanilic Acid Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H7NO3S, CAS 121-57-3, M.W. 173.19. Azo dye and Griess (nitrite) test reagent.",
+   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-321",
+   "name": "Sulphanilic Acid Merck India",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "se65abx"
+   ],
+   "short": "C6H7NO3S, CAS 121-57-3, M.W. 173.19. Azo dye and Griess (nitrite) test reagent.",
+   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-322",
+   "name": "Bromothymol Blue Merck Germany",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "c4s1"
+   ],
+   "short": "C27H28Br2O5S, CAS 76-59-5, M.W. 624.38. pH indicator, yellow at pH 6.0 to blue at pH 7.6.",
+   "long": "Bromothymol blue is a pH indicator dye that works best near neutral pH.\n\nUses\n• Indicator for pH near neutral\n• Aquarium tests\n• Microscopy\n\nSpecifications\n• Chemical name: Bromothymol blue\n• Formula: C27H28Br2O5S\n• CAS No.: 76-59-5\n• Molecular weight: 624.38\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromothymol blue, 25 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-323",
+   "name": "Potassium Phosphate Dibasic Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "K2HPO4, CAS 7758-11-4, M.W. 174.18. Buffer salt for phosphate buffers, culture media, fertiliser and biochemistry.",
+   "long": "Dipotassium hydrogen phosphate is a very soluble salt used to prepare phosphate buffers.\n\nUses\n• Phosphate buffers\n• Culture media\n• Fertiliser\n• Biochemistry work\n\nSpecifications\n• Chemical name: Dipotassium hydrogen phosphate (potassium phosphate dibasic)\n• Formula: K2HPO4\n• CAS No.: 7758-11-4\n• Molecular weight: 174.18\n• Appearance: White crystalline powder, very soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and keep the container tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Dipotassium hydrogen phosphate (potassium phosphate dibasic), 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-324",
+   "name": "Sodium Azide 99% Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "NaN3, CAS 26628-22-8, M.W. 65.01. 99%. Preservative for reagents and buffers, and a synthesis reagent.",
+   "long": "Sodium azide is a white crystalline solid used at very low concentration to stop microbial growth in laboratory solutions.\n\nUses\n• Preservative for laboratory reagents and buffers\n• Organic synthesis\n• Analytical work\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Grade: 99% assay\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid, and with heavy metals to form explosive azides. Handle with gloves and in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-325",
+   "name": "Di-Sodium Hydrogen Phosphate Dihydrate Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "Na2HPO4·2H2O, CAS 10028-24-7, M.W. 177.99. Buffer salt for phosphate buffers and culture media.",
+   "long": "Di-sodium hydrogen phosphate dihydrate is a buffer salt used to prepare phosphate buffers.\n\nUses\n• Phosphate buffers\n• Culture media\n• Water treatment\n• Food use\n\nSpecifications\n• Chemical name: Di-sodium hydrogen phosphate dihydrate\n• Formula: Na2HPO4·2H2O\n• CAS No.: 10028-24-7\n• Molecular weight: 177.99\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Di-sodium hydrogen phosphate dihydrate, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-326",
+   "name": "Dextrose Merck Germany",
+   "sub": "smg0c8b",
+   "subs": [
+    "smg0c8b",
+    "c4s1"
+   ],
+   "short": "C6H12O6, CAS 50-99-7, M.W. 180.16. D-glucose for culture media and sugar assays.",
+   "long": "Dextrose is D-glucose, a simple sugar used as a carbon source in biology and as a reagent.\n\nUses\n• Culture media\n• Carbohydrate tests\n• Reducing sugar assays\n• Carbon source in biology\n\nSpecifications\n• Chemical name: Dextrose (D-glucose)\n• Formula: C6H12O6 (anhydrous; also monohydrate C6H12O6·H2O)\n• CAS No.: 50-99-7 (anhydrous), 5996-10-1 (monohydrate)\n• Molecular weight: 180.16 (anhydrous), 198.17 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Keep dry and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Dextrose, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-327",
+   "name": "Calcium Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "CaCl2, CAS 10043-52-4, M.W. 110.98. Desiccant, drying tubes and calcium source.",
+   "long": "Calcium chloride is a highly water-absorbing salt used as a desiccant and calcium source.\n\nUses\n• Desiccant and drying tubes\n• De-icing\n• Coagulation\n• Food additive\n• Calcium source in biology\n\nSpecifications\n• Chemical name: Calcium chloride\n• Formula: CaCl2 (anhydrous; also dihydrate CaCl2·2H2O)\n• CAS No.: 10043-52-4 (anhydrous), 10035-04-8 (dihydrate)\n• Molecular weight: 110.98 (anhydrous), 147.01 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant. Hygroscopic, so keep tightly closed. Dissolving in water gives off heat. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium chloride, 500 g pack",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-328",
+   "name": "Universal Indicator Solution Merck India",
+   "sub": "s6dmdpe",
+   "subs": [
+    "s6dmdpe",
+    "se65abx"
+   ],
+   "short": "pH 1-14, liquid. Multi-colour indicator for pH testing",
+   "long": "Universal Indicator Solution changes colour across the full pH range, giving a quick visual estimate of pH.\n\nIdeal for:\n• School and college labs\n• Titration and pH checks\n\nKey features:\n• Covers pH 1–14\n• Sharp colour change\n• Ready-to-use solution\n\nSpecifications:\n• Range: pH 1 – 14\n• Form: Liquid\n\nSafety:\nKeep away from eyes and flame.\n\nSupplied with:\nBottle with dropper cap",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-329",
+   "name": "Tris Buffer Merck Germany",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "c4s1"
+   ],
+   "short": "C4H11NO3, CAS 77-86-1, M.W. 121.14. Buffer for biochemistry and molecular biology",
+   "long": "Tris (hydroxymethyl) aminomethane buffer for biochemistry and molecular biology.\n\nIdeal for:\n• Buffer preparation\n• Electrophoresis\n• Mercks\n\nKey features:\n• White crystalline powder\n• Effective buffering pH 7.0–9.0\n\nSpecifications:\n• Formula: C4H11NO3\n• CAS: 77-86-1\n• M.W.: 121.14\n• Pack: 100g\n\nSafety:\nAvoid contact with eyes and skin.\n\nSupplied with:\n100g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-330",
+   "name": "Zinc Chloride Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "ZnCl2, CAS 7646-85-7, M.W. 136.30. Flux, reagent",
+   "long": "Zinc Chloride is a white hygroscopic salt used as a reagent, flux and catalyst.\n\nIdeal for:\n• Lab reagent\n• Soldering flux\n• Textile and chemical processing\n\nKey features:\n• Highly soluble in water\n• Hygroscopic, keep sealed\n\nSpecifications:\n• Formula: ZnCl2\n• CAS: 7646-85-7\n• M.W.: 136.30\n• Pack: 500g\n\nSafety:\nCorrosive. Wear gloves and eye protection.\n\nSupplied with:\n500g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-331",
+   "name": "Zinc Oxide Merck Germany",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "c4s1"
+   ],
+   "short": "ZnO, CAS 1314-13-2, M.W. 81.38. White powder, reagent",
+   "long": "Zinc Oxide is a fine white powder used as a reagent and in ceramics, rubber and cosmetics.\n\nIdeal for:\n• Lab reagent\n• Rubber and ceramics\n• Ointment preparation\n\nKey features:\n• Fine white powder\n• Insoluble in water\n\nSpecifications:\n• Formula: ZnO\n• CAS: 1314-13-2\n• M.W.: 81.38\n• Pack: 500g\n\nSafety:\nAvoid inhaling dust.\n\nSupplied with:\n500g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "Germany",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-332",
+   "name": "Zinc Oxide Merck India",
+   "sub": "sczggb8",
+   "subs": [
+    "sczggb8",
+    "se65abx"
+   ],
+   "short": "ZnO, CAS 1314-13-2, M.W. 81.38. White powder, reagent",
+   "long": "Zinc Oxide is a fine white powder used as a reagent and in ceramics, rubber and cosmetics.\n\nIdeal for:\n• Lab reagent\n• Rubber and ceramics\n• Ointment preparation\n\nKey features:\n• Fine white powder\n• Insoluble in water\n\nSpecifications:\n• Formula: ZnO\n• CAS: 1314-13-2\n• M.W.: 81.38\n• Pack: 500g\n\nSafety:\nAvoid inhaling dust.\n\nSupplied with:\n500g bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
+   "variants": []
+  },
+  {
+   "code": "C-333",
+   "name": "Tween 80 Merck India",
+   "sub": "sns09dl",
+   "subs": [
+    "sns09dl",
+    "se65abx"
+   ],
+   "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
+   "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
+   "price": null,
+   "stock": "in",
+   "featured": 0,
+   "origin": "India",
+   "brand": "Merck",
+   "images": [],
    "variants": []
   }
  ],
