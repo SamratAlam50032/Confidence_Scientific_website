@@ -104,12 +104,13 @@ ol.steps{margin:6px 0 14px;padding-left:20px;color:var(--muted);font-size:14px}o
 body.editing .pmv{display:none}
 .nsrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px;margin-top:8px;align-items:center}
 @media(max-width:560px){.nsrow{grid-template-columns:1fr}}
+.urg{display:inline-flex;gap:4px;vertical-align:middle;margin-left:6px}.ur{width:30px;height:28px;display:inline-grid;place-items:center;border:1px solid var(--line);background:var(--surface,#fff);color:var(--ink);border-radius:7px;cursor:pointer;padding:0}.ur:disabled{opacity:.32;cursor:default}.ur:not(:disabled):hover{background:var(--tint,#f3ece8)}.urg.intabs{align-self:center;margin-left:auto}.hbar h1 .urg{margin-left:8px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="hbar">
-    <h1>Shop admin <span style="font:500 11px var(--f-body);color:var(--muted)">v7</span><small id="shopname">Confidence Scientific</small></h1>
+    <h1>Shop admin <span style="font:500 11px var(--f-body);color:var(--muted)">v7</span> <span class="urg inh"><button type="button" class="ur undoBtn" title="Undo" aria-label="Undo" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button><button type="button" class="ur redoBtn" title="Redo" aria-label="Redo" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button></span><small id="shopname">Confidence Scientific</small></h1>
     <span class="pill info" id="total" title="Total products">0 products</span><span class="pill ok" id="status" role="status">Loading</span>
     <button class="btn ghost" id="dlBtn" type="button">Download data.js</button>
     <button class="btn" id="pubBtn" type="button">Publish to website</button>
@@ -119,6 +120,7 @@ body.editing .pmv{display:none}
     <button role="tab" type="button" data-tab="categories" aria-selected="false">Categories</button>
     <button role="tab" type="button" data-tab="shop" aria-selected="false">Shop info</button>
     <button role="tab" type="button" data-tab="github" aria-selected="false">GitHub</button>
+    <span class="urg intabs"><button type="button" class="ur undoBtn" title="Undo" aria-label="Undo" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button><button type="button" class="ur redoBtn" title="Redo" aria-label="Redo" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button></span>
   </div>
 </div></header>
 
@@ -204,7 +206,19 @@ function db(){if(!dbp)dbp=new Promise(function(res,rej){try{var r=indexedDB.open
 function kvGet(k){return db().then(function(d){return new Promise(function(res,rej){var q=d.transaction("kv").objectStore("kv").get(k);q.onsuccess=function(){res(q.result)};q.onerror=function(){rej(q.error)}})})}
 function kvSet(k,v){return db().then(function(d){return new Promise(function(res,rej){var t=d.transaction("kv","readwrite");t.objectStore("kv").put(v,k);t.oncomplete=function(){res()};t.onerror=function(){rej(t.error)}})})}
 function saveNow(){return kvSet("draft",{D:D,pend:pend,base:base}).catch(function(){idbOk=false})}
-var st;function persist(){clearTimeout(st);st=setTimeout(saveNow,50);renderStatus()}
+var st;function persist(){clearTimeout(st);st=setTimeout(saveNow,50);snapLater();renderStatus()}
+/* undo / redo (until Publish) */
+var hist=[],hi=-1,grave={};
+function updUR(){document.querySelectorAll(".undoBtn").forEach(function(b){b.disabled=hi<=0});document.querySelectorAll(".redoBtn").forEach(function(b){b.disabled=hi>=hist.length-1})}
+var restoring=false;function snap(){if(!D||restoring)return;var s=JSON.stringify(D);if(hi>=0&&hist[hi]===s)return;hist=hist.slice(0,hi+1);hist.push(s);if(hist.length>80)hist.shift();hi=hist.length-1;updUR()}
+var snT;function snapLater(){clearTimeout(snT);snT=setTimeout(snap,250)}
+function histReset(){clearTimeout(snT);hist=[];hi=-1;grave={};snap()}
+function goHist(d){clearTimeout(snT);snap();var n=hi+d;if(n<0||n>=hist.length||busy)return;hi=n;
+  if(ed)closeEditor();
+  D=normalise(JSON.parse(hist[hi]));
+  Object.keys(grave).forEach(function(k){if(!pend[k])pend[k]=grave[k]});
+  restoring=true;persist();restoring=false;updUR();renderAll();showMsg(d<0?"Undone.":"Redone.","info")}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".undoBtn,.redoBtn");if(!b||b.disabled)return;goHist(b.classList.contains("undoBtn")?-1:1)});
 
 /* ---------- data helpers ---------- */
 function migrate(d){
@@ -232,7 +246,7 @@ function catLabel(p){var n=(p.subs||[]).map(function(i){var x=subById(i);return 
 function imgSrc(x){return x.indexOf("pending:")===0?(pend[x.slice(8)]||""):x}
 function dirty(){return JSON.stringify(D)!==base}
 function nextCode(pf){var pre=pf||"CS",last=D.products[D.products.length-1],lm=!pf&&last&&/^([A-Z]+)-\d+$/.exec(last.code);if(lm)pre=lm[1];var mx=0,re=new RegExp("^"+pre+"-(\\d+)$");D.products.forEach(function(p){var m=re.exec(p.code);if(m)mx=Math.max(mx,parseInt(m[1],10))});return pre+"-"+String(mx+1).padStart(3,"0")}
-function prunePend(){var used={};D.categories.forEach(function(c){if(c.image&&c.image.indexOf("pending:")===0)used[c.image.slice(8)]=1});D.products.forEach(function(p){p.images.forEach(function(x){if(x.indexOf("pending:")===0)used[x.slice(8)]=1});(p.variants||[]).forEach(function(v){v.images.forEach(function(x){if(x.indexOf("pending:")===0)used[x.slice(8)]=1})})});Object.keys(pend).forEach(function(k){if(!used[k])delete pend[k]})}
+function prunePend(){var used={};D.categories.forEach(function(c){if(c.image&&c.image.indexOf("pending:")===0)used[c.image.slice(8)]=1});D.products.forEach(function(p){p.images.forEach(function(x){if(x.indexOf("pending:")===0)used[x.slice(8)]=1});(p.variants||[]).forEach(function(v){v.images.forEach(function(x){if(x.indexOf("pending:")===0)used[x.slice(8)]=1})})});Object.keys(pend).forEach(function(k){if(!used[k]){grave[k]=pend[k];delete pend[k]}})}
 function showMsg(t,kind){var m=$("#msg");m.textContent=t;m.className=kind||"info";m.hidden=false;if(kind==="ok")setTimeout(function(){if(m.textContent===t)m.hidden=true},9000)}
 function hideMsg(){$("#msg").hidden=true}
 
@@ -635,7 +649,7 @@ async function publish(){
     D.products.forEach(function(p){p.variants=varsClean(p.variants).filter(function(v){return v.name.trim()})});
     showMsg("Saving product data...","info");
     await putData("window.SHOP="+JSON.stringify(D,null,1)+";\n");
-    base=JSON.stringify(D);await saveNow();
+    base=JSON.stringify(D);await saveNow();histReset();
     showMsg("Published. The website shows the changes in about a minute.","ok");
   }catch(e){showMsg(e.message||String(e),"bad")}
   busy=false;renderAll()}
@@ -663,7 +677,7 @@ async function init(){
   if(hasDraft){D=normalise(saved.D);pend=saved.pend||{};base=saved.base||JSON.stringify(pub);
     if(remote&&JSON.stringify(remote)!==base)warn="The website data was changed after you started this draft. Publishing now will overwrite those changes. To start again from the published version, use Discard draft in the GitHub tab."}
   else{D=JSON.parse(JSON.stringify(pub));base=JSON.stringify(pub)}
-  fillShop();fillGh();renderAll();
+  fillShop();fillGh();histReset();renderAll();
   if(!idbOk)showMsg("This browser blocks saving drafts. Keep this page open until you press Publish.","bad");
   else if(warn)showMsg(warn,"bad");
   else if(dirty())showMsg("Your unpublished draft was restored.","info")}

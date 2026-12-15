@@ -360,7 +360,7 @@ html body .cband .mi>button:active{transform:scale(.97)}
 <header class="top"><div class="wrap">
   <div class="bar">
     <div class="brand" id="brand" role="link" tabindex="0" title="Home"><span id="bn"></span><small id="bt"></small></div>
-    <div class="search"><svg class="sico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input id="q" type="search" placeholder="Search products, e.g. pH meter, caliper" aria-label="Search products" autocomplete="off"><div class="sug" id="sug" hidden></div></div>
+    <div class="search"><svg class="sico" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input id="q" type="search" placeholder="Search products, e.g. pH meter, caliper" aria-label="Search products" autocomplete="off" enterkeyhint="search"><div class="sug" id="sug" hidden></div></div>
     <div class="hact"><button class="btn cartb" id="cartBtn" type="button" aria-label="Open cart"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg><span class="cn" id="cartN" hidden>0</span></button><button class="btn" id="openContact" type="button">Contact us</button></div>
   </div>
   <div class="cband"><button class="carr l" id="cprev" type="button" aria-label="Scroll categories left" hidden>&lsaquo;</button><nav class="catnav" id="catnav" aria-label="Categories"></nav><button class="carr r" id="cnext" type="button" aria-label="Scroll categories right" hidden>&rsaquo;</button></div>
@@ -589,8 +589,9 @@ function draw(){
   const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});
 }
-$("#q").addEventListener("input",e=>{q=e.target.value;if(q){showHome(false);cat=sub=-1}draw()});
-$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&sugIdx<0){$("#sug").hidden=true;$("#all").scrollIntoView({behavior:"smooth"})}});
+$("#q").addEventListener("input",e=>{if(!e.target.value&&q){q="";draw()}});
+function commitSearch(){const v=$("#q").value.trim();$("#sug").hidden=true;$("#q").blur();if(!v)return;q=v;showHome(false);cat=sub=-1;draw();$("#all").scrollIntoView({behavior:"smooth"})}
+$(".search .sico").addEventListener("click",commitSearch);
 const WA=S.whatsapp||"",SHOP=S.name||"the shop";
 function openContact(){$("#contactModal").hidden=false}
 $("#openContact").onclick=openContact;
@@ -657,15 +658,14 @@ function drawMenu(){const nav=$("#catnav"),host=$("#ddhost");nav.textContent="";
 function hide(){document.querySelectorAll(".dd.show").forEach(d=>d.classList.remove("show"))}
 document.addEventListener("click",e=>{if(!e.target.closest(".mi")&&!e.target.closest(".dd"))hide()});
 document.addEventListener("scroll",hide,{passive:true});
-let tsY=0;window.addEventListener("touchstart",e=>{tsY=e.touches[0].clientY},{passive:true});window.addEventListener("touchmove",e=>{const a=document.activeElement;if(a&&a.id==="q"&&Math.abs(e.touches[0].clientY-tsY)>14){a.blur();$("#sug").hidden=true}},{passive:true});
 $("#catnav").addEventListener("mouseleave",e=>{if(!e.relatedTarget||!e.relatedTarget.closest||!e.relatedTarget.closest(".dd"))setTimeout(()=>{if(!document.querySelector(".dd:hover"))hide()},150)});
 
 let sugIdx=-1,sugList=[];
-function showSug(){const t=q.trim().toLowerCase(),box=$("#sug");box.textContent="";sugIdx=-1;sugList=[];
+function showSug(){const t=$("#q").value.trim().toLowerCase(),box=$("#sug");box.textContent="";sugIdx=-1;sugList=[];
   if(!t){box.hidden=true;return}
   const words=t.split(/\s+/);
   sugList=P.filter(p=>{const h=(p[0]+" "+p[6]).toLowerCase();return words.every(w=>h.includes(w))})
-    .sort((a,b)=>(b[0].toLowerCase().startsWith(t)-a[0].toLowerCase().startsWith(t))).slice(0,7);
+    .sort((a,b)=>(b[0].toLowerCase().startsWith(t)-a[0].toLowerCase().startsWith(t))).slice(0,25);
   if(!sugList.length){const d=document.createElement("div");d.className="none";d.textContent="No product found. Press Enter to search the full list.";box.appendChild(d);box.hidden=false;return}
   sugList.forEach(p=>{const b=document.createElement("button");b.type="button";
     const im=p[9]&&p[9][0];
@@ -674,15 +674,16 @@ function showSug(){const t=q.trim().toLowerCase(),box=$("#sug");box.textContent=
     b.querySelector("b").textContent=p[0];b.querySelector("small").textContent=p[6]+" · "+C[p[1]][1][p[2]];
     b.onmousedown=e=>{e.preventDefault();pickSug(p)};box.appendChild(b)});
   box.hidden=false}
-function pickSug(p){$("#sug").hidden=true;$("#q").blur();openProd(p)}
+function pickSug(p){$("#sug").hidden=true;$("#q").blur();$("#q").value="";if(q){q="";draw()}openProd(p)}
 function moveSug(d){const bs=[...$("#sug").querySelectorAll("button")];if(!bs.length)return;sugIdx=(sugIdx+d+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle("on",i===sugIdx))}
 $("#q").addEventListener("input",showSug);
 $("#q").addEventListener("focus",showSug);
-$("#q").addEventListener("blur",()=>setTimeout(()=>$("#sug").hidden=true,120));
+document.addEventListener("pointerdown",e=>{if(!e.target.closest(".search"))$("#sug").hidden=true});
+$("#sug").addEventListener("touchmove",()=>{if(document.activeElement===$("#q"))$("#q").blur()},{passive:true});
 $("#q").addEventListener("keydown",e=>{
   if(e.key==="ArrowDown"){e.preventDefault();moveSug(1)}
   else if(e.key==="ArrowUp"){e.preventDefault();moveSug(-1)}
-  else if(e.key==="Enter"&&sugIdx>=0&&sugList[sugIdx]){e.preventDefault();pickSug(sugList[sugIdx])}
+  else if(e.key==="Enter"){e.preventDefault();if(sugIdx>=0&&sugList[sugIdx])pickSug(sugList[sugIdx]);else commitSearch()}
   else if(e.key==="Escape"){$("#sug").hidden=true}});
 function applySettings(){
   const set=(id,t)=>{const e=document.getElementById(id);if(e)e.textContent=t};
@@ -781,6 +782,17 @@ html body .gnext::before{transform:rotate(-135deg);margin-left:0;margin-right:6p
 html body .gprev{left:2px}html body .gnext{right:2px}
 @media(max-width:700px){html body .pvbox{padding:8px 6px 0}html body .pvbox .gmain{max-height:none;border-radius:0}html body .pvbox .gthumbs{padding:0}html body .pvbox .info{padding:0 0 16px}}
 </style>
-<script>document.addEventListener("load",function(e){var im=e.target;if(im&&im.tagName==="IMG"&&im.naturalWidth){var r=im.naturalWidth/im.naturalHeight;im.classList.toggle("wide",r>1.3||r<0.6)}},true);</script>
+<script>document.addEventListener("load",function(e){var im=e.target;if(im&&im.tagName==="IMG"&&im.naturalWidth){var r=im.naturalWidth/im.naturalHeight;im.classList.toggle("wide",r>0.9||r<0.62)}},true);</script>
+<style>
+.search .sico{pointer-events:auto!important;cursor:pointer;padding:12px 8px;margin:0 0 0 -8px;box-sizing:content-box;z-index:2}
+html body .sug{max-height:min(62vh,420px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+html body .cband{border-radius:0}
+@media(max-width:700px){
+html body .cband{margin-left:-8px;margin-right:-8px;border-left:0;border-right:0;padding-left:8px;padding-right:8px}
+html body .pvbox{border:0;margin-left:-8px;margin-right:-8px;padding:0}
+html body .pvbox .gthumbs{padding:0 14px}
+html body .pvbox .info{padding:0 14px 16px}
+}
+</style>
 </body>
 </html>
