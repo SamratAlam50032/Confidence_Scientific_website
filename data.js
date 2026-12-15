@@ -2215,6 +2215,7 @@ window.SHOP={
   {
    "code": "HN-032",
    "name": "Hanna Glass pH Electrode HI1131B with BNC Connector",
+   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -2227,10 +2228,12 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-032-cp784j5y.jpg",
-    "images/hn-032-p6o2lkno.jpg"
-   ],
-   "variants": []
+    "images/hn-032-z6zevkxp.jpg",
+    "images/hn-032-or25yj0b.jpg",
+    "images/hn-032-da377fn2.jpg",
+    "images/hn-032-ggbmxh5m.jpg",
+    "images/hn-032-de82zmba.jpg"
+   ]
   },
   {
    "code": "HN-045",
@@ -2993,6 +2996,7 @@ window.SHOP={
   {
    "code": "HN-059",
    "name": "Hanna HI3844 Hydrogen Peroxide Test Kit",
+   "variants": [],
    "sub": "c1s2",
    "subs": [
     "c1s2"
@@ -3007,8 +3011,7 @@ window.SHOP={
    "images": [
     "images/hn-059-98ewa0tr.jpg",
     "images/hn-059-d8rfd2ej.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-051",
@@ -3975,6 +3978,7 @@ window.SHOP={
   {
    "code": "HN-033",
    "name": "Hanna PEI Body pH Electrode-HI1230B with BNC Connector",
+   "variants": [],
    "sub": "c1s6",
    "subs": [
     "c1s6"
@@ -3987,10 +3991,11 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-033-zvwhqm8n.jpg",
-    "images/hn-033-wcnafnzj.jpg"
-   ],
-   "variants": []
+    "images/hn-033-3wbx3npj.jpg",
+    "images/hn-033-n5soeqpe.jpg",
+    "images/hn-033-pfbuws87.jpg",
+    "images/hn-033-eyreqpck.jpg"
+   ]
   },
   {
    "code": "CS-7508",
