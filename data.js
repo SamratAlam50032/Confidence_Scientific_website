@@ -1865,7 +1865,7 @@ window.SHOP={
    "origin": "",
    "brand": "Top Power",
    "images": [
-    "images/cs-99755-69aorjlh.jpg",
+    "images/cs-99755-tylqrtvh.jpg",
     "images/cs-99755-ihahe628.jpg"
    ],
    "variants": []
