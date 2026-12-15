@@ -8602,6 +8602,7 @@ window.SHOP={
   {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
+   "variants": [],
    "sub": "susfg99",
    "subs": [
     "susfg99",
@@ -8615,10 +8616,10 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/bl-006-ekdky78w.jpg",
-    "images/bl-006-ljjok8pt.jpg"
-   ],
-   "variants": []
+    "images/bl-006-teynote8.jpg",
+    "images/bl-006-ox8ieptt.jpg",
+    "images/bl-006-2y6iurb6.jpg"
+   ]
   },
   {
    "code": "BL-007",
