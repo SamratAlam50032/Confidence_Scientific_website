@@ -5168,9 +5168,7 @@ window.SHOP={
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "Keen",
-   "images": [
-    "images/wt-010-un27juq6.jpg"
-   ],
+   "images": [],
    "variants": []
   },
   {
@@ -5474,7 +5472,7 @@ window.SHOP={
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
-    "images/wt-006-qqqzyzwn.jpg"
+    "images/wt-006-el7anua0.jpg"
    ],
    "variants": []
   },
@@ -5559,6 +5557,7 @@ window.SHOP={
   {
    "code": "WT-008",
    "name": "Keen Alkalinity Test Kit 200 Tests for Water",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5571,10 +5570,9 @@ window.SHOP={
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
-    "images/wt-008-bdb48t0w.jpg",
-    "images/wt-008-xsvwlydi.jpg"
-   ],
-   "variants": []
+    "images/wt-008-htn9wr24.jpg",
+    "images/wt-008-fy3lxsnq.jpg"
+   ]
   },
   {
    "code": "HN-027",
