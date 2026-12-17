@@ -1140,6 +1140,7 @@ window.SHOP={
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
+   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -1153,11 +1154,9 @@ window.SHOP={
    "origin": "China",
    "brand": "Mega",
    "images": [
-    "images/bl-004-ripjl4el.jpg",
-    "images/bl-004-3qtlp0yc.jpg",
-    "images/bl-004-0cfpb2rv.jpg"
-   ],
-   "variants": []
+    "images/bl-004-yog1ccrs.jpg",
+    "images/bl-004-vbdgfehq.jpg"
+   ]
   },
   {
    "code": "C-082",
