@@ -321,7 +321,7 @@ html{touch-action:manipulation;-webkit-text-size-adjust:100%}
 /* logo: a little to the right, in line with the search icon, animated */
 .bar .brand{margin-left:0;padding-left:12px}
 .brand .w{display:inline-block;white-space:nowrap}
-.brand .ch{display:inline-block;animation:chIn .5s cubic-bezier(.2,.9,.3,1.4) both,chWave 5s ease-in-out infinite;animation-delay:calc(var(--i)*45ms),calc(1.8s + var(--i)*60ms)}
+.brand .ch{display:inline-block;animation:chIn .5s cubic-bezier(.2,.9,.3,1.4) both;animation-delay:calc(var(--i)*45ms)}
 .brand small{animation:tagIn .8s ease 1s both}
 @keyframes chIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes chWave{0%,14%,100%{color:var(--ink);transform:none}7%{color:#8E1F45;transform:translateY(-3px)}}
@@ -610,7 +610,7 @@ function draw(){
 function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||360;return w<=600?2:Math.max(2,Math.floor((w+12)/(180+12)))}
 function masonize(g){g._cards=[...g.children].filter(c=>c.classList&&c.classList.contains("card"));g.classList.add("mason");layoutMason(g)}
 function layoutMason(g){if(!g._cards)return;const n=colsN(g);g._n=n;g.textContent="";const cols=[];for(let i=0;i<n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);cols.push(c)}
-  g._cards.forEach(card=>{let m=cols[0];for(const c of cols)if(c.offsetHeight<m.offsetHeight-1)m=c;m.appendChild(card)})}
+  const vis=g.offsetParent!==null;g._hid=!vis;g._cards.forEach((card,i)=>{let m=cols[i%n];if(vis)for(const c of cols)if(c.offsetHeight<m.offsetHeight-1)m=c;m.appendChild(card)})}
 let rzT=0;addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>document.querySelectorAll(".mason").forEach(g=>{if(g.offsetParent&&colsN(g)!==g._n)layoutMason(g)}),150)});
 document.addEventListener("load",e=>{const i=e.target;if(!i||i.tagName!=="IMG")return;const th=i.closest&&i.closest(".card .thumb");if(!th||th.dataset.r||!i.naturalWidth)return;const sl=i.closest(".cslide");if(sl&&sl.previousElementSibling)return;th.dataset.r=1;
   const r=Math.max(.8,Math.min(1.15,i.naturalWidth/i.naturalHeight));th.style.aspectRatio=String(r)},true);
@@ -748,7 +748,7 @@ drawCats();draw();
 /* ---- product page (own page, back arrow, related products) ---- */
 let homeY=0,fromSite=false;try{history.scrollRestoration="manual"}catch(e){}
 const pv=$("#pview"),home=$("#home");
-function showHome(restore){const was=!pv.hidden;pv.hidden=true;home.hidden=false;document.title=S.name||"Shop";
+function showHome(restore){const was=!pv.hidden;pv.hidden=true;home.hidden=false;document.querySelectorAll(".mason").forEach(g=>{if(g._hid&&g.offsetParent)layoutMason(g)});document.title=S.name||"Shop";
   if(location.hash.indexOf("#/p/")===0){if(was)history.pushState(null,"",location.pathname+location.search);else history.replaceState(null,"",location.pathname+location.search)}
   if(was){try{document.activeElement&&document.activeElement.blur&&document.activeElement.blur()}catch(e){}$("#sug").hidden=true}
   if(was&&restore!==false){window.scrollTo(0,homeY);requestAnimationFrame(()=>window.scrollTo(0,homeY))}}
@@ -937,6 +937,10 @@ html body .search input{height:42px;font-size:15px;border-radius:10px}
 html body header.top{padding-top:6px!important}
 html body .bar{gap:8px 10px!important}
 }
+</style>
+<style>
+html body .cband .mi>button{background:#E2D8D4;color:#2A0E18;font-weight:600}
+html body .cband .mi>button:hover,html body .cband .mi>button:focus-visible{background:#3A1020;color:#fff}
 </style>
 </body>
 </html>
