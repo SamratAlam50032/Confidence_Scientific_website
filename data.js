@@ -290,8 +290,8 @@ window.SHOP={
     "c2s1",
     "sjad3r2"
    ],
-   "short": "Pocket pH meter, 0 to 14 pH range, made in China",
-   "long": "A compact pocket pH meter covering the 0 to 14 pH range. Used for quick pH readings of water and solutions.\n\nIdeal for:\n• Water testing\n• School and college labs\n\nSpecifications:\n• Range: 0 to 14 pH\n• Origin: China",
+   "short": "Pocket pH meter, 0-14 pH range, digital pen type, China-made",
+   "long": "A compact pen-type pocket pH meter covering the 0 to 14 pH range, for quick pH readings of water and solutions.\n\nIdeal for:\n• Water testing\n• School and college labs\n• Aquariums and general solution checks\n\nSpecifications:\n• Range: 0 to 14 pH\n• Origin: China\n\nNote: Resolution, accuracy and calibration type are being confirmed for this model.",
    "price": 550,
    "stock": "in",
    "featured": 0,
@@ -330,8 +330,8 @@ window.SHOP={
    "subs": [
     "c16s2"
    ],
-   "short": "Pipette pump for 10ml and 25ml pipettes. Safe pipetting aid",
-   "long": "A hand-operated pipette pump for drawing liquid into glass pipettes without mouth suction. Available for 10ml and 25ml pipettes.\n\nIdeal for:\n• Titration and volumetric work\n• Safe handling of chemicals in teaching labs\n\nSpecifications:\n• Sizes: 10ml, 25ml\n• Origin: India",
+   "short": "Pipette pump for 10 ml and 25 ml glass pipettes, hand-operated safety filler",
+   "long": "A hand-operated pipette pump for drawing liquid into glass pipettes without mouth suction. Available for 10ml and 25ml pipettes.\n\nIdeal for:\n• Titration and volumetric work\n• Safe handling of chemicals in teaching labs\n\nKey features:\n• Hand-operated, no mouth suction needed\n• Fits glass pipettes in 10 ml and 25 ml sizes\n\nSpecifications:\n• Sizes: 10ml, 25ml\n• Origin: India",
    "price": 450,
    "stock": "in",
    "featured": 0,
@@ -383,7 +383,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "DiST 1 TDS tester: 0-2000 ppm, 1 ppm resolution, ±2% F.S., one-touch auto calibration, waterproof",
-   "long": "The Hanna HI98301 DiST 1 is a pocket TDS tester with a graphite electrode and an exposed temperature sensor for fast readings with automatic temperature compensation. Two-button operation and automatic one-point calibration make it quick to use.\n\nIdeal for:\n• Drinking water and RO/filter checks\n• Hydroponics and aquariums\n• Quick field TDS spot checks\n\nKey features:\n• Automatic one-point calibration at 1382 ppm\n• Multi-level LCD showing TDS and temperature, with stability and calibration indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Graphite electrode resists oxidation\n\nSpecifications:\n• TDS range: 0 to 2000 ppm (mg/L)\n• Resolution: 1 ppm\n• Accuracy: ±2% of full scale\n• EC-TDS factor: 0.5\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 1382 ppm calibration sachets\n• Storage sleeve, quality certificate and instruction manual",
+   "long": "The Hanna HI98301 DiST 1 is a pocket TDS tester with a graphite electrode and an exposed temperature sensor for fast readings with automatic temperature compensation. Two-button operation and automatic one-point calibration make it quick to use.\n\nIdeal for:\n• Drinking water and RO/filter checks\n• Hydroponics and aquariums\n• Quick field TDS spot checks\n\nKey features:\n• Automatic one-point calibration at 1382 ppm\n• Multi-level LCD showing TDS and temperature, with stability and calibration indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Graphite electrode resists oxidation\n\nSpecifications:\n• TDS range: 0 to 2000 ppm (mg/L)\n• Resolution: 1 ppm\n• Accuracy: ±2% of full scale\n• EC-TDS factor: 0.5\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 1382 ppm calibration sachets\n• Storage sleeve, quality certificate and instruction manual\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -406,7 +406,7 @@ window.SHOP={
     "sarg0tn",
     "c3s1"
    ],
-   "short": "75 mm bifocal magnifier with LED light, battery included",
+   "short": "75 mm hand-held magnifier with LED light, battery included",
    "long": "A 75 mm hand-held magnifying glass with built-in LED lighting, for reading and close inspection in poor light. Batteries are included per the product name.\n\nIdeal for:\n• Reading small print\n• Inspecting specimens, stamps, coins and circuit boards\n• Close work in low light\n\nKey features:\n• Built-in LED light\n• Battery included\n\nSpecifications:\n• Lens diameter: 75 mm\n\nSupplied with:\n• Magnifying glass with light\n• Battery",
    "price": 350,
    "stock": "in",
@@ -465,7 +465,7 @@ window.SHOP={
    "subs": [
     "c3s1"
    ],
-   "short": "Pyrex 1 L glass filtration unit for vacuum filtration of liquids",
+   "short": "Pyrex 1 L glass vacuum filtration unit for filtering liquids with a membrane filter",
    "long": "Pyrex 1 L filtration unit for separating solids from liquids under vacuum. It is used with a membrane filter in routine school, college and laboratory filtering work.\n\nIdeal for:\n• Teaching and student laboratories\n• Filtering solutions and removing particles from samples\n• General laboratory vacuum filtration\n\nKey features:\n• 1 L capacity\n• Pyrex brand glassware",
    "price": 6500,
    "stock": "in",
@@ -485,8 +485,8 @@ window.SHOP={
    "subs": [
     "susfg99"
    ],
-   "short": "SF-400C electronic compact scale, 0.01 to 600g",
-   "long": "A compact electronic scale, model SF-400C, covering 0.01g to 600g. Suitable for everyday weighing in lab, workshop, kitchen or shop.\n\nIdeal for:\n• Lab, workshop, kitchen or shop weighing\n\nSpecifications:\n• Range: 0.01g to 600g\n• Model: SF-400C",
+   "short": "SF-400C electronic compact scale, 600 g x 0.01 g, 12 cm steel pan, USB or battery",
+   "long": "The SF-400C is a compact electronic scale with 600 g capacity and 0.01 g readability. Suitable for everyday weighing in lab, workshop, kitchen or shop.\n\nIdeal for:\n• Lab and workshop weighing\n• Kitchen and food portioning\n• Shop and small-parcel weighing\n\nKey features:\n• Tare and hold functions\n• 5-digit backlit LCD display\n• Factory pre-calibrated, user calibration available\n• Multiple units: g, oz, lb, kg and piece counting\n• Powered by USB or batteries\n\nSpecifications:\n• Model: SF-400C\n• Capacity: 600 g\n• Readability: 0.01 g\n• Pan: stainless steel, 12 cm diameter\n• Power: USB cable, or 2 x 1.5V AAA batteries\n• Calibration weight: 200 g (not included)\n\nNote: Auto-off works on battery power only.",
    "price": 1600,
    "stock": "in",
    "featured": 0,
@@ -525,8 +525,8 @@ window.SHOP={
     "sbtuofc",
     "s1csp0j"
    ],
-   "short": "Glass milk pipette, 10.75 ml, for Gerber milk fat test",
-   "long": "A glass pipette of 10.75 ml used to measure the milk sample when testing fat by the Gerber method. It is used together with a butyrometer, sulfuric acid and amyl alcohol.\n\nIdeal for:\n• Dairy and milk collection centres\n• Quality control and teaching labs\n\nSpecifications:\n• Volume: 10.75 ml\n• Origin: India",
+   "short": "Glass milk pipette, 10.75 ml, for Gerber milk fat test with butyrometer",
+   "long": "A glass pipette of 10.75 ml used to measure the milk sample when testing fat by the Gerber method. It is used together with a butyrometer, sulfuric acid and amyl alcohol.\n\nIdeal for:\n• Dairy and milk collection centres\n• Quality control and teaching labs\n• Milk fat testing in the Gerber method\n\nKey features:\n• Single-volume glass pipette\n• Standard 10.75 ml size for the Gerber method\n\nSpecifications:\n• Volume: 10.75 ml\n• Material: glass\n• Origin: India",
    "price": 120,
    "stock": "in",
    "featured": 0,
@@ -564,7 +564,7 @@ window.SHOP={
     "seja7me",
     "sarg0tn"
    ],
-   "short": "Zeal laboratory glass thermometer, 110 °C range",
+   "short": "Zeal laboratory glass thermometer, 110 °C upper range, liquid-in-glass",
    "long": "A Zeal liquid-in-glass laboratory thermometer with a 110 °C upper range, for general temperature measurement of liquids in beakers, baths and flasks.\n\nIdeal for:\n• School and college laboratory experiments\n• Water baths and heating of liquids\n• General temperature checks\n\nSpecifications:\n• Maximum temperature: 110 °C",
    "price": 240,
    "stock": "in",
@@ -583,8 +583,8 @@ window.SHOP={
    "subs": [
     "s1ev2ev"
    ],
-   "short": "Paper moisture meter DM200P, 0-99.9% range, digital LCD, 9V battery",
-   "long": "The DM200P is a portable digital moisture meter for paper and paper products. It gives a quick moisture reading to help control quality in storage and production.\n\nIdeal for:\n• Paper and board mills\n• Packaging and printing houses\n• Warehouse checks of paper stock\n\nKey features:\n• Portable digital instrument\n• Battery powered\n\nSpecifications:\n• Measuring range: 0 to 99.9%\n• Power: 9V battery\n• Origin: China",
+   "short": "Paper moisture meter DM200P, 0-99.9% range, digital LCD, 9V battery, 50 mm scan depth",
+   "long": "The DM200P is a portable digital moisture meter for paper and paper products. It uses high-frequency electromagnetic detection for a quick moisture reading to help control quality in storage and production.\n\nIdeal for:\n• Paper and board mills\n• Packaging and printing houses\n• Warehouse checks of paper stock\n\nKey features:\n• Portable digital instrument\n• High-frequency (electromagnetic) measuring principle\n• Response time about 1 second\n• Battery powered\n\nSpecifications:\n• Model: DM200P\n• Measuring range: 0 to 99.9%\n• Scan depth: 50 mm\n• Power: 9V battery\n• Weight: approx. 125 g\n• Operating conditions: -5 to 60 °C, humidity below 85% (non-condensing)\n• Origin: China",
    "price": 12000,
    "stock": "in",
    "featured": 0,
@@ -605,7 +605,7 @@ window.SHOP={
    "subs": [
     "susfg99"
    ],
-   "short": "600 g x 0.01 g (2 digit) precision balance, AND FGH series",
+   "short": "AND FGH series precision balance, 600 g x 0.01 g (2 digit)",
    "long": "A precision laboratory balance from the AND FGH series with a 600 g capacity and two-decimal (0.01 g) readability. Suited to routine weighing in labs, classrooms and small production checks.\n\nIdeal for:\n• School, college and testing laboratories\n• Weighing reagents and samples to 0.01 g\n• General bench weighing\n\nSpecifications:\n• Capacity: 600 g\n• Readability: 0.01 g (2 digit)",
    "price": 7500,
    "stock": "in",
@@ -685,8 +685,8 @@ window.SHOP={
     "sp7hn9z",
     "c3s1"
    ],
-   "short": "Pyrex 50 ml glass burette for accurate titration",
-   "long": "Pyrex 50 ml glass burette for delivering measured volumes of liquid during titrations. A standard item for analytical work in teaching and testing laboratories.\n\nIdeal for:\n• Acid-base and other titrations\n• School and college chemistry practicals\n• Routine laboratory analysis\n\nKey features:\n• 50 ml capacity\n• Glass construction, Pyrex brand",
+   "short": "Pyrex 50 ml glass burette for accurate titration, 0.1 ml graduations",
+   "long": "Pyrex 50 ml glass burette for delivering measured volumes of liquid during titrations. A standard item for analytical work in teaching and testing laboratories.\n\nIdeal for:\n• Acid-base and other titrations\n• School and college chemistry practicals\n• Routine laboratory analysis\n\nKey features:\n• 50 ml capacity\n• Glass construction, Pyrex brand\n• Graduated for fine volume control\n\nSpecifications:\n• Capacity: 50 ml\n• Graduation: 0.1 ml (standard for 50 ml burettes)\n• Material: glass\n• Origin: India",
    "price": 400,
    "stock": "in",
    "featured": 0,
@@ -764,7 +764,7 @@ window.SHOP={
    "subs": [
     "ssqekpg"
    ],
-   "short": "Pyrex volumetric flask, 10 to 1000 ml. For preparing solutions to an exact volume",
+   "short": "Pyrex borosilicate volumetric flask, 10 to 1000 ml, for solutions of exact volume",
    "long": "The Pyrex volumetric flask is used to prepare solutions of an accurate, known volume. Pyrex volumetric flasks are made of borosilicate glass and are offered in Class A versions by distributors. Available in six sizes from 10 ml to 1000 ml.\n\nIdeal for:\n• Preparing standard solutions\n• Making accurate dilutions\n• Analytical and teaching laboratories\n\nKey features:\n• Borosilicate glass\n• Long narrow neck with a single graduation mark\n• Six capacities\n\nSpecifications:\n• Capacities: 10 ml, 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex",
    "price": null,
    "stock": "in",
@@ -858,7 +858,7 @@ window.SHOP={
    "subs": [
     "s1csp0j"
    ],
-   "short": "Lactometer to check milk density and help detect added water",
+   "short": "Cowbell lactometer to check milk density and help detect added water",
    "long": "The Cowbell Lactometer is a floating hydrometer used to read the density of milk. A low reading compared with normal milk can indicate dilution with water, so it is a quick first check of milk purity at the collection point or at home.\n\nIdeal for:\n• Quick milk purity and adulteration screening\n• Dairies, milk vendors and households\n• Teaching labs\n\nKey features:\n• Floating glass-type hydrometer for milk\n• Simple, no power needed\n\nNote: Readings depend on milk temperature; use the correction chart for the temperature at which the lactometer was calibrated. Scale details for this exact model are not stated here.",
    "price": 140,
    "stock": "in",
@@ -919,8 +919,8 @@ window.SHOP={
    "subs": [
     "siwv6py"
    ],
-   "short": "Handheld honey refractometer, 58 to 90% Brix, with ATC",
-   "long": "A portable optical refractometer for honey, reading on the Brix scale from 58 to 90% with automatic temperature compensation (ATC). It helps beekeepers and honey packers judge sugar content and moisture before bottling.\n\nIdeal for:\n• Beekeepers and honey producers\n• Honey packing and quality control\n• Food testing labs\n\nKey features:\n• Handheld, no power needed\n• Automatic temperature compensation\n\nSpecifications:\n• Range: 58 to 90% Brix",
+   "short": "Handheld honey refractometer, 58-90% Brix, ATC, accuracy +/-0.5%",
+   "long": "A portable optical refractometer for honey, reading on the Brix scale from 58 to 90% with automatic temperature compensation (ATC). It helps beekeepers and honey packers judge sugar content and moisture before bottling.\n\nIdeal for:\n• Beekeepers and honey producers\n• Honey packing and quality control\n• Food testing labs\n\nKey features:\n• Handheld, no power needed\n• Automatic temperature compensation\n\nSpecifications:\n• Range: 58 to 90% Brix\n• Resolution / accuracy: ±0.5%",
    "price": 2200,
    "stock": "in",
    "featured": 0,
@@ -941,7 +941,7 @@ window.SHOP={
     "sbaxipc",
     "sarg0tn"
    ],
-   "short": "Vernier slide caliper, 150 mm range, China-made",
+   "short": "Vernier slide caliper, 0-150 mm range, outside, inside and depth, China-made",
    "long": "A vernier slide caliper with a 150 mm measuring range, used to measure length, outside diameter and inside diameter of small objects. A standard tool for physics practicals and workshops.\n\nIdeal for:\n• Physics lab length and diameter measurement\n• Measuring small objects, wires and tubes\n• School and college practicals\n\nKey features:\n• Sliding jaw with vernier scale\n• Manual operation, no battery needed\n\nSpecifications:\n• Range: 0-150 mm\n• Origin: China",
    "price": 350,
    "stock": "in",
@@ -1021,7 +1021,7 @@ window.SHOP={
    "subs": [
     "s4qm7uc"
    ],
-   "short": "Lab bottle, China. 100 / 250 / 500 / 1000 / 2000 ml",
+   "short": "Lab bottle, China-made, available in 100, 250, 500, 1000 and 2000 ml",
    "long": "A laboratory bottle for storing reagents, solutions and samples.\n\nIdeal for:\n• Storing reagents and prepared solutions\n• Sample collection and storage\n\nKey features:\n• Available in 100, 250, 500, 1000 and 2000 ml\n• Origin: China",
    "price": null,
    "stock": "in",
@@ -1063,7 +1063,7 @@ window.SHOP={
     "siwv6py"
    ],
    "short": "Sugar 0 to 85% Brix, +/-0.2% Brix, temp 0 to 80 C. Digital, 100 uL sample, 1.5 s reading, IP65",
-   "long": "The Hanna HI96801 is a digital handheld refractometer for Brix analysis. It needs only a small sample on the prism, gives a result in about 1.5 seconds and displays sample temperature.\n\nIdeal for:\n• Sugar content of juices, syrups and foods\n• Beverage and food production quality control\n• Labs and field checks\n\nKey features:\n• Automatic temperature compensation between 10 and 40 C\n• Battery level indicator\n• Auto shut-off after three minutes of non-use\n• IP65 rated housing\n\nSpecifications:\n• Brix: 0 to 85%; resolution 0.1%; accuracy +/-0.2%\n• Temperature: 0.0 to 80.0 C, resolution 0.1 C, accuracy +/-0.3 C\n• Sample volume: 100 uL minimum\n• Response time: about 1.5 seconds\n• Protection: IP65\n\nSupplied with:\n• Battery\n• Instruction manual",
+   "long": "The Hanna HI96801 is a digital handheld refractometer for Brix analysis. It needs only a small sample on the prism, gives a result in about 1.5 seconds and displays sample temperature.\n\nIdeal for:\n• Sugar content of juices, syrups and foods\n• Beverage and food production quality control\n• Labs and field checks\n\nKey features:\n• Automatic temperature compensation between 10 and 40 C\n• Battery level indicator\n• Auto shut-off after three minutes of non-use\n• IP65 rated housing\n\nSpecifications:\n• Brix: 0 to 85%; resolution 0.1%; accuracy +/-0.2%\n• Temperature: 0.0 to 80.0 C, resolution 0.1 C, accuracy +/-0.3 C\n• Sample volume: 100 uL minimum\n• Response time: about 1.5 seconds\n• Protection: IP65\n\nSupplied with:\n• Battery\n• Instruction manual\n\nWarranty: 6 months.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -1082,7 +1082,7 @@ window.SHOP={
     "sjad3r2"
    ],
    "short": "Colour-card ammonia test kit, 0-8 ppm, 250 tests, freshwater and saltwater",
-   "long": "The Keen ammonia test kit measures ammonia (NH3/NH4) in water by a simple two-reagent colour reaction. After a 5 minute wait the sample colour is matched to the ammonia colour card.\n\nIdeal for:\n• Fish and shrimp ponds, hatcheries\n• Aquariums, freshwater and saltwater\n• General water quality monitoring\n\nKey features:\n• Two-solution colour comparison method\n• Suitable for freshwater and saltwater\n\nSpecifications:\n• Range: 0 to 8 ppm ammonia\n• Number of tests: 250\n• Sample water temperature: 20 to 25 °C\n\nSupplied with:\n• Test Solution-A and Test Solution-B\n• Test tube and pipette\n• Two colour cards and instruction manual",
+   "long": "The Keen ammonia test kit measures ammonia (NH3/NH4) in water by a simple two-reagent colour reaction. After a 5 minute wait the sample colour is matched to the ammonia colour card.\n\nIdeal for:\n• Fish and shrimp ponds, hatcheries\n• Aquariums, freshwater and saltwater\n• General water quality monitoring\n\nKey features:\n• Two-solution colour comparison method\n• Suitable for freshwater and saltwater\n• Quick result in about 5 minutes\n\nSpecifications:\n• Range: 0 to 8 ppm ammonia (NH3 and NH4)\n• Number of tests: 250\n• Sample volume: 5 mL per test, 4 drops of each solution\n• Reaction time: 5 minutes\n• Sample water temperature: 20 to 25 °C\n\nSupplied with:\n• Test Solution-A and Test Solution-B\n• Test tube and pipette\n• Two colour cards and instruction manual",
    "price": 1800,
    "stock": "in",
    "featured": 0,
@@ -1122,8 +1122,8 @@ window.SHOP={
    "subs": [
     "c3s1"
    ],
-   "short": "Laboratory spirit lamp with wick and cap. Simple flame source for heating in the lab",
-   "long": "A spirit lamp is a small alcohol-fuelled burner used where a gentle, controllable flame is needed and no gas supply is available. It consists of a fuel reservoir, a wick and a cap to extinguish the flame and limit evaporation.\n\nIdeal for:\n• Heating test tubes and small beakers in school chemistry practicals\n• Simple heating tasks without gas supply\n\nKey features:\n• Wick-fed flame\n• Cap to put out the flame and seal the lamp\n\nSafety:\n• Use only the recommended fuel alcohol, never refill while the lamp is lit, and keep away from flammable materials.\n• Always extinguish with the cap.",
+   "short": "Laboratory spirit lamp with cotton wick and cap, alcohol fuelled, for gentle lab heating",
+   "long": "A spirit lamp is a small alcohol-fuelled burner used where a gentle, controllable flame is needed and no gas supply is available. It consists of a fuel reservoir, a cotton wick held in a wick holder, and a cap to extinguish the flame and limit evaporation.\n\nIdeal for:\n• Heating test tubes and small beakers in school chemistry practicals\n• Simple heating tasks without gas supply\n• Demonstrations in school and college labs\n\nKey features:\n• Cotton wick fed flame\n• Wick holder with cap to put out the flame and seal the lamp\n• Flat base for stable placement on the bench\n\nSafety:\n• Use only the recommended fuel alcohol, never refill while the lamp is lit, and keep away from flammable materials.\n• Always extinguish with the cap.",
    "price": 180,
    "stock": "in",
    "featured": 0,
@@ -1144,8 +1144,8 @@ window.SHOP={
     "sx8mw8u",
     "sv479dm"
    ],
-   "short": "Mega 30 kg digital weight scale, LCD display, platform type",
-   "long": "Mega digital platform weighing scale with 30 kg capacity and an LCD display. Built for general weighing of goods, parcels and materials.\n\nIdeal for:\n• Shops and warehouses\n• Parcel and goods weighing\n• General workshop use\n\nKey features:\n• Digital LCD display\n• Platform design\n\nSpecifications:\n• Brand: Mega\n• Capacity: 30 kg",
+   "short": "Mega 30 kg digital platform scale, 2 g division, rechargeable 6V/4Ah, stainless steel plate",
+   "long": "Mega digital platform weighing scale with 30 kg capacity and 2 g division. It has a stainless steel platform, ABS body and a rechargeable battery with AC/DC operation. Built for general weighing of goods, parcels and materials.\n\nIdeal for:\n• Shops and warehouses\n• Parcel and goods weighing\n• General workshop use\n\nKey features:\n• Digital display\n• Stainless steel weighing plate and ABS body\n• 150% overload protection\n• AC/DC operation with rechargeable battery\n• BSTI approved\n\nSpecifications:\n• Brand: Mega\n• Capacity: 30 kg\n• Division: 2 g\n• Power: AC/DC, rechargeable 6V / 4Ah battery\n• Overload protection: 150%\n• Origin: China",
    "price": 2800,
    "stock": "in",
    "featured": 0,
@@ -1185,8 +1185,8 @@ window.SHOP={
    "subs": [
     "suxv0es"
    ],
-   "short": "Hard glass test tube, 6 inch x 25 mm, for heating and reactions",
-   "long": "A hard glass test tube measuring 6 inch x 25 mm, used for small-scale reactions, heating samples and qualitative tests in the laboratory.\n\nIdeal for:\n• Chemistry practicals and qualitative analysis\n• Heating small quantities over a flame\n• Holding samples and reagents\n\nSpecifications:\n• Size: 6 inch x 25 mm\n• Material: hard glass\n\nSafety:\n• Heat gently and point the open end away from people. Handle with care; glass can break.",
+   "short": "Hard glass test tube, 6 inch (approx. 150 mm) x 25 mm, for heating and reactions",
+   "long": "A hard glass test tube measuring 6 inch (approx. 150 mm) in length and 25 mm in diameter, used for small-scale reactions, heating samples and qualitative tests in the laboratory.\n\nIdeal for:\n• Chemistry practicals and qualitative analysis\n• Heating small quantities over a flame\n• Holding samples and reagents\n\nKey features:\n• Hard glass that withstands heating over a flame\n• Round bottom, plain rim\n\nSpecifications:\n• Length: 6 inch (approx. 150 mm)\n• Outer diameter: 25 mm\n• Material: hard glass\n\nSafety:\n• Heat gently and point the open end away from people. Handle with care; glass can break.",
    "price": 45,
    "stock": "in",
    "featured": 0,
@@ -1205,8 +1205,8 @@ window.SHOP={
     "s1ev2ev",
     "sypo0sw"
    ],
-   "short": "Draminski GMM mini portable grain moisture meter, 25+ preset grains, 2 x AA, Poland",
-   "long": "The Draminski GMM mini is a compact portable moisture meter for grain and seed, made in Poland. It is pre-programmed with calibrations for many crops and also reads sample temperature.\n\nIdeal for:\n• Farms and grain stores\n• Mills and grain traders\n• Seed and feed quality checks\n\nKey features:\n• Pre-programmed for wheat, rye, triticale, barley, oats, maize, sorghum, millet, buckwheat, rice, rapeseed, sunflower, linseed, lupin, peas, soy, broad bean, chickpea, clover, ryegrass, green coffee and mustard\n• Also displays sample temperature\n• Battery operated\n\nSpecifications:\n• Sample volume: 270 ml\n• Temperature measurement: -10 to 85 C, +/-0.5 C\n• Power: 2 x 1.5V AA batteries",
+   "short": "Draminski GMM mini grain moisture meter, 0.1 resolution, +/-1% up to 10% moisture, 2 x AA",
+   "long": "The Draminski GMM mini is a compact portable moisture meter for grain and seed, made in Poland. It is pre-programmed with calibrations for many crops and also reads sample temperature.\n\nIdeal for:\n• Farms and grain stores\n• Mills and grain traders\n• Seed and feed quality checks\n\nKey features:\n• Pre-programmed for wheat, rye, triticale, barley, oats, maize, sorghum, millet, buckwheat, rice, rapeseed, sunflower, linseed, lupin, peas, soy, broad bean, chickpea, clover, ryegrass, green coffee and mustard\n• Also displays sample temperature\n• Battery operated\n\nSpecifications:\n• Sample volume: 270 ml\n• Moisture accuracy: +/-1% moisture up to 10% moisture content\n• Display resolution: 0.1 (% moisture / C)\n• Temperature measurement: -10 to 85 C, +/-0.5 C\n• Power: 2 x 1.5V AA batteries\n• Weight: approx. 700 g (packed)",
    "price": 41000,
    "stock": "in",
    "featured": 0,
@@ -1268,7 +1268,7 @@ window.SHOP={
     "c2s2"
    ],
    "short": "EC up to 400 mS/cm (autoranging), TDS, resistivity, salinity; 5-point calibration, IP67",
-   "long": "The Hanna HI98192 is a professional waterproof portable meter that measures conductivity, TDS, resistivity, salinity and temperature. It uses a four-ring stainless steel probe with built-in temperature sensor and a backlit graphic LCD.\n\nIdeal for:\n• Laboratory and field conductivity measurement\n• Water and wastewater analysis\n• Pure water and USP <645> checks\n\nKey features:\n• Automatic calibration up to 5 points using memorized standards\n• 10 measurement profiles\n• Data logging with micro USB connection to PC\n• Selectable temperature compensation and cell constant\n\nSpecifications:\n• EC: 0.001 µS/cm to 1000 mS/cm autoranging (0 to 400 mS/cm temperature compensated), accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, accuracy ±1% of reading\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt seawater, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0 °C\n• Power: 4 x 1.5 V AA batteries\n• Protection: IP67\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n\nSupplied with:\n• HI763133 conductivity probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm calibration solutions\n• 2 x 100 mL beakers, micro USB cable, 4 AA batteries\n• Instruction manual, quick start guide, quality certificate, carrying case",
+   "long": "The Hanna HI98192 is a professional waterproof portable meter that measures conductivity, TDS, resistivity, salinity and temperature. It uses a four-ring stainless steel probe with built-in temperature sensor and a backlit graphic LCD.\n\nIdeal for:\n• Laboratory and field conductivity measurement\n• Water and wastewater analysis\n• Pure water and USP <645> checks\n\nKey features:\n• Automatic calibration up to 5 points using memorized standards\n• 10 measurement profiles\n• Data logging with micro USB connection to PC\n• Selectable temperature compensation and cell constant\n\nSpecifications:\n• EC: 0.001 µS/cm to 1000 mS/cm autoranging (0 to 400 mS/cm temperature compensated), accuracy ±1% of reading\n• TDS: 0.00 ppm to 400.0 g/L, accuracy ±1% of reading\n• Resistivity: 1.0 Ω·cm to 100.0 MΩ·cm\n• Salinity: 0.0 to 400.0% NaCl, 0.00 to 80.00 ppt seawater, 0.01 to 42.00 PSU\n• Temperature: -20.0 to 120.0 °C\n• Power: 4 x 1.5 V AA batteries\n• Protection: IP67\n• Size and weight: 185 x 93 x 35.2 mm, 400 g\n\nSupplied with:\n• HI763133 conductivity probe\n• HI7031M 1413 µS/cm and HI7035M 111.8 mS/cm calibration solutions\n• 2 x 100 mL beakers, micro USB cable, 4 AA batteries\n• Instruction manual, quick start guide, quality certificate, carrying case\n\nWarranty: 6 months.",
    "price": 105000,
    "stock": "in",
    "featured": 0,
@@ -1391,8 +1391,8 @@ window.SHOP={
     "seja7me",
     "sarg0tn"
    ],
-   "short": "HTC-1 digital meter: indoor temperature and humidity on one LCD",
-   "long": "The HTC-1 is a compact digital meter that displays room temperature and relative humidity on an LCD. It is used to monitor conditions in labs, stores, offices and homes.\n\nIdeal for:\n• Laboratory and storeroom monitoring\n• Offices and homes\n• Checking storage conditions for instruments and materials\n\nKey features:\n• Temperature and humidity shown on one LCD\n• Compact design",
+   "short": "HTC-1 digital meter: -50 to 70 C, 20-90% RH, with clock, alarm and min/max memory",
+   "long": "The HTC-1 is a compact digital meter that displays room temperature and relative humidity on an LCD, along with a clock and calendar. It is used to monitor conditions in labs, stores, offices and homes.\n\nIdeal for:\n• Laboratory and storeroom monitoring\n• Offices and homes\n• Checking storage conditions for instruments and materials\n\nKey features:\n• Temperature, humidity and time shown on one LCD\n• Max/min memory for temperature and humidity\n• Clock and calendar with 12/24-hour format, audio alarm\n• Temperature in C or F\n• Desktop stand or wall hanging\n\nSpecifications:\n• Temperature range: -50 to 70 C\n• Temperature accuracy: +/-1 C\n• Humidity range: 20 to 90% RH\n• Humidity accuracy: +/-5% RH\n• Power: 1 x AAA battery\n\nSupplied with:\n• 1 x HTC-1 meter",
    "price": 350,
    "stock": "in",
    "featured": 0,
@@ -1532,7 +1532,7 @@ window.SHOP={
     "sbaxipc",
     "sek48tp"
    ],
-   "short": "Analog DC voltmeter for physics and electrical lab practicals",
+   "short": "Analog DC voltmeter with pointer and scale for physics and electrical lab practicals",
    "long": "An analog DC voltmeter with a pointer and scale, used to measure direct current voltage in circuits during physics and electrical practicals.\n\nIdeal for:\n• School and college physics labs\n• Electric circuit experiments\n\nKey features:\n• Analog pointer display\n• For DC voltage measurement",
    "price": 480,
    "stock": "in",
@@ -1596,7 +1596,7 @@ window.SHOP={
    "subs": [
     "sbaxipc"
    ],
-   "short": "Digital stopwatch with LCD display. For lab timing, sports and daily use",
+   "short": "Digital stopwatch with LCD display, battery operated, for lab timing and sports",
    "long": "A battery-operated digital stopwatch with an LCD display for measuring elapsed time. Suitable for timing experiments in the physics laboratory as well as sports and everyday use.\n\nIdeal for:\n• Physics practicals such as pendulum and motion experiments\n• Sports and classroom timing\n\nKey features:\n• LCD digital display\n• Battery operated",
    "price": 350,
    "stock": "in",
@@ -1655,7 +1655,7 @@ window.SHOP={
    "subs": [
     "sbh5wuc"
    ],
-   "short": "Digital thermometer for human body temperature",
+   "short": "Digital thermometer for human body temperature, digital display, no mercury",
    "long": "The Human Body Digital Thermometer is a handheld electronic thermometer for checking body temperature at home, clinics or schools. It shows the reading on a digital display, which is easier to read than a glass thermometer.\n\nIdeal for:\n• Home and family health checks\n• Clinics and schools\n\nKey features:\n• Digital display\n• Battery operated, no mercury\n\nNote: Measuring range, accuracy, measuring site and read time are not stated here; please check the pack or supplier datasheet.",
    "price": null,
    "stock": "in",
@@ -1754,8 +1754,8 @@ window.SHOP={
    "subs": [
     "sarg0tn"
    ],
-   "short": "9V battery for meters and instruments",
-   "long": "A 9V battery used to power handheld meters, testers and other instruments that take a standard 9V cell.\n\nIdeal for:\n• Replacement in portable meters\n• Lab and workshop instruments\n\nSpecifications:\n• Voltage: 9V",
+   "short": "Standard 9V battery (6F22 / PP3 size) for meters and instruments",
+   "long": "A 9V battery in the standard 6F22 (PP3) size used to power handheld meters, testers and other instruments that take a standard 9V cell.\n\nIdeal for:\n• Replacement in portable meters and multimeters\n• Lab and workshop instruments\n• Smoke alarms and small electronics\n\nSpecifications:\n• Voltage: 9V\n• Size: standard 6F22 / PP3 (approx. 48.5 x 26.5 x 17.5 mm)\n• Snap-type terminals",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -1857,8 +1857,8 @@ window.SHOP={
    "subs": [
     "sarg0tn"
    ],
-   "short": "LR44 1.5V alkaline button cell battery, Top Power",
-   "long": "LR44 is a 1.5V alkaline button cell commonly used in small electronic devices. This one is supplied under the Top Power brand.\n\nIdeal for:\n• Digital calipers, calculators and small meters\n• Toys, watches and laser pointers\n\nSpecifications:\n• Type: LR44 button cell\n• Voltage: 1.5V",
+   "short": "LR44 1.5V alkaline button cell (AG13/A76), 11.6 x 5.4 mm, Top Power",
+   "long": "LR44 is a 1.5V alkaline button cell commonly used in small electronic devices. This one is supplied under the Top Power brand. It is the same size as the AG13 / A76 type.\n\nIdeal for:\n• Digital calipers, calculators and small meters\n• Toys, watches and laser pointers\n\nSpecifications:\n• Type: LR44 (AG13 / A76 equivalent) alkaline button cell\n• Voltage: 1.5V\n• Diameter: 11.6 mm\n• Height: 5.4 mm",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -1877,8 +1877,8 @@ window.SHOP={
    "subs": [
     "c2s2"
    ],
-   "short": "EZDO TDS-6031 waterproof TDS meter, 0 to 19990 ppm, IP57, replaceable electrode module",
-   "long": "The EZDO TDS-6031 is a waterproof pen-type TDS meter from Taiwan with a large LCD and an impact-resistant ABS case. Its electrode module can be replaced by the user.\n\nIdeal for:\n• Drinking water and tap water checks\n• Aquariums and hydroponics\n• School, college and field water testing\n\nKey features:\n• Large LCD display\n• Impact-resistant ABS housing\n• Replaceable electrode module\n\nSpecifications:\n• Model: EZDO TDS-6031\n• Range: 0 to 19990 ppm\n• Protection: IP57\n• Origin: Taiwan",
+   "short": "EZDO TDS-6031 waterproof TDS meter, 0 to 19990 ppm, IP57, 21 x 18 mm LCD",
+   "long": "The EZDO TDS-6031 is a waterproof pen-type TDS meter from Taiwan with a large LCD (21 x 18 mm) and an impact-resistant ABS case. Its electrode module can be replaced by the user, and it is calibrated manually with a screw trimmer.\n\nIdeal for:\n• Drinking water and tap water checks\n• Aquariums and hydroponics\n• School, college and field water testing\n\nKey features:\n• Large LCD display, 21 x 18 mm\n• Impact-resistant ABS housing, waterproof IP57\n• Replaceable electrode module\n• Manual calibration by screw trimmer\n\nSpecifications:\n• Model: EZDO TDS-6031\n• Range: 0 to 19990 ppm\n• Protection: IP57\n• Display: LCD, 21 x 18 mm\n• Origin: Taiwan",
    "price": 6000,
    "stock": "in",
    "featured": 0,
@@ -1920,7 +1920,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "Iron HR colorimeter, 0.00 to 5.00 ppm, 0.01 ppm resolution, EPA phenanthroline method",
-   "long": "The Hanna HI721 Iron Checker HC is a handheld colorimeter for measuring iron in natural and treated waters. It uses an adaptation of the EPA phenanthroline method 315B.\n\nIdeal for:\n• Quick on-site iron checks in water\n• Water treatment monitoring\n\nKey features:\n• Compact handheld design\n• LED light source with silicon photocell detector\n• Runs on one AAA battery\n\nSpecifications:\n• Range: 0.00 to 5.00 ppm\n• Resolution: 0.01 ppm\n• Accuracy at 25°C: ±0.04 ppm ±2% of reading\n• Light source: LED at 525 nm\n• Battery: 1 x 1.5 V AAA\n\nSupplied with:\n• 2 sample cuvettes with caps\n• Iron HR reagent starter kit (reagents for 6 tests)\n• Battery\n• Instructions and quick start guide",
+   "long": "The Hanna HI721 Iron Checker HC is a handheld colorimeter for measuring iron in natural and treated waters. It uses an adaptation of the EPA phenanthroline method 315B.\n\nIdeal for:\n• Quick on-site iron checks in water\n• Water treatment monitoring\n\nKey features:\n• Compact handheld design\n• LED light source with silicon photocell detector\n• Runs on one AAA battery\n\nSpecifications:\n• Range: 0.00 to 5.00 ppm\n• Resolution: 0.01 ppm\n• Accuracy at 25°C: ±0.04 ppm ±2% of reading\n• Light source: LED at 525 nm\n• Battery: 1 x 1.5 V AAA\n\nSupplied with:\n• 2 sample cuvettes with caps\n• Iron HR reagent starter kit (reagents for 6 tests)\n• Battery\n• Instructions and quick start guide\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -2102,8 +2102,8 @@ window.SHOP={
     "s700fib",
     "sarg0tn"
    ],
-   "short": "Biology dissection box with basic dissecting instruments for lab use",
-   "long": "A dissection box is a set of basic instruments used in biology practicals to dissect and examine plant and animal specimens. It is intended for school and college biology labs.\n\nIdeal for:\n• Biology practical classes\n• Dissection of specimens\n• Student lab sets\n\nSupplied with:\n• Dissection instruments in a case (exact items and quantity not verified)",
+   "short": "Biology dissection box with stainless steel dissecting instruments in a case",
+   "long": "A dissection box is a set of basic stainless steel instruments used in biology practicals to dissect and examine plant and animal specimens. It is intended for school and college biology labs.\n\nIdeal for:\n• Biology practical classes\n• Dissection of specimens\n• Student lab sets\n\nKey features:\n• Stainless steel instruments\n• Instruments kept together in a case\n\nSupplied with:\n• Dissecting instruments in a case, typically scissors, scalpel, forceps, needles and probe (exact items and quantity to be confirmed)",
    "price": 500,
    "stock": "in",
    "featured": 0,
@@ -2221,7 +2221,7 @@ window.SHOP={
     "c1s6"
    ],
    "short": "Refillable glass combination pH electrode, pH 0 to 13, 0 to 100°C, BNC connector, 1 m cable",
-   "long": "The Hanna HI1131B is a general-purpose laboratory pH electrode with a glass body and a refillable double-junction Ag/AgCl reference. It connects to meters through a BNC connector on a 1 m coaxial cable.\n\nIdeal for:\n• General laboratory pH measurement\n• Benchtop meters with a BNC input\n\nKey features:\n• Refillable design for longer service life\n• Double junction with a single ceramic frit\n• Spherical 9.5 mm glass tip\n• High-temperature (HT) glass\n\nSpecifications:\n• pH range: 0 to 13\n• Operating temperature: 0 to 100°C\n• Reference: double Ag/AgCl\n• Electrolyte: 3.5M KCl (HI7082)\n• Tip: spherical, 9.5 mm diameter\n• Body: glass\n• Cable: coaxial, 1 m\n• Connector: BNC\n• Maximum pressure: 0.1 bar\n• No built-in temperature sensor",
+   "long": "The Hanna HI1131B is a general-purpose laboratory pH electrode with a glass body and a refillable double-junction Ag/AgCl reference. It connects to meters through a BNC connector on a 1 m coaxial cable.\n\nIdeal for:\n• General laboratory pH measurement\n• Benchtop meters with a BNC input\n\nKey features:\n• Refillable design for longer service life\n• Double junction with a single ceramic frit\n• Spherical 9.5 mm glass tip\n• High-temperature (HT) glass\n\nSpecifications:\n• pH range: 0 to 13\n• Operating temperature: 0 to 100°C\n• Reference: double Ag/AgCl\n• Electrolyte: 3.5M KCl (HI7082)\n• Tip: spherical, 9.5 mm diameter\n• Body: glass\n• Cable: coaxial, 1 m\n• Connector: BNC\n• Maximum pressure: 0.1 bar\n• No built-in temperature sensor\n\nWarranty: 6 months.",
    "price": 20500,
    "stock": "in",
    "featured": 0,
@@ -2326,7 +2326,7 @@ window.SHOP={
     "c2s2"
    ],
    "short": "Family TDS meter, pocket size, digital LCD, Hanna style",
-   "long": "A pocket-size digital TDS meter for quick checks of total dissolved solids in water.\n\nIdeal for:\n• Drinking water checks\n• Aquariums\n• Hydroponics\n\nKey features:\n• Pocket-size body\n• Digital LCD display",
+   "long": "A pocket-size digital TDS meter for quick checks of total dissolved solids in water.\n\nIdeal for:\n• Drinking water checks\n• Aquariums\n• Hydroponics\n\nKey features:\n• Pocket-size body\n• Digital LCD display\n\nWarranty: 6 months.",
    "price": 2000,
    "stock": "in",
    "featured": 0,
@@ -2730,7 +2730,7 @@ window.SHOP={
     "c2s1"
    ],
    "short": "Combo pH/EC/TDS/temp tester, low range. pH 0.00-14.00, EC 0-3999 µS/cm, TDS 0-2000 ppm. Waterproof, floats",
-   "long": "The Hanna HI98129 is a pocket-size combo tester that measures pH, conductivity (EC), TDS and temperature in one device. It has a replaceable pH electrode cartridge and a graphite conductivity probe, with automatic temperature compensation for all three readings.\n\nIdeal for:\n• Hydroponics and plant nutrient solutions\n• Aquariums, ponds and pools\n• Quick field and water-quality checks\n\nKey features:\n• Replaceable pH electrode (HI73127)\n• Automatic one- or two-point pH calibration\n• Single-point EC/TDS calibration\n• Selectable EC-to-TDS factor (0.45 or 1.0)\n• Stability indicator, HOLD function, °C/°F display\n• Waterproof and floats\n\nSpecifications:\n• pH: 0.00 to 14.00, resolution 0.01, accuracy ±0.05\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S.\n• Temperature: -5.0 to 60.0 °C, resolution 0.1 °C, accuracy ±0.5 °C\n• Power: 4 x 1.5 V batteries, approx. 100 hours continuous use\n• Size/weight: 163 x 40 x 26 mm, 100 g\n\nSupplied with:\n• HI73127 pH electrode and HI73128 removal tool\n• pH 4.01 and 7.01 buffers, 1413 µS/cm and 1382 ppm standards, storage and cleaning solutions (20 mL each)\n• Batteries, quality certificate and instruction manual",
+   "long": "The Hanna HI98129 is a pocket-size combo tester that measures pH, conductivity (EC), TDS and temperature in one device. It has a replaceable pH electrode cartridge and a graphite conductivity probe, with automatic temperature compensation for all three readings.\n\nIdeal for:\n• Hydroponics and plant nutrient solutions\n• Aquariums, ponds and pools\n• Quick field and water-quality checks\n\nKey features:\n• Replaceable pH electrode (HI73127)\n• Automatic one- or two-point pH calibration\n• Single-point EC/TDS calibration\n• Selectable EC-to-TDS factor (0.45 or 1.0)\n• Stability indicator, HOLD function, °C/°F display\n• Waterproof and floats\n\nSpecifications:\n• pH: 0.00 to 14.00, resolution 0.01, accuracy ±0.05\n• EC: 0 to 3999 µS/cm, resolution 1 µS/cm, accuracy ±2% F.S.\n• TDS: 0 to 2000 ppm (mg/L), resolution 1 ppm, accuracy ±2% F.S.\n• Temperature: -5.0 to 60.0 °C, resolution 0.1 °C, accuracy ±0.5 °C\n• Power: 4 x 1.5 V batteries, approx. 100 hours continuous use\n• Size/weight: 163 x 40 x 26 mm, 100 g\n\nSupplied with:\n• HI73127 pH electrode and HI73128 removal tool\n• pH 4.01 and 7.01 buffers, 1413 µS/cm and 1382 ppm standards, storage and cleaning solutions (20 mL each)\n• Batteries, quality certificate and instruction manual\n\nWarranty: 6 months.",
    "price": 26800,
    "stock": "in",
    "featured": 0,
@@ -2904,7 +2904,7 @@ window.SHOP={
     "seja7me"
    ],
    "short": "Hanna HI98501 Checktemp: -50.0 to 150.0°C, 0.1°C resolution, IP65, CAL Check at start-up",
-   "long": "The Hanna HI98501 Checktemp is a digital thermometer with a fixed stainless steel penetration probe. It runs a CAL Check at start-up and is HACCP compatible.\n\nIdeal for:\n• Food and temperature checks\n• Laboratory and general use\n\nKey features:\n• CAL Check self-test at start-up\n• Selectable °C/°F\n• Wide-angle readable display\n• Auto-off at 8 or 60 minutes, or disabled\n• IP65 water rating\n\nSpecifications:\n• Range: -50.0 to 150.0°C\n• Resolution: 0.1°C\n• Accuracy: ±0.2°C (-30 to 120°C), ±0.3°C outside\n• Probe: stainless steel penetration probe, 106 x 3.6 mm\n• Battery: CR2032\n• Dimensions: 50 x 185 x 21 mm, 50 g\n\nSupplied with:\n• Penetration probe, protective cap, battery and instructions",
+   "long": "The Hanna HI98501 Checktemp is a digital thermometer with a fixed stainless steel penetration probe. It runs a CAL Check at start-up and is HACCP compatible.\n\nIdeal for:\n• Food and temperature checks\n• Laboratory and general use\n\nKey features:\n• CAL Check self-test at start-up\n• Selectable °C/°F\n• Wide-angle readable display\n• Auto-off at 8 or 60 minutes, or disabled\n• IP65 water rating\n\nSpecifications:\n• Range: -50.0 to 150.0°C\n• Resolution: 0.1°C\n• Accuracy: ±0.2°C (-30 to 120°C), ±0.3°C outside\n• Probe: stainless steel penetration probe, 106 x 3.6 mm\n• Battery: CR2032\n• Dimensions: 50 x 185 x 21 mm, 50 g\n\nSupplied with:\n• Penetration probe, protective cap, battery and instructions\n\nWarranty: 6 months.",
    "price": 6299,
    "stock": "in",
    "featured": 0,
@@ -3259,8 +3259,8 @@ window.SHOP={
    "subs": [
     "sxnmns4"
    ],
-   "short": "MH-200 pocket scale, 0.01 g to 200 g. Compact precision balance",
-   "long": "Compact digital pocket scale for precise weighing of small items up to 200 g with 0.01 g readability. Portable and battery operated.\n\nIdeal for:\n• Jewellery, herbs and small samples\n• Light laboratory and workshop weighing\n• Portable use\n\nKey features:\n• Compact pocket size\n• Digital display\n\nSpecifications:\n• Model: MH-200\n• Range: 0.01 g to 200 g (as named)",
+   "short": "MH-200 pocket scale, 200 g x 0.01 g, LCD, tare, 2 x AAA, stainless steel platter",
+   "long": "Compact digital pocket scale for precise weighing of small items up to 200 g with 0.01 g readability. Portable and battery operated.\n\nIdeal for:\n• Jewellery, herbs and small samples\n• Light laboratory and workshop weighing\n• Portable use\n\nKey features:\n• Compact pocket size with LCD display\n• Tare function and multiple weighing units\n• Stainless steel platter\n• Powered by 2 x AAA batteries\n\nSpecifications:\n• Model: MH-200\n• Capacity: 200 g\n• Resolution: 0.01 g\n• Units: g, tl, oz, ct, gn\n• Platter: stainless steel, approx. 51 x 54 mm\n• Size: approx. 117 x 64 x 19 mm\n• Power: 2 x AAA batteries\n\nNote: Specifications are typical for the MH pocket scale series.",
    "price": 350,
    "stock": "in",
    "featured": 0,
@@ -3322,7 +3322,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "Hanna HI715 Checker HC: 0.00 to 9.99 ppm NH3-N, 0.01 ppm resolution, freshwater ammonia colorimeter",
-   "long": "The Hanna HI715 is a handheld colorimeter (Checker HC) for measuring ammonia in freshwater samples. It uses an adaptation of the Nessler method, in which ammonia gives the sample a yellow tint that the meter reads optically.\n\nIdeal for:\n• Freshwater aquariums and ponds\n• Quick on-site ammonia checks\n\nKey features:\n• Dedicated freshwater ammonia medium-range checker\n• LED light source with silicon photocell detector\n• Auto shut-off after ten minutes of non-use\n\nSpecifications:\n• Range: 0.00 to 9.99 ppm NH3-N\n• Resolution: 0.01 ppm\n• Accuracy: ±0.05 ppm ±5% of reading at 25°C\n• Method: adaptation of ASTM D1426-92 (Nessler)\n• Light source: LED at 470 nm\n• Power: one 1.5V AAA battery\n• Sample type: freshwater only\n\nSupplied with:\n• Two sample cuvettes with caps\n• Starter reagent kit (25 tests)\n• Battery, instructions and quick start guide",
+   "long": "The Hanna HI715 is a handheld colorimeter (Checker HC) for measuring ammonia in freshwater samples. It uses an adaptation of the Nessler method, in which ammonia gives the sample a yellow tint that the meter reads optically.\n\nIdeal for:\n• Freshwater aquariums and ponds\n• Quick on-site ammonia checks\n\nKey features:\n• Dedicated freshwater ammonia medium-range checker\n• LED light source with silicon photocell detector\n• Auto shut-off after ten minutes of non-use\n\nSpecifications:\n• Range: 0.00 to 9.99 ppm NH3-N\n• Resolution: 0.01 ppm\n• Accuracy: ±0.05 ppm ±5% of reading at 25°C\n• Method: adaptation of ASTM D1426-92 (Nessler)\n• Light source: LED at 470 nm\n• Power: one 1.5V AAA battery\n• Sample type: freshwater only\n\nSupplied with:\n• Two sample cuvettes with caps\n• Starter reagent kit (25 tests)\n• Battery, instructions and quick start guide\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -3344,8 +3344,8 @@ window.SHOP={
     "s916j9x",
     "sarg0tn"
    ],
-   "short": "Merck pH indicator strips for quick colour-comparison pH testing. Germany",
-   "long": "Merck pH indicator strips give a quick colour-based reading of pH. Dip the strip in the sample and compare the colour fields with the scale on the pack.\n\nIdeal for:\n• Quick checks of water and aqueous solutions\n• School and college lab use\n• Routine screening where a semi-quantitative result is enough\n\nKey features:\n• Colorimetric strip, no meter or power needed\n• Colour scale printed on the pack for comparison\n\nSpecifications:\n• Brand: Merck, Germany",
+   "short": "Merck pH indicator strips, pH 0-14, 100 strips with colour card. Germany",
+   "long": "Merck pH indicator strips give a quick colour-based reading of pH. Dip the strip in the sample and compare the colour fields with the scale on the pack.\n\nIdeal for:\n• Quick checks of water and aqueous solutions\n• School and college lab use\n• Routine screening where a semi-quantitative result is enough\n\nKey features:\n• Colorimetric strip, no meter or power needed\n• Colour scale printed on the pack for comparison\n\nSpecifications:\n• Brand: Merck, Germany\n• Range: pH 0-14 (universal indicator)\n• Scale: whole pH units, pH 0 to 14\n• Pack: 100 strips in a plastic box\n\nSupplied with:\n• 100 strips\n• Colour card",
    "price": 920,
    "stock": "in",
    "featured": 1,
@@ -3405,7 +3405,7 @@ window.SHOP={
     "c2s1"
    ],
    "short": "Benchtop pH/mV/temp meter, pH -2.00 to 16.00, 0.01 pH resolution, +/-0.01 pH accuracy",
-   "long": "The Hanna HI2211 is a benchtop pH/mV meter with 0.01 pH resolution and automatic one or two point calibration. It also measures temperature and is supplied with an HI1131B pH electrode and HI7662 temperature probe.\n\nIdeal for:\n• Laboratory pH measurement\n• Education and routine quality control\n\nKey features:\n• Five memorized buffers (4.01, 6.86, 7.01, 9.18, 10.01)\n• Automatic or manual temperature compensation\n• High input impedance (10^12 ohms)\n• BNC electrode input\n\nSpecifications:\n• pH range: -2.00 to 16.00\n• pH resolution: 0.01\n• pH accuracy: +/-0.01\n• mV range: +/-399.9 mV (0.1 mV) and +/-2000 mV (1 mV)\n• Temperature range: -9.9 to 120.0°C, 0.1°C resolution\n• Power: 12 VDC adapter\n• Dimensions: 240 x 182 x 74 mm\n• Weight: 2.81 kg\n\nSupplied with:\n• HI1131B pH electrode\n• HI7662 temperature probe\n• HI76404N electrode holder\n• pH 4.01 and 7.01 buffer sachets\n• HI7082 electrolyte solution\n• Cleaning solution sachet\n• 12 VDC adapter and instructions",
+   "long": "The Hanna HI2211 is a benchtop pH/mV meter with 0.01 pH resolution and automatic one or two point calibration. It also measures temperature and is supplied with an HI1131B pH electrode and HI7662 temperature probe.\n\nIdeal for:\n• Laboratory pH measurement\n• Education and routine quality control\n\nKey features:\n• Five memorized buffers (4.01, 6.86, 7.01, 9.18, 10.01)\n• Automatic or manual temperature compensation\n• High input impedance (10^12 ohms)\n• BNC electrode input\n\nSpecifications:\n• pH range: -2.00 to 16.00\n• pH resolution: 0.01\n• pH accuracy: +/-0.01\n• mV range: +/-399.9 mV (0.1 mV) and +/-2000 mV (1 mV)\n• Temperature range: -9.9 to 120.0°C, 0.1°C resolution\n• Power: 12 VDC adapter\n• Dimensions: 240 x 182 x 74 mm\n• Weight: 2.81 kg\n\nSupplied with:\n• HI1131B pH electrode\n• HI7662 temperature probe\n• HI76404N electrode holder\n• pH 4.01 and 7.01 buffer sachets\n• HI7082 electrolyte solution\n• Cleaning solution sachet\n• 12 VDC adapter and instructions\n\nWarranty: 6 months.",
    "price": 40000,
    "stock": "in",
    "featured": 1,
@@ -3623,8 +3623,8 @@ window.SHOP={
     "c2s2",
     "sjad3r2"
    ],
-   "short": "Pocket conductivity meter, EZDO COND-5021 (Taiwan)",
-   "long": "The EZDO COND-5021 is a portable conductivity meter from EZDO, Taiwan, for measuring the conductivity of water and solutions.\n\nIdeal for:\n• Water quality checks\n• School and college laboratories\n• Quick field conductivity testing",
+   "short": "Pocket conductivity meter 0-19990 uS, +/-1% FS, ATC, 9V battery, 85 g",
+   "long": "The EZDO COND-5021 is a portable pen-style conductivity meter from EZDO, Taiwan, with automatic temperature compensation, for measuring the conductivity of water and solutions.\n\nIdeal for:\n• Water quality checks\n• School and college laboratories\n• Quick field conductivity testing\n\nKey features:\n• Automatic temperature compensation (ATC)\n• Splash-proof membrane keypad\n• Electrode extendable to 80 mm\n• Lightweight, pocket-size body\n\nSpecifications:\n• Range: 0 to 19990 uS\n• Resolution: 10 uS\n• Accuracy: +/-1% FS\n• Power: one 9 V battery\n• Meter size: 158 x 40 x 34 mm\n• Weight: about 85 g (meter, without battery)\n• Carrying case: 165 x 100 x 40 mm\n• Origin: Taiwan\n\nSupplied with: carrying case.",
    "price": 5200,
    "stock": "in",
    "featured": 0,
@@ -3644,8 +3644,8 @@ window.SHOP={
     "c2s1",
     "sjad3r2"
    ],
-   "short": "Pocket pH meter, EZDO PH-5011 (Taiwan)",
-   "long": "The EZDO PH-5011 is a portable pocket pH meter from EZDO, Taiwan, for checking the pH of water and solutions.\n\nIdeal for:\n• Water quality checks\n• School and college laboratories\n• Quick field pH testing",
+   "short": "Pocket pH meter 0-14 pH, 0.1 pH resolution, +/-0.2 pH, 9V battery",
+   "long": "The EZDO PH-5011 is a portable pocket pH meter from EZDO, Taiwan, for checking the pH of water and solutions.\n\nIdeal for:\n• Water quality checks\n• School and college laboratories\n• Quick field pH testing\n\nKey features:\n• Fast response, lightweight and compact\n• Splash-proof membrane keypad\n• Electrode extendable to 80 mm\n• Pocket clip on the back of the case\n\nSpecifications:\n• Range: 0 to 14.0 pH\n• Resolution: 0.1 pH\n• Accuracy: +/-0.2 pH\n• Operating temperature: 0 to 50 C\n• Power: one 9 V battery\n• Size: 158 x 40 x 34 mm\n• Weight: about 120 g\n• Origin: Taiwan",
    "price": 5000,
    "stock": "in",
    "featured": 0,
@@ -3667,7 +3667,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "DiST 4 EC tester: 0.00-20.00 mS/cm, 0.01 mS/cm resolution, ±2% F.S., auto one-point calibration",
-   "long": "The Hanna HI98304 DiST 4 is a pocket conductivity tester for high-range samples up to 20 mS/cm. It uses a graphite electrode and an exposed temperature sensor, with automatic temperature compensation and one-button calibration.\n\nIdeal for:\n• Hydroponic and fertilizer solutions\n• Brackish water and process water\n• Quick field conductivity spot checks\n\nKey features:\n• Automatic one-point calibration at 12.88 mS/cm\n• Multi-level LCD showing EC and temperature, with stability and battery indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Two-button operation\n\nSpecifications:\n• EC range: 0.00 to 20.00 mS/cm\n• Resolution: 0.01 mS/cm\n• Accuracy: ±2% of full scale\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 12.88 mS/cm calibration sachets\n• Storage sleeve, quality certificate and instruction manual",
+   "long": "The Hanna HI98304 DiST 4 is a pocket conductivity tester for high-range samples up to 20 mS/cm. It uses a graphite electrode and an exposed temperature sensor, with automatic temperature compensation and one-button calibration.\n\nIdeal for:\n• Hydroponic and fertilizer solutions\n• Brackish water and process water\n• Quick field conductivity spot checks\n\nKey features:\n• Automatic one-point calibration at 12.88 mS/cm\n• Multi-level LCD showing EC and temperature, with stability and battery indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Two-button operation\n\nSpecifications:\n• EC range: 0.00 to 20.00 mS/cm\n• Resolution: 0.01 mS/cm\n• Accuracy: ±2% of full scale\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 12.88 mS/cm calibration sachets\n• Storage sleeve, quality certificate and instruction manual\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -3688,7 +3688,7 @@ window.SHOP={
    "subs": [
     "c16s2"
    ],
-   "short": "Pyrex glass pipette, sizes 1, 2, 5, 10, 20, 25 and 50 ml",
+   "short": "Pyrex borosilicate glass pipette, 1/2/5/10/20/25/50 ml",
    "long": "Pyrex glass pipettes for measuring and transferring liquids in the laboratory. Available in 1 ml, 2 ml, 5 ml, 10 ml, 20 ml, 25 ml and 50 ml sizes.\n\nIdeal for:\n• Measuring and transferring liquid volumes\n• Teaching and student laboratories\n• Preparing solutions and dilutions\n\nKey features:\n• Seven volume sizes: 1, 2, 5, 10, 20, 25 and 50 ml\n• Glass construction, Pyrex brand",
    "price": null,
    "stock": "in",
@@ -3784,7 +3784,7 @@ window.SHOP={
     "s916j9x",
     "sjad3r2"
    ],
-   "short": "Digital pH meter for quick pH checks of water and solutions",
+   "short": "Digital pH meter for water and solutions, school and basic lab use",
    "long": "A digital pH meter for measuring the acidity or alkalinity of water and aqueous solutions. Suited to teaching labs and basic water checks.\n\nIdeal for:\n• School and college chemistry practicals\n• Basic water quality checks",
    "price": 650,
    "stock": "in",
@@ -3864,8 +3864,8 @@ window.SHOP={
    "subs": [
     "sa3zbrq"
    ],
-   "short": "XSZ-107BN binocular biological microscope, 40x-1000x with WF10x eyepieces, 4x/10x/40x/100x oil objectives",
-   "long": "The XSZ-107BN is a binocular biological compound microscope with built-in electric illumination, intended for routine teaching and laboratory slide observation. It uses an inclined binocular head and a quadruple nosepiece with achromatic objectives.\n\nIdeal for:\n• School and college biology practicals\n• Observing stained slides, cells and microorganisms\n• Basic laboratory and clinic work\n\nKey features:\n• Inclined binocular head\n• Quadruple revolving nosepiece\n• Achromatic objectives including a 100x oil immersion lens\n• Abbe condenser with iris diaphragm\n• Mechanical stage and coaxial coarse/fine focusing\n\nSpecifications:\n• Eyepiece: WF10x\n• Objectives: 4x, 10x, 40x, 100x (oil)\n• Total magnification: 40x to 1000x (with WF10x eyepieces)\n• Condenser: Abbe, N.A. 1.25 with iris diaphragm\n• Focusing: coaxial coarse and fine knob",
+   "short": "XSZ-107BN binocular microscope, WF10x, 4/10/40/100x(oil), 40x-1000x, 45 deg head",
+   "long": "The XSZ-107BN is a binocular biological compound microscope with built-in electric illumination, intended for routine teaching and laboratory slide observation. It uses a 45 degree inclined binocular head and a quadruple nosepiece with achromatic objectives.\n\nIdeal for:\n• School and college biology practicals\n• Observing stained slides, cells and microorganisms\n• Basic laboratory and clinic work\n\nKey features:\n• 45 degree inclined binocular head\n• Quadruple revolving nosepiece\n• Achromatic objectives including a 100x oil immersion lens\n• Abbe condenser with iris diaphragm\n• Double-layer mechanical stage\n• Coaxial coarse/fine focusing with tension adjustment and limit stopper\n\nSpecifications:\n• Eyepiece: WF10x, 18 mm field of view\n• Objectives (achromatic): 4x N.A. 0.10; 10x N.A. 0.25; 40x N.A. 0.65; 100x (oil) N.A. 1.25\n• Total magnification: 40x, 100x, 400x, 1000x (with WF10x eyepieces)\n• Condenser: Abbe, N.A. 1.25, with iris diaphragm\n• Mechanical stage: 140 x 132 mm, moving range 75 x 45 mm\n• Focusing: coaxial coarse and fine, 20 mm focus range\n• Mechanical tube length: 160 mm\n• Size: about 262 x 204 x 389 mm\n• Weight: about 6 kg",
    "price": 20500,
    "stock": "in",
    "featured": 0,
@@ -3983,7 +3983,7 @@ window.SHOP={
     "c1s6"
    ],
    "short": "Hanna HI1230B PEI-body gel pH electrode, pH 0-12, -5 to 70°C, BNC, 1 m cable",
-   "long": "The Hanna HI1230B is a combination pH electrode with a rugged PEI plastic body and gel electrolyte, made for field and general-purpose measurements. It connects through a BNC connector.\n\nIdeal for:\n• Field pH measurements\n• Use with Hanna and other BNC-input pH meters\n\nKey features:\n• Impact-resistant PEI body\n• Gel electrolyte, no refilling needed\n• Double Ag/AgCl reference with single ceramic junction\n\nSpecifications:\n• pH range: 0 to 12\n• Operating temperature: -5 to 70°C\n• Body: PEI\n• Electrolyte: Gel\n• Connector: BNC\n• Cable: coaxial, 1 m",
+   "long": "The Hanna HI1230B is a combination pH electrode with a rugged PEI plastic body and gel electrolyte, made for field and general-purpose measurements. It connects through a BNC connector.\n\nIdeal for:\n• Field pH measurements\n• Use with Hanna and other BNC-input pH meters\n\nKey features:\n• Impact-resistant PEI body\n• Gel electrolyte, no refilling needed\n• Double Ag/AgCl reference with single ceramic junction\n\nSpecifications:\n• pH range: 0 to 12\n• Operating temperature: -5 to 70°C\n• Body: PEI\n• Electrolyte: Gel\n• Connector: BNC\n• Cable: coaxial, 1 m\n\nWarranty: 6 months.",
    "price": 15500,
    "stock": "in",
    "featured": 0,
@@ -4025,8 +4025,8 @@ window.SHOP={
    "subs": [
     "s2n9u18"
    ],
-   "short": "SDC ISO crocking cloth (rubbing fabric), 5 x 5 cm squares for rubbing fastness tests",
-   "long": "SDC ISO crocking cloth is a white rubbing fabric used to test colour fastness to rubbing, where the cloth is rubbed against a dyed or printed sample and the colour transferred is graded. Squares are 5 x 5 cm as stated in the product name.\n\nIdeal for:\n• Dry and wet rubbing (crocking) fastness tests\n• Textile and garment quality control labs\n\nSpecifications:\n• Brand: SDC\n• Size: 5 x 5 cm",
+   "short": "SDC ISO crocking cloth, cotton lawn, 5 x 5 cm, 500 pcs per box",
+   "long": "SDC ISO crocking cloth is a white cotton lawn rubbing fabric used to test colour fastness to rubbing, where the cloth is rubbed against a dyed or printed sample and the colour transferred is graded. Squares are 5 x 5 cm.\n\nIdeal for:\n• Dry and wet rubbing (crocking) fastness tests\n• Textile and garment quality control labs\n• Colour fastness testing to ISO standards\n\nKey features:\n• Cotton lawn fabric made for ISO rubbing tests\n• Ready-cut 5 x 5 cm squares\n• Supplied with certificate of conformity\n\nSpecifications:\n• Brand: SDC (UK)\n• Material: cotton lawn\n• Size: 5 x 5 cm\n• Pack: 500 pieces per box",
    "price": 1199,
    "stock": "in",
    "featured": 0,
@@ -4085,7 +4085,7 @@ window.SHOP={
    "subs": [
     "s916j9x"
    ],
-   "short": "Laboratory Bunsen burner with air control, made in Bangladesh",
+   "short": "Laboratory Bunsen burner with adjustable air control, made in Bangladesh",
    "long": "A laboratory gas burner used to produce a flame for heating, sterilising and general chemistry work. The air supply can be adjusted to change the flame type.\n\nIdeal for:\n• Heating test tubes and flasks\n• School and college chemistry labs\n\nKey features:\n• Adjustable air control\n• Made in Bangladesh",
    "price": 450,
    "stock": "in",
@@ -4242,8 +4242,8 @@ window.SHOP={
    "subs": [
     "seja7me"
    ],
-   "short": "Zeal laboratory glass thermometer, 360 °C range",
-   "long": "A Zeal liquid-in-glass laboratory thermometer with a 360 °C upper range, for measuring higher temperatures in oils, melting point work and heating experiments.\n\nIdeal for:\n• School and college laboratory experiments\n• Oil baths and high-temperature heating\n• General temperature checks\n\nSpecifications:\n• Maximum temperature: 360 °C",
+   "short": "Zeal mercury glass thermometer, -10 to 360 C, 300 mm long, 76 mm immersion",
+   "long": "A Zeal liquid-in-glass laboratory thermometer filled with mercury, ranging from -10 to 360 C, for measuring higher temperatures in oils, melting point work and heating experiments.\n\nIdeal for:\n• School and college laboratory experiments\n• Oil baths and high-temperature heating\n• General temperature checks\n\nKey features:\n• Mercury-filled glass thermometer\n• Wide range up to 360 C\n• Partial immersion marking at 76 mm\n\nSpecifications:\n• Range: -10 C to 360 C\n• Length: 300 mm\n• Immersion depth: 76 mm\n• Fill: mercury\n\nNote: Glass and mercury are hazardous if broken; handle with care.",
    "price": 320,
    "stock": "in",
    "featured": 0,
@@ -4301,7 +4301,7 @@ window.SHOP={
    "subs": [
     "szjdhbt"
    ],
-   "short": "Measuring cylinder, China. 25 / 50 / 100 / 250 / 500 / 1000 ml",
+   "short": "Laboratory measuring cylinder, China. 25 / 50 / 100 / 250 / 500 / 1000 ml",
    "long": "A laboratory measuring cylinder for measuring liquid volumes with graduation marks.\n\nIdeal for:\n• Measuring liquid volumes in labs and schools\n• Preparing solutions\n\nKey features:\n• Available in 25, 50, 100, 250, 500 and 1000 ml\n• Origin: China",
    "price": null,
    "stock": "in",
@@ -4404,7 +4404,7 @@ window.SHOP={
     "c2s1"
    ],
    "short": "pH 0-14 / EC 0-20 mS/cm / TDS 0-10 g/L / temp tester, waterproof, floats",
-   "long": "The Hanna HI98130 is a waterproof pocket tester that measures pH, EC, TDS and temperature in one unit. It has a replaceable pH electrode and floats if dropped into a sample.\n\nIdeal for:\n• Hydroponics and plant nutrient solutions\n• Water quality checks\n• Field and lab spot measurements\n\nKey features:\n• Automatic pH temperature compensation\n• Automatic one or two-point pH calibration, one-point TDS/EC calibration\n• Stability indicator and HOLD function\n• Auto-off after 8 minutes\n• Replaceable HI73127 pH electrode\n\nSpecifications:\n• pH: 0.00 to 14.00, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L, resolution 0.01 g/L, accuracy ±2% F.S.\n• Temperature: -5.0 to 60.0 °C, resolution 0.1 °C, accuracy ±0.5 °C\n• Power: 4 x 1.5 V batteries, about 100 hours continuous\n• Size and weight: 163 x 40 x 26 mm, 100 g\n\nSupplied with:\n• pH 4.01 and 7.01 buffer sachets, storage solution, 12880 µS/cm and 6.44 ppt standards, cleaning solution sachets\n• HI73127 pH electrode and removal tool\n• 4 x 1.5 V batteries, quality certificate, instruction manual",
+   "long": "The Hanna HI98130 is a waterproof pocket tester that measures pH, EC, TDS and temperature in one unit. It has a replaceable pH electrode and floats if dropped into a sample.\n\nIdeal for:\n• Hydroponics and plant nutrient solutions\n• Water quality checks\n• Field and lab spot measurements\n\nKey features:\n• Automatic pH temperature compensation\n• Automatic one or two-point pH calibration, one-point TDS/EC calibration\n• Stability indicator and HOLD function\n• Auto-off after 8 minutes\n• Replaceable HI73127 pH electrode\n\nSpecifications:\n• pH: 0.00 to 14.00, resolution 0.01, accuracy ±0.05 pH\n• EC: 0.00 to 20.00 mS/cm, resolution 0.01 mS/cm, accuracy ±2% F.S.\n• TDS: 0.00 to 10.00 g/L, resolution 0.01 g/L, accuracy ±2% F.S.\n• Temperature: -5.0 to 60.0 °C, resolution 0.1 °C, accuracy ±0.5 °C\n• Power: 4 x 1.5 V batteries, about 100 hours continuous\n• Size and weight: 163 x 40 x 26 mm, 100 g\n\nSupplied with:\n• pH 4.01 and 7.01 buffer sachets, storage solution, 12880 µS/cm and 6.44 ppt standards, cleaning solution sachets\n• HI73127 pH electrode and removal tool\n• 4 x 1.5 V batteries, quality certificate, instruction manual\n\nWarranty: 6 months.",
    "price": 26800,
    "stock": "in",
    "featured": 0,
@@ -4547,7 +4547,7 @@ window.SHOP={
    "subs": [
     "s2n9u18"
    ],
-   "short": "James Heal ISO crocking (rubbing) cloth, 5 x 5 cm pieces, for dry and wet rubbing fastness tests",
+   "short": "James Heal ISO crocking cloth, 5 x 5 cm cotton squares, for ISO 105 X12 dry and wet rubbing tests",
    "long": "Cotton rubbing cloth supplied as 5 x 5 cm squares for colour fastness to rubbing (crocking) tests. It is rubbed against a coloured specimen and then assessed for staining.\n\nIdeal for:\n• Dry and wet rubbing fastness testing (ISO 105 X12)\n• Textile and dye quality control labs\n\nKey features:\n• Pre-cut 5 x 5 cm squares\n• Cotton rubbing cloth of the type specified in ISO 105-F09\n\nSpecifications:\n• Piece size: 5 x 5 cm",
    "price": 1799,
    "stock": "in",
@@ -4608,7 +4608,7 @@ window.SHOP={
     "susfg99",
     "sv479dm"
    ],
-   "short": "0.01 g to 600 g digital balance for routine lab weighing",
+   "short": "AND-GULF HL-600 digital balance, 600 g capacity, 0.01 g readability",
    "long": "The AND-GULF HL-600 is a compact digital balance for everyday laboratory and school weighing, covering 0.01 g up to 600 g.\n\nIdeal for:\n• School and college laboratories\n• Routine weighing of samples and reagents\n• General bench use where 0.01 g readability is enough\n\nSpecifications:\n• Weighing range: 0.01 g to 600 g (as stated in the product name)",
    "price": 1800,
    "stock": "in",
@@ -4647,7 +4647,7 @@ window.SHOP={
    "subs": [
     "sx0h7dd"
    ],
-   "short": "Vinyl disposable gloves, box of 100, sizes S-XL",
+   "short": "Vinyl disposable gloves, 100 per box, sizes S-XL, light-duty",
    "long": "Disposable vinyl gloves supplied 100 pieces to a box. A light-duty hand barrier for lab work, cleaning and general handling.\n\nIdeal for:\n• Light-duty laboratory handling\n• Cleaning and housekeeping\n• Food handling\n\nKey features:\n• Disposable, single use\n• Available in S, M, L and XL\n\nSpecifications:\n• Pack: 100 pieces per box\n• Sizes: S, M, L, XL\n\nSafety:\n• Vinyl gloves are not suited to all chemicals; check compatibility before handling hazardous substances",
    "price": 500,
    "stock": "in",
@@ -4719,7 +4719,7 @@ window.SHOP={
    "subs": [
     "szjdhbt"
    ],
-   "short": "Pyrex graduated measuring cylinder, 10 to 1000 ml. For measuring liquid volumes",
+   "short": "Pyrex graduated measuring cylinder, borosilicate glass, 10 to 1000 ml",
    "long": "The Pyrex measuring cylinder is a tall graduated cylinder used to measure liquid volumes in the laboratory. Pyrex laboratory glassware is made of borosilicate glass. Available in seven capacities from 10 ml to 1000 ml.\n\nIdeal for:\n• Measuring liquid volumes for solution preparation\n• Teaching and routine laboratory work\n• Quality control and testing labs\n\nKey features:\n• Graduated scale\n• Seven capacities\n• Borosilicate glass\n\nSpecifications:\n• Capacities: 10 ml, 25 ml, 50 ml, 100 ml, 250 ml, 500 ml, 1000 ml\n• Brand: Pyrex",
    "price": null,
    "stock": "in",
@@ -4815,8 +4815,8 @@ window.SHOP={
    "subs": [
     "sx8mw8u"
    ],
-   "short": "Mega 100 kg digital weight scale, LCD display, platform type",
-   "long": "Mega digital platform weighing scale with 100 kg capacity and an LCD display. Built for general weighing of goods, parcels and materials.\n\nIdeal for:\n• Shops and warehouses\n• Parcel and goods weighing\n• General workshop use\n\nKey features:\n• Digital LCD display\n• Platform design\n\nSpecifications:\n• Brand: Mega\n• Capacity: 100 kg",
+   "short": "Mega 100 kg digital platform scale, LCD, 12 x 16 inch platform",
+   "long": "Mega digital platform weighing scale with 100 kg capacity and an LCD display. Built for general weighing of goods, parcels and materials.\n\nIdeal for:\n• Shops and warehouses\n• Parcel and goods weighing\n• General workshop use\n\nKey features:\n• Digital LCD display\n• Industrial platform design\n• Weighs from 10 g up to 100 kg\n\nSpecifications:\n• Brand: Mega\n• Capacity: 100 kg\n• Minimum weighing: 10 g\n• Platform size: 12 x 16 inches\n• Origin: China",
    "price": 5200,
    "stock": "in",
    "featured": 0,
@@ -4874,7 +4874,7 @@ window.SHOP={
     "seja7me",
     "sarg0tn"
    ],
-   "short": "Laboratory glass thermometer, 360 °C range, China-made",
+   "short": "Laboratory glass thermometer, up to 360 °C, China-made, for high-temperature heating work",
    "long": "A laboratory glass thermometer for measuring high temperatures up to 360 °C. Suited to heating experiments where a standard 110 °C thermometer is not enough.\n\nIdeal for:\n• High-temperature heating and boiling-point experiments\n• School and college chemistry practicals\n• Oil baths and similar heating setups\n\nKey features:\n• Glass construction, no battery needed\n• Direct scale reading\n\nSpecifications:\n• Maximum range: 360 °C\n• Origin: China",
    "price": 160,
    "stock": "in",
@@ -4893,8 +4893,8 @@ window.SHOP={
    "subs": [
     "sf4zcsj"
    ],
-   "short": "Digital magnetic stirrer with hotplate, model 85-2. Stirs and heats solutions at the same time",
-   "long": "The 85-2 is a digital magnetic stirrer with a heated plate, used to stir liquids and warm them at the same time. It is a common bench item for preparing solutions in teaching and general labs.\n\nIdeal for:\n• Mixing and dissolving solutions\n• Gentle heating while stirring\n• School, college and general laboratory use\n\nKey features:\n• Digital control\n• Combined stirring and heating plate\n\nSafety:\n• The plate becomes hot in use. Do not use with flammable solvents near the heated plate.",
+   "short": "85-2 digital magnetic stirrer with hotplate, 0-2000 rpm, up to 100 °C, 1000 ml, 125 mm plate",
+   "long": "The 85-2 is a digital magnetic stirrer with a heated plate, used to stir liquids and warm them at the same time. It is a common bench item for preparing solutions in teaching and general labs.\n\nIdeal for:\n• Mixing and dissolving solutions\n• Gentle heating while stirring\n• School, college and general laboratory use\n\nKey features:\n• Stepless speed control by knob\n• LED display of set temperature\n• Over-temperature alarm light\n• Stainless steel heating plate\n\nSpecifications:\n• Speed: 0 to 2000 rpm, stepless\n• Temperature: up to 100 °C\n• Stirring capacity: 1000 ml\n• Plate: stainless steel, 125 mm diameter\n• Heating power: 200 W; motor 25 W DC\n\nSafety:\n• The plate becomes hot in use. Do not use with flammable solvents near the heated plate.",
    "price": 10500,
    "stock": "in",
    "featured": 0,
@@ -5017,7 +5017,7 @@ window.SHOP={
     "sycngbl"
    ],
    "short": "Multiparameter meter: pH, ORP, EC/TDS, DO, temp; optional turbidity, ISE. IP67, 44,000-sample memory, GPS option",
-   "long": "The Hanna HI9829 is a portable multiparameter water-quality meter with a color-coded multi-sensor probe. It measures pH, ORP, conductivity, TDS, dissolved oxygen and temperature, with optional turbidity and ion-selective (ammonium, chloride, nitrate) sensors and an optional GPS receiver.\n\nIdeal for:\n• Environmental and surface-water surveys\n• Field monitoring with mapped sample locations\n• Wastewater and aquaculture checks\n\nKey features:\n• Optional 12-channel GPS records position with each reading; software maps data\n• Automatic sensor recognition and temperature compensation\n• Automatic barometric compensation for DO\n• Backlit graphic LCD showing up to 12 parameters\n• GLP calibration data and trend graphing\n• Logs up to 44,000 samples; USB to Windows PC\n\nSpecifications:\n• pH accuracy: ±0.02 pH\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: resolution 1 µS/cm, accuracy ±1% of reading or ±1 µS/cm\n• TDS: resolution 1 ppm\n• DO: 0.0 to 500.0%\n• Temperature: -5.00 to 55.00 °C, accuracy ±0.15 °C\n• Protection: meter IP67, probe IP68\n• Power: four rechargeable C NiMH batteries\n\nSupplied with:\n• Meter and probe (probe type and cable length chosen at purchase)\n• Batteries, USB adapter, software and carrying case\n• GPS and turbidity depend on the version ordered",
+   "long": "The Hanna HI9829 is a portable multiparameter water-quality meter with a color-coded multi-sensor probe. It measures pH, ORP, conductivity, TDS, dissolved oxygen and temperature, with optional turbidity and ion-selective (ammonium, chloride, nitrate) sensors and an optional GPS receiver.\n\nIdeal for:\n• Environmental and surface-water surveys\n• Field monitoring with mapped sample locations\n• Wastewater and aquaculture checks\n\nKey features:\n• Optional 12-channel GPS records position with each reading; software maps data\n• Automatic sensor recognition and temperature compensation\n• Automatic barometric compensation for DO\n• Backlit graphic LCD showing up to 12 parameters\n• GLP calibration data and trend graphing\n• Logs up to 44,000 samples; USB to Windows PC\n\nSpecifications:\n• pH accuracy: ±0.02 pH\n• ORP: ±2000.0 mV, accuracy ±1.0 mV\n• EC: resolution 1 µS/cm, accuracy ±1% of reading or ±1 µS/cm\n• TDS: resolution 1 ppm\n• DO: 0.0 to 500.0%\n• Temperature: -5.00 to 55.00 °C, accuracy ±0.15 °C\n• Protection: meter IP67, probe IP68\n• Power: four rechargeable C NiMH batteries\n\nSupplied with:\n• Meter and probe (probe type and cable length chosen at purchase)\n• Batteries, USB adapter, software and carrying case\n• GPS and turbidity depend on the version ordered\n\nWarranty: 6 months.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -5138,8 +5138,8 @@ window.SHOP={
     "susfg99",
     "sxnmns4"
    ],
-   "short": "Pocket scale 0.01g to 600g with piece counting, model MH-999",
-   "long": "A compact digital pocket scale, model MH-999, with a 0.01g to 600g range and a piece-counting function. Small enough to carry for precise weighing of small quantities.\n\nIdeal for:\n• Small-quantity weighing in labs and workshops\n• Counting small identical parts\n\nKey features:\n• Piece (PCS) counting function\n• Pocket size\n\nSpecifications:\n• Weighing range: 0.01g to 600g\n• Model: MH-999",
+   "short": "MH-999 pocket scale, 600 g x 0.01 g, PCS counting, tare, 100 x 100 mm pan",
+   "long": "A compact digital pocket scale, model MH-999, with a 0.01 g resolution up to 600 g and a piece-counting function. Small enough to carry for precise weighing of small quantities.\n\nIdeal for:\n• Small-quantity weighing in labs and workshops\n• Counting small identical parts\n• Weighing spices, jewellery and small items\n\nKey features:\n• Piece (PCS) counting function\n• Tare function and auto-calibration\n• Green backlit LCD\n• Multiple units, including g, oz, ozt, ct, dwt, gn, tola and ratti\n• Automatic power saving\n\nSpecifications:\n• Model: MH-999\n• Capacity: 600 g\n• Resolution: 0.01 g\n• Pan size: 100 x 100 mm\n• Overall size: 165 x 110 x 21 mm\n• Power: 2 x AAA batteries\n• Operating temperature: 10 to 30 °C\n• Origin: China",
    "price": 750,
    "stock": "in",
    "featured": 0,
@@ -5305,8 +5305,8 @@ window.SHOP={
    "subs": [
     "c2s3"
    ],
-   "short": "Portable digital turbidity meter, 0-50 / 50-1000 NTU ranges, Lutron TU-2016",
-   "long": "The Lutron TU-2016 is a portable digital turbidity meter for measuring how cloudy a water sample is. It is made by Lutron in Taiwan and reads in NTU, with two measuring ranges and a quick reading time.\n\nIdeal for:\n• Drinking water and treatment plant checks\n• Environmental and field water sampling\n• Laboratory and teaching use\n\nKey features:\n• Handheld portable design\n• Two measuring ranges: 0 to 50 NTU and 50 to 1000 NTU\n• Reading in about 10 seconds\n\nSpecifications:\n• Ranges: 0-50 NTU, 50-1000 NTU\n• Brand: Lutron (Taiwan)\n\nCheck the manual for calibration standards, resolution and accuracy before use.",
+   "short": "Lutron TU-2016 turbidity meter, 0-50 / 50-1000 NTU, 0.01 NTU resolution, ISO 7027 LED",
+   "long": "The Lutron TU-2016 is a portable digital turbidity meter for measuring how cloudy a water sample is. It is made by Lutron in Taiwan and reads in NTU, with two auto-ranging measuring ranges and a reading time under 10 seconds.\n\nIdeal for:\n• Drinking water and treatment plant checks\n• Environmental and field water sampling\n• Laboratory and teaching use\n\nKey features:\n• Handheld portable design\n• Two auto-ranging measuring ranges\n• 850 nm LED light source with photodiode detector (ISO 7027 method)\n• Two-point calibration (0 NTU and 100 NTU)\n• Auto shut-off\n\nSpecifications:\n• Ranges: 0.00-50.00 NTU and 50-1000 NTU\n• Resolution: 0.01 NTU (low range); 1 NTU (high range)\n• Accuracy: ±5% of full scale or ±0.5 NTU, whichever is greater\n• Response time: under 10 seconds\n• Sample volume: 10 mL\n• Operating conditions: 0 to 50 °C, below 85% RH\n• Power: 6 x 1.5 V AAA batteries\n• Size and weight: 155 x 76 x 62 mm; 320 g\n\nSupplied with:\n• Instruction manual, 0 NTU and 100 NTU standard solutions, two sample bottles, cleaning cloth and carrying case",
    "price": 48000,
    "stock": "in",
    "featured": 0,
@@ -5406,8 +5406,8 @@ window.SHOP={
     "c2s2",
     "sjad3r2"
    ],
-   "short": "Pen-type digital TDS meter (China) for checking drinking water and general water quality",
-   "long": "A pen-type digital TDS meter made in China, used to check total dissolved solids in water. The slim hand-held format makes it easy to dip into a sample for a quick reading.\n\nIdeal for:\n• Drinking water checks\n• Aquariums and hydroponics\n• School and college water-testing practicals\n\nKey features:\n• Pen-type, portable design\n• Digital display\n• Origin: China",
+   "short": "Pen-type digital TDS meter, 0-9990 ppm, ±2% accuracy, auto temperature compensation",
+   "long": "A pen-type digital TDS meter made in China, used to check total dissolved solids in water. The slim hand-held format makes it easy to dip into a sample for a quick reading.\n\nIdeal for:\n• Drinking water checks\n• Aquariums and hydroponics\n• School and college water-testing practicals\n\nKey features:\n• Pen-type, portable design\n• Digital LCD display\n• Automatic temperature compensation\n• Automatic power off after about 10 minutes\n\nSpecifications:\n• Range: 0 to 9990 ppm (mg/L)\n• Resolution: 1 ppm (0-999 ppm); 10 ppm (1000-9990 ppm)\n• Accuracy: ±2%\n• Temperature compensation: 1 to 50 °C\n• Power: 2 x 1.5 V LR44 button cells\n• Origin: China",
    "price": 700,
    "stock": "in",
    "featured": 0,
@@ -5464,8 +5464,8 @@ window.SHOP={
    "subs": [
     "sjad3r2"
    ],
-   "short": "Keen iron test kit for water, 200 tests, colour-comparison field test",
-   "long": "The Keen iron test kit is a field kit for checking iron in water samples, supplied for about 200 tests. Iron is typically determined by colour comparison against a chart.\n\nIdeal for:\n• Well and tubewell water\n• Aquaculture and hatchery water\n• General water quality screening\n\nSpecifications:\n• Number of tests: 200 (as named)",
+   "short": "Keen iron test kit for water, 200 tests, colour comparison, 0-5 ppm",
+   "long": "The Keen iron test kit is a field kit for checking iron in water samples, supplied for about 200 tests. Iron is determined by colorimetric comparison against a colour card.\n\nIdeal for:\n• Well and tubewell water\n• Aquaculture and hatchery water\n• General water quality screening\n\nKey features:\n• Simple colour-comparison method\n• Measures dissolved iron (Fe2+ and Fe3+)\n• 200 tests per kit\n\nSpecifications:\n• Range: 0 to 5 ppm (mg/L)\n• Reference colour steps: 0, 1, 2, 3, 4 and 5 ppm\n• Method: colorimetric\n• Number of tests: 200\n• Brand: Keen",
    "price": 1800,
    "stock": "in",
    "featured": 0,
@@ -5484,7 +5484,7 @@ window.SHOP={
     "s8ygcdr",
     "sarg0tn"
    ],
-   "short": "SDL counting glass (thread counter) for fabric thread count",
+   "short": "SDL counting glass (thread counter) for counting warp and weft threads in fabric",
    "long": "SDL counting glass, a small magnifier used to count threads in fabric. It is a common tool in textile inspection and quality checking.\n\nIdeal for:\n• Counting warp and weft threads in woven fabric\n• Textile quality control and inspection\n• Education and training in textile labs\n\nKey features:\n• Handheld counting magnifier, SDL brand",
    "price": null,
    "stock": "in",
@@ -5582,7 +5582,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "Hanna HI772 Checker HC marine alkalinity: 0.0 to 20.0 dKH, 0.1 dKH resolution",
-   "long": "The Hanna HI772 is a handheld colorimeter (Checker HC) for measuring alkalinity in saltwater aquariums. The reagent reaction produces a colour change from yellow through green to blue, which the meter reads.\n\nIdeal for:\n• Marine and reef aquariums\n• Quick on-site alkalinity checks\n\nKey features:\n• Dedicated marine alkalinity checker\n• LED light source with silicon photocell detector\n• Auto shut-off after ten minutes of non-use\n\nSpecifications:\n• Range: 0.0 to 20.0 dKH\n• Resolution: 0.1 dKH\n• Accuracy: ±0.3 dKH ±5% of reading at 25°C\n• Method: colorimetric\n• Light source: LED at 610 nm\n• Power: one 1.5V AAA battery\n\nSupplied with:\n• Two sample cuvettes with caps\n• Alkalinity starter reagent kit (25 tests)\n• Syringe with tip, battery, instructions and quick start guide",
+   "long": "The Hanna HI772 is a handheld colorimeter (Checker HC) for measuring alkalinity in saltwater aquariums. The reagent reaction produces a colour change from yellow through green to blue, which the meter reads.\n\nIdeal for:\n• Marine and reef aquariums\n• Quick on-site alkalinity checks\n\nKey features:\n• Dedicated marine alkalinity checker\n• LED light source with silicon photocell detector\n• Auto shut-off after ten minutes of non-use\n\nSpecifications:\n• Range: 0.0 to 20.0 dKH\n• Resolution: 0.1 dKH\n• Accuracy: ±0.3 dKH ±5% of reading at 25°C\n• Method: colorimetric\n• Light source: LED at 610 nm\n• Power: one 1.5V AAA battery\n\nSupplied with:\n• Two sample cuvettes with caps\n• Alkalinity starter reagent kit (25 tests)\n• Syringe with tip, battery, instructions and quick start guide\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -5602,7 +5602,7 @@ window.SHOP={
     "c1s6"
    ],
    "short": "Hanna HI11310 digital pH electrode for edge meters, pH 0-14, -5 to 100°C, refillable, 1 m cable",
-   "long": "The Hanna HI11310 is a refillable, glass-body digital pH electrode with a built-in temperature sensor, designed for use with Hanna edge tablet meters. A built-in microchip keeps the sensor's calibration data, and it is suited to general laboratory work and beer.\n\nIdeal for:\n• General-purpose laboratory pH measurement\n• Beer testing\n\nKey features:\n• Digital sensor with built-in temperature sensor\n• Microchip stores sensor type, serial number and calibration data\n• Double junction, KCl 3.5M electrolyte, Ag/AgCl reference\n\nSpecifications:\n• pH range: 0 to 14\n• Temperature range: -5 to 100°C\n• Body: glass\n• Electrolyte: KCl 3.5M\n• Connector: 3.5 mm, for Hanna edge tablet meters only\n• Cable length: 1 m",
+   "long": "The Hanna HI11310 is a refillable, glass-body digital pH electrode with a built-in temperature sensor, designed for use with Hanna edge tablet meters. A built-in microchip keeps the sensor's calibration data, and it is suited to general laboratory work and beer.\n\nIdeal for:\n• General-purpose laboratory pH measurement\n• Beer testing\n\nKey features:\n• Digital sensor with built-in temperature sensor\n• Microchip stores sensor type, serial number and calibration data\n• Double junction, KCl 3.5M electrolyte, Ag/AgCl reference\n\nSpecifications:\n• pH range: 0 to 14\n• Temperature range: -5 to 100°C\n• Body: glass\n• Electrolyte: KCl 3.5M\n• Connector: 3.5 mm, for Hanna edge tablet meters only\n• Cable length: 1 m\n\nWarranty: 6 months.",
    "price": 23999,
    "stock": "in",
    "featured": 0,
@@ -6014,7 +6014,7 @@ window.SHOP={
     "c2s2"
    ],
    "short": "Hanna HI98302 DiST 2 pocket TDS tester, 0.00 to 10.00 ppt, 0.01 ppt resolution, auto temp compensation",
-   "long": "The Hanna HI98302 DiST 2 is a pocket-size waterproof TDS tester for quick measurement of total dissolved solids. It compensates for temperature automatically and calibrates with a single point.\n\nIdeal for:\n• Water quality checks in the field or lab\n• Hydroponics, aquariums and water treatment\n\nKey features:\n• Automatic temperature compensation\n• Automatic one-point calibration at 6.44 ppt\n• Compact, lightweight body with protective sleeve\n\nSpecifications:\n• TDS range: 0.00 to 10.00 ppt (g/L)\n• Resolution: 0.01 ppt\n• Accuracy: ±2% of full scale\n• EC to TDS factor: 0.5\n• Temperature compensation: 0 to 50°C\n• Battery: one CR2032, approx. 250 hours continuous use\n• Dimensions: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 6.44 ppt calibration sachets\n• Protective sleeve, instruction manual and quality certificate",
+   "long": "The Hanna HI98302 DiST 2 is a pocket-size waterproof TDS tester for quick measurement of total dissolved solids. It compensates for temperature automatically and calibrates with a single point.\n\nIdeal for:\n• Water quality checks in the field or lab\n• Hydroponics, aquariums and water treatment\n\nKey features:\n• Automatic temperature compensation\n• Automatic one-point calibration at 6.44 ppt\n• Compact, lightweight body with protective sleeve\n\nSpecifications:\n• TDS range: 0.00 to 10.00 ppt (g/L)\n• Resolution: 0.01 ppt\n• Accuracy: ±2% of full scale\n• EC to TDS factor: 0.5\n• Temperature compensation: 0 to 50°C\n• Battery: one CR2032, approx. 250 hours continuous use\n• Dimensions: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery\n• Four 6.44 ppt calibration sachets\n• Protective sleeve, instruction manual and quality certificate\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -6250,7 +6250,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "DiST 3 EC tester: 0-2000 µS/cm, 1 µS/cm resolution, ±2% F.S., auto one-point calibration, waterproof",
-   "long": "The Hanna HI98303 DiST 3 is a pocket conductivity tester for low-range samples. A graphite electrode and exposed temperature sensor give fast readings with automatic temperature compensation, and calibration is a one-button operation.\n\nIdeal for:\n• Drinking, RO and filtered water checks\n• Hydroponics and aquariums\n• Quick field conductivity spot checks\n\nKey features:\n• Automatic one-point calibration at 1413 µS/cm\n• Multi-level LCD showing EC and temperature, stability and battery indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Two-button operation\n\nSpecifications:\n• EC range: 0 to 2000 µS/cm\n• Resolution: 1 µS/cm\n• Accuracy: ±2% of full scale\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery (as listed on the Hanna page; check pack for other accessories)",
+   "long": "The Hanna HI98303 DiST 3 is a pocket conductivity tester for low-range samples. A graphite electrode and exposed temperature sensor give fast readings with automatic temperature compensation, and calibration is a one-button operation.\n\nIdeal for:\n• Drinking, RO and filtered water checks\n• Hydroponics and aquariums\n• Quick field conductivity spot checks\n\nKey features:\n• Automatic one-point calibration at 1413 µS/cm\n• Multi-level LCD showing EC and temperature, stability and battery indicators\n• Temperature shown in °C or °F\n• Selectable auto shut-off (8 min, 60 min or disabled)\n• Two-button operation\n\nSpecifications:\n• EC range: 0 to 2000 µS/cm\n• Resolution: 1 µS/cm\n• Accuracy: ±2% of full scale\n• Temperature: 0.0 to 50.0 °C, accuracy ±0.5 °C\n• Power: CR2032 3 V battery, approx. 250 hours continuous use\n• Size/weight: 160 x 40 x 17 mm, 75 g\n\nSupplied with:\n• CR2032 battery (as listed on the Hanna page; check pack for other accessories)\n\nWarranty: 6 months.",
    "price": 8500,
    "stock": "in",
    "featured": 0,
@@ -6606,7 +6606,7 @@ window.SHOP={
     "sjad3r2"
    ],
    "short": "Family pH meter, pocket size, digital LCD, Hanna style",
-   "long": "A pocket-size digital pH meter for quick checks of water and other aqueous samples at home, in school or in the field.\n\nIdeal for:\n• Drinking water and aquarium water\n• Hydroponics and gardening\n• Basic school lab use\n\nKey features:\n• Pocket-size body\n• Digital LCD display",
+   "long": "A pocket-size digital pH meter for quick checks of water and other aqueous samples at home, in school or in the field.\n\nIdeal for:\n• Drinking water and aquarium water\n• Hydroponics and gardening\n• Basic school lab use\n\nKey features:\n• Pocket-size body\n• Digital LCD display\n\nWarranty: 6 months.",
    "price": 1800,
    "stock": "in",
    "featured": 0,
@@ -6645,8 +6645,8 @@ window.SHOP={
     "c2s3",
     "sxnmns4"
    ],
-   "short": "SF-400 digital kitchen scale, 10 kg capacity, 1 g division",
-   "long": "Compact electronic kitchen scale for weighing food and general items up to 10 kg. Simple to use for everyday weighing.\n\nIdeal for:\n• Kitchen and food weighing\n• Small shops and general household weighing\n\nKey features:\n• LCD digital display\n• Compact flat design\n\nSpecifications:\n• Model: SF-400\n• Capacity: 10 kg\n• Division: 1 g (per retailer listings)",
+   "short": "SF-400 digital kitchen scale, 10 kg x 1 g, LCD, tare, g/oz switch, auto-off",
+   "long": "Compact electronic kitchen scale for weighing food and general items up to 10 kg in 1 g steps. Simple one-touch tare and unit switching make everyday weighing quick.\n\nIdeal for:\n• Kitchen and food weighing\n• Small shops and general household weighing\n• Quick weighing of small lab or school items\n\nKey features:\n• LCD digital display\n• One-touch tare to subtract container weight\n• Switches between grams and ounces\n• Automatic zero tracking and low-battery indication\n• Auto shut-off after about 60 to 90 seconds of inactivity\n• Compact flat design\n\nSpecifications:\n• Model: SF-400\n• Capacity: 10 kg (10,000 g)\n• Division: 1 g\n• Units: g / oz\n• Power: 2 x 1.5V batteries (batteries may not be included)",
    "price": 400,
    "stock": "in",
    "featured": 0,
@@ -6684,8 +6684,8 @@ window.SHOP={
    "subs": [
     "sg3b0w2"
    ],
-   "short": "SDL Grey Scale for assessing staining of textiles in colour fastness tests",
-   "long": "The SDL Grey Scale for Staining is a visual reference used to grade how much colour has transferred onto adjacent undyed fabric in textile colour fastness tests. Results are rated by comparing the fabric against the scale's chip pairs.\n\nIdeal for:\n• Grading staining after washing, rubbing and perspiration fastness tests\n• Textile and dyeing quality control labs\n\nSpecifications:\n• Brand: SDL\n• Use: assessing staining",
+   "short": "SDL Grey Scale for Staining, 9 grades (5 to 1), for ISO 105-A03 colour fastness rating",
+   "long": "The SDL Grey Scale for Staining is a visual reference used to grade how much colour has transferred onto adjacent undyed fabric in textile colour fastness tests. Results are rated by comparing the fabric against the scale's chip pairs.\n\nIdeal for:\n• Grading staining after washing, rubbing and perspiration fastness tests\n• Textile and dyeing quality control labs\n• Buyer and third-party test reports needing ISO ratings\n\nKey features:\n• Nine pairs of non-glossy grey and white chips\n• Shows the perceived depth of staining for each grade\n• Covers half-steps between full grades\n\nSpecifications:\n• Brand: SDL\n• Use: assessing staining on adjacent fabrics\n• Method: ISO 105-A03\n• Ratings: 5, 4-5, 4, 3-4, 3, 2-3, 2, 1-2, 1",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -6963,8 +6963,8 @@ window.SHOP={
    "subs": [
     "s700fib"
    ],
-   "short": "Biology dissection box with basic dissecting instruments for lab use (Pakistan-made)",
-   "long": "A dissection box is a set of basic instruments used in biology practicals to dissect and examine plant and animal specimens. This version is the Pakistan-sourced box, for school and college biology labs.\n\nIdeal for:\n• Biology practical classes\n• Dissection of specimens\n• Student lab sets\n\nSupplied with:\n• Dissection instruments in a case (exact items and quantity not verified)",
+   "short": "Biology dissection box, 13 stainless steel instruments in a case (Pakistan-made)",
+   "long": "A dissection box is a set of basic instruments used in biology practicals to dissect and examine plant and animal specimens. This version is the Pakistan-sourced box, for school and college biology labs.\n\nIdeal for:\n• Biology practical classes\n• Dissection of specimens\n• Student lab sets\n\nKey features:\n• Stainless steel instruments\n• Portable case keeps the set organised\n\nSpecifications:\n• Number of items: 13\n• Instrument material: stainless steel\n\nSupplied with:\n• Dissection instruments in a carry case",
    "price": 600,
    "stock": "in",
    "featured": 0,
@@ -7445,7 +7445,7 @@ window.SHOP={
     "s916j9x",
     "c3s1"
    ],
-   "short": "Stainless steel laboratory spatula, 6 inch and 8 inch sizes",
+   "short": "Stainless steel lab spatula, 6 inch (150 mm) and 8 inch (200 mm) lengths",
    "long": "A stainless steel spatula for scooping, weighing out and transferring solid chemicals and powders in the laboratory. Stainless steel is easy to clean and resists corrosion. Available in 6 inch and 8 inch lengths.\n\nIdeal for:\n• Handling powders and crystals\n• Weighing and transferring reagents\n• Chemistry labs and quality control\n\nKey features:\n• Stainless steel construction\n• Easy to clean\n\nSpecifications:\n• Sizes: 6 inch and 8 inch",
    "price": null,
    "stock": "in",
@@ -7516,7 +7516,7 @@ window.SHOP={
     "c1s6"
    ],
    "short": "Hanna HI1333B refillable PEI-body pH electrode, pH 0-13, 0 to 80°C, BNC, 1 m cable",
-   "long": "The Hanna HI1333B is a refillable pH electrode with a durable PEI plastic body and spherical tip, aimed at education and field use. It plugs into meters with a BNC input.\n\nIdeal for:\n• Teaching laboratories\n• Field pH measurements with BNC meters\n\nKey features:\n• Refillable design, which extends electrode life\n• Spherical tip, 7.5 mm diameter\n• KCl 3.5M electrolyte, Ag/AgCl reference\n• No built-in temperature sensor\n\nSpecifications:\n• pH range: 0 to 13\n• Temperature range: 0 to 80°C\n• Body: PEI\n• Electrolyte: KCl 3.5M\n• Connector: BNC\n• Cable: coaxial, 1 m",
+   "long": "The Hanna HI1333B is a refillable pH electrode with a durable PEI plastic body and spherical tip, aimed at education and field use. It plugs into meters with a BNC input.\n\nIdeal for:\n• Teaching laboratories\n• Field pH measurements with BNC meters\n\nKey features:\n• Refillable design, which extends electrode life\n• Spherical tip, 7.5 mm diameter\n• KCl 3.5M electrolyte, Ag/AgCl reference\n• No built-in temperature sensor\n\nSpecifications:\n• pH range: 0 to 13\n• Temperature range: 0 to 80°C\n• Body: PEI\n• Electrolyte: KCl 3.5M\n• Connector: BNC\n• Cable: coaxial, 1 m\n\nWarranty: 6 months.",
    "price": 9500,
    "stock": "in",
    "featured": 0,
@@ -7639,7 +7639,7 @@ window.SHOP={
     "c2s1"
    ],
    "short": "edge pH/ORP meter, pH -2.000 to 16.000, mV +/-2000, 5.5 in LCD, smart electrode",
-   "long": "The Hanna HI2002 edge is a dedicated pH/ORP meter with a large 5.5-inch LCD and a slim, touch-style design. It measures pH from -2.000 to 16.000 and ORP up to +/-2000 mV, and works with a digital smart pH electrode.\n\nIdeal for:\n• Laboratory pH and ORP measurement\n• Teaching and quality control\n\nKey features:\n• Large 5.5-inch display with wide viewing angle\n• Automatic calibration with up to 3 points in basic mode (5 in extended mode)\n• Temperature measurement\n• Benchtop cradle with electrode holder and wall mount\n• Rechargeable battery via micro USB\n\nSpecifications:\n• pH range: -2.000 to 16.000\n• pH resolution: 0.001 (0.01 selectable)\n• mV range: +/-2000 mV, 0.1 mV resolution\n• Temperature range: -20.0 to 120.0°C, +/-0.5°C\n• Display: 5.5-inch LCD\n\nSupplied with:\n• Meter with smart pH electrode\n• Buffer and cleaning solution sachets\n• Benchtop cradle with electrode holder and wall mount\n• Power adapter and USB cable\n• Instruction manual",
+   "long": "The Hanna HI2002 edge is a dedicated pH/ORP meter with a large 5.5-inch LCD and a slim, touch-style design. It measures pH from -2.000 to 16.000 and ORP up to +/-2000 mV, and works with a digital smart pH electrode.\n\nIdeal for:\n• Laboratory pH and ORP measurement\n• Teaching and quality control\n\nKey features:\n• Large 5.5-inch display with wide viewing angle\n• Automatic calibration with up to 3 points in basic mode (5 in extended mode)\n• Temperature measurement\n• Benchtop cradle with electrode holder and wall mount\n• Rechargeable battery via micro USB\n\nSpecifications:\n• pH range: -2.000 to 16.000\n• pH resolution: 0.001 (0.01 selectable)\n• mV range: +/-2000 mV, 0.1 mV resolution\n• Temperature range: -20.0 to 120.0°C, +/-0.5°C\n• Display: 5.5-inch LCD\n\nSupplied with:\n• Meter with smart pH electrode\n• Buffer and cleaning solution sachets\n• Benchtop cradle with electrode holder and wall mount\n• Power adapter and USB cable\n• Instruction manual\n\nWarranty: 6 months.",
    "price": 65000,
    "stock": "in",
    "featured": 0,
@@ -7692,8 +7692,8 @@ window.SHOP={
    "subs": [
     "s1csp0j"
    ],
-   "short": "Glass milk butyrometer, 10.75 ml, for Gerber milk fat test",
-   "long": "A glass butyrometer used in the Gerber method to determine the fat content of milk. The sample is mixed with sulfuric acid and amyl alcohol in the tube, centrifuged, and the fat percentage is read from the graduated scale.\n\nIdeal for:\n• Dairy and milk collection centres\n• Quality control labs and teaching labs\n\nKey features:\n• Glass construction with graduated scale\n• Used with a Gerber centrifuge\n\nSpecifications:\n• Volume: 10.75 ml\n• Origin: India",
+   "short": "Glass milk butyrometer, 10.75 ml, 0-8% fat scale, for Gerber test",
+   "long": "A glass butyrometer used in the Gerber method to determine the fat content of milk. The sample is mixed with sulfuric acid and amyl alcohol in the tube, centrifuged, and the fat percentage is read directly from the graduated scale.\n\nIdeal for:\n• Dairy and milk collection centres\n• Quality control labs\n• Teaching labs\n\nKey features:\n• Glass construction with graduated fat scale\n• Direct reading of fat percentage after centrifuging\n• Used with a Gerber centrifuge and rubber stopper\n\nSpecifications:\n• Volume: 10.75 ml\n• Scale: 0 to 8% fat\n• Method: Gerber\n• Origin: India",
    "price": 140,
    "stock": "in",
    "featured": 0,
@@ -7735,8 +7735,8 @@ window.SHOP={
     "sbaxipc",
     "sarg0tn"
    ],
-   "short": "Screw gauge (micrometer), 25 mm range. For precise thickness and diameter measurement in school and college labs",
-   "long": "A screw gauge, also called a micrometer screw gauge, measures small thicknesses and diameters more precisely than a ruler or vernier caliper. This model has a 25 mm measuring range.\n\nIdeal for:\n• Physics practicals on wire diameter and sheet thickness\n• School and college laboratories\n• Teaching least count and zero-error correction\n\nKey features:\n• Screw-thread spindle with thimble scale for fine readings\n• Compact hand-held design\n\nSpecifications:\n• Measuring range: 25 mm\n• Origin: China",
+   "short": "Screw gauge (micrometer), 0-25 mm, least count 0.01 mm, chrome-finished steel",
+   "long": "A screw gauge, also called a micrometer screw gauge, measures small thicknesses and diameters more precisely than a ruler or vernier caliper. This model has a 0-25 mm measuring range and a least count of 0.01 mm.\n\nIdeal for:\n• Physics practicals on wire diameter and sheet thickness\n• School and college laboratories\n• Teaching least count and zero-error correction\n\nKey features:\n• Screw-thread spindle with thimble scale for fine readings\n• Hardened steel body with chrome finish\n• Compact hand-held design\n\nSpecifications:\n• Measuring range: 0-25 mm\n• Least count: 0.01 mm\n• Accuracy: +/-0.01 mm\n• Material: steel alloy, chrome finish\n• Origin: China\n\nSupplied with:\n• Storage box",
    "price": 600,
    "stock": "in",
    "featured": 0,
@@ -8131,8 +8131,8 @@ window.SHOP={
     "c3s1",
     "sbaxipc"
    ],
-   "short": "Glass prism, 50 x 50 mm, Indian make. For refraction and dispersion experiments",
-   "long": "A clear optical glass prism measuring 50 x 50 mm, Indian make. It is used in school and college physics labs to demonstrate refraction and the dispersion of white light.\n\nIdeal for:\n• Refraction and dispersion experiments\n• Finding the angle of minimum deviation\n• Physics lab demonstrations\n\nSpecifications:\n• Size: 50 x 50 mm\n• Origin: India",
+   "short": "Equilateral glass prism, 50 mm sides, 60 degree angles, Indian make",
+   "long": "A clear glass equilateral prism with 50 mm sides, Indian make. It is used in school and college physics labs to demonstrate refraction and the dispersion of white light.\n\nIdeal for:\n• Refraction and dispersion experiments\n• Finding the angle of minimum deviation\n• Physics lab demonstrations\n\nKey features:\n• Equilateral triangular shape (60 degree angles)\n• Clear glass for visible spectrum demonstration\n\nSpecifications:\n• Size: 50 x 50 mm\n• Shape: equilateral, 60 degree angles\n• Material: glass\n• Origin: India",
    "price": 180,
    "stock": "in",
    "featured": 0,
@@ -8152,7 +8152,7 @@ window.SHOP={
     "s2n9u18"
    ],
    "short": "SDC Multifibre DW adjacent fabric, 10 m roll: acetate, cotton, nylon, polyester, acrylic, wool",
-   "long": "SDC Multifibre DW is a multi-fibre adjacent fabric used in textile colour fastness testing to show which fibre types a dyed sample stains. This listing is the 10 metre roll.\n\nIdeal for:\n• Colour fastness to washing, perspiration and similar staining tests\n• Textile and dyeing lab quality control\n\nKey features:\n• Six fibre strips: acetate, cotton, nylon, polyester, acrylic and wool\n• Usable as adjacent fabric in many ISO 105 C and E series fastness tests\n• Stated by the maker to meet chain store fastness test specifications\n\nSpecifications:\n• Brand: SDC\n• Roll length: 10 m",
+   "long": "SDC Multifibre DW is a multi-fibre adjacent fabric used in textile colour fastness testing to show which fibre types a dyed sample stains. This listing is the 10 metre roll.\n\nIdeal for:\n• Colour fastness to washing, perspiration and similar staining tests\n• Textile and dyeing lab quality control\n\nKey features:\n• Woven ribbon with built-in identification weave and SDC security thread\n• Six fibre strips: acetate, cotton, nylon, polyester, acrylic and wool\n• Usable as adjacent fabric in many ISO 105 C and E series fastness tests\n• Stated by the maker to meet chain store fastness test specifications\n\nSpecifications:\n• Brand: SDC\n• Roll length: 10 m",
    "price": 3199,
    "stock": "in",
    "featured": 1,
@@ -8171,8 +8171,8 @@ window.SHOP={
    "subs": [
     "s8fyg6m"
    ],
-   "short": "M-ACS counting scale, 0.1 g to 6 kg. Weighs and counts identical parts",
-   "long": "The M-ACS series digital counting scale weighs items and counts identical small parts by sample weight. It suits stock counting and packing work.\n\nIdeal for:\n• Counting screws, components and small parts\n• Stock and inventory checks\n• Packing and dispatch\n\nKey features:\n• Weighing and parts-counting functions\n• Digital display\n\nSpecifications:\n• Range: 0.1 g to 6 kg (as named)",
+   "short": "M-ACS counting scale, 0.1 g to 6 kg, backlit LCD, rechargeable battery, steel platform",
+   "long": "The M-ACS series digital counting scale weighs items and counts identical small parts by sample weight. It suits stock counting and packing work.\n\nIdeal for:\n• Counting screws, components and small parts\n• Stock and inventory checks\n• Packing and dispatch\n\nKey features:\n• Weighing and parts-counting functions\n• Large backlit LCD display\n• Stainless steel platform\n• Tare, auto zero tracking and overload indication\n• Unit conversion (kg, g, lb, oz)\n• Rechargeable battery with AC adaptor\n\nSpecifications:\n• Range: 0.1 g to 6 kg\n• Display: backlit LCD\n• Power: rechargeable battery / AC adaptor",
    "price": 6000,
    "stock": "in",
    "featured": 0,
@@ -8478,8 +8478,8 @@ window.SHOP={
    "subs": [
     "s2psu6a"
    ],
-   "short": "Handheld digital lux meter, Smart Sensor AS813, auto range, data hold, backlight",
-   "long": "The Smart Sensor AS813 is a handheld digital lux meter for measuring light intensity. It is used to check lighting levels in workplaces and laboratories.\n\nIdeal for:\n• Office, lab and factory lighting checks\n• Classroom and workshop illumination surveys\n\nKey features:\n• Selectable units: lux or foot-candle\n• Auto range measurement\n• Data hold and max/min readings\n• Backlit display\n• Auto power off\n• Powered by a 9V battery\n\nCheck the supplier datasheet for measuring range and accuracy.",
+   "short": "Digital lux meter AS813, 1 lux resolution, lux/fc, data hold, max/min, backlight",
+   "long": "The Smart Sensor AS813 is a handheld digital lux meter for measuring light intensity. It is used to check lighting levels in workplaces and laboratories and also shows temperature.\n\nIdeal for:\n• Office, lab and factory lighting checks\n• Classroom and workshop illumination surveys\n• Greenhouse and general light-level checks\n\nKey features:\n• Selectable units: lux or foot-candle (fc)\n• Auto range measurement\n• Data hold and max/min readings\n• Temperature measurement\n• Backlit display\n• Auto power off\n\nSpecifications:\n• Resolution: 1 lux (0.1 C for temperature)\n• Repeatability: +/-2%\n• Sampling rate: 2 times per second\n• Operating temperature: about 0 to 40 C\n• Power: 9V battery",
    "price": 3200,
    "stock": "in",
    "featured": 0,
@@ -8521,8 +8521,8 @@ window.SHOP={
     "s700fib",
     "sarg0tn"
    ],
-   "short": "Plain glass microscope slides, 76 mm long, box of 72",
-   "long": "Plain, unfrosted glass slides for mounting specimens under a microscope. Supplied in a box of 72 pieces, 76 mm long.\n\nIdeal for:\n• Biology practicals in schools and colleges\n• Preparing temporary wet mounts\n• Staining and observing specimens\n\nSpecifications:\n• Length: 76 mm\n• Type: plain\n• Pack: box of 72 pieces",
+   "short": "Plain glass microscope slides, 76 mm long, standard size, box of 72",
+   "long": "Plain, unfrosted glass slides for mounting specimens under a microscope. Supplied in a box of 72 pieces in the standard 76 mm length.\n\nIdeal for:\n• Biology practicals in schools and colleges\n• Preparing temporary wet mounts\n• Staining and observing specimens\n\nKey features:\n• Standard microscope slide size\n• Clear plain glass, no frosted end\n• Pack of 72 pieces\n\nSpecifications:\n• Length: 76 mm\n• Width: about 26 mm (standard 76 x 26 mm slide size)\n• Type: plain\n• Pack: box of 72 pieces",
    "price": 140,
    "stock": "in",
    "featured": 0,
@@ -8727,7 +8727,7 @@ window.SHOP={
     "siwv6py"
    ],
    "short": "Refractive index nD 1.3300-1.5080 (+/-0.0005), Brix 0-85% (+/-0.2). Digital, 100 uL sample, IP65",
-   "long": "The Hanna HI96800 is a digital handheld refractometer that measures both refractive index and Brix. It needs only a small sample on the prism and gives a result in about 1.5 seconds.\n\nIdeal for:\n• Food and beverage sugar checks\n• Quality control of liquids by refractive index\n• Labs and production floors\n\nKey features:\n• Refractive index and Brix in one meter\n• Temperature display\n• IP65 rated housing\n\nSpecifications:\n• Refractive index: 1.3300 to 1.5080 nD (1.3330 to 1.5040 nD20)\n• RI resolution: 0.0001; accuracy +/-0.0005\n• Brix: 0.0 to 85.0%; resolution 0.1%; accuracy +/-0.2%\n• Temperature: 0.0 to 80.0 C, resolution 0.1 C, accuracy +/-0.3 C\n• Sample volume: 100 uL minimum\n• Response time: about 1.5 seconds\n• Protection: IP65\n\nSupplied with:\n• Battery\n• Instruction manual",
+   "long": "The Hanna HI96800 is a digital handheld refractometer that measures both refractive index and Brix. It needs only a small sample on the prism and gives a result in about 1.5 seconds.\n\nIdeal for:\n• Food and beverage sugar checks\n• Quality control of liquids by refractive index\n• Labs and production floors\n\nKey features:\n• Refractive index and Brix in one meter\n• Temperature display\n• IP65 rated housing\n\nSpecifications:\n• Refractive index: 1.3300 to 1.5080 nD (1.3330 to 1.5040 nD20)\n• RI resolution: 0.0001; accuracy +/-0.0005\n• Brix: 0.0 to 85.0%; resolution 0.1%; accuracy +/-0.2%\n• Temperature: 0.0 to 80.0 C, resolution 0.1 C, accuracy +/-0.3 C\n• Sample volume: 100 uL minimum\n• Response time: about 1.5 seconds\n• Protection: IP65\n\nSupplied with:\n• Battery\n• Instruction manual\n\nWarranty: 6 months.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -8825,7 +8825,7 @@ window.SHOP={
     "c1s1"
    ],
    "short": "COD reactor with 25-vial heating block, 150°C and 105°C presets, timer up to 180 min",
-   "long": "The Hanna HI839800 is a COD reactor (test tube heater) with an aluminum heating block for 25 vials. It is used to digest samples for chemical oxygen demand testing.\n\nIdeal for:\n• COD sample digestion in water and wastewater labs\n• Heating reagent vials to a set temperature\n\nKey features:\n• 25-vial heating block with a well for a reference temperature probe\n• Two preset temperatures: 150°C and 105°C\n• Built-in countdown timer up to 180 minutes\n• Thermal fuse that shuts off the heater on overheating\n• Low and high temperature alerts, status LEDs and LCD display\n\nSpecifications:\n• Capacity: 25 vials\n• Presets: 150°C and 105°C\n• Timer: up to 180 minutes",
+   "long": "The Hanna HI839800 is a COD reactor (test tube heater) with an aluminum heating block for 25 vials. It is used to digest samples for chemical oxygen demand testing.\n\nIdeal for:\n• COD sample digestion in water and wastewater labs\n• Heating reagent vials to a set temperature\n\nKey features:\n• 25-vial heating block with a well for a reference temperature probe\n• Two preset temperatures: 150°C and 105°C\n• Built-in countdown timer up to 180 minutes\n• Thermal fuse that shuts off the heater on overheating\n• Low and high temperature alerts, status LEDs and LCD display\n\nSpecifications:\n• Capacity: 25 vials\n• Presets: 150°C and 105°C\n• Timer: up to 180 minutes\n\nWarranty: 6 months.",
    "price": null,
    "stock": "ask",
    "featured": 0,
@@ -9019,7 +9019,7 @@ window.SHOP={
     "sycngbl"
    ],
    "short": "DO 0.0-50.0 mg/L (0-600%), +/-1%, galvanic probe, backlit LCD",
-   "long": "The Hanna HI9147 is a portable dissolved oxygen meter with a galvanic probe, designed for field and lab measurements. It has a water-resistant body, automatic temperature compensation, and salinity and altitude compensation.\n\nIdeal for:\n• Water quality checks in the field\n• Lab and environmental monitoring\n\nKey features:\n• Galvanic probe with replaceable HDPE membrane caps\n• Manual one-point calibration in saturated air\n• Automatic temperature compensation 0 to 50 C\n• Salinity compensation 0 to 51 g/L\n• Altitude compensation up to 4000 m\n• Backlit LCD\n\nSpecifications:\n• DO range: 0.0 to 50.0 mg/L (0 to 600% O2)\n• DO resolution: 0.1 mg/L or 1% O2\n• DO accuracy: +/-1% of reading at 25 C\n• Temperature: -5.0 to 50.0 C, 0.1 C resolution, +/-0.2 C\n• Power: 3 x 1.5 V AAA batteries\n• Size: 185 x 72 x 36 mm, 450 g\n\nSupplied with:\n• HI76409 probe (cable length chosen at purchase), 2 membranes, 30 mL electrolyte, batteries, instructions, carrying case",
+   "long": "The Hanna HI9147 is a portable dissolved oxygen meter with a galvanic probe, designed for field and lab measurements. It has a water-resistant body, automatic temperature compensation, and salinity and altitude compensation.\n\nIdeal for:\n• Water quality checks in the field\n• Lab and environmental monitoring\n\nKey features:\n• Galvanic probe with replaceable HDPE membrane caps\n• Manual one-point calibration in saturated air\n• Automatic temperature compensation 0 to 50 C\n• Salinity compensation 0 to 51 g/L\n• Altitude compensation up to 4000 m\n• Backlit LCD\n\nSpecifications:\n• DO range: 0.0 to 50.0 mg/L (0 to 600% O2)\n• DO resolution: 0.1 mg/L or 1% O2\n• DO accuracy: +/-1% of reading at 25 C\n• Temperature: -5.0 to 50.0 C, 0.1 C resolution, +/-0.2 C\n• Power: 3 x 1.5 V AAA batteries\n• Size: 185 x 72 x 36 mm, 450 g\n\nSupplied with:\n• HI76409 probe (cable length chosen at purchase), 2 membranes, 30 mL electrolyte, batteries, instructions, carrying case\n\nWarranty: 6 months.",
    "price": 75000,
    "stock": "in",
    "featured": 0,
@@ -9061,8 +9061,8 @@ window.SHOP={
     "seja7me",
     "sarg0tn"
    ],
-   "short": "HTC-2 digital thermo-hygrometer with clock; indoor/outdoor temperature, indoor humidity, min/max memory",
-   "long": "The HTC-2 is a compact digital thermometer and hygrometer with a clock on a large LCD. It shows temperature, humidity and time together and can sit on a table or be hung on a wall.\n\nIdeal for:\n• Monitoring room conditions in labs, stores and offices\n• Home and classroom use\n\nKey features:\n• Large LCD display\n• Temperature and relative humidity readout\n• Clock with calendar and daily alarm\n• Min/max memory\n• Celsius/Fahrenheit switch\n• Desk-top or wall mounting\n• Battery operated",
+   "short": "HTC-2 digital thermo-hygrometer with clock, -50 to 70 C, 10-99% RH, 0.1 C resolution",
+   "long": "The HTC-2 is a compact digital thermometer and hygrometer with a clock on a large LCD. It shows indoor and outdoor temperature, indoor humidity and time together, and can sit on a table or be hung on a wall.\n\nIdeal for:\n• Monitoring room conditions in labs, stores and offices\n• Home and classroom use\n• Checking indoor and outdoor temperature together\n\nKey features:\n• Large LCD display\n• Temperature and relative humidity readout\n• Clock with calendar and daily alarm\n• Min/max memory\n• Celsius/Fahrenheit switch\n• Desk-top or wall mounting\n• Battery operated\n\nSpecifications:\n• Temperature range: -50 to 70 C (-58 to 158 F)\n• Temperature accuracy: +/-1 C, resolution 0.1 C\n• Humidity range: 10 to 99% RH\n• Humidity accuracy: +/-5% RH at 35 to 75% RH, +/-10% otherwise\n• Humidity resolution: 1% RH\n• Size: about 105 x 98 x 24 mm\n• Power: 1 x AAA 1.5V battery",
    "price": 350,
    "stock": "in",
    "featured": 0,
@@ -9298,8 +9298,8 @@ window.SHOP={
    "subs": [
     "s2psu6a"
    ],
-   "short": "Digital sound level meter, 30~130 dB, accuracy +/-1.5 dB, with carry box",
-   "long": "The Smart Sensor AR814 is a handheld digital sound level meter (noise meter) for measuring sound pressure level in decibels. It is supplied with a carry box for storage and transport.\n\nIdeal for:\n• Workplace and factory noise checks\n• Classroom and lab sound level demonstrations\n• Environmental and household noise assessment\n\nKey features:\n• Digital display of sound level in dB\n• Compact handheld body\n\nSpecifications:\n• Measuring range: 30 to 130 dB\n• Accuracy: +/-1.5 dB\n\nSupplied with:\n• Carry box",
+   "short": "Digital sound level meter, 30-130 dB, +/-1.5 dB, A/C weighting, 0.1 dB, carry box",
+   "long": "The Smart Sensor AR814 is a handheld digital sound level meter (noise meter) for measuring sound pressure level in decibels. It is supplied with a carry box for storage and transport.\n\nIdeal for:\n• Workplace and factory noise checks\n• Classroom and lab sound level demonstrations\n• Environmental and household noise assessment\n\nKey features:\n• Digital display of sound level in dB\n• A and C frequency weighting\n• Fast and slow time weighting\n• 1/2 inch electret condenser microphone\n• Compact handheld body\n\nSpecifications:\n• Measuring range: 30 to 130 dB\n• Accuracy: +/-1.5 dB\n• Resolution: 0.1 dB\n• Frequency range: 31.5 Hz to 8.5 kHz\n• Power: 9V battery\n• Size: about 207 x 70 x 29 mm\n• Weight: about 178 g\n\nSupplied with:\n• Carry box",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9338,8 +9338,8 @@ window.SHOP={
    "subs": [
     "sx7k1m7"
    ],
-   "short": "30L portable electric steam sterilizer (autoclave), 9\"x9\" single drum",
-   "long": "This portable electric autoclave is a steam sterilizer with a single 9\"x9\" drum and a 30 litre capacity. It sterilizes instruments, glassware and similar heat-resistant items using pressurized steam.\n\nIdeal for:\n• Small laboratories and clinics\n• Sterilizing instruments and glassware\n\nKey features:\n• Portable electric steam sterilizer\n• Single drum design\n\nSpecifications:\n• Capacity: 30 L\n• Drum size: 9\" x 9\"\n• Type: electric, portable",
+   "short": "30L portable electric steam sterilizer (autoclave), 9\"x9\" single drum, pressure gauge",
+   "long": "This portable electric autoclave is a steam sterilizer with a single 9\"x9\" drum and a 30 litre capacity. It sterilizes instruments, glassware and similar heat-resistant items using pressurized steam.\n\nIdeal for:\n• Small laboratories and clinics\n• Sterilizing instruments and glassware\n• Dental, tattoo and small workshop use\n\nKey features:\n• Portable electric steam sterilizer\n• Single drum design\n• Pressure gauge\n• Safety valve and air-release valve\n\nSpecifications:\n• Capacity: 30 L\n• Drum size: 9\" x 9\"\n• Type: electric, portable\n• Safety valve opens at about 0.14 MPa\n\nNote: Water is added to the rated level before each use. Start counting sterilization time once working pressure is reached and let the unit cool before opening the lid.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9415,7 +9415,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C6H6O2, CAS 123-31-9, M.W. 110.11. Hydroquinone powder, photographic developer and inhibitor. 100 g, Merck.",
-   "long": "Hydroquinone (benzene-1,4-diol) is a white crystalline powder used as a photographic developer and antioxidant.\n\nUses\n• Photographic developer\n• Polymerisation inhibitor\n• Antioxidant\n• Analytical and organic synthesis\n\nSpecifications\n• Chemical name: Hydroquinone (benzene-1,4-diol)\n• Formula: C6H6O2\n• CAS No.: 123-31-9\n• Molecular weight: 110.11\n• Appearance: white to light grey crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nHarmful if swallowed and may cause skin irritation. Avoid dust.\n\nSupplied with\n• 100 g pack",
+   "long": "Hydroquinone (benzene-1,4-diol) is a white crystalline powder used as a photographic developer and antioxidant.\n\nUses\n• Photographic developer\n• Polymerisation inhibitor\n• Antioxidant\n• Analytical and organic synthesis\n\nSpecifications\n• Chemical name: Hydroquinone (benzene-1,4-diol)\n• Formula: C6H6O2\n• CAS No.: 123-31-9\n• Molecular weight: 110.11\n• Appearance: white to light grey crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nHarmful if swallowed and may cause skin irritation. Avoid dust.\n\nSupplied with\n• 100 g pack\n\nSafety: Harmful if swallowed; may cause skin allergy, serious eye damage and is suspected of causing cancer and genetic defects; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9433,7 +9433,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
-   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
+   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9451,7 +9451,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
-   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
+   "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9487,7 +9487,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
-   "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
+   "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack\n\nSafety: Harmful if swallowed; suspected of causing cancer and damaging the unborn child; toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9505,7 +9505,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85. Biological stain, redox indicator, aquarium and water tests. 25 g.",
-   "long": "Methylene blue is a dye used as a biological stain and a redox indicator. It is common in microbiology, teaching labs and aquarium care.\n\nUses\n• Staining bacteria and cells\n• Redox indicator\n• Dye applications\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes, so wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methylene blue, 25 g pack",
+   "long": "Methylene blue is a dye used as a biological stain and a redox indicator. It is common in microbiology, teaching labs and aquarium care.\n\nUses\n• Staining bacteria and cells\n• Redox indicator\n• Dye applications\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes, so wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methylene blue, 25 g pack\n\nSafety: Harmful if swallowed; stains skin and clothes. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9631,7 +9631,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "KSb(OH)6, CAS 12208-13-8, M.W. 262.90, 99%. Reagent for sodium detection, analytical chemistry, histochemistry. 100 g.",
-   "long": "Potassium pyroantimonate is a reagent that gives a white precipitate with sodium. It is used in analysis and histochemistry.\n\nUses\n• Detection of sodium (white precipitate)\n• Analytical chemistry\n• Histochemistry\n\nSpecifications\n• Chemical name: Potassium pyroantimonate\n• Formula: KSb(OH)6 (also written K2H2Sb2O7·4H2O)\n• CAS No.: 12208-13-8\n• Molecular weight: 262.90\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or inhaled. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium pyroantimonate, 100 g pack",
+   "long": "Potassium pyroantimonate is a reagent that gives a white precipitate with sodium. It is used in analysis and histochemistry.\n\nUses\n• Detection of sodium (white precipitate)\n• Analytical chemistry\n• Histochemistry\n\nSpecifications\n• Chemical name: Potassium pyroantimonate\n• Formula: KSb(OH)6 (also written K2H2Sb2O7·4H2O)\n• CAS No.: 12208-13-8\n• Molecular weight: 262.90\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or inhaled. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium pyroantimonate, 100 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9667,7 +9667,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C3H7NO (HCON(CH3)2, DMF), CAS 68-12-2, M.W. 73.09. Polar aprotic solvent for synthesis, polymers and peptides.",
-   "long": "Dimethyl formamide (DMF) is a polar aprotic solvent used in synthesis and chromatography.\n\nUses\n• Organic synthesis\n• Polymers and dyes\n• Peptide chemistry\n• Chromatography\n\nSpecifications\n• Chemical name: Dimethyl formamide (DMF)\n• Formula: C3H7NO (HCON(CH3)2, DMF)\n• CAS No.: 68-12-2\n• Molecular weight: 73.09\n• Assay / purity: 99.5%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nFlammable. Harmful in contact with skin and by inhalation, may damage the unborn child. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Dimethyl formamide, 2.5 L pack",
+   "long": "Dimethyl formamide (DMF) is a polar aprotic solvent used in synthesis and chromatography.\n\nUses\n• Organic synthesis\n• Polymers and dyes\n• Peptide chemistry\n• Chromatography\n\nSpecifications\n• Chemical name: Dimethyl formamide (DMF)\n• Formula: C3H7NO (HCON(CH3)2, DMF)\n• CAS No.: 68-12-2\n• Molecular weight: 73.09\n• Assay / purity: 99.5%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nFlammable. Harmful in contact with skin and by inhalation, may damage the unborn child. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Dimethyl formamide, 2.5 L pack\n\nSafety: Flammable liquid; harmful in contact with skin or if inhaled; causes eye irritation; may damage the unborn child. Wear chemical-resistant gloves, safety goggles and a lab coat. Use in a fume hood and keep away from heat and flames. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9739,7 +9739,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C8H4K2O12Sb2·3H2O (tartar emetic), CAS 28300-74-5, M.W. 667.87. Mordant, analytical chemistry, antimony compounds. 250 g.",
-   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack",
+   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9757,7 +9757,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C8H4K2O12Sb2·3H2O (tartar emetic), CAS 28300-74-5, M.W. 667.87. Mordant, analytical chemistry, antimony compounds. 250 g.",
-   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack",
+   "long": "Potassium antimony tartrate (tartar emetic) is a white crystalline antimony salt. It is used in dyeing, analysis and research.\n\nUses\n• Mordant in dyeing\n• Analytical chemistry\n• Preparation of antimony compounds\n• Research use\n\nSpecifications\n• Chemical name: Potassium antimony(III) tartrate trihydrate (tartar emetic)\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Appearance: white crystalline powder, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium antimony(III) tartrate trihydrate (tartar emetic), 250 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9829,7 +9829,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "KBrO3, CAS 7758-01-2, M.W. 167.00, 99.8%. Strong oxidiser for bromometric titrations, primary standard. 500 g.",
-   "long": "Potassium bromate is a strong oxidising agent of high purity. It serves as a primary standard in bromometric analysis.\n\nUses\n• Bromometric titrations\n• Primary standard\n• Brominating reagents\n• Dough conditioner research\n\nSpecifications\n• Chemical name: Potassium bromate\n• Formula: KBrO3\n• CAS No.: 7758-01-2\n• Molecular weight: 167.00\n• Grade / purity: 99.8%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and possible carcinogen. Keep away from combustible material. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium bromate, 500 g pack",
+   "long": "Potassium bromate is a strong oxidising agent of high purity. It serves as a primary standard in bromometric analysis.\n\nUses\n• Bromometric titrations\n• Primary standard\n• Brominating reagents\n• Dough conditioner research\n\nSpecifications\n• Chemical name: Potassium bromate\n• Formula: KBrO3\n• CAS No.: 7758-01-2\n• Molecular weight: 167.00\n• Grade / purity: 99.8%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and possible carcinogen. Keep away from combustible material. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium bromate, 500 g pack\n\nSafety: Oxidising, toxic if swallowed and may cause cancer. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9847,7 +9847,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Counterstain for Gram staining.",
-   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack",
+   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9865,7 +9865,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C20H19ClN4 (Safranin O), CAS 477-73-6, M.W. 350.84. Counterstain for Gram staining.",
-   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack",
+   "long": "Safranine (Safranin O) is a biological stain used as the pink-red counterstain in Gram staining.\n\nUses\n• Gram staining counterstain\n• Plant tissue staining\n• Cartilage staining\n• Microscopy\n\nSpecifications\n• Chemical name: Safranine (Safranin O)\n• Formula: C20H19ClN4\n• CAS No.: 477-73-6\n• Molecular weight: 350.84\n• Dye content: 85%\n• Appearance: dark red powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStains skin and clothes; wear gloves and avoid contact with eyes. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Safranine, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9883,7 +9883,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2HAsO4·7H2O, CAS 10048-95-0, M.W. 312.01. Analytical reagent and arsenic standard for research.",
-   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack",
+   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9901,7 +9901,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "Na2HAsO4·7H2O, CAS 10048-95-0, M.W. 312.01. Analytical reagent and arsenic standard for research.",
-   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack",
+   "long": "Sodium arsenate heptahydrate is a water-soluble arsenic compound used as a reagent and arsenic standard.\n\nUses\n• Analytical reagent and arsenic standard\n• Chemistry and biology research\n• Wood and glass work\n\nSpecifications\n• Chemical name: Sodium hydrogen arsenate heptahydrate\n• Formula: Na2HAsO4·7H2O\n• CAS No.: 10048-95-0\n• Molecular weight: 312.01\n• Appearance: White crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (arsenic compound). Use only with proper protection, in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium hydrogen arsenate heptahydrate, 100 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9937,7 +9937,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. 99%. Precipitation tests, lead standards, pyrotechnics and mineral processing.",
-   "long": "Lead nitrate is a water-soluble lead salt used as an analytical reagent and as a source of lead ions.\n\nUses\n• Precipitation tests\n• Preparing lead standards\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead(II) nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Grade: 99% assay\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead(II) nitrate, 500 g pack",
+   "long": "Lead nitrate is a water-soluble lead salt used as an analytical reagent and as a source of lead ions.\n\nUses\n• Precipitation tests\n• Preparing lead standards\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead(II) nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Grade: 99% assay\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead(II) nitrate, 500 g pack\n\nSafety: Toxic. May damage fertility or the unborn child and cause organ damage through prolonged exposure; very toxic to aquatic life (lead nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust; wash hands after use; keep away from children and pregnant women; dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -9991,7 +9991,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "BaCl2 (commonly supplied as BaCl2·2H2O), CAS 10361-37-2, M.W. 208.23. Sulfate test and gravimetric analysis reagent.",
-   "long": "Barium chloride is a water-soluble barium salt used as a classic laboratory reagent for sulfate detection.\n\nUses\n• Sulfate testing and gravimetric analysis\n• Water analysis\n• Heat treatment salts\n\nSpecifications\n• Chemical name: Barium chloride\n• Formula: BaCl2 (commonly supplied as BaCl2·2H2O)\n• CAS No.: 10361-37-2 (anhydrous), 10326-27-9 (dihydrate)\n• Molecular weight: 208.23 (anhydrous), 244.26 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride, 500 g pack",
+   "long": "Barium chloride is a water-soluble barium salt used as a classic laboratory reagent for sulfate detection.\n\nUses\n• Sulfate testing and gravimetric analysis\n• Water analysis\n• Heat treatment salts\n\nSpecifications\n• Chemical name: Barium chloride\n• Formula: BaCl2 (commonly supplied as BaCl2·2H2O)\n• CAS No.: 10361-37-2 (anhydrous), 10326-27-9 (dihydrate)\n• Molecular weight: 208.23 (anhydrous), 244.26 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride, 500 g pack\n\nSafety: Harmful or toxic if swallowed or inhaled (soluble barium salts are poisonous; nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and wash hands after use. Keep away from children. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10009,7 +10009,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator, colourless below pH 8.2, pink-red above 10.0.",
-   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack",
+   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact (phenolphthalein is suspected of causing cancer). Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10027,7 +10027,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C20H14O4, CAS 77-09-8, M.W. 318.32. Acid-base indicator, colourless below pH 8.2, pink-red above 10.0.",
-   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack",
+   "long": "Phenolphthalein is an acid-base indicator for titrations. It is colourless below pH 8.2 and turns pink-red above pH 10.0.\n\nUses\n• Acid-base titrations\n• Strong base and weak acid end points\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Phenolphthalein\n• Formula: C20H14O4\n• CAS No.: 77-09-8\n• Molecular weight: 318.32\n• pH transition range: 8.2 (colourless) to 10.0 (pink)\n• Appearance: white to pale yellow powder, dissolves in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHandle with care; avoid dust and skin contact. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Phenolphthalein, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact (phenolphthalein is suspected of causing cancer). Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10171,7 +10171,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "(NH4)2C2O4·H2O, CAS 6009-70-7 (monohydrate), M.W. 142.11 (monohydrate). Calcium precipitant and anticoagulant reagent.",
-   "long": "Ammonium oxalate is a water-soluble salt used for calcium precipitation and as an anticoagulant.\n\nUses\n• Calcium precipitation (calcium oxalate)\n• Anticoagulant in blood tests\n• Analytical reagent\n\nSpecifications\n• Chemical name: Ammonium oxalate monohydrate\n• Formula: (NH4)2C2O4·H2O\n• CAS No.: 6009-70-7 (monohydrate)\n• Molecular weight: 142.11 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or in contact with skin. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium oxalate monohydrate, 500 g pack",
+   "long": "Ammonium oxalate is a water-soluble salt used for calcium precipitation and as an anticoagulant.\n\nUses\n• Calcium precipitation (calcium oxalate)\n• Anticoagulant in blood tests\n• Analytical reagent\n\nSpecifications\n• Chemical name: Ammonium oxalate monohydrate\n• Formula: (NH4)2C2O4·H2O\n• CAS No.: 6009-70-7 (monohydrate)\n• Molecular weight: 142.11 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed or in contact with skin. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium oxalate monohydrate, 500 g pack\n\nSafety: Harmful if swallowed or in contact with skin; causes eye irritation. Wear chemical-resistant gloves, safety goggles and a lab coat. Wash hands after use. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10189,7 +10189,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Cu(CH3COO)2 (often the monohydrate), CAS 142-71-2 / 6046-93-1, M.W. 181.63 / 199.65. Catalyst, pigment and reagent.",
-   "long": "Copper acetate is a blue-green copper salt used in organic synthesis, electroplating and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment and fungicide base\n• Electroplating\n• Analytical reagent\n\nSpecifications\n• Chemical name: Copper(II) acetate\n• Formula: Cu(CH3COO)2 (commonly supplied as the monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Appearance: Blue-green crystals or powder, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and irritating to eyes and skin. Very toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Copper(II) acetate, 500 g pack",
+   "long": "Copper acetate is a blue-green copper salt used in organic synthesis, electroplating and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment and fungicide base\n• Electroplating\n• Analytical reagent\n\nSpecifications\n• Chemical name: Copper(II) acetate\n• Formula: Cu(CH3COO)2 (commonly supplied as the monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Appearance: Blue-green crystals or powder, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and irritating to eyes and skin. Very toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Copper(II) acetate, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Do not pour down drains. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10207,7 +10207,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "(NH4)6Mo7O24·4H2O, CAS 12054-85-2, M.W. 1235.86. Phosphate and silicate reagent (molybdenum blue), 99% AR.",
-   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack",
+   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack\n\nSafety: May cause eye and skin irritation; harmful if swallowed in quantity. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10225,7 +10225,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "(NH4)6Mo7O24·4H2O, CAS 12054-85-2, M.W. 1235.86. Phosphate and silicate reagent (molybdenum blue), 99% AR.",
-   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack",
+   "long": "Ammonium molybdate is the key reagent in the molybdenum blue method for phosphate and silicate.\n\nUses\n• Phosphate and silicate determination\n• Catalyst\n• Biological stains\n\nSpecifications\n• Chemical name: Ammonium molybdate tetrahydrate (ammonium heptamolybdate)\n• Formula: (NH4)6Mo7O24·4H2O\n• CAS No.: 12054-85-2\n• Molecular weight: 1235.86\n• Grade: Assay 99%, AR\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritating to eyes, skin and airways. Avoid dust and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium molybdate tetrahydrate, 250 g pack\n\nSafety: May cause eye and skin irritation; harmful if swallowed in quantity. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10279,7 +10279,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CuSO4, CAS 7758-98-7, M.W. 159.61. Fehling's/Benedict's reagent, fungicide, plating.",
-   "long": "Cupric sulphate is the familiar blue copper salt used in school and industrial labs.\n\nUses\n• Fehling's and Benedict's reagent (sugar test)\n• Fungicide\n• Copper plating\n• Algae control\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric sulphate (copper(II) sulphate)\n• Formula: CuSO4 (commonly supplied as pentahydrate CuSO4·5H2O)\n• CAS No.: 7758-98-7 (anhydrous), 7758-99-8 (pentahydrate)\n• Molecular weight: 159.61 (anhydrous), 249.69 (pentahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric sulphate, 500 g pack",
+   "long": "Cupric sulphate is the familiar blue copper salt used in school and industrial labs.\n\nUses\n• Fehling's and Benedict's reagent (sugar test)\n• Fungicide\n• Copper plating\n• Algae control\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric sulphate (copper(II) sulphate)\n• Formula: CuSO4 (commonly supplied as pentahydrate CuSO4·5H2O)\n• CAS No.: 7758-98-7 (anhydrous), 7758-99-8 (pentahydrate)\n• Molecular weight: 159.61 (anhydrous), 249.69 (pentahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric sulphate, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Do not pour down drains. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10315,7 +10315,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
-   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
+   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle\n\nSafety: Toxic and a strong oxidiser (chromates/dichromates may cause cancer, skin allergy and organ damage; very toxic to aquatic life). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, keep away from combustible materials and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10333,7 +10333,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
-   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
+   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle\n\nSafety: Toxic and a strong oxidiser (chromates/dichromates may cause cancer, skin allergy and organ damage; very toxic to aquatic life). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, keep away from combustible materials and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10351,7 +10351,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
-   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
+   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack\n\nSafety: Toxic and a strong oxidiser (chromates/dichromates may cause cancer, skin allergy and organ damage; very toxic to aquatic life). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, keep away from combustible materials and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10369,7 +10369,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
-   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
+   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack\n\nSafety: Toxic and a strong oxidiser (chromates/dichromates may cause cancer, skin allergy and organ damage; very toxic to aquatic life). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, keep away from combustible materials and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10387,7 +10387,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Ba(NO3)2, CAS 10022-31-8, M.W. 261.34. Pyrotechnics, glass, ceramics and analytical reagent.",
-   "long": "Barium nitrate is a white crystalline barium salt known for giving a green flame colour.\n\nUses\n• Pyrotechnics (green flame)\n• Glass and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium nitrate\n• Formula: Ba(NO3)2\n• CAS No.: 10022-31-8\n• Molecular weight: 261.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser and toxic if swallowed. Keep away from combustible materials and food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium nitrate, 500 g pack",
+   "long": "Barium nitrate is a white crystalline barium salt known for giving a green flame colour.\n\nUses\n• Pyrotechnics (green flame)\n• Glass and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium nitrate\n• Formula: Ba(NO3)2\n• CAS No.: 10022-31-8\n• Molecular weight: 261.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser and toxic if swallowed. Keep away from combustible materials and food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium nitrate, 500 g pack\n\nSafety: Harmful or toxic if swallowed or inhaled (soluble barium salts are poisonous; nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and wash hands after use. Keep away from children. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10405,7 +10405,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "(NH4)2S2O8, CAS 7727-54-0, M.W. 228.20. Oxidiser and initiator for PAGE gels and polymerisation.",
-   "long": "Ammonium persulfate is a strong oxidiser and a standard radical initiator for gel preparation.\n\nUses\n• Radical initiator for polymerisation\n• Polyacrylamide gel electrophoresis (PAGE)\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Ammonium persulfate\n• Formula: (NH4)2S2O8\n• CAS No.: 7727-54-0\n• Molecular weight: 228.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions; avoid dust and keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium persulfate, 500 g pack",
+   "long": "Ammonium persulfate is a strong oxidiser and a standard radical initiator for gel preparation.\n\nUses\n• Radical initiator for polymerisation\n• Polyacrylamide gel electrophoresis (PAGE)\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Ammonium persulfate\n• Formula: (NH4)2S2O8\n• CAS No.: 7727-54-0\n• Molecular weight: 228.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions; avoid dust and keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium persulfate, 500 g pack\n\nSafety: Oxidiser: may intensify fire. Harmful if swallowed; irritates skin, eyes and the respiratory tract and may cause allergic reactions when inhaled. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials, reducing agents and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10423,7 +10423,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2MoO4 (commonly dihydrate), CAS 7631-95-0 / 10102-40-6, M.W. 205.92 / 241.95, 99%. Phosphate reagent, micronutrient. 100 g.",
-   "long": "Sodium molybdate is a water-soluble molybdenum salt used in analysis, agriculture and culture media.\n\nUses\n• Reagent for phosphate and phenol testing\n• Corrosion inhibitor\n• Micronutrient in fertiliser\n• Culture media\n\nSpecifications\n• Chemical name: Sodium molybdate\n• Formula: Na2MoO4 (commonly supplied as dihydrate Na2MoO4·2H2O)\n• CAS No.: 7631-95-0 (anhydrous), 10102-40-6 (dihydrate)\n• Molecular weight: 205.92 (anhydrous), 241.95 (dihydrate)\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium molybdate, 100 g pack",
+   "long": "Sodium molybdate is a water-soluble molybdenum salt used in analysis, agriculture and culture media.\n\nUses\n• Reagent for phosphate and phenol testing\n• Corrosion inhibitor\n• Micronutrient in fertiliser\n• Culture media\n\nSpecifications\n• Chemical name: Sodium molybdate\n• Formula: Na2MoO4 (commonly supplied as dihydrate Na2MoO4·2H2O)\n• CAS No.: 7631-95-0 (anhydrous), 10102-40-6 (dihydrate)\n• Molecular weight: 205.92 (anhydrous), 241.95 (dihydrate)\n• Grade / purity: 99%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium molybdate, 100 g pack\n\nSafety: May cause eye and skin irritation; harmful if swallowed in quantity. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10459,7 +10459,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Cu(CH3COO)2, CAS 142-71-2, M.W. 181.63. Catalyst, oxidiser, pigment and analytical reagent.",
-   "long": "Cupric acetate is a blue-green copper salt used in synthesis and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment\n• Fungicide base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric acetate (copper(II) acetate)\n• Formula: Cu(CH3COO)2 (commonly supplied as monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric acetate, 500 g pack",
+   "long": "Cupric acetate is a blue-green copper salt used in synthesis and analysis.\n\nUses\n• Catalyst and oxidiser in organic synthesis\n• Pigment\n• Fungicide base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric acetate (copper(II) acetate)\n• Formula: Cu(CH3COO)2 (commonly supplied as monohydrate Cu(CH3COO)2·H2O)\n• CAS No.: 142-71-2 (anhydrous), 6046-93-1 (monohydrate)\n• Molecular weight: 181.63 (anhydrous), 199.65 (monohydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric acetate, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Do not pour down drains. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10495,7 +10495,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2S2O5, CAS 7681-57-4, M.W. 190.11. Reducing agent and preservative for dechlorination, food, wine and photography.",
-   "long": "Sodium metabisulfite is a white powder used as a reducing agent, antioxidant and preservative.\n\nUses\n• Antioxidant and preservative for food and wine\n• Dechlorination\n• Photographic use\n• Analytical use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Appearance: White crystalline powder, soluble in water, releases sulfur dioxide with acids\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack",
+   "long": "Sodium metabisulfite is a white powder used as a reducing agent, antioxidant and preservative.\n\nUses\n• Antioxidant and preservative for food and wine\n• Dechlorination\n• Photographic use\n• Analytical use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Appearance: White crystalline powder, soluble in water, releases sulfur dioxide with acids\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage. Releases toxic sulphur dioxide gas on contact with acids. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from acids; may trigger asthma in sensitive people. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10549,7 +10549,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "NaN3, CAS 26628-22-8, M.W. 65.01. Preservative for lab reagents and buffers, organic synthesis. 100 g.",
-   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack\n\nSafety: Fatal if swallowed or in contact with skin. Forms explosive azides with copper, lead and their alloys and releases toxic gas with acids. Wear chemical-resistant gloves, safety goggles and a lab coat. Never pour down metal drains; dispose of as hazardous waste. Keep locked up. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10567,7 +10567,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "NaN3, CAS 26628-22-8, M.W. 65.01. Preservative for lab reagents and buffers, organic synthesis. 100 g.",
-   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "long": "Sodium azide is a powerful preservative used at low concentration in laboratory reagents and buffers.\n\nUses\n• Preservative for reagents and buffers\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid and with heavy metals to form explosive azides. Use gloves and a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack\n\nSafety: Fatal if swallowed or in contact with skin. Forms explosive azides with copper, lead and their alloys and releases toxic gas with acids. Wear chemical-resistant gloves, safety goggles and a lab coat. Never pour down metal drains; dispose of as hazardous waste. Keep locked up. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10585,7 +10585,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Pb(CH3COO)2, CAS 301-04-2, M.W. 325.29. Sulfide test (lead acetate paper) and analytical reagent.",
-   "long": "Lead acetate is a lead salt used for sulfide detection and in analytical chemistry.\n\nUses\n• Sulfide testing (lead acetate paper)\n• Analytical chemistry\n• Dyes and hair dye base\n\nSpecifications\n• Chemical name: Lead acetate\n• Formula: Pb(CH3COO)2 (commonly supplied as trihydrate Pb(CH3COO)2·3H2O)\n• CAS No.: 301-04-2 (anhydrous), 6080-56-4 (trihydrate)\n• Molecular weight: 325.29 (anhydrous), 379.33 (trihydrate)\n• Assay / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, harmful to the unborn child and a suspected carcinogen. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead acetate, 500 g pack",
+   "long": "Lead acetate is a lead salt used for sulfide detection and in analytical chemistry.\n\nUses\n• Sulfide testing (lead acetate paper)\n• Analytical chemistry\n• Dyes and hair dye base\n\nSpecifications\n• Chemical name: Lead acetate\n• Formula: Pb(CH3COO)2 (commonly supplied as trihydrate Pb(CH3COO)2·3H2O)\n• CAS No.: 301-04-2 (anhydrous), 6080-56-4 (trihydrate)\n• Molecular weight: 325.29 (anhydrous), 379.33 (trihydrate)\n• Assay / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, harmful to the unborn child and a suspected carcinogen. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead acetate, 500 g pack\n\nSafety: Toxic. May damage fertility or the unborn child and cause organ damage through prolonged exposure; very toxic to aquatic life (lead nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust; wash hands after use; keep away from children and pregnant women; dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10603,7 +10603,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2C2O4, CAS 62-76-0, M.W. 134.00. Primary standard for standardising KMnO4; calcium precipitation. 500 g.",
-   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack",
+   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack\n\nSafety: Harmful if swallowed or in contact with skin; causes eye irritation. Wear chemical-resistant gloves, safety goggles and a lab coat. Wash hands after use. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10621,7 +10621,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "Na2C2O4, CAS 62-76-0, M.W. 134.00. Primary standard for standardising KMnO4; calcium precipitation. 500 g.",
-   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack",
+   "long": "Sodium oxalate is a primary standard used to standardise potassium permanganate solution.\n\nUses\n• Standardising potassium permanganate (KMnO4)\n• Calcium precipitation\n• Analytical titrations\n\nSpecifications\n• Chemical name: Sodium oxalate\n• Formula: Na2C2O4\n• CAS No.: 62-76-0\n• Molecular weight: 134.00\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or in contact with skin. Avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium oxalate, 500 g pack\n\nSafety: Harmful if swallowed or in contact with skin; causes eye irritation. Wear chemical-resistant gloves, safety goggles and a lab coat. Wash hands after use. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10639,7 +10639,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2SiO3, CAS 6834-92-0 / 10213-79-3, M.W. 122.06 / 212.14, 98%. Detergent builder, corrosion inhibitor, adhesives. 500 g.",
-   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack",
+   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10657,7 +10657,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "Na2SiO3, CAS 6834-92-0 / 10213-79-3, M.W. 122.06 / 212.14, 98%. Detergent builder, corrosion inhibitor, adhesives. 500 g.",
-   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack",
+   "long": "Sodium metasilicate powder is an alkaline silicate used in cleaning and industry. It is supplied as anhydrous or pentahydrate.\n\nUses\n• Detergent builder and cleaning\n• Corrosion inhibitor\n• Water treatment\n• Adhesives and ceramics\n\nSpecifications\n• Chemical name: Sodium metasilicate\n• Formula: Na2SiO3 (anhydrous; also supplied as pentahydrate Na2SiO3·5H2O)\n• CAS No.: 6834-92-0 (anhydrous), 10213-79-3 (pentahydrate)\n• Molecular weight: 122.06 (anhydrous), 212.14 (pentahydrate)\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes burns, so wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metasilicate, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10675,7 +10675,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2[Fe(CN)5NO]·2H2O, CAS 13755-38-9, M.W. 297.95, 98%. Ketone (Rothera's), sulfide and cysteine tests. 100 g.",
-   "long": "Sodium nitroprusside is a reagent used for ketone and sulfide tests. It is light sensitive.\n\nUses\n• Rothera's test for ketones\n• Sulfide detection\n• Cysteine detection\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Sodium nitroprusside (dihydrate)\n• Formula: Na2[Fe(CN)5NO]·2H2O\n• CAS No.: 13755-38-9 (dihydrate)\n• Molecular weight: 297.95 (dihydrate)\n• Grade / purity: 98%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Light-sensitive, so store in the dark. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium nitroprusside (dihydrate), 100 g pack",
+   "long": "Sodium nitroprusside is a reagent used for ketone and sulfide tests. It is light sensitive.\n\nUses\n• Rothera's test for ketones\n• Sulfide detection\n• Cysteine detection\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Sodium nitroprusside (dihydrate)\n• Formula: Na2[Fe(CN)5NO]·2H2O\n• CAS No.: 13755-38-9 (dihydrate)\n• Molecular weight: 297.95 (dihydrate)\n• Grade / purity: 98%\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Light-sensitive, so store in the dark. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium nitroprusside (dihydrate), 100 g pack\n\nSafety: Toxic if swallowed (vanadium/cyanide-releasing compound); harmful to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust; do not mix with acids. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10693,7 +10693,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C7H6O3 (2-hydroxybenzoic acid), CAS 69-72-7, M.W. 138.12, 99%. Aspirin synthesis, preservative, iron test. 500 g.",
-   "long": "Salicylic acid is a white organic acid used in synthesis, skin products and analysis.\n\nUses\n• Aspirin synthesis\n• Keratolytic and preservative in skin products\n• Analytical reagent (iron test)\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Salicylic acid (2-hydroxybenzoic acid)\n• Formula: C7H6O3\n• CAS No.: 69-72-7\n• Molecular weight: 138.12\n• Grade / purity: 99%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Eye irritant, so wear eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Salicylic acid (2-hydroxybenzoic acid), 500 g pack",
+   "long": "Salicylic acid is a white organic acid used in synthesis, skin products and analysis.\n\nUses\n• Aspirin synthesis\n• Keratolytic and preservative in skin products\n• Analytical reagent (iron test)\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Salicylic acid (2-hydroxybenzoic acid)\n• Formula: C7H6O3\n• CAS No.: 69-72-7\n• Molecular weight: 138.12\n• Grade / purity: 99%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Eye irritant, so wear eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Salicylic acid (2-hydroxybenzoic acid), 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10711,7 +10711,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C6H6N4O4, CAS 119-26-6, M.W. 198.14. Brady's reagent for aldehydes and ketones. 25 g, Merck, India.",
-   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack",
+   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack\n\nSafety: Flammable solid, may be explosive when dry (usually supplied wetted); harmful if swallowed. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep damp, away from heat and friction, and do not let it dry out. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10729,7 +10729,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C6H6N4O4, CAS 119-26-6, M.W. 198.14. Brady's reagent for aldehydes and ketones. 25 g, Merck, India.",
-   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack",
+   "long": "2,4-Dinitrophenylhydrazine (Brady's reagent) is used to test for aldehydes and ketones. It forms an orange-yellow precipitate.\n\nUses\n• Testing for aldehydes and ketones\n• Preparing hydrazone derivatives\n• Organic chemistry labs and teaching\n\nSpecifications\n• Chemical name: 2,4-Dinitrophenylhydrazine\n• Formula: C6H6N4O4 ((O2N)2C6H3NHNH2)\n• CAS No.: 119-26-6\n• Molecular weight: 198.14\n• Appearance: red to orange crystalline solid, usually supplied wetted with water\n• Brand: Merck\n• Origin: India\n• Pack size: 25 g\n\nSafety\nFlammable solid and can be explosive when dry. Keep wetted, away from heat and shock. For laboratory use only.\n\nSupplied with\n• 25 g pack\n\nSafety: Flammable solid, may be explosive when dry (usually supplied wetted); harmful if swallowed. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep damp, away from heat and friction, and do not let it dry out. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10765,7 +10765,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Bi(NO3)3·5H2O, CAS 10035-06-0, M.W. 485.07. Bismuth source, Dragendorff reagent and catalyst.",
-   "long": "Bismuth(III) nitrate is a bismuth salt used as a starting material and analytical reagent.\n\nUses\n• Source of bismuth compounds\n• Analytical chemistry (Dragendorff reagent)\n• Catalysis\n\nSpecifications\n• Chemical name: Bismuth(III) nitrate pentahydrate\n• Formula: Bi(NO3)3·5H2O\n• CAS No.: 10035-06-0 (pentahydrate)\n• Molecular weight: 485.07 (pentahydrate)\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Irritant to skin and eyes. Keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bismuth(III) nitrate pentahydrate, 100 g pack",
+   "long": "Bismuth(III) nitrate is a bismuth salt used as a starting material and analytical reagent.\n\nUses\n• Source of bismuth compounds\n• Analytical chemistry (Dragendorff reagent)\n• Catalysis\n\nSpecifications\n• Chemical name: Bismuth(III) nitrate pentahydrate\n• Formula: Bi(NO3)3·5H2O\n• CAS No.: 10035-06-0 (pentahydrate)\n• Molecular weight: 485.07 (pentahydrate)\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Irritant to skin and eyes. Keep away from combustible materials. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bismuth(III) nitrate pentahydrate, 100 g pack\n\nSafety: Oxidiser and irritant; may intensify fire. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10855,7 +10855,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C14H14N3NaO3S, CAS 547-58-0, M.W. 327.33. Acid-base indicator, red below pH 3.1, yellow-orange above 4.4.",
-   "long": "Methyl orange is an acid-base indicator used for titrations of strong acids with weak bases.\n\nUses\n• Acid-base titrations\n• Alkalinity determination\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• pH transition range: 3.1 (red) to 4.4 (yellow)\n• Appearance: orange-yellow powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Wear gloves and wash hands after use. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack",
+   "long": "Methyl orange is an acid-base indicator used for titrations of strong acids with weak bases.\n\nUses\n• Acid-base titrations\n• Alkalinity determination\n• pH indicator solutions\n• Teaching labs\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• pH transition range: 3.1 (red) to 4.4 (yellow)\n• Appearance: orange-yellow powder, soluble in water\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Wear gloves and wash hands after use. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10891,7 +10891,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CoCl2, CAS 7646-79-9, M.W. 129.84. Humidity indicator (blue dry, pink wet) and reagent.",
-   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack",
+   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack\n\nSafety: May cause allergic skin or breathing reactions and cancer by inhalation; harmful if swallowed; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10909,7 +10909,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "CoCl2, CAS 7646-79-9, M.W. 129.84. Humidity indicator (blue dry, pink wet) and reagent.",
-   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack",
+   "long": "Cobalt(II) chloride is a cobalt salt best known as a humidity indicator that is blue when dry and pink when wet.\n\nUses\n• Humidity indicator (blue dry, pink wet)\n• Catalyst\n• Electroplating and ceramics\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cobalt(II) chloride\n• Formula: CoCl2 (commonly supplied as hexahydrate CoCl2·6H2O)\n• CAS No.: 7646-79-9 (anhydrous), 7791-13-1 (hexahydrate)\n• Molecular weight: 129.84 (anhydrous), 237.93 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic, suspected carcinogen and skin sensitiser. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cobalt(II) chloride, 500 g pack\n\nSafety: May cause allergic skin or breathing reactions and cancer by inhalation; harmful if swallowed; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10927,7 +10927,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "K2S2O8, CAS 7727-21-1, M.W. 270.32, 98%. Strong oxidiser, radical initiator, COD and nitrogen digestion. 500 g.",
-   "long": "Potassium persulfate is a strong oxidiser and a source of free radicals. It is used in water analysis and polymer work.\n\nUses\n• Radical initiator for polymerisation\n• COD and total nitrogen digestion\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Potassium persulfate\n• Formula: K2S2O8\n• CAS No.: 7727-21-1\n• Molecular weight: 270.32\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions, so avoid dust and keep away from combustibles. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium persulfate, 500 g pack",
+   "long": "Potassium persulfate is a strong oxidiser and a source of free radicals. It is used in water analysis and polymer work.\n\nUses\n• Radical initiator for polymerisation\n• COD and total nitrogen digestion\n• Etching\n• Bleaching\n\nSpecifications\n• Chemical name: Potassium persulfate\n• Formula: K2S2O8\n• CAS No.: 7727-21-1\n• Molecular weight: 270.32\n• Grade / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Can cause allergic reactions, so avoid dust and keep away from combustibles. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium persulfate, 500 g pack\n\nSafety: Oxidiser: may intensify fire. Harmful if swallowed; irritates skin, eyes and the respiratory tract and may cause allergic reactions when inhaled. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials, reducing agents and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10945,7 +10945,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Pb(NO3)2, CAS 10099-74-8, M.W. 331.21. Lead standards, precipitation tests, pyrotechnics.",
-   "long": "Lead nitrate is a white, water-soluble lead salt used as an analytical reagent.\n\nUses\n• Analytical reagent (lead standards, precipitation tests)\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Appearance: white crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead nitrate, 500 g pack",
+   "long": "Lead nitrate is a white, water-soluble lead salt used as an analytical reagent.\n\nUses\n• Analytical reagent (lead standards, precipitation tests)\n• Matches and pyrotechnics\n• Mineral processing\n\nSpecifications\n• Chemical name: Lead nitrate\n• Formula: Pb(NO3)2\n• CAS No.: 10099-74-8\n• Molecular weight: 331.21\n• Appearance: white crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and harmful to the unborn child. Oxidiser. Use gloves, avoid dust, dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Lead nitrate, 500 g pack\n\nSafety: Toxic. May damage fertility or the unborn child and cause organ damage through prolonged exposure; very toxic to aquatic life (lead nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust; wash hands after use; keep away from children and pregnant women; dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -10963,7 +10963,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C13H14N4O (1,5-diphenylcarbohydrazide), CAS 140-22-7, M.W. 242.28. Colorimetric reagent for chromium(VI), violet colour.",
-   "long": "Diphenyl carbazide is a colorimetric reagent best known for detecting chromium(VI).\n\nUses\n• Chromium(VI) test (violet colour)\n• Redox indicator\n• Reagent for mercury and other metals\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O (1,5-diphenylcarbohydrazide)\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay / purity: 98.5%\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack",
+   "long": "Diphenyl carbazide is a colorimetric reagent best known for detecting chromium(VI).\n\nUses\n• Chromium(VI) test (violet colour)\n• Redox indicator\n• Reagent for mercury and other metals\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O (1,5-diphenylcarbohydrazide)\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay / purity: 98.5%\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11017,7 +11017,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Ni(NO3)2 (commonly hexahydrate), CAS 13138-45-9 / 13478-00-7, M.W. 182.70 / 290.79. Nickel source for catalysts, plating, ceramics. 250 g.",
-   "long": "Nickel nitrate is a green, water-soluble nickel salt, commonly supplied as the hexahydrate. It is a convenient source of nickel for research and industry.\n\nUses\n• Catalyst preparation\n• Electroplating\n• Ceramics and glass colouring\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Nickel nitrate\n• Formula: Ni(NO3)2 (commonly supplied as hexahydrate Ni(NO3)2·6H2O)\n• CAS No.: 13138-45-9 (anhydrous), 13478-00-7 (hexahydrate)\n• Molecular weight: 182.70 (anhydrous), 290.79 (hexahydrate)\n• Appearance: green crystals, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Nickel nitrate, 250 g pack",
+   "long": "Nickel nitrate is a green, water-soluble nickel salt, commonly supplied as the hexahydrate. It is a convenient source of nickel for research and industry.\n\nUses\n• Catalyst preparation\n• Electroplating\n• Ceramics and glass colouring\n• Analytical chemistry\n\nSpecifications\n• Chemical name: Nickel nitrate\n• Formula: Ni(NO3)2 (commonly supplied as hexahydrate Ni(NO3)2·6H2O)\n• CAS No.: 13138-45-9 (anhydrous), 13478-00-7 (hexahydrate)\n• Molecular weight: 182.70 (anhydrous), 290.79 (hexahydrate)\n• Appearance: green crystals, soluble in water\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser, toxic and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Nickel nitrate, 250 g pack\n\nSafety: Oxidiser. May cause cancer and allergic skin or breathing reactions; harmful if swallowed; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and keep away from combustible materials. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11105,7 +11105,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "BaCl2·2H2O, CAS 10326-27-9, M.W. 244.26. AR 99%. Sulfate test and gravimetric analysis reagent.",
-   "long": "Barium chloride dihydrate is a water-soluble barium salt used as the standard reagent for detecting and weighing sulfate.\n\nUses\n• Sulfate testing\n• Gravimetric analysis of sulfate (white BaSO4 precipitate)\n• Water analysis\n\nSpecifications\n• Chemical name: Barium chloride dihydrate\n• Formula: BaCl2·2H2O\n• CAS No.: 10326-27-9\n• Molecular weight: 244.26\n• Grade: AR, assay 99%\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride dihydrate, 500 g pack",
+   "long": "Barium chloride dihydrate is a water-soluble barium salt used as the standard reagent for detecting and weighing sulfate.\n\nUses\n• Sulfate testing\n• Gravimetric analysis of sulfate (white BaSO4 precipitate)\n• Water analysis\n\nSpecifications\n• Chemical name: Barium chloride dihydrate\n• Formula: BaCl2·2H2O\n• CAS No.: 10326-27-9\n• Molecular weight: 244.26\n• Grade: AR, assay 99%\n• Appearance: White crystals, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n\nSafety\nToxic if swallowed. Soluble barium salts are poisonous. Wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium chloride dihydrate, 500 g pack\n\nSafety: Harmful or toxic if swallowed or inhaled (soluble barium salts are poisonous; nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and wash hands after use. Keep away from children. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11123,7 +11123,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C4H10O ((C2H5)2O), CAS 60-29-7, M.W. 74.12. Solvent for extraction, synthesis and Grignard reactions.",
-   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack",
+   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack\n\nSafety: Extremely flammable liquid and vapour; may form explosive peroxides on storage; vapours may cause drowsiness. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from heat, sparks and open flames, use in a well-ventilated area, keep tightly closed and do not store opened bottles for long. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11141,7 +11141,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C4H10O ((C2H5)2O), CAS 60-29-7, M.W. 74.12. Solvent for extraction, synthesis and Grignard reactions.",
-   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack",
+   "long": "Diethyl ether is a volatile solvent widely used for extraction and organic reactions.\n\nUses\n• Solvent for extraction\n• Organic synthesis\n• Grignard reactions\n• Chromatography\n\nSpecifications\n• Chemical name: Diethyl ether\n• Formula: C4H10O ((C2H5)2O)\n• CAS No.: 60-29-7\n• Molecular weight: 74.12\n• Assay / purity: 99%\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nExtremely flammable. Forms explosive peroxides on storage. Keep away from flames and sparks, use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Diethyl ether, 2.5 L pack\n\nSafety: Extremely flammable liquid and vapour; may form explosive peroxides on storage; vapours may cause drowsiness. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from heat, sparks and open flames, use in a well-ventilated area, keep tightly closed and do not store opened bottles for long. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11195,7 +11195,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C13H14N4O, CAS 140-22-7, M.W. 242.28. Colorimetric reagent for chromium (VI) and other metals.",
-   "long": "Diphenyl carbazide (1,5-diphenylcarbohydrazide) is a colorimetric reagent that gives a violet colour with chromium (VI).\n\nUses\n• Chromium (VI) detection\n• Redox indicator\n• Mercury and other metal tests\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay: 98.5%\n• Appearance: white to pale pink crystalline powder\n• Pack size: 25 g\n• Brand: Merck\n\nSafety\nAvoid contact with skin and eyes; wear gloves and handle with care. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack",
+   "long": "Diphenyl carbazide (1,5-diphenylcarbohydrazide) is a colorimetric reagent that gives a violet colour with chromium (VI).\n\nUses\n• Chromium (VI) detection\n• Redox indicator\n• Mercury and other metal tests\n\nSpecifications\n• Chemical name: Diphenyl carbazide (1,5-diphenylcarbohydrazide)\n• Formula: C13H14N4O\n• CAS No.: 140-22-7\n• Molecular weight: 242.28\n• Assay: 98.5%\n• Appearance: white to pale pink crystalline powder\n• Pack size: 25 g\n• Brand: Merck\n\nSafety\nAvoid contact with skin and eyes; wear gloves and handle with care. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Diphenyl carbazide, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11249,7 +11249,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C20H6Br4Na2O5 (eosin Y, disodium salt), CAS 17372-87-1, M.W. 691.85. Red-pink acidic dye for H&E counterstaining.",
-   "long": "Eosin yellow is a red-pink acidic dye used as a counterstain in microscopy.\n\nUses\n• Counterstain in histology (H&E stain)\n• Cytoplasm staining\n• Haematology\n\nSpecifications\n• Chemical name: Eosin yellow (eosin Y, disodium salt)\n• Formula: C20H6Br4Na2O5 (eosin Y, disodium salt)\n• CAS No.: 17372-87-1\n• Molecular weight: 691.85\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eosin yellow, 25 g pack",
+   "long": "Eosin yellow is a red-pink acidic dye used as a counterstain in microscopy.\n\nUses\n• Counterstain in histology (H&E stain)\n• Cytoplasm staining\n• Haematology\n\nSpecifications\n• Chemical name: Eosin yellow (eosin Y, disodium salt)\n• Formula: C20H6Br4Na2O5 (eosin Y, disodium salt)\n• CAS No.: 17372-87-1\n• Molecular weight: 691.85\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eosin yellow, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11267,7 +11267,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C21H14Br4O5S, CAS 76-60-8, M.W. 698.01. pH indicator, yellow at pH 3.8 to blue at pH 5.4.",
-   "long": "Bromocresol green is a pH indicator dye that changes colour in the mildly acidic range.\n\nUses\n• Acid-base titration indicator\n• Albumin assay\n• TLC (thin layer chromatography)\n\nSpecifications\n• Chemical name: Bromocresol green\n• Formula: C21H14Br4O5S\n• CAS No.: 76-60-8\n• Molecular weight: 698.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromocresol green, 100 g pack",
+   "long": "Bromocresol green is a pH indicator dye that changes colour in the mildly acidic range.\n\nUses\n• Acid-base titration indicator\n• Albumin assay\n• TLC (thin layer chromatography)\n\nSpecifications\n• Chemical name: Bromocresol green\n• Formula: C21H14Br4O5S\n• CAS No.: 76-60-8\n• Molecular weight: 698.01\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromocresol green, 100 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11285,7 +11285,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "AlCl3 / AlCl3·6H2O, CAS 7446-70-0 / 7784-13-6, M.W. 133.34 / 241.43. Lewis acid catalyst and water treatment coagulant.",
-   "long": "Aluminium chloride is a Lewis acid used as a catalyst and coagulant.\n\nUses\n• Friedel-Crafts catalyst\n• Water treatment coagulant\n• Antiperspirant base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Aluminium chloride\n• Formula: AlCl3 (anhydrous) or AlCl3·6H2O (hexahydrate)\n• CAS No.: 7446-70-0 (anhydrous), 7784-13-6 (hexahydrate)\n• Molecular weight: 133.34 (anhydrous), 241.43 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. The anhydrous form reacts with moisture and releases HCl fumes, so keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium chloride, 500 g pack",
+   "long": "Aluminium chloride is a Lewis acid used as a catalyst and coagulant.\n\nUses\n• Friedel-Crafts catalyst\n• Water treatment coagulant\n• Antiperspirant base\n• Analytical reagent\n\nSpecifications\n• Chemical name: Aluminium chloride\n• Formula: AlCl3 (anhydrous) or AlCl3·6H2O (hexahydrate)\n• CAS No.: 7446-70-0 (anhydrous), 7784-13-6 (hexahydrate)\n• Molecular weight: 133.34 (anhydrous), 241.43 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. The anhydrous form reacts with moisture and releases HCl fumes, so keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aluminium chloride, 500 g pack\n\nSafety: Corrosive; reacts violently with water releasing hydrogen chloride fumes. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep dry and tightly closed; open in a ventilated area. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11303,7 +11303,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CaO (quicklime), CAS 1305-78-8, M.W. 56.08. Drying agent, flux, soda-lime and cement.",
-   "long": "Calcium oxide, or quicklime, is a strongly basic white solid that reacts with water to make calcium hydroxide.\n\nUses\n• Drying agent (for example to dry alcohol)\n• Flux\n• Soda-lime and lime production\n• Cement\n\nSpecifications\n• Chemical name: Calcium oxide (quicklime)\n• Formula: CaO (quicklime)\n• CAS No.: 1305-78-8\n• Molecular weight: 56.08\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Reacts violently with water, generating heat. Protect eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium oxide, 500 g pack",
+   "long": "Calcium oxide, or quicklime, is a strongly basic white solid that reacts with water to make calcium hydroxide.\n\nUses\n• Drying agent (for example to dry alcohol)\n• Flux\n• Soda-lime and lime production\n• Cement\n\nSpecifications\n• Chemical name: Calcium oxide (quicklime)\n• Formula: CaO (quicklime)\n• CAS No.: 1305-78-8\n• Molecular weight: 56.08\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Reacts violently with water, generating heat. Protect eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium oxide, 500 g pack\n\nSafety: Causes severe eye damage and skin and respiratory irritation; reacts with water giving off heat. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and keep dry. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11393,7 +11393,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85. Biological stain, redox indicator and dye.",
-   "long": "Methylene blue AR is a biological stain used for bacteria and cells in microscopy. It is also a redox indicator and dye.\n\nUses\n• Microscopy staining of bacteria and cells\n• Redox indicator\n• Dye use\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Grade: AR\n• Appearance: dark green crystals or powder, blue in solution\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes; wear gloves. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methylene blue AR, 25 g pack",
+   "long": "Methylene blue AR is a biological stain used for bacteria and cells in microscopy. It is also a redox indicator and dye.\n\nUses\n• Microscopy staining of bacteria and cells\n• Redox indicator\n• Dye use\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Grade: AR\n• Appearance: dark green crystals or powder, blue in solution\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes; wear gloves. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Methylene blue AR, 25 g pack\n\nSafety: Harmful if swallowed; stains skin and clothes. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11411,7 +11411,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CCl3COOH (C2HCl3O2), CAS 76-03-9, M.W. 163.39. Precipitates proteins and nucleic acids; sample preparation.",
-   "long": "Trichloroacetic acid is a strong organic acid widely used to precipitate proteins and nucleic acids.\n\nUses\n• Protein and nucleic acid precipitation\n• Sample preparation\n• Dermatology peels\n• Organic synthesis\n\nSpecifications\n• Chemical name: Trichloroacetic acid\n• Formula: CCl3COOH (C2HCl3O2)\n• CAS No.: 76-03-9\n• Molecular weight: 163.39\n• Appearance: White crystalline solid, very soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Trichloroacetic acid, 500 g pack",
+   "long": "Trichloroacetic acid is a strong organic acid widely used to precipitate proteins and nucleic acids.\n\nUses\n• Protein and nucleic acid precipitation\n• Sample preparation\n• Dermatology peels\n• Organic synthesis\n\nSpecifications\n• Chemical name: Trichloroacetic acid\n• Formula: CCl3COOH (C2HCl3O2)\n• CAS No.: 76-03-9\n• Molecular weight: 163.39\n• Appearance: White crystalline solid, very soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Trichloroacetic acid, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage; harmful to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Use in a ventilated area. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11429,7 +11429,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C8H4K2O12Sb2·3H2O, CAS 28300-74-5, M.W. 667.87. Mordant and analytical reagent, antimony source.",
-   "long": "Antimony potassium tartrate is a water-soluble antimony salt used as a mordant and reagent.\n\nUses\n• Dyeing mordant\n• Analytical chemistry\n• Preparation of antimony compounds\n\nSpecifications\n• Chemical name: Antimony potassium tartrate trihydrate\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Antimony potassium tartrate trihydrate, 250 g pack",
+   "long": "Antimony potassium tartrate is a water-soluble antimony salt used as a mordant and reagent.\n\nUses\n• Dyeing mordant\n• Analytical chemistry\n• Preparation of antimony compounds\n\nSpecifications\n• Chemical name: Antimony potassium tartrate trihydrate\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Antimony potassium tartrate trihydrate, 250 g pack\n\nSafety: Toxic if swallowed or inhaled; harmful to aquatic life (arsenic compounds may cause cancer). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, wash hands after use, keep locked up and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11447,7 +11447,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Ammonia buffer solution, 500 mL. Used in complexometric (EDTA) titrations such as water hardness.",
-   "long": "Ammonia buffer solution for complexometric (EDTA) titrations such as water hardness determination.\n\nUses\n• EDTA titration of calcium and magnesium\n• Water hardness testing\n• Complexometric analysis\n\nSpecifications\n• Chemical name: Ammonia buffer solution\n• Pack size: 500 mL\n• Brand: Merck\n• Origin: India\n\nSafety\nContains ammonia: irritating vapour. Use in a ventilated area with gloves and eye protection, and keep tightly closed. For laboratory use only. Check the pack label for exact composition.\n\nSupplied with\n• Ammonia buffer solution, 500 mL bottle",
+   "long": "Ammonia buffer solution for complexometric (EDTA) titrations such as water hardness determination.\n\nUses\n• EDTA titration of calcium and magnesium\n• Water hardness testing\n• Complexometric analysis\n\nSpecifications\n• Chemical name: Ammonia buffer solution\n• Pack size: 500 mL\n• Brand: Merck\n• Origin: India\n\nSafety\nContains ammonia: irritating vapour. Use in a ventilated area with gloves and eye protection, and keep tightly closed. For laboratory use only. Check the pack label for exact composition.\n\nSupplied with\n• Ammonia buffer solution, 500 mL bottle\n\nSafety: Corrosive and irritating to the respiratory tract. Causes severe skin burns and eye damage; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Use only in a well-ventilated area or fume hood. Keep cool, tightly closed and away from acids and oxidisers. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11465,7 +11465,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "NH4VO3, CAS 7803-55-6, M.W. 116.98. Vanadium source for catalysts and analytical tests.",
-   "long": "Ammonium metavanadate is a vanadium(V) salt used as a vanadium source and analytical reagent.\n\nUses\n• Vanadium source for catalysts\n• Analytical reagent (Gutzeit, phosphate test)\n• Ceramics\n\nSpecifications\n• Chemical name: Ammonium metavanadate (ammonium monovanadate)\n• Formula: NH4VO3\n• CAS No.: 7803-55-6\n• Molecular weight: 116.98\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or inhaled. Use in a fume hood and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium metavanadate, 500 g pack",
+   "long": "Ammonium metavanadate is a vanadium(V) salt used as a vanadium source and analytical reagent.\n\nUses\n• Vanadium source for catalysts\n• Analytical reagent (Gutzeit, phosphate test)\n• Ceramics\n\nSpecifications\n• Chemical name: Ammonium metavanadate (ammonium monovanadate)\n• Formula: NH4VO3\n• CAS No.: 7803-55-6\n• Molecular weight: 116.98\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed or inhaled. Use in a fume hood and wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium metavanadate, 500 g pack\n\nSafety: Toxic if swallowed (vanadium/cyanide-releasing compound); harmful to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust; do not mix with acids. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11501,7 +11501,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C28H30O4, CAS 125-20-2, M.W. 430.54. Acid-base indicator for titrations, colourless below pH 9.3 and blue above pH 10.5.",
-   "long": "Thymolphthalein is an acid-base indicator that changes from colourless to blue in the alkaline range, useful for titrations of weak acids with strong bases.\n\nUses\n• Acid-base titrations with an alkaline end point\n• Weak acid and strong base titrations\n• Teaching and Merckoratory work\n\nSpecifications\n• Chemical name: Thymolphthalein\n• Formula: C28H30O4\n• CAS No.: 125-20-2\n• Molecular weight: 430.54\n• Appearance: White to pale yellow powder, dissolve in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Use gloves and keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thymolphthalein, 25 g pack",
+   "long": "Thymolphthalein is an acid-base indicator that changes from colourless to blue in the alkaline range, useful for titrations of weak acids with strong bases.\n\nUses\n• Acid-base titrations with an alkaline end point\n• Weak acid and strong base titrations\n• Teaching and Merckoratory work\n\nSpecifications\n• Chemical name: Thymolphthalein\n• Formula: C28H30O4\n• CAS No.: 125-20-2\n• Molecular weight: 430.54\n• Appearance: White to pale yellow powder, dissolve in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Use gloves and keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thymolphthalein, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11519,7 +11519,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "NH3(aq) / NH4OH, CAS 1336-21-6 (7664-41-7 for NH3), M.W. 35.05 (NH4OH), 17.03 (NH3). 25% alkali for neutralisation, buffers and qualitative analysis.",
-   "long": "Ammonia solution 25% is a strong-smelling alkaline reagent used throughout the laboratory.\n\nUses\n• Neutralisation\n• Buffers (with NH4Cl)\n• Qualitative analysis\n• Cleaning\n• Kjeldahl nitrogen work\n\nSpecifications\n• Chemical name: Ammonia solution 25% (ammonium hydroxide)\n• Formula: NH3(aq) / NH4OH\n• CAS No.: 1336-21-6 (7664-41-7 for NH3)\n• Molecular weight: 35.05 (NH4OH), 17.03 (NH3)\n• Grade: 25% solution\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and a respiratory irritant. Use in a fume hood and keep the bottle cool and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonia solution 25%, 2.5 L pack",
+   "long": "Ammonia solution 25% is a strong-smelling alkaline reagent used throughout the laboratory.\n\nUses\n• Neutralisation\n• Buffers (with NH4Cl)\n• Qualitative analysis\n• Cleaning\n• Kjeldahl nitrogen work\n\nSpecifications\n• Chemical name: Ammonia solution 25% (ammonium hydroxide)\n• Formula: NH3(aq) / NH4OH\n• CAS No.: 1336-21-6 (7664-41-7 for NH3)\n• Molecular weight: 35.05 (NH4OH), 17.03 (NH3)\n• Grade: 25% solution\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and a respiratory irritant. Use in a fume hood and keep the bottle cool and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonia solution 25%, 2.5 L pack\n\nSafety: Corrosive and irritating to the respiratory tract. Causes severe skin burns and eye damage; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Use only in a well-ventilated area or fume hood. Keep cool, tightly closed and away from acids and oxidisers. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11537,7 +11537,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Mg(NO3)2·6H2O, CAS 13446-18-9, M.W. 256.41. Fertiliser, pyrotechnic oxidiser and analytical reagent.",
-   "long": "Magnesium nitrate hexahydrate is a water-soluble magnesium and nitrate salt.\n\nUses\n• Fertiliser and nutrient solutions\n• Oxidiser in pyrotechnics\n• Dehydrating agent for nitric acid\n• Analytical reagent\n\nSpecifications\n• Chemical name: Magnesium nitrate hexahydrate\n• Formula: Mg(NO3)2·6H2O\n• CAS No.: 13446-18-9\n• Molecular weight: 256.41\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium nitrate hexahydrate, 500 g pack",
+   "long": "Magnesium nitrate hexahydrate is a water-soluble magnesium and nitrate salt.\n\nUses\n• Fertiliser and nutrient solutions\n• Oxidiser in pyrotechnics\n• Dehydrating agent for nitric acid\n• Analytical reagent\n\nSpecifications\n• Chemical name: Magnesium nitrate hexahydrate\n• Formula: Mg(NO3)2·6H2O\n• CAS No.: 13446-18-9\n• Molecular weight: 256.41\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium nitrate hexahydrate, 500 g pack\n\nSafety: Oxidiser: may intensify fire; causes serious eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11555,7 +11555,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C14H14N3NaO3S, CAS 547-58-0, M.W. 327.33. Acid-base indicator, red below pH 3.1, yellow-orange above pH 4.4. 25 g.",
-   "long": "Methyl orange is a common acid-base indicator that is red in strong acid and yellow-orange in weaker acidity. It suits teaching and routine titration work.\n\nUses\n• Titration of strong acids with weak bases\n• Alkalinity determination\n• Student and teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack",
+   "long": "Methyl orange is a common acid-base indicator that is red in strong acid and yellow-orange in weaker acidity. It suits teaching and routine titration work.\n\nUses\n• Titration of strong acids with weak bases\n• Alkalinity determination\n• Student and teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl orange\n• Formula: C14H14N3NaO3S\n• CAS No.: 547-58-0\n• Molecular weight: 327.33\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl orange, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11591,7 +11591,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Phenol red indicator, 25 g pack. pH indicator for solutions and culture media.",
-   "long": "Phenol red is a pH indicator that changes colour with acidity and alkalinity. It is used in laboratory solutions and for general pH indication.\n\nUses\n• pH indication in laboratory solutions\n• Indicator solution preparation\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Phenol red indicator\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStore tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Phenol red indicator, 25 g bottle",
+   "long": "Phenol red is a pH indicator that changes colour with acidity and alkalinity. It is used in laboratory solutions and for general pH indication.\n\nUses\n• pH indication in laboratory solutions\n• Indicator solution preparation\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Phenol red indicator\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nStore tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Phenol red indicator, 25 g bottle\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11609,7 +11609,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "NaBO3·4H2O, CAS 10486-00-7, M.W. 153.86, 97%. Oxygen-releasing bleach, disinfectant, oxidising agent. 1 kg.",
-   "long": "Sodium perborate tetrahydrate is a solid oxygen-releasing oxidiser used in cleaning and chemical work.\n\nUses\n• Detergent bleach\n• Disinfectant\n• Oxidising agent in cleaning and chemical work\n\nSpecifications\n• Chemical name: Sodium perborate tetrahydrate\n• Formula: NaBO3·4H2O\n• CAS No.: 10486-00-7 (tetrahydrate)\n• Molecular weight: 153.86 (tetrahydrate)\n• Grade / purity: 97%\n• Pack size: 1 kg\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Harmful if swallowed and damages eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium perborate tetrahydrate, 1 kg pack",
+   "long": "Sodium perborate tetrahydrate is a solid oxygen-releasing oxidiser used in cleaning and chemical work.\n\nUses\n• Detergent bleach\n• Disinfectant\n• Oxidising agent in cleaning and chemical work\n\nSpecifications\n• Chemical name: Sodium perborate tetrahydrate\n• Formula: NaBO3·4H2O\n• CAS No.: 10486-00-7 (tetrahydrate)\n• Molecular weight: 153.86 (tetrahydrate)\n• Grade / purity: 97%\n• Pack size: 1 kg\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Harmful if swallowed and damages eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium perborate tetrahydrate, 1 kg pack\n\nSafety: Oxidiser: may intensify fire. Harmful if swallowed; irritates skin, eyes and the respiratory tract and may cause allergic reactions when inhaled. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials, reducing agents and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11627,7 +11627,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Ba(OH)2, CAS 17194-00-2, M.W. 171.34. Strong base for carbonate-free titrations.",
-   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack",
+   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack\n\nSafety: Corrosive and harmful if swallowed or inhaled (barium compound). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Wash hands after use. Dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11645,7 +11645,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "Ba(OH)2, CAS 17194-00-2, M.W. 171.34. Strong base for carbonate-free titrations.",
-   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack",
+   "long": "Barium hydroxide is a strong base used where a carbonate-free alkaline solution is needed.\n\nUses\n• Titration of weak acids (carbonate free)\n• CO2 absorption\n• Organic synthesis\n• Analytical reagent\n\nSpecifications\n• Chemical name: Barium hydroxide\n• Formula: Ba(OH)2 (commonly supplied as octahydrate Ba(OH)2·8H2O)\n• CAS No.: 17194-00-2 (anhydrous), 12230-71-6 (octahydrate)\n• Molecular weight: 171.34 (anhydrous), 315.46 (octahydrate)\n• Assay / purity: 98%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and toxic. Absorbs CO2 from air, so keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium hydroxide, 500 g pack\n\nSafety: Corrosive and harmful if swallowed or inhaled (barium compound). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Wash hands after use. Dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11663,7 +11663,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "(C6H5CO)2O2, CAS 94-36-0, M.W. 242.23. Benzoyl peroxide 75%, polymerisation initiator. 500 g, Merck.",
-   "long": "Benzoyl peroxide 75% (wetted with water) is used as a polymerisation initiator and bleaching agent.\n\nUses\n• Polymerisation initiator\n• Curing of resins and polyester\n• Bleaching agent\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoyl Peroxide\n• Formula: (C6H5CO)2O2\n• CAS No.: 94-36-0\n• Molecular weight: 242.23\n• Assay: 75% (wetted with water)\n• Appearance: white granular solid\n• Brand: Merck\n• Pack size: 500 g\n\nSafety\nStrong oxidiser. Can explode when dry or heated. Keep moist, cool and away from flames, acids and combustible material.\n\nSupplied with\n• 500 g pack",
+   "long": "Benzoyl peroxide 75% (wetted with water) is used as a polymerisation initiator and bleaching agent.\n\nUses\n• Polymerisation initiator\n• Curing of resins and polyester\n• Bleaching agent\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoyl Peroxide\n• Formula: (C6H5CO)2O2\n• CAS No.: 94-36-0\n• Molecular weight: 242.23\n• Assay: 75% (wetted with water)\n• Appearance: white granular solid\n• Brand: Merck\n• Pack size: 500 g\n\nSafety\nStrong oxidiser. Can explode when dry or heated. Keep moist, cool and away from flames, acids and combustible material.\n\nSupplied with\n• 500 g pack\n\nSafety: Organic peroxide: heating may cause fire; may cause skin allergy; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Store cool and away from heat, sparks and reducing agents. Avoid friction and contamination. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11699,7 +11699,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C20H12N3NaO7S, CAS 1787-61-7, M.W. 461.38. AR grade metal indicator for EDTA water hardness titration.",
-   "long": "Eriochrome Black-T is a metal indicator that turns from wine red to blue at the end point of EDTA titrations.\n\nUses\n• Water hardness titration with EDTA\n• Complexometric titration of metal ions\n• Calcium and magnesium determination\n\nSpecifications\n• Chemical name: Eriochrome Black-T\n• Formula: C20H12N3NaO7S\n• CAS No.: 1787-61-7\n• Molecular weight: 461.38\n• Grade / assay: AR grade\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eriochrome Black-T, 25 g pack",
+   "long": "Eriochrome Black-T is a metal indicator that turns from wine red to blue at the end point of EDTA titrations.\n\nUses\n• Water hardness titration with EDTA\n• Complexometric titration of metal ions\n• Calcium and magnesium determination\n\nSpecifications\n• Chemical name: Eriochrome Black-T\n• Formula: C20H12N3NaO7S\n• CAS No.: 1787-61-7\n• Molecular weight: 461.38\n• Grade / assay: AR grade\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Eriochrome Black-T, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11717,7 +11717,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Malachite green chloride, C23H25ClN2, CAS 569-64-2, M.W. 364.91. Biological stain and indicator.",
-   "long": "Malachite green is a triarylmethane dye used as a biological and histological stain. Check the label for the salt form supplied (chloride or oxalate).\n\nUses\n• Staining bacterial spores\n• Biological and histological staining\n• Dye and indicator use\n\nSpecifications\n• Chemical name: Malachite green\n• Formula: C23H25ClN2 (chloride salt)\n• CAS No.: 569-64-2 (chloride)\n• Molecular weight: 364.91 (chloride salt)\n• Appearance: green crystalline powder, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and an irritant. Not for use in food or aquaculture. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Malachite green, 100 g pack",
+   "long": "Malachite green is a triarylmethane dye used as a biological and histological stain. Check the label for the salt form supplied (chloride or oxalate).\n\nUses\n• Staining bacterial spores\n• Biological and histological staining\n• Dye and indicator use\n\nSpecifications\n• Chemical name: Malachite green\n• Formula: C23H25ClN2 (chloride salt)\n• CAS No.: 569-64-2 (chloride)\n• Molecular weight: 364.91 (chloride salt)\n• Appearance: green crystalline powder, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nHarmful if swallowed and an irritant. Not for use in food or aquaculture. For laboratory and research use. Check the pack label for the exact grade and purity.\n\nSupplied with\n• Malachite green, 100 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and dispose of properly. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11753,7 +11753,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CrCl3, CAS 10025-73-7, M.W. 158.36. Chromium(III) source for catalysts, dyes, plating.",
-   "long": "Chromium(III) chloride is a chromium salt used as a chromium source in chemistry and industry.\n\nUses\n• Catalysts\n• Dyes and mordant\n• Plating\n• Analytical use\n\nSpecifications\n• Chemical name: Chromium(III) chloride\n• Formula: CrCl3 (commonly supplied as hexahydrate CrCl3·6H2O)\n• CAS No.: 10025-73-7 (anhydrous), 10060-12-5 (hexahydrate)\n• Molecular weight: 158.36 (anhydrous), 266.45 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Irritant. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Chromium(III) chloride, 500 g pack",
+   "long": "Chromium(III) chloride is a chromium salt used as a chromium source in chemistry and industry.\n\nUses\n• Catalysts\n• Dyes and mordant\n• Plating\n• Analytical use\n\nSpecifications\n• Chemical name: Chromium(III) chloride\n• Formula: CrCl3 (commonly supplied as hexahydrate CrCl3·6H2O)\n• CAS No.: 10025-73-7 (anhydrous), 10060-12-5 (hexahydrate)\n• Molecular weight: 158.36 (anhydrous), 266.45 (hexahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Irritant. Wear gloves and avoid dust. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Chromium(III) chloride, 500 g pack\n\nSafety: Toxic and a strong oxidiser (chromates/dichromates may cause cancer, skin allergy and organ damage; very toxic to aquatic life). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust, keep away from combustible materials and dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11771,7 +11771,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C2H6O2 (HOCH2CH2OH, 1,2-ethanediol), CAS 107-21-1, M.W. 62.07. Coolant/antifreeze base, solvent and reagent.",
-   "long": "Ethylene glycol is a colourless, viscous liquid used as a coolant base and chemical intermediate.\n\nUses\n• Coolant and antifreeze base\n• Solvent\n• Polyester synthesis\n• Laboratory reagent\n\nSpecifications\n• Chemical name: Ethylene glycol (1,2-ethanediol)\n• Formula: C2H6O2 (HOCH2CH2OH, 1,2-ethanediol)\n• CAS No.: 107-21-1\n• Molecular weight: 62.07\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Keep out of reach of children. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ethylene glycol, 2.5 L pack",
+   "long": "Ethylene glycol is a colourless, viscous liquid used as a coolant base and chemical intermediate.\n\nUses\n• Coolant and antifreeze base\n• Solvent\n• Polyester synthesis\n• Laboratory reagent\n\nSpecifications\n• Chemical name: Ethylene glycol (1,2-ethanediol)\n• Formula: C2H6O2 (HOCH2CH2OH, 1,2-ethanediol)\n• CAS No.: 107-21-1\n• Molecular weight: 62.07\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Keep out of reach of children. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ethylene glycol, 2.5 L pack\n\nSafety: Harmful if swallowed (can cause kidney damage). Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from children and animals; never store in food or drink containers. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11807,7 +11807,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Glycol ether solvent (ethylene glycol monoalkyl ether). 500 mL, Merck, India. Check label for exact ether.",
-   "long": "Ethylene glycol mono ether is a glycol ether solvent. The exact ether supplied (methyl, ethyl or butyl) is shown on the pack label.\n\nUses\n• Solvent in paints, inks and resins\n• Cleaners\n• Extraction\n\nSpecifications\n• Chemical name: Ethylene Glycol Monoalkyl Ether (see pack label)\n• Formula: HOCH2CH2OR (monomethyl C3H8O2, monoethyl C4H10O2, monobutyl C6H14O2)\n• CAS No.: 109-86-4 (mono methyl), 110-80-5 (mono ethyl), 111-76-2 (mono butyl)\n• Molecular weight: 76.09 / 90.12 / 118.17\n• Appearance: clear colourless liquid\n• Brand: Merck\n• Origin: India\n• Pack size: 500 mL\n\nSafety\nFlammable, harmful if inhaled or swallowed, and may affect fertility. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle",
+   "long": "Ethylene glycol mono ether is a glycol ether solvent. The exact ether supplied (methyl, ethyl or butyl) is shown on the pack label.\n\nUses\n• Solvent in paints, inks and resins\n• Cleaners\n• Extraction\n\nSpecifications\n• Chemical name: Ethylene Glycol Monoalkyl Ether (see pack label)\n• Formula: HOCH2CH2OR (monomethyl C3H8O2, monoethyl C4H10O2, monobutyl C6H14O2)\n• CAS No.: 109-86-4 (mono methyl), 110-80-5 (mono ethyl), 111-76-2 (mono butyl)\n• Molecular weight: 76.09 / 90.12 / 118.17\n• Appearance: clear colourless liquid\n• Brand: Merck\n• Origin: India\n• Pack size: 500 mL\n\nSafety\nFlammable, harmful if inhaled or swallowed, and may affect fertility. Use with good ventilation.\n\nSupplied with\n• 500 mL bottle\n\nSafety: Flammable liquid; harmful if swallowed, inhaled or in contact with skin. Wear chemical-resistant gloves, safety goggles and a lab coat. Use in a well-ventilated area, away from heat and flames. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11825,7 +11825,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C6H7N (C6H5NH2), CAS 62-53-3, M.W. 93.13. Aromatic amine for dyes, polymers and organic synthesis.",
-   "long": "Aniline is the simplest aromatic amine and a key starting material for dyes and polymers.\n\nUses\n• Dyes\n• Rubber chemicals\n• Polymers\n• Pharmaceuticals\n• Organic synthesis\n\nSpecifications\n• Chemical name: Aniline\n• Formula: C6H7N (C6H5NH2)\n• CAS No.: 62-53-3\n• Molecular weight: 93.13\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic by skin contact, inhalation and swallowing. Suspected carcinogen. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aniline, 500 g pack",
+   "long": "Aniline is the simplest aromatic amine and a key starting material for dyes and polymers.\n\nUses\n• Dyes\n• Rubber chemicals\n• Polymers\n• Pharmaceuticals\n• Organic synthesis\n\nSpecifications\n• Chemical name: Aniline\n• Formula: C6H7N (C6H5NH2)\n• CAS No.: 62-53-3\n• Molecular weight: 93.13\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic by skin contact, inhalation and swallowing. Suspected carcinogen. Use in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Aniline, 500 g pack\n\nSafety: Toxic if swallowed, inhaled or in contact with skin; suspected of causing cancer and genetic defects; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Use in a fume hood and avoid all skin contact. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11843,7 +11843,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C15H15N3O2, CAS 493-52-7, M.W. 269.30. Acid-base indicator, red below pH 4.4, yellow above pH 6.2. 25 g.",
-   "long": "Methyl red is an acid-base indicator that changes from red to yellow between pH 4.4 and 6.2. It is used in titrations and in microbiology.\n\nUses\n• Acid-base titrations\n• IMViC (methyl red) bacterial test\n• Teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl red\n• Formula: C15H15N3O2\n• CAS No.: 493-52-7\n• Molecular weight: 269.30\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl red, 25 g pack",
+   "long": "Methyl red is an acid-base indicator that changes from red to yellow between pH 4.4 and 6.2. It is used in titrations and in microbiology.\n\nUses\n• Acid-base titrations\n• IMViC (methyl red) bacterial test\n• Teaching laboratories\n• Indicator solution preparation\n\nSpecifications\n• Chemical name: Methyl red\n• Formula: C15H15N3O2\n• CAS No.: 493-52-7\n• Molecular weight: 269.30\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methyl red, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11861,7 +11861,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Ca(NO3)2, CAS 10124-37-5, M.W. 164.09. Fertiliser, nutrient solutions, concrete additive and reagent.",
-   "long": "Calcium nitrate is a water-soluble calcium and nitrogen source used in plant nutrition and chemistry.\n\nUses\n• Fertiliser and nutrient solutions\n• Concrete additive\n• Reagent\n• Chemical synthesis\n\nSpecifications\n• Chemical name: Calcium nitrate\n• Formula: Ca(NO3)2 (commonly supplied as tetrahydrate Ca(NO3)2·4H2O)\n• CAS No.: 10124-37-5 (anhydrous), 13477-34-4 (tetrahydrate)\n• Molecular weight: 164.09 (anhydrous), 236.15 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium nitrate, 500 g pack",
+   "long": "Calcium nitrate is a water-soluble calcium and nitrogen source used in plant nutrition and chemistry.\n\nUses\n• Fertiliser and nutrient solutions\n• Concrete additive\n• Reagent\n• Chemical synthesis\n\nSpecifications\n• Chemical name: Calcium nitrate\n• Formula: Ca(NO3)2 (commonly supplied as tetrahydrate Ca(NO3)2·4H2O)\n• CAS No.: 10124-37-5 (anhydrous), 13477-34-4 (tetrahydrate)\n• Molecular weight: 164.09 (anhydrous), 236.15 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials. Irritant to eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Calcium nitrate, 500 g pack\n\nSafety: Oxidiser: may intensify fire; causes serious eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11879,7 +11879,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Cd(NO3)2, CAS 10325-94-7, M.W. 236.42. Cadmium source for standards, glass colouring and research.",
-   "long": "Cadmium nitrate is a white, water-soluble cadmium salt for analytical and research work.\n\nUses\n• Analytical standards\n• Glass and ceramic colouring\n• Research use\n\nSpecifications\n• Chemical name: Cadmium nitrate\n• Formula: Cd(NO3)2 (commonly supplied as tetrahydrate Cd(NO3)2·4H2O)\n• CAS No.: 10325-94-7 (anhydrous), 10022-68-1 (tetrahydrate)\n• Molecular weight: 236.42 (anhydrous), 308.48 (tetrahydrate)\n• Appearance: white crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (cadmium compound). Use only with proper protection in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cadmium nitrate, 100 g pack",
+   "long": "Cadmium nitrate is a white, water-soluble cadmium salt for analytical and research work.\n\nUses\n• Analytical standards\n• Glass and ceramic colouring\n• Research use\n\nSpecifications\n• Chemical name: Cadmium nitrate\n• Formula: Cd(NO3)2 (commonly supplied as tetrahydrate Cd(NO3)2·4H2O)\n• CAS No.: 10325-94-7 (anhydrous), 10022-68-1 (tetrahydrate)\n• Molecular weight: 236.42 (anhydrous), 308.48 (tetrahydrate)\n• Appearance: white crystals, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nVery toxic and carcinogenic (cadmium compound). Use only with proper protection in a fume hood, and dispose of as hazardous waste. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cadmium nitrate, 100 g pack\n\nSafety: Toxic if swallowed or inhaled; may cause cancer and genetic defects and damage organs; very toxic to aquatic life; oxidiser. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and use in a fume hood. Dispose of as hazardous waste. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11987,7 +11987,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "CuCl2, CAS 7447-39-4, M.W. 134.45. Catalyst, circuit-board etchant, mordant and reagent.",
-   "long": "Cupric chloride is a green-blue copper salt used as a catalyst and etchant.\n\nUses\n• Catalyst\n• Etchant for circuit boards\n• Mordant and pigments\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric chloride (copper(II) chloride)\n• Formula: CuCl2 (commonly supplied as dihydrate CuCl2·2H2O)\n• CAS No.: 7447-39-4 (anhydrous), 10125-13-0 (dihydrate)\n• Molecular weight: 134.45 (anhydrous), 170.48 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric chloride, 500 g pack",
+   "long": "Cupric chloride is a green-blue copper salt used as a catalyst and etchant.\n\nUses\n• Catalyst\n• Etchant for circuit boards\n• Mordant and pigments\n• Analytical reagent\n\nSpecifications\n• Chemical name: Cupric chloride (copper(II) chloride)\n• Formula: CuCl2 (commonly supplied as dihydrate CuCl2·2H2O)\n• CAS No.: 7447-39-4 (anhydrous), 10125-13-0 (dihydrate)\n• Molecular weight: 134.45 (anhydrous), 170.48 (dihydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Toxic to aquatic life, so do not pour into drains. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Cupric chloride, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation; very toxic to aquatic life. Wear chemical-resistant gloves, safety goggles and a lab coat. Do not pour down drains. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12005,7 +12005,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C7H6O2 (C6H5COOH), CAS 65-85-0, M.W. 122.12. Primary standard for acid-base titration and calorimetry.",
-   "long": "Benzoic acid is a white crystalline organic acid widely used as a primary standard in the lab.\n\nUses\n• Primary standard for acid-base titration\n• Calorimetry\n• Food preservative base\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoic acid\n• Formula: C7H6O2 (C6H5COOH)\n• CAS No.: 65-85-0\n• Molecular weight: 122.12\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant and can cause serious eye damage. Avoid dust, wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Benzoic acid, 500 g pack",
+   "long": "Benzoic acid is a white crystalline organic acid widely used as a primary standard in the lab.\n\nUses\n• Primary standard for acid-base titration\n• Calorimetry\n• Food preservative base\n• Organic synthesis\n\nSpecifications\n• Chemical name: Benzoic acid\n• Formula: C7H6O2 (C6H5COOH)\n• CAS No.: 65-85-0\n• Molecular weight: 122.12\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nIrritant and can cause serious eye damage. Avoid dust, wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Benzoic acid, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage and skin irritation. Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12041,7 +12041,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Eosin and methylene blue powder (Romanowsky stain). Romanowsky stain for blood smears and malaria detection. 25 g.",
-   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack",
+   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack\n\nSafety: Flammable and toxic (methanol-based stain): harmful if swallowed, inhaled or in contact with skin. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from flames and use in a ventilated area. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12059,7 +12059,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "Eosin and methylene blue powder (Romanowsky stain). Romanowsky stain for blood smears and malaria detection. 25 g.",
-   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack",
+   "long": "Leishman stain is a Romanowsky-type powder stain used for blood and bone marrow smears.\n\nUses\n• Staining blood and bone marrow smears\n• Identifying white cells\n• Detecting malaria parasites\n\nSpecifications\n• Chemical name: Leishman stain\n• Formula: Mixture of eosin and methylene blue (Romanowsky stain, polychromed), powder\n• CAS No.: mixture (no single CAS number)\n• Molecular weight: not applicable\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nPowder is harmful if swallowed. The methanol solution is toxic and flammable. Dissolve in methanol to prepare the stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Leishman stain, 25 g pack\n\nSafety: Flammable and toxic (methanol-based stain): harmful if swallowed, inhaled or in contact with skin. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from flames and use in a ventilated area. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12131,7 +12131,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "KOH, CAS 1310-58-3, M.W. 56.11. Strong base for titration, saponification, soap, CO2 absorption and synthesis. 500 g.",
-   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack",
+   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12149,7 +12149,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "KOH, CAS 1310-58-3, M.W. 56.11. Strong base for titration, saponification, soap, CO2 absorption and synthesis. 500 g.",
-   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack",
+   "long": "Potassium hydroxide is a strong base and a common laboratory alkali. It is used in titration, soap making and synthesis.\n\nUses\n• Titration and solution preparation\n• Saponification and soap making\n• Absorbing carbon dioxide\n• Electrolyte and chemical synthesis\n\nSpecifications\n• Chemical name: Potassium hydroxide\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage. Wear chemical-resistant gloves, safety goggles and a lab coat. Dissolving releases heat: add the solid slowly to water, never water to the solid. Keep tightly closed and away from acids and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12167,7 +12167,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "BaCO3, CAS 513-77-9, M.W. 197.34. Glass, ceramics and sulfate removal from brine.",
-   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack",
+   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack\n\nSafety: Harmful or toxic if swallowed or inhaled (soluble barium salts are poisonous; nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and wash hands after use. Keep away from children. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12185,7 +12185,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "BaCO3, CAS 513-77-9, M.W. 197.34. Glass, ceramics and sulfate removal from brine.",
-   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack",
+   "long": "Barium carbonate is an insoluble barium salt used in glass, ceramics and as a reagent.\n\nUses\n• Glass and ceramics\n• Rat poison base\n• Removing sulfate from brine\n• Reagent\n\nSpecifications\n• Chemical name: Barium carbonate\n• Formula: BaCO3\n• CAS No.: 513-77-9\n• Molecular weight: 197.34\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic if swallowed. Avoid dust, wash hands after use and keep away from food. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Barium carbonate, 500 g pack\n\nSafety: Harmful or toxic if swallowed or inhaled (soluble barium salts are poisonous; nitrate is also an oxidiser). Wear chemical-resistant gloves, safety goggles and a lab coat. Avoid dust and wash hands after use. Keep away from children. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12203,7 +12203,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "FeCl3, CAS 7705-08-0, M.W. 162.20. Anhydrous FeCl3 reagent and coagulant.",
-   "long": "Anhydrous ferric chloride is an iron(III) salt used as a reagent and coagulant in lab experiments.\n\nUses\n• Laboratory reagent\n• Coagulant in experiments\n• Etching and test solutions\n\nSpecifications\n• Chemical name: Ferric chloride, anhydrous\n• Formula: FeCl3\n• CAS No.: 7705-08-0\n• Molecular weight: 162.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and harmful if swallowed. Moisture-sensitive. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ferric chloride, anhydrous, 500 g pack",
+   "long": "Anhydrous ferric chloride is an iron(III) salt used as a reagent and coagulant in lab experiments.\n\nUses\n• Laboratory reagent\n• Coagulant in experiments\n• Etching and test solutions\n\nSpecifications\n• Chemical name: Ferric chloride, anhydrous\n• Formula: FeCl3\n• CAS No.: 7705-08-0\n• Molecular weight: 162.20\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and harmful if swallowed. Moisture-sensitive. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ferric chloride, anhydrous, 500 g pack\n\nSafety: Corrosive. Causes severe skin burns and eye damage; harmful if swallowed. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep tightly closed and away from moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12221,7 +12221,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "(NH4)2Ce(NO3)6, CAS 16774-21-3, M.W. 548.22. Strong oxidant for cerimetric titration and synthesis.",
-   "long": "Ceric ammonium nitrate is a strong one-electron oxidising agent with a bright orange colour.\n\nUses\n• Cerimetric titration\n• Oxidant in organic synthesis\n• Chromium etchant\n\nSpecifications\n• Chemical name: Ammonium cerium(IV) nitrate (ceric ammonium nitrate, CAN)\n• Formula: (NH4)2Ce(NO3)6\n• CAS No.: 16774-21-3\n• Molecular weight: 548.22\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials and avoid skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium cerium(IV) nitrate, 100 g pack",
+   "long": "Ceric ammonium nitrate is a strong one-electron oxidising agent with a bright orange colour.\n\nUses\n• Cerimetric titration\n• Oxidant in organic synthesis\n• Chromium etchant\n\nSpecifications\n• Chemical name: Ammonium cerium(IV) nitrate (ceric ammonium nitrate, CAN)\n• Formula: (NH4)2Ce(NO3)6\n• CAS No.: 16774-21-3\n• Molecular weight: 548.22\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials and avoid skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium cerium(IV) nitrate, 100 g pack\n\nSafety: Oxidiser: may intensify fire. Harmful if swallowed; irritates skin, eyes and the respiratory tract and may cause allergic reactions when inhaled. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from combustible materials, reducing agents and moisture. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12239,7 +12239,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "Na2S2O5, CAS 7681-57-4, M.W. 190.11. Reducing agent, antioxidant and preservative for food and wine, dechlorination. 500 g.",
-   "long": "Sodium metabisulfite is a reducing agent and antioxidant used in food, wine and water treatment.\n\nUses\n• Preservative for food and wine\n• Dechlorination\n• Reducing agent and antioxidant\n• Photographic use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, as it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack",
+   "long": "Sodium metabisulfite is a reducing agent and antioxidant used in food, wine and water treatment.\n\nUses\n• Preservative for food and wine\n• Dechlorination\n• Reducing agent and antioxidant\n• Photographic use\n\nSpecifications\n• Chemical name: Sodium metabisulfite\n• Formula: Na2S2O5\n• CAS No.: 7681-57-4\n• Molecular weight: 190.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Do not mix with acids, as it releases sulfur dioxide gas. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium metabisulfite, 500 g pack\n\nSafety: Harmful if swallowed; causes serious eye damage. Releases toxic sulphur dioxide gas on contact with acids. Wear chemical-resistant gloves, safety goggles and a lab coat. Keep away from acids; may trigger asthma in sensitive people. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12275,7 +12275,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C6H7NO3S, CAS 121-57-3, M.W. 173.19. Azo dye and Griess (nitrite) test reagent.",
-   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack",
+   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack\n\nSafety: Skin and eye irritant; may cause allergic skin reaction. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12293,7 +12293,7 @@ window.SHOP={
     "se65abx"
    ],
    "short": "C6H7NO3S, CAS 121-57-3, M.W. 173.19. Azo dye and Griess (nitrite) test reagent.",
-   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack",
+   "long": "Sulphanilic acid is an aromatic amine acid used to prepare azo dyes and diazotisation reagents.\n\nUses\n• Azo dye preparation\n• Griess test for nitrite\n• Diazotisation reagents\n• Analytical reagent\n\nSpecifications\n• Chemical name: Sulphanilic acid (4-aminobenzenesulfonic acid)\n• Formula: C6H7NO3S\n• CAS No.: 121-57-3\n• Molecular weight: 173.19\n• Appearance: White to off-white crystals\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nIrritating to skin and eyes and may cause skin sensitisation. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sulphanilic acid, 100 g pack\n\nSafety: Skin and eye irritant; may cause allergic skin reaction. Wear chemical-resistant gloves, safety goggles and a lab coat. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12311,7 +12311,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "C27H28Br2O5S, CAS 76-59-5, M.W. 624.38. pH indicator, yellow at pH 6.0 to blue at pH 7.6.",
-   "long": "Bromothymol blue is a pH indicator dye that works best near neutral pH.\n\nUses\n• Indicator for pH near neutral\n• Aquarium tests\n• Microscopy\n\nSpecifications\n• Chemical name: Bromothymol blue\n• Formula: C27H28Br2O5S\n• CAS No.: 76-59-5\n• Molecular weight: 624.38\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromothymol blue, 25 g pack",
+   "long": "Bromothymol blue is a pH indicator dye that works best near neutral pH.\n\nUses\n• Indicator for pH near neutral\n• Aquarium tests\n• Microscopy\n\nSpecifications\n• Chemical name: Bromothymol blue\n• Formula: C27H28Br2O5S\n• CAS No.: 76-59-5\n• Molecular weight: 624.38\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. May stain. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Bromothymol blue, 25 g pack\n\nSafety: Laboratory indicator or stain: avoid inhaling dust and avoid skin and eye contact. Wear gloves and goggles. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12347,7 +12347,7 @@ window.SHOP={
     "c4s1"
    ],
    "short": "NaN3, CAS 26628-22-8, M.W. 65.01. 99%. Preservative for reagents and buffers, and a synthesis reagent.",
-   "long": "Sodium azide is a white crystalline solid used at very low concentration to stop microbial growth in laboratory solutions.\n\nUses\n• Preservative for laboratory reagents and buffers\n• Organic synthesis\n• Analytical work\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Grade: 99% assay\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid, and with heavy metals to form explosive azides. Handle with gloves and in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack",
+   "long": "Sodium azide is a white crystalline solid used at very low concentration to stop microbial growth in laboratory solutions.\n\nUses\n• Preservative for laboratory reagents and buffers\n• Organic synthesis\n• Analytical work\n\nSpecifications\n• Chemical name: Sodium azide\n• Formula: NaN3\n• CAS No.: 26628-22-8\n• Molecular weight: 65.01\n• Grade: 99% assay\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 100 g\n• Brand: Merck\n\nSafety\nVery toxic if swallowed or in contact with skin. Reacts with acids to release toxic hydrazoic acid, and with heavy metals to form explosive azides. Handle with gloves and in a fume hood. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Sodium azide, 100 g pack\n\nSafety: Fatal if swallowed or in contact with skin. Forms explosive azides with copper, lead and their alloys and releases toxic gas with acids. Wear chemical-resistant gloves, safety goggles and a lab coat. Never pour down metal drains; dispose of as hazardous waste. Keep locked up. Read the label and safety data sheet before use.",
    "price": null,
    "stock": "in",
    "featured": 0,
