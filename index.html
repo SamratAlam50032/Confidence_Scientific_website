@@ -382,7 +382,7 @@ html body .cband .mi>button:active{transform:scale(.97)}
 
   <section class="sec" id="featured"><h2>Featured products</h2><p class="sub">Our most requested instruments.</p><div class="grid" id="fgrid"></div></section>
 
-  <section class="sec" id="all"><div class="allhead"><h2>All products</h2><button type="button" class="fclose" id="fclr" hidden>Close ✕</button></div>
+  <section class="sec" id="all"><div class="allhead"><h2>All products</h2><button type="button" class="fclose" id="fclr" hidden aria-label="Close search">✕</button></div>
     <div class="fsel" id="fsel"></div>
     <div class="subbar" id="subbar" hidden></div>
     <div class="subbar brandbar" id="brandbar" hidden></div>
@@ -596,17 +596,17 @@ function draw(){
   q0=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||mt(p)));
   let base=q0;if(chip){base=q0.filter(p=>p[10].some(x=>C[x[0]][1][x[1]]===chip))}
   let list=base.filter(p=>(!br||p[13]===br)&&inPR(p,pf));
-  $("#home").classList.toggle("searching",!!q);{const h2=document.querySelector("#all .allhead h2");if(h2)h2.textContent=q?"Results for \u201c"+q+"\u201d":"All products"}
+  $("#home").classList.toggle("searching",!!q);{const h2=document.querySelector("#all .allhead h2");if(h2)h2.textContent=q?"Results for \u201c"+q+"\u201d":"All products";const ah=h2.parentElement;let nn=ah.querySelector(".n");if(!nn){nn=document.createElement("span");nn.className="n"}if(nn.previousElementSibling!==h2)ah.insertBefore(nn,h2.nextSibling)}
   drawFilters(base);const cr=$("#crumb");cr.textContent="";
-  const sp=document.createElement("span");sp.className="cnt";sp.textContent=list.length+(list.length===1?" item":" items");cr.appendChild(sp);
   {const fc=$("#fclr");fc.hidden=!(cat>=0||q||br||pf);fc.onclick=()=>{cat=-1;sub=-1;br="";pf="";chip="";q="";$("#q").value="";draw()}}
   const tabs=document.createElement("div");tabs.className="stabs";
   const tb=(txt,on,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.className=on?"on":"";b.onclick=fn;tabs.appendChild(b);return b};
   tb("Best Match",!so,()=>{so="";draw()});
   const pb=tb("Price",!!so,()=>{so=so==="asc"?"desc":"asc";draw()});pb.insertAdjacentHTML("beforeend",'<i class="sa'+(so==="asc"?" up":so==="desc"?" dn":"")+'"></i>');
-  cr.appendChild(tabs);
+  {const ah=document.querySelector("#all .allhead");const old=ah.querySelector(".stabs");if(old)old.remove();ah.insertBefore(tabs,$("#fclr"))}
   if(so){list=list.slice().sort((a,b)=>{const x=prOf(a),y=prOf(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
   else if(t){const sc=p=>{const i=p[0].toLowerCase().indexOf(t);return i<0?5:(i===0?0:1)+i/1000};list=list.slice().sort((a,b)=>sc(a)-sc(b))}
+  {const nn=document.querySelector("#all .allhead .n");if(nn)nn.textContent=list.length+(list.length===1?" item":" items")}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
   const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});masonize(g);
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});masonize(f);
@@ -871,6 +871,35 @@ html body .cband .mi>button:hover,html body .cband .mi>button:focus-visible{back
 html body .carr{top:calc(50% - 3px);width:26px;height:26px;padding:0 0 2px;font-size:19px;color:#111;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(8px) saturate(1.4);backdrop-filter:blur(8px) saturate(1.4);border:1px solid rgba(255,255,255,.75);box-shadow:0 2px 8px rgba(0,0,0,.18)}
 html body .carr.l{left:2px}html body .carr.r{right:2px}
 @media(max-width:700px){html body .cband{margin-left:-8px;margin-right:-8px;padding-left:8px!important;padding-right:8px!important}}
+</style>
+<style>
+/* ---- v10: compact, daraz-like top area ---- */
+html body #crumb{display:none}
+html body .allhead{margin:0 0 8px!important;gap:8px;align-items:center}
+html body .allhead h2{font-size:15px!important;line-height:1.2;min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body .allhead .n{font:500 12px var(--f-body);color:var(--muted);flex:none;margin-left:-2px;white-space:nowrap}
+html body .allhead .fclose{padding:0!important;width:28px;height:28px;justify-content:center;font-size:13px!important;flex:none}
+html body .allhead .stabs{margin:0 0 0 auto;gap:10px;flex:none}
+html body .stabs button{font-size:12.5px}
+html body #home.searching #all{padding-top:6px!important}
+html body #fsel{margin:0 0 6px}
+html body #fsel .fs .dsel{height:30px;font-size:12.5px;padding:0 10px;border-radius:9px}
+html body #fsel .fs .dsel span{max-width:96px}
+html body .chip{height:26px;font-size:12px;padding:0 9px;border-radius:8px}
+html body .cband .mi>button{height:34px;padding:0 15px;border-radius:9px;font:500 14px var(--f-body);background:#EFEBEA;border:0;color:#3A1020}
+html body .cband .mi>button:hover,html body .cband .mi>button:focus-visible{background:#3A1020;color:#fff}
+html body .carr{border-radius:8px}
+@media(max-width:700px){
+html body .topbar .wrap{font-size:12px}
+html body header.top{padding:6px 0 0!important}
+html body .bar{gap:6px 8px!important}
+html body .brand{font-size:16px!important;line-height:1.1}
+html body .brand small{font-size:9.5px!important;letter-spacing:.1em!important}
+html body .hact .btn{padding:6px 10px;font-size:13px}
+html body .cartb{padding:6px 9px}
+html body .search input{height:36px;padding-top:0;padding-bottom:0;font-size:14px;border-radius:9px}
+html body .cband{margin-top:5px!important;padding:0 0 6px!important}
+}
 </style>
 </body>
 </html>
