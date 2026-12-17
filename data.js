@@ -1078,7 +1078,6 @@ window.SHOP={
   {
    "code": "WT-011",
    "name": "Keen Ammonia Test Kit 250 Test",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -1095,7 +1094,8 @@ window.SHOP={
     "images/wt-011-6sexin8p.jpg",
     "images/wt-011-akfh9q8n.jpg",
     "images/wt-011-ycmus461.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-061",
@@ -1141,7 +1141,6 @@ window.SHOP={
   {
    "code": "BL-004",
    "name": "Mega 30 Kg Digital Weight Scale",
-   "variants": [],
    "sub": "sx8mw8u",
    "subs": [
     "sx8mw8u",
@@ -1157,7 +1156,8 @@ window.SHOP={
    "images": [
     "images/bl-004-yog1ccrs.jpg",
     "images/bl-004-vbdgfehq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-082",
@@ -2263,7 +2263,6 @@ window.SHOP={
   {
    "code": "WT-007",
    "name": "Keen Dissolved Oxygen Test Kit (100 Tests) – Water DO Test Kit",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -2278,7 +2277,8 @@ window.SHOP={
    "images": [
     "images/wt-007-xho73x43.jpg",
     "images/wt-007-h18rzyw5.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-12672",
@@ -2621,7 +2621,6 @@ window.SHOP={
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
-   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -2639,7 +2638,8 @@ window.SHOP={
     "images/hn-055-api5hcqe.jpg",
     "images/hn-055-zt6mogi6.jpg",
     "images/hn-055-vux0nhxe.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-003",
@@ -3661,7 +3661,6 @@ window.SHOP={
   {
    "code": "HN-005",
    "name": "Hanna HI98304 Pocket Conductivity Tester DiST 4 (0 to 20.00 mS/cm)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -3680,7 +3679,8 @@ window.SHOP={
     "images/hn-005-imudquw8.jpg",
     "images/hn-005-kw7j6wm4.jpg",
     "images/hn-005-fe86iy8n.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-91727",
@@ -5055,7 +5055,6 @@ window.SHOP={
   {
    "code": "WT-009",
    "name": "Keen pH Test Kit 400 Tests pH 4.0-10.0",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5070,7 +5069,8 @@ window.SHOP={
    "images": [
     "images/wt-009-mg0nr10r.jpg",
     "images/wt-009-d1wcr2oe.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-014",
@@ -5156,7 +5156,6 @@ window.SHOP={
   {
    "code": "WT-010",
    "name": "Total Hardness Test Kit 100 Test Keen",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5170,7 +5169,8 @@ window.SHOP={
    "brand": "Keen",
    "images": [
     "images/wt-010-w46b3bxe.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-156",
@@ -5558,7 +5558,6 @@ window.SHOP={
   {
    "code": "WT-008",
    "name": "Keen Alkalinity Test Kit 200 Tests for Water",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5573,7 +5572,8 @@ window.SHOP={
    "images": [
     "images/wt-008-htn9wr24.jpg",
     "images/wt-008-fy3lxsnq.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-027",
@@ -5881,7 +5881,6 @@ window.SHOP={
   {
    "code": "CS-28201",
    "name": "Digital Grain Moisture Meter Model-AR991 China",
-   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev"
@@ -5898,7 +5897,8 @@ window.SHOP={
     "images/cs-28201-4ihxqimy.jpg",
     "images/cs-28201-wocolmj5.jpg",
     "images/cs-28201-sy7gwkdo.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-056",
@@ -6246,7 +6246,6 @@ window.SHOP={
   {
    "code": "HN-004",
    "name": "Hanna HI98303 Pocket Conductivity Tester DiST 3 (0 to 2000 µS/cm)",
-   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -6261,12 +6260,13 @@ window.SHOP={
    "brand": "Hanna",
    "images": [
     "images/hn-004-6ddh0etl.jpg",
-    "images/hn-004-kcdp5gfk.jpg",
-    "images/hn-004-32ff8ie1.jpg",
-    "images/hn-004-kw8fek0t.jpg",
-    "images/hn-004-fzj3bm19.jpg",
-    "images/hn-004-r3dqrnor.jpg"
-   ]
+    "pending:igkcdp5",
+    "pending:i632ff8",
+    "pending:iqkw8fe",
+    "pending:ijfzj3b",
+    "pending:i9r3dqr"
+   ],
+   "variants": []
   },
   {
    "code": "CS-79988",
