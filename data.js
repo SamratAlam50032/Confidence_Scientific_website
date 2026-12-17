@@ -1029,8 +1029,9 @@ window.SHOP={
    "origin": "",
    "brand": "",
    "images": [
-    "images/cs-75957-cb6getzx.jpg",
-    "images/cs-75957-mri49vfw.jpg"
+    "images/cs-75957-wvil54ez.jpg",
+    "images/cs-75957-gs74x8c5.jpg",
+    "images/cs-75957-lkgxk6lh.jpg"
    ],
    "variants": [
     {
