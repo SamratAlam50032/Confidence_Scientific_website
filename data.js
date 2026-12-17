@@ -2823,9 +2823,8 @@ window.SHOP={
    "origin": "",
    "brand": "Mega",
    "images": [
-    "images/bl-005-cbigaa5j.jpg",
-    "images/bl-005-xposebnk.jpg",
-    "images/bl-005-4hemgd9u.jpg"
+    "images/bl-005-kxjjse2c.jpg",
+    "images/bl-005-3ltr6fox.jpg"
    ],
    "variants": []
   },
