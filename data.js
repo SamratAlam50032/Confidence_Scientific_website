@@ -1077,6 +1077,7 @@ window.SHOP={
   {
    "code": "WT-011",
    "name": "Keen Ammonia Test Kit 250 Test",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -1091,9 +1092,9 @@ window.SHOP={
    "images": [
     "images/wt-011-8hgqywfn.jpg",
     "images/wt-011-6sexin8p.jpg",
-    "images/wt-011-akfh9q8n.jpg"
-   ],
-   "variants": []
+    "images/wt-011-akfh9q8n.jpg",
+    "images/wt-011-ycmus461.jpg"
+   ]
   },
   {
    "code": "C-061",
@@ -2262,6 +2263,7 @@ window.SHOP={
   {
    "code": "WT-007",
    "name": "Keen Dissolved Oxygen Test Kit (100 Tests) – Water DO Test Kit",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -2274,10 +2276,9 @@ window.SHOP={
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
-    "images/wt-007-ejmqsro1.jpg",
-    "images/wt-007-ih2vyzsx.jpg"
-   ],
-   "variants": []
+    "images/wt-007-xho73x43.jpg",
+    "images/wt-007-h18rzyw5.jpg"
+   ]
   },
   {
    "code": "CS-12672",
@@ -5055,6 +5056,7 @@ window.SHOP={
   {
    "code": "WT-009",
    "name": "Keen pH Test Kit 400 Tests pH 4.0-10.0",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5067,9 +5069,9 @@ window.SHOP={
    "origin": "Bangladesh",
    "brand": "Keen",
    "images": [
-    "images/wt-009-u22k3otr.jpg"
-   ],
-   "variants": []
+    "images/wt-009-mg0nr10r.jpg",
+    "images/wt-009-d1wcr2oe.jpg"
+   ]
   },
   {
    "code": "HN-014",
@@ -5879,6 +5881,7 @@ window.SHOP={
   {
    "code": "CS-28201",
    "name": "Digital Grain Moisture Meter Model-AR991 China",
+   "variants": [],
    "sub": "s1ev2ev",
    "subs": [
     "s1ev2ev"
@@ -5895,8 +5898,7 @@ window.SHOP={
     "images/cs-28201-4ihxqimy.jpg",
     "images/cs-28201-wocolmj5.jpg",
     "images/cs-28201-sy7gwkdo.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-056",
