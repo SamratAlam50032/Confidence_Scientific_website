@@ -8011,7 +8011,7 @@ window.SHOP={
    "brand": "Pyrex",
    "images": [
     "images/cs-54388-rj7e3rad.jpg",
-    "images/cs-54388-a55v3spb.jpg"
+    "images/cs-54388-ujo65w49.jpg"
    ],
    "variants": [
     {
