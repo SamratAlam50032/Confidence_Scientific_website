@@ -603,14 +603,24 @@ function draw(){
   else if(t){const sc=p=>{const i=p[0].toLowerCase().indexOf(t);return i<0?5:(i===0?0:1)+i/1000};list=list.slice().sort((a,b)=>sc(a)-sc(b))}
   {const nn=document.querySelector("#all .allhead .n");if(nn)nn.textContent=list.length+(list.length===1?" item":" items")}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
-  const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});masonize(g);
+  fillGrid($("#grid"),list,(p,i)=>{const c=card(p);if(i<16){c.style.setProperty("--i",i);c.classList.add("an")}return c});
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});masonize(f);
 }
 /* staggered (masonry) columns: each card goes under the shortest column */
-function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||360;return w<=600?2:Math.max(2,Math.floor((w+12)/(180+12)))}
-function masonize(g){g._cards=[...g.children].filter(c=>c.classList&&c.classList.contains("card"));g.classList.add("mason");layoutMason(g)}
-function layoutMason(g){if(!g._cards)return;const n=colsN(g);g._n=n;g.textContent="";const cols=[];for(let i=0;i<n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);cols.push(c)}
-  const vis=g.offsetParent!==null;g._hid=!vis;g._cards.forEach((card,i)=>{let m=cols[i%n];if(vis)for(const c of cols)if(c.offsetHeight<m.offsetHeight-1)m=c;m.appendChild(card)})}
+function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||innerWidth||360;return w<=600?2:Math.max(2,Math.floor((w+12)/(180+12)))}
+function estH(g,c){const l=c.querySelector(".lnk"),n=l?l.textContent.length:20;return 1.12+.17*Math.ceil(n/(g._n>2?26:17))+.4}
+function initCols(g){g._n=colsN(g);g.textContent="";g._cols=[];g._est=[];for(let i=0;i<g._n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);g._cols.push(c);g._est.push(0)}}
+function place(g,c){let m=0;for(let i=1;i<g._n;i++)if(g._est[i]<g._est[m])m=i;g._cols[m].appendChild(c);g._est[m]+=estH(g,c)}
+function layoutMason(g){if(!g._cards)return;initCols(g);g._cards.forEach(c=>place(g,c))}
+function masonize(g){g._cards=[...g.querySelectorAll(".card")];g.classList.add("mason");layoutMason(g)}
+const CHUNK=36;
+function fillGrid(g,list,mk){g._list=list;g._mk=mk;g._shown=0;g._cards=[];g.classList.add("mason");initCols(g);
+  if(g._sent){g._sent.remove();g._sent=null}
+  g._more=()=>{const end=Math.min(g._list.length,g._shown+CHUNK);for(;g._shown<end;g._shown++){const c=g._mk(g._list[g._shown],g._shown);g._cards.push(c);place(g,c)}
+    if(g._shown>=g._list.length&&g._sent){g._sent.remove();g._sent=null}};
+  g._more();
+  if(g._list.length>g._shown){const s=document.createElement("div");s.className="msent";g.after(s);g._sent=s;
+    const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){g._more();if(!g._sent)io.disconnect()}},{rootMargin:"900px 0px"});io.observe(s)}}
 let rzT=0;addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>document.querySelectorAll(".mason").forEach(g=>{if(g.offsetParent&&colsN(g)!==g._n)layoutMason(g)}),150)});
 document.addEventListener("load",e=>{const i=e.target;if(!i||i.tagName!=="IMG")return;const th=i.closest&&i.closest(".card .thumb");if(!th||th.dataset.r||!i.naturalWidth)return;const sl=i.closest(".cslide");if(sl&&sl.previousElementSibling)return;th.dataset.r=1;
   const r=Math.max(.8,Math.min(1.15,i.naturalWidth/i.naturalHeight));th.style.aspectRatio=String(r)},true);
@@ -748,7 +758,7 @@ drawCats();draw();
 /* ---- product page (own page, back arrow, related products) ---- */
 let homeY=0,fromSite=false;try{history.scrollRestoration="manual"}catch(e){}
 const pv=$("#pview"),home=$("#home");
-function showHome(restore){const was=!pv.hidden;pv.hidden=true;home.hidden=false;document.querySelectorAll(".mason").forEach(g=>{if(g._hid&&g.offsetParent)layoutMason(g)});document.title=S.name||"Shop";
+function showHome(restore){const was=!pv.hidden;pv.hidden=true;home.hidden=false;document.title=S.name||"Shop";
   if(location.hash.indexOf("#/p/")===0){if(was)history.pushState(null,"",location.pathname+location.search);else history.replaceState(null,"",location.pathname+location.search)}
   if(was){try{document.activeElement&&document.activeElement.blur&&document.activeElement.blur()}catch(e){}$("#sug").hidden=true}
   if(was&&restore!==false){window.scrollTo(0,homeY);requestAnimationFrame(()=>window.scrollTo(0,homeY))}}
@@ -772,7 +782,7 @@ function route(){const m=/^#\/p\/(.+)$/.exec(location.hash),p=m&&P.find(x=>x[6]=
   home.hidden=true;pv.hidden=false;renderProd(p);drawRelated(p);document.title=p[0]+" | "+(S.name||"Shop");window.scrollTo(0,0)}
 window.addEventListener("hashchange",route);
 $("#seeall").onclick=e=>{e.preventDefault();go(-1,-1)};
-const goHome=()=>{cat=sub=-1;q="";$("#q").value="";$("#sug").hidden=true;draw();hide();showHome(false);window.scrollTo({top:0,behavior:"smooth"})};
+const goHome=()=>{const dirty=cat>=0||sub>=0||q||br||pf||chip||so;cat=sub=-1;q="";br="";pf="";chip="";so="";$("#q").value="";$("#sug").hidden=true;if(dirty)draw();hide();showHome(false);window.scrollTo({top:0,behavior:"smooth"})};
 $("#brand").onclick=goHome;$("#brand").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();goHome()}});
 document.querySelectorAll('a[href="#categories"],a[href="#contact"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showHome(false);const t=document.getElementById(a.getAttribute("href").slice(1));if(t)t.scrollIntoView({behavior:"smooth"})}));
 $("#pback").onclick=()=>{if(fromSite&&history.length>1)history.back();else location.hash=""};
@@ -941,6 +951,10 @@ html body .bar{gap:8px 10px!important}
 <style>
 html body .cband .mi>button{background:#E2D8D4;color:#2A0E18;font-weight:600}
 html body .cband .mi>button:hover,html body .cband .mi>button:focus-visible{background:#3A1020;color:#fff}
+</style>
+<style>
+html body #grid .card:not(.an){animation:none}
+.msent{height:1px}
 </style>
 </body>
 </html>
