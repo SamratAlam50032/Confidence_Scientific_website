@@ -5157,6 +5157,7 @@ window.SHOP={
   {
    "code": "WT-010",
    "name": "Total Hardness Test Kit 100 Test Keen",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -5168,8 +5169,9 @@ window.SHOP={
    "featured": 0,
    "origin": "Bangladesh",
    "brand": "Keen",
-   "images": [],
-   "variants": []
+   "images": [
+    "images/wt-010-w46b3bxe.jpg"
+   ]
   },
   {
    "code": "C-156",
