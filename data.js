@@ -5479,6 +5479,7 @@ window.SHOP={
   {
    "code": "CS-30580",
    "name": "Counting Glass SDL USA",
+   "variants": [],
    "sub": "s8ygcdr",
    "subs": [
     "s8ygcdr",
@@ -5486,7 +5487,7 @@ window.SHOP={
    ],
    "short": "SDL counting glass (thread counter) for fabric thread count",
    "long": "SDL counting glass, a small magnifier used to count threads in fabric. It is a common tool in textile inspection and quality checking.\n\nIdeal for:\n• Counting warp and weft threads in woven fabric\n• Textile quality control and inspection\n• Education and training in textile labs\n\nKey features:\n• Handheld counting magnifier, SDL brand",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -5494,8 +5495,7 @@ window.SHOP={
    "images": [
     "images/cs-30580-xomr2gpy.jpg",
     "images/cs-30580-c8ciliud.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "C-011",
@@ -6680,13 +6680,14 @@ window.SHOP={
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
+   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
    ],
    "short": "SDL Grey Scale for assessing staining of textiles in colour fastness tests",
    "long": "The SDL Grey Scale for Staining is a visual reference used to grade how much colour has transferred onto adjacent undyed fabric in textile colour fastness tests. Results are rated by comparing the fabric against the scale's chip pairs.\n\nIdeal for:\n• Grading staining after washing, rubbing and perspiration fastness tests\n• Textile and dyeing quality control labs\n\nSpecifications:\n• Brand: SDL\n• Use: assessing staining",
-   "price": null,
+   "price": 32000,
    "stock": "in",
    "featured": 0,
    "origin": "",
@@ -6695,8 +6696,7 @@ window.SHOP={
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "HN-037",
