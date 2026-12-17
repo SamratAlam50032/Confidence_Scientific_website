@@ -376,7 +376,8 @@ window.SHOP={
   },
   {
    "code": "HN-002",
-   "name": "Hanna HI98301 DiST-1 TDS Meter (0-2000 ppm) with Auto Cal.",
+   "name": "Hanna HI98301 DiST 1 TDS Meter (0-2000 ppm) with Auto Cal.",
+   "variants": [],
    "sub": "c2s2",
    "subs": [
     "c2s2",
@@ -394,8 +395,7 @@ window.SHOP={
     "images/hn-002-whnvjzl2.jpg",
     "images/hn-002-rk8fs2zm.jpg",
     "images/hn-002-1ofs5uyx.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-79540",
@@ -6244,7 +6244,7 @@ window.SHOP={
   },
   {
    "code": "HN-004",
-   "name": "Hanna HI98303 Pocket Conductivity Tester DiST 4 (0 to 2000 µS/cm)",
+   "name": "Hanna HI98303 Pocket Conductivity Tester DiST 3 (0 to 2000 µS/cm)",
    "variants": [],
    "sub": "c2s2",
    "subs": [
