@@ -246,21 +246,21 @@ window.SHOP={
   {
    "code": "WT-013",
    "name": "Aquasol Iron Test Kit AE313",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Aquasol AE313 iron test kit, 0-10 ppm, phenanthroline colorimetric, 175 tests",
    "long": "The Aquasol AE313 is a colorimetric field kit for iron in water, made by Rakiro Biotech Systems, India. Iron forms an orange-red complex with 1,10-phenanthroline and the colour is compared with a chart.\n\nIdeal for:\n• Drinking and well water\n• Aquaculture and boiler water\n• Industrial water screening\n\nKey features:\n• Comparator tubes and colour chart for quick reading\n• Based on APHA Standard Methods 3500-Fe B\n\nSpecifications:\n• Range: 0-10 ppm (mg/L) iron\n• Method: 1,10-phenanthroline colorimetric\n• Number of tests: 175\n• Shelf life: 24 months\n• Sample pH: near neutral\n\nSupplied with:\n• Reagents FE1, FE2, FE3\n• 25 mL test jar, spoon, two comparator tubes, colour chart, syringe and procedure label",
-   "price": null,
+   "price": 4000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
    "images": [
     "images/wt-013-vrrm467q.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-2681",
@@ -6432,21 +6432,21 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
+   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
    ],
    "short": "Aquasol AE408 arsenic test kit, 0-100 ppb and 0-3.0 ppm ranges, 100 tests",
    "long": "The Aquasol AE408 is a chemical field test kit for arsenic in water, made by Rakiro Biotech Systems, India. It offers two test procedures so both low and higher arsenic levels can be checked.\n\nIdeal for:\n• Drinking, well and groundwater screening\n• Surface and mineral water\n• Aquaculture and industrial water checks\n\nKey features:\n• Two ranges (Test A and Test B)\n• Reagents stable at ambient temperature when kept closed\n\nSpecifications:\n• Range: 0-100 ppb (Test A); 0-3.0 ppm (mg/L) (Test B)\n• Number of tests: 100\n• Shelf life: 36 months\n• Model: AE408\n\nSupplied with:\n• Reagent powders ASR1, ASR2, ASR3 and TN3 reagent\n• Test bottle and measuring spoons",
-   "price": null,
+   "price": 7000,
    "stock": "in",
    "featured": 0,
    "origin": "India",
    "brand": "Aquasol",
    "images": [
     "images/wt-012-lcf1g4r1.jpg"
-   ],
-   "variants": []
+   ]
   },
   {
    "code": "CS-71614",
