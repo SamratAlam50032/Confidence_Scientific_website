@@ -391,14 +391,6 @@ html body .cband .mi>button:active{transform:scale(.97)}
     <div class="empty" id="empty" hidden>No product matches. Try a shorter word or clear the filter.</div>
   </section>
 
-  <section class="contact" id="contact">
-    <h2>Contact <span id="cn"></span></h2>
-    <div class="cols">
-      <div><div class="k">Phone / WhatsApp</div><div class="sel" id="cphones"></div></div>
-      <div id="cemailbox"><div class="k">Email</div><div class="sel" id="cemail"></div></div>
-      <div id="caddrbox"><div class="k">Address</div><div id="caddr"></div><a class="btn ghost" id="cmapA" href="#" target="_blank" rel="noopener" hidden style="display:inline-block;margin-top:8px;text-decoration:none">View on map</a></div>
-    </div>
-  </section>
 </div>
 <section id="pview" hidden>
   <div class="pvbar"><button class="back" id="pback" type="button" aria-label="Go back"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7"/></svg></button><div class="crumb" id="pcrumb"></div></div>
@@ -408,6 +400,14 @@ html body .cband .mi>button:active{transform:scale(.97)}
   </div></div>
   <div id="prel"></div>
 </section>
+  <section class="contact" id="contact">
+    <h2>Contact <span id="cn"></span></h2>
+    <div class="cols">
+      <div><div class="k">Phone / WhatsApp</div><div class="sel" id="cphones"></div></div>
+      <div id="cemailbox"><div class="k">Email</div><div class="sel" id="cemail"></div></div>
+      <div id="caddrbox"><div class="k">Address</div><div id="caddr"></div><a class="btn ghost" id="cmapA" href="#" target="_blank" rel="noopener" hidden style="display:inline-block;margin-top:8px;text-decoration:none">View on map</a></div>
+    </div>
+  </section>
 </main>
 
 <div class="modal" id="contactModal" hidden><div class="mbox small" role="dialog" aria-modal="true" aria-label="Contact us">
@@ -492,7 +492,7 @@ const ICONS=[
 '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>'
 ];
 const FEAT=(()=>{const a=P.filter(p=>p[5]);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,12)})();
-const $=s=>document.querySelector(s); let cat=-1,sub=-1,q="",br="",lastKey="",so="";
+const $=s=>document.querySelector(s); let cat=-1,sub=-1,q="",br="",pf="",chip="",lastKey="",so="";
 const inC=(p,c)=>p[10].some(x=>x[0]===c), inS=(p,c,s)=>p[10].some(x=>x[0]===c&&x[1]===s);
 const plc=p=>{const x=cat>=0?(p[10].find(y=>y[0]===cat&&(sub<0||y[1]===sub))||p[10][0]):p[10][0];return C[x[0]][0]+" / "+C[x[0]][1][x[1]]};
 const svg=i=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[i%ICONS.length]+'</svg>';
@@ -544,7 +544,7 @@ function renderProd(p){
   $("#mbuy").onclick=()=>{openOrder(p,curVr)};$("#madd").onclick=()=>addCart(p,curVr);$("#mcontact").onclick=()=>openContact();
 }
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".modal").forEach(m=>m.hidden=true)});document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.hidden=true}));
-function go(c,s){showHome(false);q="";$("#q").value="";cat=c;sub=s;draw();$("#all").scrollIntoView({behavior:"smooth"})}
+function go(c,s){showHome(false);q="";chip="";$("#q").value="";cat=c;sub=s;draw();$("#all").scrollIntoView({behavior:"smooth"})}
 function drawCats(){const g=$("#cgrid");g.textContent="";
   C.forEach((c,i)=>{const d=document.createElement("button");d.type="button";d.className="ccard";
     d.innerHTML='<span class="t"><span><h3></h3><small></small></span></span>';
@@ -569,28 +569,58 @@ function mkSel(label,opts,val,fn,host){const w=document.createElement("div");w.c
 document.addEventListener("click",e=>{if(dpop&&!dpop.contains(e.target))closePop()});
 document.addEventListener("scroll",()=>{if(dpop&&Math.abs(dbtn.getBoundingClientRect().top-+dpop.dataset.y)>30)closePop()},{passive:true});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePop()});
-function drawSubs(){$("#fsel").textContent="";if(cat<0||!C[cat][1].length)return;
-  const o=[["-1","All types ("+P.filter(p=>inC(p,cat)).length+")"]];C[cat][1].forEach((x,j)=>o.push([j,x+" ("+P.filter(p=>inS(p,cat,j)).length+")"]));
-  mkSel("Type",o,sub,v=>{sub=+v;draw()})}
-function drawBrands(base){const m={};base.forEach(p=>{if(p[13])m[p[13]]=(m[p[13]]||0)+1});const ks=Object.keys(m).sort((a,c)=>m[c]-m[a]||a.localeCompare(c));
-  if(br&&!m[br])br="";if(cat<0||ks.length<1)return;
-  const o=[["","All brands ("+base.length+")"]];ks.forEach(k=>o.push([k,k+" ("+m[k]+")"]));mkSel("Brand",o,br,v=>{br=v;draw()})}
+const PR=[["","Any price"],["0-500","Under ৳500"],["500-1000","৳500 – 1,000"],["1000-5000","৳1,000 – 5,000"],["5000-20000","৳5,000 – 20,000"],["20000-","Over ৳20,000"]];
+const prOf=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};
+const inPR=(p,id)=>{if(!id)return true;const v=prOf(p);if(v===null)return false;const[a,b]=id.split("-");return v>=+a&&(b===""||v<+b)};
+function drawFilters(base){const h=$("#fsel");h.textContent="";
+  const m={};base.forEach(p=>{if(p[13])m[p[13]]=(m[p[13]]||0)+1});const ks=Object.keys(m).sort((x,y)=>m[y]-m[x]||x.localeCompare(y));
+  if(br&&!m[br])br="";
+  if(ks.length>0){const o=[["","All brands"]];ks.forEach(k=>o.push([k,k+" ("+m[k]+")"]));mkSel("Brand",o,br,v=>{br=v;draw()},h)}
+  const po=PR.map(x=>x[0]===""?x:[x[0],x[1]+" ("+base.filter(p=>inPR(p,x[0])).length+")"]);
+  mkSel("Price range",po,pf,v=>{pf=v;draw()},h);
+  const box=document.createElement("div");box.className="chips";box.id="chips";
+  const chipBtn=(t,n,on,fn,rel)=>{const b=document.createElement("button");b.type="button";b.className="chip"+(on?" on":"")+(rel?" rel":"");b.textContent=n!=null?t+" ("+n+")":t;b.onclick=fn;box.appendChild(b)};
+  if(cat>=0&&C[cat][1].length){C[cat][1].forEach((x,j)=>{const n=P.filter(p=>inS(p,cat,j)).length;if(n)chipBtn(x,n,sub===j,()=>{sub=sub===j?-1:j;draw()})})}
+  else if(q){const nm=p=>[...new Set(p[10].map(x=>C[x[0]][1][x[1]]))];const mc={};q0.forEach(p=>nm(p).forEach(k=>{mc[k]=(mc[k]||0)+1}));
+    Object.keys(mc).sort((x,y)=>mc[y]-mc[x]).slice(0,14).forEach(k=>chipBtn(k,mc[k],chip===k,()=>{chip=chip===k?"":k;draw()}));
+    const cc={};q0.forEach(p=>[...new Set(p[10].map(x=>x[0]))].forEach(ci=>{cc[ci]=(cc[ci]||0)+1}));
+    const top=Object.keys(cc).sort((x,y)=>cc[y]-cc[x]).slice(0,2).map(Number),seen=new Set(Object.keys(mc));let k=0;
+    top.forEach(ci=>C[ci][1].forEach((x,sj)=>{if(k>=10||seen.has(x))return;if(!P.some(p=>inS(p,ci,sj)))return;seen.add(x);k++;chipBtn(x,null,false,()=>go(ci,sj),true)}))}
+  if(box.children.length)h.appendChild(box)}
+let q0=[];
 function draw(){
   closePop();
-  const key=cat+"|"+sub;if(key!==lastKey){lastKey=key;br=""}
-  const t=q.toLowerCase(), base=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||(p[0]+" "+p[13]+" "+p[6]+" "+p[3]+" "+p[10].map(x=>C[x[0]][0]+" "+C[x[0]][1][x[1]]).join(" ")).toLowerCase().includes(t)));let list=br?base.filter(p=>p[13]===br):base;
-  drawSubs();drawBrands(base);const cr=$("#crumb");cr.textContent="";
-  const add=(txt,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.onclick=fn;cr.appendChild(b)};
-  const sp=document.createElement("span");sp.textContent=list.length+(list.length===1?" item":" items");cr.appendChild(sp);
-  {const fc=$("#fclr");fc.hidden=!(cat>=0||q||br);fc.onclick=()=>{cat=-1;sub=-1;br="";q="";$("#q").value="";draw()}}
-  mkSel("Sort products",[["","Sort: Default"],["asc","Price: Low to High"],["desc","Price: High to Low"]],so,v=>{so=v;draw()},$("#crumb"));
-  if(so){const pr=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};list=list.slice().sort((a,b)=>{const x=pr(a),y=pr(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
+  const key=cat+"|"+sub;if(key!==lastKey){lastKey=key;br="";pf=""}
+  const t=q.toLowerCase();if(!q)chip="";
+  const mt=p=>(p[0]+" "+p[13]+" "+p[6]+" "+p[3]+" "+p[10].map(x=>C[x[0]][0]+" "+C[x[0]][1][x[1]]).join(" ")).toLowerCase().includes(t);
+  q0=P.filter(p=>(cat<0||(sub<0?inC(p,cat):inS(p,cat,sub)))&&(!t||mt(p)));
+  let base=q0;if(chip){base=q0.filter(p=>p[10].some(x=>C[x[0]][1][x[1]]===chip))}
+  let list=base.filter(p=>(!br||p[13]===br)&&inPR(p,pf));
+  $("#home").classList.toggle("searching",!!q);{const h2=document.querySelector("#all .allhead h2");if(h2)h2.textContent=q?"Results for \u201c"+q+"\u201d":"All products"}
+  drawFilters(base);const cr=$("#crumb");cr.textContent="";
+  const sp=document.createElement("span");sp.className="cnt";sp.textContent=list.length+(list.length===1?" item":" items");cr.appendChild(sp);
+  {const fc=$("#fclr");fc.hidden=!(cat>=0||q||br||pf);fc.onclick=()=>{cat=-1;sub=-1;br="";pf="";chip="";q="";$("#q").value="";draw()}}
+  const tabs=document.createElement("div");tabs.className="stabs";
+  const tb=(txt,on,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.className=on?"on":"";b.onclick=fn;tabs.appendChild(b);return b};
+  tb("Best Match",!so,()=>{so="";draw()});
+  const pb=tb("Price",!!so,()=>{so=so==="asc"?"desc":"asc";draw()});pb.insertAdjacentHTML("beforeend",'<i class="sa'+(so==="asc"?" up":so==="desc"?" dn":"")+'"></i>');
+  cr.appendChild(tabs);
+  if(so){list=list.slice().sort((a,b)=>{const x=prOf(a),y=prOf(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
+  else if(t){const sc=p=>{const i=p[0].toLowerCase().indexOf(t);return i<0?5:(i===0?0:1)+i/1000};list=list.slice().sort((a,b)=>sc(a)-sc(b))}
   $("#empty").hidden=list.length>0;$("#empty").textContent=P.length?"No product matches. Try a shorter word or clear the filter.":"Products are being added. Please check back soon or contact us.";
-  const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});
-  const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});
+  const g=$("#grid");g.textContent="";list.forEach((p,i)=>{const c=card(p);c.style.setProperty("--i",Math.min(i,10));g.appendChild(c)});masonize(g);
+  const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});masonize(f);
 }
+/* staggered (masonry) columns: each card goes under the shortest column */
+function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||360;return w<=600?2:Math.max(2,Math.floor((w+12)/(180+12)))}
+function masonize(g){g._cards=[...g.children].filter(c=>c.classList&&c.classList.contains("card"));g.classList.add("mason");layoutMason(g)}
+function layoutMason(g){if(!g._cards)return;const n=colsN(g);g._n=n;g.textContent="";const cols=[];for(let i=0;i<n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);cols.push(c)}
+  g._cards.forEach(card=>{let m=cols[0];for(const c of cols)if(c.offsetHeight<m.offsetHeight-1)m=c;m.appendChild(card)})}
+let rzT=0;addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>document.querySelectorAll(".mason").forEach(g=>{if(g.offsetParent&&colsN(g)!==g._n)layoutMason(g)}),150)});
+document.addEventListener("load",e=>{const i=e.target;if(!i||i.tagName!=="IMG")return;const th=i.closest&&i.closest(".card .thumb");if(!th||th.dataset.r||!i.naturalWidth)return;const sl=i.closest(".cslide");if(sl&&sl.previousElementSibling)return;th.dataset.r=1;
+  const r=Math.max(.8,Math.min(1.15,i.naturalWidth/i.naturalHeight));th.style.aspectRatio=String(r)},true);
 $("#q").addEventListener("input",e=>{if(!e.target.value&&q){q="";draw()}});
-function commitSearch(){const v=$("#q").value.trim();$("#sug").hidden=true;$("#q").blur();if(!v)return;q=v;showHome(false);cat=sub=-1;draw();$("#all").scrollIntoView({behavior:"smooth"})}
+function commitSearch(){const v=$("#q").value.trim();$("#sug").hidden=true;$("#q").blur();if(!v)return;q=v;showHome(false);cat=sub=-1;draw();window.scrollTo({top:0});}
 $(".search .sico").addEventListener("click",commitSearch);
 $("#qclr").addEventListener("click",()=>{const i=$("#q");i.value="";$("#sug").hidden=true;if(q){q="";draw()}i.focus()});
 const WA=S.whatsapp||"",SHOP=S.name||"the shop";
@@ -738,7 +768,7 @@ function drawRelated(p){
   const subIds=new Set(p[10].map(x=>C[x[0]][3][x[1]])), seen=new Set([p[6]]);
   const block=(title,list)=>{list=list.filter(x=>!seen.has(x[6])).slice(0,12);if(!list.length)return;list.forEach(x=>seen.add(x[6]));
     const sec=document.createElement("section");sec.className="sec";const h=document.createElement("h2");h.textContent=title;const g=document.createElement("div");g.className="grid";
-    list.forEach(x=>g.appendChild(card(x)));sec.appendChild(h);sec.appendChild(g);box.appendChild(sec)};
+    list.forEach(x=>g.appendChild(card(x)));sec.appendChild(h);sec.appendChild(g);box.appendChild(sec);masonize(g)};
   block("Similar products",shuffle(P.filter(x=>x!==p&&x[10].some(y=>subIds.has(C[y[0]][3][y[1]])))));
   const cats=[...new Set(p[10].map(x=>x[0]))];
   cats.forEach(ci=>block("More from "+C[ci][0],shuffle(P.filter(x=>x!==p&&inC(x,ci)))))}
@@ -799,6 +829,48 @@ html body #pview .pvbox,html body .pvbox{border:0;margin-left:-8px;margin-right:
 html body .pvbox .gthumbs{padding:0 14px}
 html body .pvbox .info{padding:0 14px 16px}
 }
+</style>
+<style>
+/* ---- v9: daraz-style listing, slim category bar, glass arrows ---- */
+html body .grid.mason{display:flex;gap:10px;align-items:flex-start;padding-bottom:20px}
+html body .grid.mason>.mcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px}
+html body .grid>.card:nth-child(even){margin-top:0;margin-bottom:0}
+html body .grid .card{width:100%}
+html body .body{padding:8px 10px 10px;gap:3px}
+html body .card p{-webkit-line-clamp:2}
+html body .card .row{padding-top:2px}
+html body #home.searching .banner,html body #home.searching #categories,html body #home.searching #featured{display:none}
+html body #home.searching #all{padding-top:10px!important}
+/* filters row */
+html body #fsel{display:flex;gap:8px;align-items:center;margin:0 0 8px;flex-wrap:nowrap}
+html body #fsel .fs{flex:none}
+html body #fsel .fs .dsel{width:auto;height:34px;border-radius:17px;padding:0 12px;font-size:13.5px;gap:8px;background:#fff}
+html body #fsel .fs .dsel span{max-width:110px}
+html body .chips{flex:1 1 0;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 2px 4px;-webkit-overflow-scrolling:touch}
+html body .chips::-webkit-scrollbar{display:none}
+html body .chip{flex:none;height:28px;padding:0 11px;border-radius:14px;border:1px solid transparent;background:var(--tint);color:#6b4a52;font:500 12.5px var(--f-body);white-space:nowrap;cursor:pointer}
+html body .chip.rel{background:transparent;border-color:var(--line);color:var(--muted)}
+html body .chip.on{background:var(--ink);color:#fff}
+html body #crumb{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:13px}
+html body #crumb .cnt{color:var(--muted)}
+html body .stabs{margin-left:auto;display:flex;gap:14px}
+html body .stabs button{border:0;background:none;padding:2px 0;font:600 13.5px var(--f-body);color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:4px;border-radius:0}
+html body .stabs button.on{color:#d2491a}
+html body .stabs .sa{display:inline-block;width:8px;height:12px;position:relative}
+html body .stabs .sa::before,html body .stabs .sa::after{content:"";position:absolute;left:0;border:4px solid transparent}
+html body .stabs .sa::before{top:-1px;border-bottom:5px solid #b7a9ad;border-top:0}
+html body .stabs .sa::after{bottom:-1px;border-top:5px solid #b7a9ad;border-bottom:0}
+html body .stabs .sa.up::before{border-bottom-color:#d2491a}html body .stabs .sa.dn::after{border-top-color:#d2491a}
+/* category bar: clean pills, no box */
+html body header.top{padding-bottom:0}
+html body .cband{background:none;border:0;border-radius:0;box-shadow:none;margin-top:6px!important;padding:2px 0 8px!important}
+html body .cband .catnav{padding:0 2px!important;gap:8px;scrollbar-width:none;margin:0;border:0}
+html body .cband .catnav::-webkit-scrollbar{display:none;height:0}
+html body .cband .mi>button{height:35px;padding:0 17px;border-radius:18px;font:600 14.5px var(--f-body);background:#fff;border:1px solid var(--line);box-shadow:none;color:#3A1020;display:flex;align-items:center}
+html body .cband .mi>button:hover,html body .cband .mi>button:focus-visible{background:#3A1020;border-color:#3A1020;color:#fff;transform:none;box-shadow:none}
+html body .carr{top:calc(50% - 3px);width:26px;height:26px;padding:0 0 2px;font-size:19px;color:#111;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(8px) saturate(1.4);backdrop-filter:blur(8px) saturate(1.4);border:1px solid rgba(255,255,255,.75);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+html body .carr.l{left:2px}html body .carr.r{right:2px}
+@media(max-width:700px){html body .cband{margin-left:-8px;margin-right:-8px;padding-left:8px!important;padding-right:8px!important}}
 </style>
 </body>
 </html>
