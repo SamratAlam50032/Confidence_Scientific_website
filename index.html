@@ -554,8 +554,8 @@ function drawCats(){const g=$("#cgrid");g.textContent="";
     d.style.setProperty("--i",Math.min(i,10));g.appendChild(d)})}
 let dpop=null,dbtn=null;
 function closePop(){if(dpop){dpop.remove();dpop=null;dbtn.setAttribute("aria-expanded","false");dbtn=null}}
-function mkSel(label,opts,val,fn,host){const w=document.createElement("div");w.className="fs";const bt=document.createElement("button");bt.type="button";bt.className="dsel";bt.setAttribute("aria-haspopup","listbox");bt.setAttribute("aria-expanded","false");bt.setAttribute("aria-label",label);
-  const cur=opts.find(o=>String(o[0])===String(val))||opts[0],tx=document.createElement("span");tx.textContent=cur[1];bt.appendChild(tx);
+function mkSel(label,opts,val,fn,host,short){const w=document.createElement("div");w.className="fs";const bt=document.createElement("button");bt.type="button";bt.className="dsel";bt.setAttribute("aria-haspopup","listbox");bt.setAttribute("aria-expanded","false");bt.setAttribute("aria-label",label);
+  const cur=opts.find(o=>String(o[0])===String(val))||opts[0],tx=document.createElement("span");tx.textContent=(String(val)===""&&short)?short:cur[1];bt.appendChild(tx);
   bt.onclick=e=>{e.stopPropagation();const same=dbtn===bt;closePop();if(same)return;
     const pop=document.createElement("div");pop.className="dpop";pop.setAttribute("role","listbox");pop.setAttribute("aria-label",label);
     opts.forEach(o=>{const b=document.createElement("button");b.type="button";b.setAttribute("role","option");b.setAttribute("aria-selected",o===cur);
@@ -572,12 +572,12 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closePop()});
 const PR=[["","Any price"],["0-500","Under ৳500"],["500-1000","৳500 – 1,000"],["1000-5000","৳1,000 – 5,000"],["5000-20000","৳5,000 – 20,000"],["20000-","Over ৳20,000"]];
 const prOf=p=>{if(p[7])return +p[7];const v=(p[11]||[]).map(x=>+x.price).filter(Boolean);return v.length?Math.min(...v):null};
 const inPR=(p,id)=>{if(!id)return true;const v=prOf(p);if(v===null)return false;const[a,b]=id.split("-");return v>=+a&&(b===""||v<+b)};
-function drawFilters(base){const h=$("#fsel");h.textContent="";
+function drawFilters(base){const h=$("#fsel");h.textContent="";const ah=document.querySelector("#all .allhead");ah.querySelectorAll(".fs").forEach(x=>x.remove());const fx=$("#fclr");
   const m={};base.forEach(p=>{if(p[13])m[p[13]]=(m[p[13]]||0)+1});const ks=Object.keys(m).sort((x,y)=>m[y]-m[x]||x.localeCompare(y));
   if(br&&!m[br])br="";
-  if(ks.length>0){const o=[["","All brands"]];ks.forEach(k=>o.push([k,k+" ("+m[k]+")"]));mkSel("Brand",o,br,v=>{br=v;draw()},h)}
+  if(ks.length>0){const o=[["","All brands"]];ks.forEach(k=>o.push([k,k+" ("+m[k]+")"]));mkSel("Brand",o,br,v=>{br=v;draw()},ah,"Brand")}
   const po=PR.map(x=>x[0]===""?x:[x[0],x[1]+" ("+base.filter(p=>inPR(p,x[0])).length+")"]);
-  mkSel("Price range",po,pf,v=>{pf=v;draw()},h);
+  mkSel("Price range",po,pf,v=>{pf=v;draw()},ah,"Price");ah.querySelectorAll(".fs").forEach(x=>ah.insertBefore(x,fx));
   const box=document.createElement("div");box.className="chips";box.id="chips";
   const chipBtn=(t,n,on,fn,rel)=>{const b=document.createElement("button");b.type="button";b.className="chip"+(on?" on":"")+(rel?" rel":"");b.textContent=n!=null?t+" ("+n+")":t;b.onclick=fn;box.appendChild(b)};
   if(cat>=0&&C[cat][1].length){C[cat][1].forEach((x,j)=>{const n=P.filter(p=>inS(p,cat,j)).length;if(n)chipBtn(x,n,sub===j,()=>{sub=sub===j?-1:j;draw()})})}
@@ -599,11 +599,6 @@ function draw(){
   $("#home").classList.toggle("searching",!!q);{const h2=document.querySelector("#all .allhead h2");if(h2)h2.textContent=q?"Results for \u201c"+q+"\u201d":"All products";const ah=h2.parentElement;let nn=ah.querySelector(".n");if(!nn){nn=document.createElement("span");nn.className="n"}if(nn.previousElementSibling!==h2)ah.insertBefore(nn,h2.nextSibling)}
   drawFilters(base);const cr=$("#crumb");cr.textContent="";
   {const fc=$("#fclr");fc.hidden=!(cat>=0||q||br||pf);fc.onclick=()=>{cat=-1;sub=-1;br="";pf="";chip="";q="";$("#q").value="";draw()}}
-  const tabs=document.createElement("div");tabs.className="stabs";
-  const tb=(txt,on,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=txt;b.className=on?"on":"";b.onclick=fn;tabs.appendChild(b);return b};
-  tb("Best Match",!so,()=>{so="";draw()});
-  const pb=tb("Price",!!so,()=>{so=so==="asc"?"desc":"asc";draw()});pb.insertAdjacentHTML("beforeend",'<i class="sa'+(so==="asc"?" up":so==="desc"?" dn":"")+'"></i>');
-  {const ah=document.querySelector("#all .allhead");const old=ah.querySelector(".stabs");if(old)old.remove();ah.insertBefore(tabs,$("#fclr"))}
   if(so){list=list.slice().sort((a,b)=>{const x=prOf(a),y=prOf(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return so==="asc"?x-y:y-x})}
   else if(t){const sc=p=>{const i=p[0].toLowerCase().indexOf(t);return i<0?5:(i===0?0:1)+i/1000};list=list.slice().sort((a,b)=>sc(a)-sc(b))}
   {const nn=document.querySelector("#all .allhead .n");if(nn)nn.textContent=list.length+(list.length===1?" item":" items")}
@@ -899,6 +894,29 @@ html body .hact .btn{padding:6px 10px;font-size:13px}
 html body .cartb{padding:6px 9px}
 html body .search input{height:36px;padding-top:0;padding-bottom:0;font-size:14px;border-radius:9px}
 html body .cband{margin-top:5px!important;padding:0 0 6px!important}
+}
+</style>
+<style>
+/* ---- v11 ---- */
+html body header.top{border-bottom:0!important;padding-bottom:0!important}
+html body .allhead{flex-wrap:nowrap}
+html body .allhead h2{flex:1 1 0;min-width:0}
+html body .allhead .fs{flex:none}
+html body .allhead .fs .dsel{width:auto;height:28px;padding:0 9px;font-size:12.5px;border-radius:8px;gap:6px;background:#fff}
+html body .allhead .fs .dsel span{max-width:70px}
+html body #fsel{margin:0 0 6px}
+html body .chips{padding-left:0}
+html body .chip{height:24px;font-size:11.5px;padding:0 9px;border-radius:7px}
+html body .cband .mi>button{height:38px;padding:0 17px;font-size:15px}
+html body .cband{padding:0 0 4px!important}
+@media(max-width:700px){
+html body .brand{font-size:14.5px!important}
+html body .brand small{font-size:8.5px!important}
+html body .hact .btn{padding:5px 9px;font-size:12.5px}
+html body .cartb{padding:5px 8px}
+html body .search input{height:32px;font-size:13.5px}
+html body header.top{padding-top:4px!important}
+html body .cband{margin-top:4px!important}
 }
 </style>
 </body>
