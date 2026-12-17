@@ -2621,6 +2621,7 @@ window.SHOP={
   {
    "code": "HN-055",
    "name": "Hanna HI8734 Three Range TDS Meter",
+   "variants": [],
    "sub": "c1s1",
    "subs": [
     "c1s1",
@@ -2634,12 +2635,11 @@ window.SHOP={
    "origin": "",
    "brand": "Hanna",
    "images": [
-    "images/hn-055-xqn4mgyu.jpg",
-    "images/hn-055-8eptkicl.jpg",
-    "images/hn-055-evr6vjrs.jpg",
-    "images/hn-055-kh77ql83.jpg"
-   ],
-   "variants": []
+    "images/hn-055-9lvhwes1.jpg",
+    "images/hn-055-api5hcqe.jpg",
+    "images/hn-055-zt6mogi6.jpg",
+    "images/hn-055-vux0nhxe.jpg"
+   ]
   },
   {
    "code": "C-003",
