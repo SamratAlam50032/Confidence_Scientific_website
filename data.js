@@ -3660,7 +3660,7 @@ window.SHOP={
   },
   {
    "code": "HN-005",
-   "name": "Hanna HI98304 Pocket Conductivity Tester DiST 3 (0 to 20.00 mS/cm)",
+   "name": "Hanna HI98304 Pocket Conductivity Tester DiST 4 (0 to 20.00 mS/cm)",
    "variants": [],
    "sub": "c2s2",
    "subs": [
