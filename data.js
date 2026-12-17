@@ -6259,12 +6259,7 @@ window.SHOP={
    "featured": 0,
    "origin": "",
    "brand": "Hanna",
-   "images": [
-    "images/hn-004-c6nqa24h.jpg",
-    "images/hn-004-yw3m23ob.jpg",
-    "images/hn-004-okhg35dh.jpg",
-    "images/hn-004-hhs7j73t.jpg"
-   ]
+   "images": []
   },
   {
    "code": "CS-79988",
