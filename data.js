@@ -246,7 +246,6 @@ window.SHOP={
   {
    "code": "WT-013",
    "name": "Aquasol Iron Test Kit AE313",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -260,7 +259,8 @@ window.SHOP={
    "brand": "Aquasol",
    "images": [
     "images/wt-013-vrrm467q.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-2681",
@@ -5479,7 +5479,6 @@ window.SHOP={
   {
    "code": "CS-30580",
    "name": "Counting Glass SDL USA",
-   "variants": [],
    "sub": "s8ygcdr",
    "subs": [
     "s8ygcdr",
@@ -5490,12 +5489,13 @@ window.SHOP={
    "price": 1200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "United States",
    "brand": "SDL",
    "images": [
     "images/cs-30580-xomr2gpy.jpg",
     "images/cs-30580-c8ciliud.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "C-011",
@@ -6432,7 +6432,6 @@ window.SHOP={
   {
    "code": "WT-012",
    "name": "Aquasol Arsenic Test Kit AE408",
-   "variants": [],
    "sub": "sjad3r2",
    "subs": [
     "sjad3r2"
@@ -6446,7 +6445,8 @@ window.SHOP={
    "brand": "Aquasol",
    "images": [
     "images/wt-012-lcf1g4r1.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "CS-71614",
@@ -6680,7 +6680,6 @@ window.SHOP={
   {
    "code": "CS-99757",
    "name": "Gray Scale for Staining SDL",
-   "variants": [],
    "sub": "sg3b0w2",
    "subs": [
     "sg3b0w2"
@@ -6690,13 +6689,14 @@ window.SHOP={
    "price": 32000,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "United States",
    "brand": "SDL",
    "images": [
     "images/cs-99757-zx9xz7g3.jpg",
     "images/cs-99757-vg08q8yc.jpg",
     "images/cs-99757-0dkzlail.jpg"
-   ]
+   ],
+   "variants": []
   },
   {
    "code": "HN-037",
