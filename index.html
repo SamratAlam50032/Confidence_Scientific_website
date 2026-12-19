@@ -607,14 +607,14 @@ function draw(){
   const f=$("#fgrid");f.textContent="";$("#featured").hidden=!FEAT.length;FEAT.forEach(p=>{const c=card(p);const s=document.createElement("div");s.className="star";s.textContent="Featured";c.querySelector("h3").before(s);f.appendChild(c)});masonize(f);
 }
 /* staggered (masonry) columns: each card goes under the shortest column */
-function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||innerWidth||360;return w<=600?2:Math.max(2,Math.floor((w+12)/(180+12)))}
+function colsN(g){const w=g.clientWidth||g.parentElement.clientWidth||innerWidth||360;return innerWidth<=600?2:0}
 function estH(g,c){const l=c.querySelector(".lnk"),n=l?l.textContent.length:20;return 1.12+.17*Math.ceil(n/(g._n>2?26:17))+.4}
-function initCols(g){g._n=colsN(g);g.textContent="";g._cols=[];g._est=[];for(let i=0;i<g._n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);g._cols.push(c);g._est.push(0)}}
-function place(g,c){let m=0;for(let i=1;i<g._n;i++)if(g._est[i]<g._est[m])m=i;g._cols[m].appendChild(c);g._est[m]+=estH(g,c)}
+function initCols(g){g._n=colsN(g);g.textContent="";g._cols=[];g._est=[];g.classList.toggle("mason",g._n>0);if(!g._n)return;for(let i=0;i<g._n;i++){const c=document.createElement("div");c.className="mcol";g.appendChild(c);g._cols.push(c);g._est.push(0)}}
+function place(g,c){if(!g._n){g.appendChild(c);return}let m=0;for(let i=1;i<g._n;i++)if(g._est[i]<g._est[m])m=i;g._cols[m].appendChild(c);g._est[m]+=estH(g,c)}
 function layoutMason(g){if(!g._cards)return;initCols(g);g._cards.forEach(c=>place(g,c))}
-function masonize(g){g._cards=[...g.querySelectorAll(".card")];g.classList.add("mason");layoutMason(g)}
+function masonize(g){g._cards=[...g.querySelectorAll(".card")];layoutMason(g)}
 const CHUNK=36;
-function fillGrid(g,list,mk){g._list=list;g._mk=mk;g._shown=0;g._cards=[];g.classList.add("mason");initCols(g);
+function fillGrid(g,list,mk){g._list=list;g._mk=mk;g._shown=0;g._cards=[];initCols(g);
   if(g._sent){g._sent.remove();g._sent=null}
   g._more=()=>{const end=Math.min(g._list.length,g._shown+CHUNK);for(;g._shown<end;g._shown++){const c=g._mk(g._list[g._shown],g._shown);g._cards.push(c);place(g,c)}
     if(g._shown>=g._list.length&&g._sent){g._sent.remove();g._sent=null}};

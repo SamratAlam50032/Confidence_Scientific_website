@@ -553,7 +553,8 @@ function subPanel(x){var box=el("div",{class:"subpanel"});
     var rm=delBtn("Remove",function(){
       if(p.subs.length<2){showMsg("\""+p.name+"\" has only this sub category. Edit the product and choose another one, or add it to another sub category first.","bad");return}
       p.subs=p.subs.filter(function(y){return y!==x.id});if(p.sub===x.id)p.sub=p.subs[0];catsChanged()});
-    box.append(el("div",{class:"prow"},el("span",{class:"pc",text:p.code}),el("span",{class:"pn",text:p.name}),
+    var th=el("span",{class:"th pth"});if(p.images&&p.images[0])th.append(el("img",{src:imgSrc(p.images[0]),alt:""}));
+    box.append(el("div",{class:"prow"},th,el("span",{class:"pn"},el("span",{text:p.name}),el("small",{class:"pcode",text:p.code})),
       el("button",{class:"btn ghost sm",type:"button",text:"Edit",onclick:function(){var y=window.scrollY;setTab("products");openEditor(o.i,{tab:"categories",y:y})}}),rm))});
   var q=el("input",{type:"text",placeholder:"Add a product here: type name or code","aria-label":"Search product to add"}),res=el("div",{class:"hint"});
   q.oninput=function(){res.textContent="";var t=q.value.trim().toLowerCase();if(t.length<2)return;
@@ -566,11 +567,14 @@ function catsChanged(){persist();renderCats();renderFilter();renderList()}
 function renderCats(){
   var sb=$("#slist");sb.textContent="";
   var sc=el("div",{class:"card cat"},el("h2",{style:"font-size:17px",text:"Sub categories (product types) · "+D.subs.length+" types · "+D.products.length+" products in total"}),el("div",{class:"hint",text:"Add your products here first, for example Meters, Test kits, Reagents. Then choose which categories show each one."}));
+  var ssq=el("input",{type:"search",class:"subsearch",placeholder:"Search sub categories","aria-label":"Search sub categories"});
+  ssq.oninput=function(){var t=ssq.value.trim().toLowerCase();sc.querySelectorAll(".srow").forEach(function(r){var on=!t||r.dataset.n.indexOf(t)>=0;r.style.display=on?"":"none";var nx=r.nextElementSibling;if(nx&&nx.classList.contains("subpanel"))nx.style.display=on?"":"none"})};
+  sc.append(ssq);
   D.subs.forEach(function(x,si){var used=D.products.filter(function(p){return p.subs.indexOf(x.id)>=0}).length;
     var nm=el("input",{type:"text","aria-label":"Sub category name"});nm.value=x.name;
     nm.onchange=function(){var v=nm.value.trim();if(!v){nm.value=x.name;return}x.name=v;catsChanged()};
     var vb=el("button",{class:"btn ghost sm",type:"button",text:openSub===x.id?"Hide":"View",onclick:function(){openSub=openSub===x.id?null:x.id;renderCats()}});
-    sc.append(el("div",{class:"subrow"},numBox(D.subs,si,catsChanged),nm,el("span",{class:"hint",text:used+" product(s)"}),vb,mv(D.subs,si,catsChanged),
+    sc.append(el("div",{class:"subrow srow","data-n":x.name.toLowerCase()},numBox(D.subs,si,catsChanged),nm,el("span",{class:"cnt",title:used+" product(s)",text:used}),vb,mv(D.subs,si,catsChanged),
       delBtn("✕",function(){if(used){showMsg("\""+x.name+"\" still has "+used+" product(s). Move or delete them first.","bad");return}
         D.categories.forEach(function(c){c.subs=c.subs.filter(function(y){return y!==x.id})});D.subs.splice(si,1);catsChanged()})));if(openSub===x.id)sc.append(subPanel(x))});
   var ns=el("input",{type:"text",placeholder:"New sub category","aria-label":"New sub category name"});
@@ -707,5 +711,14 @@ init();
 (function(){var h=document.querySelector("header.top");function u(){document.documentElement.style.setProperty("--hh",h.offsetHeight+"px")}u();addEventListener("resize",u);setTimeout(u,500);new ResizeObserver(u).observe(h)})();
 })();
 </script>
+<style>
+.srow{flex-wrap:wrap}.srow .numbox{width:46px!important}.srow input[type=text]{flex:1 1 0;min-width:120px;text-overflow:clip}
+.srow .cnt{font-size:11px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-right:auto;order:5}
+.srow .cnt+*{order:6}.srow>.btn{order:6}
+@media(max-width:700px){.srow input[type=text]{flex:1 1 calc(100% - 60px)}.srow .numbox{order:0}.srow input[type=text]{order:1}}
+@media(min-width:701px){.srow{flex-wrap:nowrap}.srow .cnt{order:0;margin-right:0}.srow>.btn{order:0}}
+.pth{width:44px;height:44px;flex:none;border-radius:8px;overflow:hidden;background:var(--surface);display:inline-block}.pth img{width:100%;height:100%;object-fit:cover;display:block}
+.prow .pn{display:flex;flex-direction:column;gap:2px}.pcode{font-size:11.5px;color:var(--muted)}
+</style>
 </body>
 </html>
