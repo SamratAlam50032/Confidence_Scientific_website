@@ -670,7 +670,7 @@ window.SHOP={
    "price": 1200,
    "stock": "in",
    "featured": 0,
-   "origin": "",
+   "origin": "India",
    "brand": "Research Lab",
    "images": [
     "images/cs-80614-cd8jzkpq.jpg"
@@ -1180,7 +1180,7 @@ window.SHOP={
   },
   {
    "code": "CS-11676",
-   "name": "Glass Test Tube for Laboratory Use (6 Inch x 25mm) Hard Glass",
+   "name": "Glass Test Tube for Laboratory Use (6 Inch x 25mm)",
    "sub": "suxv0es",
    "subs": [
     "suxv0es"
@@ -4098,25 +4098,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "C-042",
-   "name": "L-Histidine Monohydrochloride 25g for Biochemistry Research Lab",
-   "sub": "smg0c8b",
-   "subs": [
-    "smg0c8b"
-   ],
-   "short": "C6H9N3O2·HCl·H2O, CAS 5934-29-2, M.W. 209.63. L-Histidine HCl monohydrate for biochemistry, 25 g",
-   "long": "L-Histidine monohydrochloride monohydrate is the hydrochloride salt of the essential amino acid L-histidine. It is supplied by Research Lab (India) in a 25 g pack for biochemistry use.\n\nIdeal for:\n• Amino acid standards and biochemical research\n• Cell culture and media supplementation\n• Buffer and protein chemistry work\n\nKey features:\n• Grade: for biochemistry (as per product name)\n• 25 g pack\n\nSpecifications:\n• Formula: C6H9N3O2·HCl·H2O\n• CAS: 5934-29-2\n• Molecular weight: 209.63\n• Pack size: 25 g\n• Brand: Research Lab (India)\n\nSafety:\nFor laboratory use only. Avoid dust and eye contact; see the supplier SDS.",
-   "price": 1100,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Research Lab",
-   "images": [
-    "images/c-042-ejgcps2z.jpg"
-   ],
-   "variants": []
-  },
-  {
    "code": "C-147",
    "name": "Sodium Molybdate 99% 100gm Research Lab",
    "sub": "c4s2",
@@ -5111,26 +5092,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "CS-23086",
-   "name": "Potassium Chromate 500g 99.5% AR Research Lab",
-   "sub": "c4s2",
-   "subs": [
-    "c4s2",
-    "sczggb8"
-   ],
-   "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19. Indicator for Mohr chloride titration, 99.5% AR, 500 g",
-   "long": "Potassium chromate is a yellow chromium(VI) salt used as the indicator in the Mohr method for chloride determination with silver nitrate. Supplied as 99.5% AR grade in a 500 g pack by Research Lab (India).\n\nIdeal for:\n• Mohr titration of chloride\n• Qualitative tests for lead and barium\n• General analytical reagent\n\nKey features:\n• Purity stated as 99.5% AR\n• 500 g pack\n\nSpecifications:\n• Formula: K2CrO4\n• CAS: 7789-00-6\n• Molecular weight: 194.19\n• Purity: 99.5% AR (as per product name)\n• Pack size: 500 g\n• Brand: Research Lab (India)\n\nSafety:\nContains chromium(VI): toxic, a suspected carcinogen and mutagen, skin sensitiser and very toxic to aquatic life. Use gloves, avoid dust and dispose of as hazardous waste. See the supplier SDS.",
-   "price": 2200,
-   "stock": "in",
-   "featured": 0,
-   "origin": "",
-   "brand": "Research Lab",
-   "images": [
-    "images/cs-23086-x3a8so0s.jpg"
-   ],
-   "variants": []
-  },
-  {
    "code": "BL-006",
    "name": "Precision Digital Pocket Scale 0.01g to 600g with PCS Counting MH-999",
    "sub": "susfg99",
@@ -5371,8 +5332,8 @@ window.SHOP={
    "price": 600,
    "stock": "in",
    "featured": 0,
-   "origin": "",
-   "brand": "Merck Germany",
+   "origin": "Germany",
+   "brand": "Merck",
    "images": [
     "images/cs-35313-dc8r0d8k.jpg"
    ],
@@ -9372,7 +9333,7 @@ window.SHOP={
   },
   {
    "code": "C-159",
-   "name": "EDTA Disodium Salt 99% AR Merck Germany",
+   "name": "EDTA Disodium Salt 99% AR 500gm Merck Germany",
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -9380,7 +9341,7 @@ window.SHOP={
    ],
    "short": "C10H14N2Na2O8, CAS 139-33-3, M.W. 336.21. AR grade, 99%, complexometric titration reagent.",
    "long": "EDTA disodium salt is a chelating agent used in complexometric titrations.\n\nUses\n• Water hardness titration\n• Metal analysis\n• Chelating agent and buffers\n\nSpecifications\n• Chemical name: EDTA disodium salt (ethylenediamine tetra-acetic acid disodium salt)\n• Formula: C10H14N2Na2O8 (commonly supplied as dihydrate C10H14N2Na2O8·2H2O)\n• CAS No.: 139-33-3 (anhydrous), 6381-92-6 (dihydrate)\n• Molecular weight: 336.21 (anhydrous), 372.24 (dihydrate)\n• Grade / assay: 99%, AR grade\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes. Store tightly closed and use suitable protective equipment. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• EDTA disodium salt, 500 g pack",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
@@ -9390,7 +9351,7 @@ window.SHOP={
   },
   {
    "code": "C-160",
-   "name": "Silica Gel Blue Merck Germany",
+   "name": "Silica Gel Blue 500gm Merck Germany",
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -9398,25 +9359,7 @@ window.SHOP={
    ],
    "short": "Blue silica gel (cobalt chloride indicator), CAS 7631-86-9. Desiccant: blue when dry, pink when saturated, reusable. 500 g.",
    "long": "Blue silica gel is a desiccant with a colour indicator. It turns from blue to pink as it absorbs moisture, and can be reactivated by heating.\n\nUses\n• Desiccators\n• Protecting instruments from moisture\n• Storage of samples and chemicals\n• Packaging\n\nSpecifications\n• Chemical name: Silica gel, blue (with cobalt chloride indicator)\n• Formula: SiO2 (silica gel with cobalt chloride indicator)\n• CAS No.: 7631-86-9 (silica gel)\n• Molecular weight: 60.08\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nContains a cobalt compound. Do not eat, and keep out of reach of children. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Silica gel, blue (with cobalt chloride indicator), 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-161",
-   "name": "Hydroquinone Powder Merck Germany",
-   "sub": "smg0c8b",
-   "subs": [
-    "smg0c8b",
-    "c4s1"
-   ],
-   "short": "C6H6O2, CAS 123-31-9, M.W. 110.11. Hydroquinone powder, photographic developer and inhibitor. 100 g, Merck.",
-   "long": "Hydroquinone (benzene-1,4-diol) is a white crystalline powder used as a photographic developer and antioxidant.\n\nUses\n• Photographic developer\n• Polymerisation inhibitor\n• Antioxidant\n• Analytical and organic synthesis\n\nSpecifications\n• Chemical name: Hydroquinone (benzene-1,4-diol)\n• Formula: C6H6O2\n• CAS No.: 123-31-9\n• Molecular weight: 110.11\n• Appearance: white to light grey crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nHarmful if swallowed and may cause skin irritation. Avoid dust.\n\nSupplied with\n• 100 g pack",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
@@ -9426,7 +9369,7 @@ window.SHOP={
   },
   {
    "code": "C-162",
-   "name": "Potassium Hydroxide Pellets Merck Germany",
+   "name": "Potassium Hydroxide Pellets 500gm Merck Germany",
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -9434,7 +9377,7 @@ window.SHOP={
    ],
    "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
    "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
-   "price": null,
+   "price": 1000,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
@@ -9444,7 +9387,7 @@ window.SHOP={
   },
   {
    "code": "C-163",
-   "name": "Potassium Hydroxide Pellets Merck India",
+   "name": "Potassium Hydroxide Pellets 500gm Merck India",
    "sub": "sczggb8",
    "subs": [
     "sczggb8",
@@ -9452,7 +9395,7 @@ window.SHOP={
    ],
    "short": "KOH pellets, 500 g pack, made in India. Strong base for titration and solution preparation.",
    "long": "Potassium hydroxide pellets are a strong corrosive base for laboratory titrations and solution preparation.\n\nUses\n• Titrations\n• Preparing alkaline solutions\n• General laboratory use\n\nSpecifications\n• Chemical name: Potassium hydroxide pellets\n• Formula: KOH\n• CAS No.: 1310-58-3\n• Molecular weight: 56.11\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns, so wear gloves and eye protection and keep tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium hydroxide (KOH) pellets, 500 g bottle",
-   "price": null,
+   "price": 900,
    "stock": "in",
    "featured": 0,
    "origin": "India",
@@ -9461,44 +9404,8 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "C-164",
-   "name": "Magnesium Acetate Merck Germany",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "c4s1"
-   ],
-   "short": "Mg(CH3COO)2, CAS 142-72-3, M.W. 142.39. Buffer component and magnesium source for biochemistry.",
-   "long": "Magnesium acetate is a water-soluble magnesium salt used in biochemistry.\n\nUses\n• Buffer component\n• Magnesium source in biochemistry and molecular biology\n• Textile and catalyst use\n\nSpecifications\n• Chemical name: Magnesium acetate\n• Formula: Mg(CH3COO)2 (commonly supplied as tetrahydrate Mg(CH3COO)2·4H2O)\n• CAS No.: 142-72-3 (anhydrous), 16674-78-5 (tetrahydrate)\n• Molecular weight: 142.39 (anhydrous), 214.45 (tetrahydrate)\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nLow hazard. Avoid dust and contact with eyes. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Magnesium acetate, 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-165",
-   "name": "Thiourea Extra Pure Merck Germany",
-   "sub": "smg0c8b",
-   "subs": [
-    "smg0c8b",
-    "c4s1"
-   ],
-   "short": "CH4N2S (SC(NH2)2), CAS 62-56-6, M.W. 76.12. Metal extraction, silver polish, photography and bismuth test.",
-   "long": "Thiourea is a sulfur-containing organic reagent used in metal extraction, photography and chemical manufacture.\n\nUses\n• Metal extraction and gold leaching\n• Silver polish\n• Photography\n• Rubber and dye chemicals\n• Analytical reagent (bismuth test)\n\nSpecifications\n• Chemical name: Thiourea\n• Formula: CH4N2S (SC(NH2)2)\n• CAS No.: 62-56-6\n• Molecular weight: 76.12\n• Grade: Extra Pure\n• Appearance: White crystalline solid, soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed and a suspected carcinogen. Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thiourea, 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
    "code": "C-166",
-   "name": "Methylene Blue Merck Germany",
+   "name": "Methylene Blue 25gm Merck Germany",
    "sub": "s6dmdpe",
    "subs": [
     "s6dmdpe",
@@ -9506,7 +9413,7 @@ window.SHOP={
    ],
    "short": "C16H18ClN3S (anhydrous), CAS 61-73-4, M.W. 319.85. Biological stain, redox indicator, aquarium and water tests. 25 g.",
    "long": "Methylene blue is a dye used as a biological stain and a redox indicator. It is common in microbiology, teaching labs and aquarium care.\n\nUses\n• Staining bacteria and cells\n• Redox indicator\n• Dye applications\n• Aquarium and water tests\n\nSpecifications\n• Chemical name: Methylene blue\n• Formula: C16H18ClN3S (anhydrous)\n• CAS No.: 61-73-4\n• Molecular weight: 319.85 (anhydrous)\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nHarmful if swallowed. Stains skin and clothes, so wear gloves. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Methylene blue, 25 g pack",
-   "price": null,
+   "price": 600,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
@@ -9516,7 +9423,7 @@ window.SHOP={
   },
   {
    "code": "C-167",
-   "name": "L-Ascorbic Acid Merck Germany",
+   "name": "L-Ascorbic Acid 100gm Merck Germany",
    "sub": "smg0c8b",
    "subs": [
     "smg0c8b",
@@ -9524,7 +9431,7 @@ window.SHOP={
    ],
    "short": "C6H8O6, CAS 50-81-7, M.W. 176.12. L-Ascorbic acid (Vitamin C) 99%. 100 g, Merck.",
    "long": "L-Ascorbic acid (Vitamin C) is a white crystalline powder, soluble in water, used as an antioxidant and reducing agent.\n\nUses\n• Antioxidant and reducing agent\n• Food and pharmaceutical preparations\n• Titration with iodine or DCPIP\n\nSpecifications\n• Chemical name: L-Ascorbic Acid (Vitamin C)\n• Formula: C6H8O6\n• CAS No.: 50-81-7\n• Molecular weight: 176.12\n• Assay: 99%\n• Appearance: white to pale yellow crystalline powder\n• Brand: Merck\n• Pack size: 100 g\n\nSafety\nMay cause eye irritation. Avoid dust. Store tightly closed, away from light and moisture.\n\nSupplied with\n• 100 g pack",
-   "price": null,
+   "price": 1200,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
@@ -10308,72 +10215,17 @@ window.SHOP={
   },
   {
    "code": "C-211",
-   "name": "Potassium Chromate Merck Germany",
-   "sub": "sczggb8",
+   "name": "Potassium Chromate 500gm Merck Germany",
+   "sub": "c4s1",
    "subs": [
-    "sczggb8",
     "c4s1"
    ],
    "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
    "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
-   "price": null,
+   "price": 1500,
    "stock": "in",
    "featured": 0,
    "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-212",
-   "name": "Potassium Chromate Merck India",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "se65abx"
-   ],
-   "short": "K2CrO4, AR grade, 99.5%. Indicator for chloride titrations (Mohr's method). 500 g.",
-   "long": "Potassium chromate is a yellow AR grade salt used as the indicator in chloride titrations with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• Grade / purity: AR, 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Chromium(VI) compound, so avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate (K2CrO4), 500 g bottle",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-213",
-   "name": "Potassium Chromate 99.5% Merck Germany",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "c4s1"
-   ],
-   "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
-   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-214",
-   "name": "Potassium Chromate 99.5% Merck India",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "se65abx"
-   ],
-   "short": "K2CrO4, CAS 7789-00-6, M.W. 194.19, 99.5%. Indicator for Mohr's chloride titration with silver nitrate. 500 g.",
-   "long": "Potassium chromate is an analytical salt used as the end-point indicator when titrating chloride with silver nitrate.\n\nUses\n• Mohr's method for chloride\n• Analytical reagent\n• Teaching laboratories\n• Water analysis\n\nSpecifications\n• Chemical name: Potassium chromate\n• Formula: K2CrO4\n• CAS No.: 7789-00-6\n• Molecular weight: 194.19\n• Grade / purity: 99.5%\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic and carcinogenic (chromium VI compound). Avoid dust and skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Potassium chromate, 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
    "brand": "Merck",
    "images": [],
    "variants": []
@@ -11403,24 +11255,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "C-272",
-   "name": "Trichloroacetic Acid Merck Germany",
-   "sub": "smg0c8b",
-   "subs": [
-    "smg0c8b",
-    "c4s1"
-   ],
-   "short": "CCl3COOH (C2HCl3O2), CAS 76-03-9, M.W. 163.39. Precipitates proteins and nucleic acids; sample preparation.",
-   "long": "Trichloroacetic acid is a strong organic acid widely used to precipitate proteins and nucleic acids.\n\nUses\n• Protein and nucleic acid precipitation\n• Sample preparation\n• Dermatology peels\n• Organic synthesis\n\nSpecifications\n• Chemical name: Trichloroacetic acid\n• Formula: CCl3COOH (C2HCl3O2)\n• CAS No.: 76-03-9\n• Molecular weight: 163.39\n• Appearance: White crystalline solid, very soluble in water\n• Pack size: 500 g\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive. Causes severe burns. Wear gloves and eye protection. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Trichloroacetic acid, 500 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
    "code": "C-273",
    "name": "Antimony potassium tartrate Merck Germany",
    "sub": "smg0c8b",
@@ -11430,24 +11264,6 @@ window.SHOP={
    ],
    "short": "C8H4K2O12Sb2·3H2O, CAS 28300-74-5, M.W. 667.87. Mordant and analytical reagent, antimony source.",
    "long": "Antimony potassium tartrate is a water-soluble antimony salt used as a mordant and reagent.\n\nUses\n• Dyeing mordant\n• Analytical chemistry\n• Preparation of antimony compounds\n\nSpecifications\n• Chemical name: Antimony potassium tartrate trihydrate\n• Formula: C8H4K2O12Sb2·3H2O\n• CAS No.: 28300-74-5\n• Molecular weight: 667.87\n• Pack size: 250 g\n• Brand: Merck\n• Origin: India\n\nSafety\nToxic. Handle with gloves in a fume hood, avoid dust, and dispose of waste as hazardous. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Antimony potassium tartrate trihydrate, 250 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-274",
-   "name": "Ammonia Buffer Solution Merck Germany",
-   "sub": "sns09dl",
-   "subs": [
-    "sns09dl",
-    "c4s1"
-   ],
-   "short": "Ammonia buffer solution, 500 mL. Used in complexometric (EDTA) titrations such as water hardness.",
-   "long": "Ammonia buffer solution for complexometric (EDTA) titrations such as water hardness determination.\n\nUses\n• EDTA titration of calcium and magnesium\n• Water hardness testing\n• Complexometric analysis\n\nSpecifications\n• Chemical name: Ammonia buffer solution\n• Pack size: 500 mL\n• Brand: Merck\n• Origin: India\n\nSafety\nContains ammonia: irritating vapour. Use in a ventilated area with gloves and eye protection, and keep tightly closed. For laboratory use only. Check the pack label for exact composition.\n\nSupplied with\n• Ammonia buffer solution, 500 mL bottle",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -11502,24 +11318,6 @@ window.SHOP={
    ],
    "short": "C28H30O4, CAS 125-20-2, M.W. 430.54. Acid-base indicator for titrations, colourless below pH 9.3 and blue above pH 10.5.",
    "long": "Thymolphthalein is an acid-base indicator that changes from colourless to blue in the alkaline range, useful for titrations of weak acids with strong bases.\n\nUses\n• Acid-base titrations with an alkaline end point\n• Weak acid and strong base titrations\n• Teaching and Merckoratory work\n\nSpecifications\n• Chemical name: Thymolphthalein\n• Formula: C28H30O4\n• CAS No.: 125-20-2\n• Molecular weight: 430.54\n• Appearance: White to pale yellow powder, dissolve in ethanol\n• Pack size: 25 g\n• Brand: Merck\n• Origin: India\n\nSafety\nAvoid dust and contact with eyes and skin. Use gloves and keep the bottle tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Thymolphthalein, 25 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
-   "code": "C-278",
-   "name": "Ammonia Solution 25% Merck Germany",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "c4s1"
-   ],
-   "short": "NH3(aq) / NH4OH, CAS 1336-21-6 (7664-41-7 for NH3), M.W. 35.05 (NH4OH), 17.03 (NH3). 25% alkali for neutralisation, buffers and qualitative analysis.",
-   "long": "Ammonia solution 25% is a strong-smelling alkaline reagent used throughout the laboratory.\n\nUses\n• Neutralisation\n• Buffers (with NH4Cl)\n• Qualitative analysis\n• Cleaning\n• Kjeldahl nitrogen work\n\nSpecifications\n• Chemical name: Ammonia solution 25% (ammonium hydroxide)\n• Formula: NH3(aq) / NH4OH\n• CAS No.: 1336-21-6 (7664-41-7 for NH3)\n• Molecular weight: 35.05 (NH4OH), 17.03 (NH3)\n• Grade: 25% solution\n• Pack size: 2.5 L\n• Brand: Merck\n• Origin: India\n\nSafety\nCorrosive and a respiratory irritant. Use in a fume hood and keep the bottle cool and tightly closed. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonia solution 25%, 2.5 L pack",
    "price": null,
    "stock": "in",
    "featured": 0,
@@ -12213,24 +12011,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "C-317",
-   "name": "Ammonium Ceric nitrate Merck Germany",
-   "sub": "sczggb8",
-   "subs": [
-    "sczggb8",
-    "c4s1"
-   ],
-   "short": "(NH4)2Ce(NO3)6, CAS 16774-21-3, M.W. 548.22. Strong oxidant for cerimetric titration and synthesis.",
-   "long": "Ceric ammonium nitrate is a strong one-electron oxidising agent with a bright orange colour.\n\nUses\n• Cerimetric titration\n• Oxidant in organic synthesis\n• Chromium etchant\n\nSpecifications\n• Chemical name: Ammonium cerium(IV) nitrate (ceric ammonium nitrate, CAN)\n• Formula: (NH4)2Ce(NO3)6\n• CAS No.: 16774-21-3\n• Molecular weight: 548.22\n• Pack size: 100 g\n• Brand: Merck\n• Origin: India\n\nSafety\nOxidiser. Keep away from combustible materials and avoid skin contact. For laboratory use only. Check the pack label for exact grade and purity.\n\nSupplied with\n• Ammonium cerium(IV) nitrate, 100 g pack",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "Germany",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
    "code": "C-318",
    "name": "Sodium Metabisulfite Merck Germany",
    "sub": "sczggb8",
@@ -12411,24 +12191,6 @@ window.SHOP={
    "variants": []
   },
   {
-   "code": "C-328",
-   "name": "Universal Indicator Solution Merck India",
-   "sub": "s6dmdpe",
-   "subs": [
-    "s6dmdpe",
-    "se65abx"
-   ],
-   "short": "pH 1-14, liquid. Multi-colour indicator for pH testing",
-   "long": "Universal Indicator Solution changes colour across the full pH range, giving a quick visual estimate of pH.\n\nIdeal for:\n• School and college labs\n• Titration and pH checks\n\nKey features:\n• Covers pH 1–14\n• Sharp colour change\n• Ready-to-use solution\n\nSpecifications:\n• Range: pH 1 – 14\n• Form: Liquid\n\nSafety:\nKeep away from eyes and flame.\n\nSupplied with:\nBottle with dropper cap",
-   "price": null,
-   "stock": "in",
-   "featured": 0,
-   "origin": "India",
-   "brand": "Merck",
-   "images": [],
-   "variants": []
-  },
-  {
    "code": "C-329",
    "name": "Tris Buffer Merck Germany",
    "sub": "sns09dl",
@@ -12502,7 +12264,7 @@ window.SHOP={
   },
   {
    "code": "C-333",
-   "name": "Tween 80 Merck India",
+   "name": "Tween 80, 500ml bMerck India",
    "sub": "sns09dl",
    "subs": [
     "sns09dl",
@@ -12510,7 +12272,7 @@ window.SHOP={
    ],
    "short": "Polysorbate 80, CAS 9005-65-6. Non-ionic surfactant",
    "long": "Tween 80 (Polysorbate 80) is a non-ionic surfactant and emulsifier used in labs and formulations.\n\nIdeal for:\n• Emulsions\n• Cell culture and biology\n• Pharma formulations\n\nKey features:\n• Viscous yellow liquid\n• Water soluble\n\nSpecifications:\n• Name: Polysorbate 80\n• CAS: 9005-65-6\n• Form: Liquid\n• Pack: 500ml\n\nSafety:\nAvoid contact with eyes.\n\nSupplied with:\n500ml bottle",
-   "price": null,
+   "price": 1800,
    "stock": "in",
    "featured": 0,
    "origin": "India",
